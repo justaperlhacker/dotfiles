@@ -62,7 +62,7 @@ stow -D bash          # remove symlinks
 | `pi`              | `.pi/agent/settings.json`, `.pi/agent/models-store.json`  |
 | `plasma`          | `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/plasma-toggle-tmux@.service` |
 | `redshift`        | `.config/redshift/`                                       |
-| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `ocs`)          |
+| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `ocs`, `gogh-kitty-themes`) |
 | `starship`        | `.config/starship.toml`                                   |
 | `terminator`      | `.config/terminator/` (incl. `terminator-themes` plugin)  |
 | `tmux`            | `.config/tmux/`                                           |
@@ -170,6 +170,34 @@ Custom trail styles are set via `custom_shaders` in `kitty.conf`:
 
 The trail follows the text cursor only, and never appears while the cursor is
 resting; only movement you can see gets animated.
+
+### Gogh themes for kitty (`gogh-kitty-themes`)
+
+Gogh's kitty installer rewrites `colors.conf` and adds its include to
+`kitty.conf` for whichever theme was chosen, so switching themes through Gogh
+means changing the live config each time. `gogh-kitty-themes` (in `scripts`)
+instead imports each Gogh theme as a standalone custom theme:
+
+- skips names already provided by kitten's built-in theme catalog
+- skips names already used by an existing non-Gogh custom theme
+- writes missing themes as `~/.config/kitty/themes/Gogh_<name>.conf`
+- refreshes those generated files on every run, picking up Gogh palette changes
+- derives selection, cursor text, URL, border and tab colors from each palette
+
+The files show up automatically in `kitty +kitten themes` and are searchable by
+their normal Gogh names. `--prune` also removes generated files for themes that
+Gogh dropped or that kitty later adopted as built-ins.
+
+```sh
+gogh-kitty-themes                 # add new themes and refresh changed palettes
+gogh-kitty-themes --pull --prune  # update the Gogh checkout first, then sync
+gogh-kitty-themes --dry-run       # see what would change
+gogh-kitty-themes --check         # exit 1 if the generated files are stale
+gogh-kitty-themes -v              # list each created/updated/removed file
+```
+
+Selecting a custom theme writes `current-theme.conf`; while a session override
+exists in `theme-session.d/active.conf`, that still wins.
 
 ### niri tray icons (XEmbed → SNI bridge)
 

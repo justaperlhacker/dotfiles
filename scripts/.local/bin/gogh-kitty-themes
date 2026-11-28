@@ -1,0 +1,509 @@
+#!/usr/bin/env python3
+"""Import or refresh Gogh themes as individual custom kitty themes.
+
+Gogh's kitty installer rewrites colors.conf (and sometimes kitty.conf) for the
+one theme you pick. This script instead writes each theme to its own file in
+kitty's custom themes directory, where ``kitty +kitten themes`` lists it
+automatically. Re-running refreshes generated files in place, so a ``git pull``
+in the Gogh checkout is enough to pick up palette changes.
+
+  gogh-kitty-themes                 add new and refresh changed themes
+  gogh-kitty-themes --pull          git pull --ff-only first
+  gogh-kitty-themes --prune         remove generated themes no longer in Gogh
+  gogh-kitty-themes --dry-run       show what would change
+  gogh-kitty-themes --check         exit 1 if any file is out of date
+  gogh-kitty-themes -v              list every created/updated/removed file
+
+Themes whose names match a kitten-provided theme are skipped, as are themes
+already present as non-Gogh custom themes. Only files named Gogh_*.conf that
+carry this script's generator marker are updated or pruned.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+import unicodedata
+import zipfile
+from pathlib import Path
+from urllib.parse import quote
+
+try:
+    import yaml
+except ImportError:
+    raise SystemExit(
+        "gogh-kitty-themes: PyYAML is required (install python-yaml or pyyaml)"
+    )
+
+DEFAULT_GOGH_DIR = Path.home() / "Repos/Themes/Gogh-Co.Gogh"
+DEFAULT_CACHE = Path.home() / ".cache/kitty/kitty-themes.zip"
+PREFIX = "Gogh_"
+MARKER = "by gogh-kitty-themes"
+ANSI_KEYS = [f"color{i}" for i in range(16)]
+DARK = "dark"
+LIGHT = "light"
+
+
+def default_themes_dir() -> Path:
+    config_home = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config")
+    return config_home / "kitty/themes"
+
+
+def normalize_name(value: str) -> str:
+    """Normalize names for comparison (case, spacing, and punctuation)."""
+    value = unicodedata.normalize("NFKC", value)
+    value = re.sub(r"[\s_\-]+", " ", value).strip()
+    return value.casefold()
+
+
+def slug(value: str) -> str:
+    value = unicodedata.normalize("NFKC", value)
+    value = re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("._-")
+    return value or "theme"
+
+
+def hex_to_rgb(value: str) -> tuple[int, int, int]:
+    value = value.lstrip("#")
+    return tuple(int(value[i : i + 2], 16) for i in (0, 2, 4))
+
+
+def rgb_to_hex(rgb: tuple[float, float, float]) -> str:
+    return "#" + "".join(f"{max(0, min(255, round(c))):02x}" for c in rgb)
+
+
+def mix(a: str, b: str, amount: float) -> str:
+    """Mix colour *a* towards colour *b* by *amount* (0..1)."""
+    ar, ag, ab = hex_to_rgb(a)
+    br, bg, bb = hex_to_rgb(b)
+    return rgb_to_hex(
+        (ar + (br - ar) * amount, ag + (bg - ag) * amount, ab + (bb - ab) * amount)
+    )
+
+
+def luminance(value: str) -> float:
+    def channel(component: float) -> float:
+        component /= 255
+        return (
+            component / 12.92
+            if component <= 0.04045
+            else ((component + 0.055) / 1.055) ** 2.4
+        )
+
+    r, g, b = hex_to_rgb(value)
+    return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b)
+
+
+def contrast(a: str, b: str) -> float:
+    high, low = sorted((luminance(a), luminance(b)), reverse=True)
+    return (high + 0.05) / (low + 0.05)
+
+
+def pick(candidates: list[str], background: str, target: float) -> str:
+    """Pick the first candidate meeting *target*, else the highest contrast."""
+    for color in candidates:
+        if contrast(color, background) >= target:
+            return color
+    return max(candidates, key=lambda color: contrast(color, background))
+
+
+def dim(fg: str, bg: str, target: float = 3.0) -> str:
+    """Dim *fg* towards *bg* as far as possible while keeping *target* contrast."""
+    for amount in (0.35, 0.30, 0.25, 0.20, 0.15, 0.10, 0.05, 0.0):
+        color = mix(fg, bg, amount)
+        if contrast(color, bg) >= target:
+            return color
+    return fg
+
+
+def clean_text(value: object) -> str:
+    return " ".join(str(value or "").split())
+
+
+def author_for(theme: dict) -> str:
+    for key in ("author", "author_name"):
+        author = clean_text(theme.get(key))
+        if author:
+            return author
+    return "Gogh project"
+
+
+def render(theme: dict, source_name: str) -> str:
+    name = clean_text(theme.get("name"))
+    variant = clean_text(theme.get("variant")).lower()
+    if variant not in (DARK, LIGHT):
+        variant = DARK
+
+    bg = theme["background"].lower()
+    fg = theme["foreground"].lower()
+    cursor = theme["cursor"].lower()
+    colors = [theme[f"color_{i:02d}"].lower() for i in range(1, 17)]
+    c0, c1, c3, c4, c5, c6, c7, c8, c9, c11, c12, c13, c14, c15 = (
+        colors[0],
+        colors[1],
+        colors[3],
+        colors[4],
+        colors[5],
+        colors[6],
+        colors[7],
+        colors[8],
+        colors[9],
+        colors[11],
+        colors[12],
+        colors[13],
+        colors[14],
+        colors[15],
+    )
+
+    light = variant == LIGHT
+    selection_bg = mix(bg, fg, 0.14 if light else 0.24)
+    selection_fg = pick(
+        [fg, c7, c15, c0, c8, "#000000", "#ffffff"], selection_bg, 4.5
+    )
+    cursor_text = pick([bg, c0, c8, c7, c15, "#000000", "#ffffff"], cursor, 4.5)
+    url = pick([c4, c12, c6, c14, c5, c13, fg, c7, c15], bg, 4.5)
+    active_border = pick([c4, c12, c6, c14, c5, c13, fg], bg, 3.0)
+    inactive_border = mix(bg, fg, 0.14)
+    bell_border = pick([c1, c9, c3, c11, c5, c13, fg], bg, 3.0)
+    tab_bg = mix(bg, fg, 0.10 if light else 0.14)
+    tab_fg = pick([fg, c7, c15, c0, c8, "#000000", "#ffffff"], tab_bg, 4.5)
+    inactive_tab_fg = dim(fg, bg)
+
+    upstream = "https://github.com/Gogh-Co/Gogh/blob/master/themes/" + quote(
+        source_name
+    )
+    lines = [
+        "# vim:ft=kitty",
+        f"## name: {name}",
+        f"## author: {author_for(theme)}",
+        "## license: MIT",
+        f"## upstream: {upstream}",
+        f"## blurb: {variant.capitalize()} Gogh theme imported for kitty.",
+        "#",
+        f"# Generated from Gogh's {source_name!r} by gogh-kitty-themes.",
+        "# Selection, border, URL and tab colours are derived from the palette.",
+        "",
+        f"{'background':<26}{bg}",
+        f"{'foreground':<26}{fg}",
+        "",
+        f"{'selection_background':<26}{selection_bg}",
+        f"{'selection_foreground':<26}{selection_fg}",
+        "",
+        f"{'cursor':<26}{cursor}",
+        f"{'cursor_text_color':<26}{cursor_text}",
+        "",
+        f"{'url_color':<26}{url}",
+        "",
+        f"{'active_border_color':<26}{active_border}",
+        f"{'inactive_border_color':<26}{inactive_border}",
+        f"{'bell_border_color':<26}{bell_border}",
+        f"{'visual_bell_color':<26}none",
+        "",
+        f"{'active_tab_foreground':<26}{tab_fg}",
+        f"{'active_tab_background':<26}{tab_bg}",
+        f"{'inactive_tab_foreground':<26}{inactive_tab_fg}",
+        f"{'inactive_tab_background':<26}{bg}",
+        f"{'tab_bar_background':<26}{bg}",
+        f"{'tab_bar_margin_color':<26}none",
+        "",
+        "# Normal ANSI colours",
+    ]
+    lines += [f"{key:<26}{value}" for key, value in zip(ANSI_KEYS[:8], colors[:8])]
+    lines += ["", "# Bright ANSI colours"]
+    lines += [f"{key:<26}{value}" for key, value in zip(ANSI_KEYS[8:], colors[8:])]
+    lines.append("")
+    return "\n".join(lines)
+
+
+def load_builtin_names(cache: Path) -> set[str]:
+    if not cache.is_file():
+        raise SystemExit(
+            f"gogh-kitty-themes: kitty theme cache not found at {cache}; run "
+            "'kitty +kitten themes' once to populate it"
+        )
+    try:
+        with zipfile.ZipFile(cache) as archive:
+            manifests = [
+                name for name in archive.namelist() if name.endswith("/themes.json")
+            ]
+            if not manifests:
+                raise SystemExit(
+                    f"gogh-kitty-themes: {cache} has no themes.json manifest"
+                )
+            themes = json.load(archive.open(manifests[0]))
+    except (OSError, zipfile.BadZipFile, json.JSONDecodeError) as exc:
+        raise SystemExit(f"gogh-kitty-themes: cannot read {cache}: {exc}")
+    return {normalize_name(theme["name"]) for theme in themes}
+
+
+def read_theme_name(path: Path) -> str:
+    try:
+        text = path.read_text(errors="replace")
+    except OSError:
+        return ""
+    for line in text.splitlines():
+        match = re.match(r"^##\s*name:\s*(.+?)\s*$", line)
+        if match:
+            return match.group(1)
+    return ""
+
+
+def load_custom_themes(themes_dir: Path) -> dict[str, Path]:
+    themes: dict[str, Path] = {}
+    if not themes_dir.is_dir():
+        return themes
+    for path in sorted(themes_dir.glob("*.conf")):
+        name = read_theme_name(path)
+        if name:
+            themes[normalize_name(name)] = path
+    return themes
+
+
+def is_generated(path: Path) -> bool:
+    if not path.name.startswith(PREFIX):
+        return False
+    try:
+        head = path.read_text(errors="replace")[:4096]
+    except OSError:
+        return False
+    return MARKER in head
+
+
+def pull_gogh(path: Path) -> None:
+    if not (path / ".git").exists():
+        raise SystemExit(f"gogh-kitty-themes: {path} is not a git checkout")
+    try:
+        dirty = subprocess.run(
+            ["git", "-C", str(path), "status", "--porcelain"],
+            capture_output=True,
+            text=True,
+        )
+    except FileNotFoundError:
+        raise SystemExit("gogh-kitty-themes: git is not installed")
+    if dirty.returncode != 0:
+        detail = dirty.stderr.strip() or "git status failed"
+        raise SystemExit(f"gogh-kitty-themes: {detail}")
+    if dirty.stdout.strip():
+        raise SystemExit(
+            f"gogh-kitty-themes: {path} has local changes; commit or stash them "
+            "before using --pull"
+        )
+
+    print(f"Updating Gogh checkout at {path} ...")
+    try:
+        result = subprocess.run(["git", "-C", str(path), "pull", "--ff-only"])
+    except FileNotFoundError:
+        raise SystemExit("gogh-kitty-themes: git is not installed")
+    if result.returncode != 0:
+        raise SystemExit(
+            "gogh-kitty-themes: git pull failed; fix the checkout or omit --pull"
+        )
+
+
+def validate(theme: dict, source: Path) -> list[str]:
+    errors = []
+    for i in range(1, 17):
+        value = str(theme.get(f"color_{i:02d}") or "")
+        if not re.fullmatch(r"#[0-9a-fA-F]{6}", value):
+            errors.append(f"{source.name}: bad color_{i:02d}: {value!r}")
+    for field in ("background", "foreground", "cursor"):
+        value = str(theme.get(field) or "")
+        if not re.fullmatch(r"#[0-9a-fA-F]{6}", value):
+            errors.append(f"{source.name}: bad {field}: {value!r}")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Import Gogh themes missing from kitten's catalog as individual "
+            "custom kitty themes, refreshing existing generated files."
+        )
+    )
+    parser.add_argument(
+        "--gogh-dir",
+        type=Path,
+        default=DEFAULT_GOGH_DIR,
+        help=f"Gogh checkout (default: {DEFAULT_GOGH_DIR})",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=default_themes_dir(),
+        help=f"kitty custom themes directory (default: {default_themes_dir()})",
+    )
+    parser.add_argument(
+        "--cache",
+        type=Path,
+        default=DEFAULT_CACHE,
+        help=f"kitty theme cache zip (default: {DEFAULT_CACHE})",
+    )
+    parser.add_argument(
+        "--pull",
+        action="store_true",
+        help="run git pull --ff-only in the Gogh checkout first",
+    )
+    parser.add_argument(
+        "--prune",
+        action="store_true",
+        help="remove generated Gogh_*.conf files no longer in the Gogh catalog",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="show what would change without writing or deleting anything",
+    )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="like --dry-run, but exit 1 when files are out of date",
+    )
+    parser.add_argument(
+        "-v",
+        "--verbose",
+        action="store_true",
+        help="list every created, updated, or removed file",
+    )
+    args = parser.parse_args()
+
+    if args.pull:
+        pull_gogh(args.gogh_dir)
+    if not args.gogh_dir.is_dir():
+        raise SystemExit(f"gogh-kitty-themes: Gogh checkout not found at {args.gogh_dir}")
+
+    builtin = load_builtin_names(args.cache)
+    custom = load_custom_themes(args.output_dir)
+    sources = sorted((args.gogh_dir / "themes").glob("*.yml"))
+    if not sources:
+        raise SystemExit(
+            f"gogh-kitty-themes: no Gogh themes found in {args.gogh_dir / 'themes'}"
+        )
+
+    no_write = args.dry_run or args.check
+    created = 0
+    updated = 0
+    unchanged = 0
+    pruned = 0
+    skipped_builtin = 0
+    skipped_custom = 0
+    errors: list[str] = []
+    expected: set[Path] = set()
+
+    for source in sources:
+        try:
+            theme = yaml.safe_load(source.read_text())
+        except yaml.YAMLError as exc:
+            errors.append(f"{source.name}: invalid YAML: {exc}")
+            continue
+        if not isinstance(theme, dict):
+            errors.append(f"{source.name}: not a theme mapping")
+            continue
+
+        name = clean_text(theme.get("name")) or source.stem
+        key = normalize_name(name)
+        if key in builtin:
+            skipped_builtin += 1
+            continue
+
+        existing = custom.get(key)
+        if existing is not None and not is_generated(existing):
+            skipped_custom += 1
+            continue
+
+        target = (
+            existing
+            if existing is not None
+            else args.output_dir / f"{PREFIX}{slug(name)}.conf"
+        )
+        if existing is None and target.exists() and not is_generated(target):
+            errors.append(f"{source.name}: refusing to overwrite {target}")
+            continue
+
+        problems = validate(theme, source)
+        if problems:
+            errors.extend(problems)
+            continue
+
+        content = render(theme, source.name)
+        expected.add(target)
+        if target.is_file():
+            try:
+                old = target.read_text()
+            except OSError as exc:
+                errors.append(f"{target}: cannot read: {exc}")
+                continue
+            if old == content:
+                unchanged += 1
+                continue
+            action = "update"
+            updated += 1
+        else:
+            action = "create"
+            created += 1
+
+        if not no_write:
+            try:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(content, encoding="utf-8")
+            except OSError as exc:
+                errors.append(f"{target}: cannot write: {exc}")
+                continue
+
+        if args.verbose:
+            verb = "would " + action if no_write else action + "d"
+            print(f"{verb}: {target}")
+
+    stale: list[Path] = []
+    if args.output_dir.is_dir():
+        stale = [
+            path
+            for path in sorted(args.output_dir.glob(f"{PREFIX}*.conf"))
+            if path not in expected and is_generated(path)
+        ]
+
+    if args.prune:
+        for path in stale:
+            if not no_write:
+                try:
+                    path.unlink()
+                except OSError as exc:
+                    errors.append(f"{path}: cannot remove: {exc}")
+                    continue
+            pruned += 1
+            if args.verbose:
+                verb = "would remove" if no_write else "removed"
+                print(f"{verb}: {path}")
+
+    note = " (would)" if no_write else ""
+
+    def report(label: str, value: object) -> None:
+        print(f"{label:<24}{value}")
+
+    report("Gogh themes:", len(sources))
+    report("already in kitten:", skipped_builtin)
+    report("already custom:", skipped_custom)
+    report("created:", f"{created}{note}")
+    report("updated:", f"{updated}{note}")
+    report("unchanged:", unchanged)
+    if args.prune:
+        report("pruned:", f"{pruned}{note}")
+    else:
+        report("stale generated files:", len(stale))
+        if stale:
+            print("  run with --prune to remove them")
+    report("errors:", len(errors))
+    for error in errors:
+        print(f"  {error}", file=sys.stderr)
+
+    if errors:
+        return 2
+    if args.check and (created or updated or (args.prune and stale)):
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

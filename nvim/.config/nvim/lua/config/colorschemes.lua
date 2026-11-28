@@ -1,5 +1,11 @@
 local colorscheme = {}
 
+-- Optional background override:
+--   nil      = follow the clock (default)
+--   "dark"   = always dark, clock ignored
+--   "light"  = always light, clock ignored
+colorscheme.override = "dark"
+
 -- Local ports
 -- colorscheme.name = "nightjar" -- shared Nightjar palette (dark-only)
 
@@ -115,16 +121,17 @@ local colorscheme = {}
 -- Active theme, one per background. Neovim follows the local clock (dark
 -- between sunset and sunrise; see lua/config/auto-background.lua). Both themes
 -- must be installed; `fallback` is used if either fails to load.
---
--- "kitty" reuses vague.nvim's highlight groups, adds the Perl/POD/Raku groups
--- from kraihnight, and takes the palette from the matching kitty theme
+
+-- "kitty"
 -- (colors/kitty.lua + lua/config/kitty-palette.lua), so terminal and editor
 -- match. It picks the palette by 'background', hence the same name both sides.
---
+--colorscheme.dark = "kitty"
+--colorscheme.light = "kitty"
+
 -- Nightjar is dark-only, so it is used for the dark half of the day/night
 -- cycle; the light half keeps kitty. Set both to "nightjar" to use it always.
-colorscheme.dark = "nightjar"
-colorscheme.light = "kitty"
+--colorscheme.dark = "nightjar"
+
 -- colorscheme.dark = "vague"
 -- colorscheme.dark = "sequoia-monochrome-dark"
 -- colorscheme.light = "modus_operandi"
@@ -135,6 +142,8 @@ colorscheme.light = "kitty"
 -- colorscheme.dark = "kraihnight"
 -- colorscheme.dark = "fleury"
 --colorscheme.dark = "nord"
+--colorscheme.dark = "nordic"
+--colorscheme.light = "nordic"
 --colorscheme.dark = "onedark"
 --colorscheme.dark = "github_dark_default"
 --colorscheme.light = "github_light_default"
@@ -142,8 +151,14 @@ colorscheme.light = "kitty"
 --colorscheme.light = "base46-github_light"
 --colorscheme.dark = "base46-gruvbox"
 --colorscheme.light = "base46-gruvbox_light"
+
+-- "dms" matches Dank material shell
 --colorscheme.dark = "dms"
 --colorscheme.light = "dms"
+
+colorscheme.light = "nord"
+colorscheme.dark = "nord"
+
 --colorscheme.dark = "base46-ayu_dark"
 --colorscheme.light = "base46-ayu_light"
 
@@ -326,4 +341,12 @@ end, {
 
 -- Pick the theme for the current time, start the clock, and apply it.
 auto.start()
+
+if colorscheme.override then
+  auto.lock()
+  auto.internal = true
+  vim.o.background = colorscheme.override
+  auto.internal = false
+end
+
 apply()

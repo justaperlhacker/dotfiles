@@ -16,7 +16,7 @@ WordModeAscii=false
 WordModeCoding=true
 
 [Cursor Options]
-CursorShape=1
+CursorShape=0
 CustomCursorColor=192,202,245
 CustomCursorTextColor=26,27,38
 UseCustomCursorColor=false

@@ -30,10 +30,61 @@ return {
   T({ "EdenEast/nightfox.nvim", name = "nightfox" }),
   T({ "bluz71/vim-moonfly-colors", name = "moonfly" }),
   T({ "bluz71/vim-nightfly-guicolors", name = "nightfly" }),
-  T({ "AlexvZyl/nordic.nvim", name = "nordic" }),
+  T({
+    "AlexvZyl/nordic.nvim",
+    name = "nordic",
+    config = function()
+      require("nordic").setup({
+        -- Darker editor background than the default gray0 (#242933).
+        on_palette = function(palette)
+          palette.gray0 = "#1B1F27"
+          -- Lift comments/line-number grays a little for readability.
+          palette.gray4 = "#5E708A"
+        end,
+        -- Brighter borders around floating windows.
+        bright_border = true,
+      })
+    end,
+  }),
 
   -- Nordic / cool-contrast (startup apply removed; kraihnight is active)
-  T({ "shaunsingh/nord.nvim", name = "nord" }),
+  T({
+    "shaunsingh/nord.nvim",
+    name = "nord",
+    config = function()
+      vim.g.nord_contrast = false
+      vim.g.nord_borders = true
+      vim.g.nord_bold = false
+
+      -- nord.nvim hard-codes nord0 (#2E3440). Darken the base surfaces after
+      -- the theme loads while keeping the palette's relative ordering.
+      vim.api.nvim_create_autocmd("ColorScheme", {
+        pattern = "nord",
+        callback = function()
+          if vim.o.background == "dark" then
+            local colors = require("nord.colors")
+            local function rgb(hex)
+              return tonumber(hex:sub(2), 16)
+            end
+
+            local remap = {
+              [rgb(colors.nord0_gui)] = rgb("#1B1F27"),
+              [rgb(colors.nord1_gui)] = rgb("#242933"),
+              [rgb(colors.nord2_gui)] = rgb("#2E3440"),
+              [rgb(colors.nord3_gui)] = rgb("#3B4252"),
+            }
+
+            for name, hl in pairs(vim.api.nvim_get_hl(0, {})) do
+              if not hl.link and hl.bg and remap[hl.bg] then
+                hl.bg = remap[hl.bg]
+                vim.api.nvim_set_hl(0, name, hl)
+              end
+            end
+          end
+        end,
+      })
+    end,
+  }),
   T({ "navarasu/onedark.nvim", name = "onedark" }),
   T({ "doums/darcula", name = "darcula" }),
 

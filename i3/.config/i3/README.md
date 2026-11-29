@@ -133,9 +133,12 @@ The tray helper is a few megabytes of RSS. On a machine where even that is
 unwanted, set `I3_KITTY_DROPDOWN_NO_TRAY=1` for the tray command (or omit the
 autostart line); `$mod+F12` still works.
 
-The application lives outside this repository at
-`~/shared/dev/i3-kitty-dropdown`; its `install.sh` writes the
-`~/.local/bin/i3-kitty-dropdown` launcher. Logs are under
+The application's source lives outside this repository at
+`~/shared/dev/i3-kitty-dropdown` (on the shared NFS mount), but it is not
+needed at runtime: its `install.sh` copies the Python package to
+`~/.local/lib/i3-kitty-dropdown`, writes the `~/.local/bin/i3-kitty-dropdown`
+launcher, and builds the tray helper into `~/.local/bin`. Re-run `install.sh`
+there to update the installed copy. Logs are under
 `~/.local/state/i3-kitty-dropdown/`.
 
 ## Host-specific autostart

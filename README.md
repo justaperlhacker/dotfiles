@@ -62,7 +62,7 @@ stow -D bash          # remove symlinks
 | `pi`              | `.pi/agent/settings.json`, `.pi/agent/models-store.json`  |
 | `plasma`          | `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/plasma-toggle-tmux@.service` |
 | `redshift`        | `.config/redshift/`                                       |
-| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `ocp`, `gogh-kitty-themes`) |
+| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `gogh-kitty-themes`) |
 | `starship`        | `.config/starship.toml`                                   |
 | `terminator`      | `.config/terminator/` (incl. `terminator-themes` plugin)  |
 | `tmux`            | `.config/tmux/`                                           |
@@ -85,14 +85,17 @@ To use the packaged reference implementation instead, install `xdg-terminal-exec
 from `extra` and remove `~/.local/bin/xdg-terminal-exec` — it shadows the package
 because `~/.local/bin` comes first on `PATH`.
 
-### OpenCode session picker (`ocp`)
+### OpenCode session picker (`oc-picker`, alias `ocp`)
 
 OpenCode scopes its session list to the directory you launch it from, so sessions
 from other projects are invisible to `/sessions` and `opencode session list`.
-`ocp` (in `scripts`) reads the local OpenCode database directly and shows every
-top-level session in an fzf picker, grouped by project folder with the most
-recently used first. It was renamed from `ocs` because `cscope` installs its own
-`/usr/bin/ocs`, which can shadow the script on some `PATH` setups.
+`oc-picker` (in `scripts`) reads the local OpenCode database directly and shows
+every top-level session in an fzf picker, grouped by project folder with the most
+recently used first.
+
+The script is installed as `oc-picker`; `ocp` is a bash alias defined in
+`bash/.config/bash/aliases`. It was renamed from `ocs` because `cscope` installs
+its own `/usr/bin/ocs`, which can shadow the script on some `PATH` setups.
 
 ```bash
 ocp                     # fzf picker; Enter resumes in the session's directory

@@ -182,6 +182,8 @@ emacs_reset() {
 
 # random
 alias oc='opencode'
+# OpenCode session picker (installed as oc-picker)
+alias ocp='oc-picker'
 alias vscode='code'
 alias code='code'
 alias spotify='GTK_MODULES= spotify'

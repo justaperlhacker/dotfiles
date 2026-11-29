@@ -177,7 +177,6 @@ format = '\[[$symbol$branch]($style)\]'
 [hostname]
 ssh_only=false
 # original default: style = "green dimmed bold"
-# style = "bold #005523"   # exact match now, but static across themes
 style = "green bold"       # theme-adaptive
 #show_always=true
 format = '@[$hostname]($style) '

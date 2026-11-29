@@ -1,25 +1,27 @@
 #!/usr/bin/env python3
-"""ocs - browse and resume OpenCode sessions across every project.
+"""ocp - browse and resume OpenCode sessions across every project.
 
 OpenCode scopes /sessions and `opencode session list` to the directory you
-launch it from. ocs reads the local OpenCode database directly, so it can show
+launch it from. ocp reads the local OpenCode database directly, so it can show
 every top-level session, grouped by directory, and resume the one you pick in
 its original directory.
 
-  ocs                     fzf picker over every session, grouped by folder
-  ocs rust                picker pre-filled with "rust"
-  ocs -l                  plain list (no picker)
-  ocs --ids               print session IDs only (for scripts)
-  ocs --json              print the full session list as JSON
-  ocs --show ses_abc123   details for one session
-  ocs -a                  include archived sessions
-  ocs -d ~/Projects       only sessions from that directory and below
-  ocs -n 20               show at most 20 sessions
-  ocs --dry-run           print the resume command instead of running it
+  ocp                     fzf picker over every session, grouped by folder
+  ocp rust                picker pre-filled with "rust"
+  ocp -l                  plain list (no picker)
+  ocp --ids               print session IDs only (for scripts)
+  ocp --json              print the full session list as JSON
+  ocp --show ses_abc123   details for one session
+  ocp -a                  include archived sessions
+  ocp -d ~/Projects       only sessions from that directory and below
+  ocp -n 20               show at most 20 sessions
+  ocp --mini              resume with `opencode mini` instead of the full TUI
+  ocp --dry-run           print the resume command instead of running it
 
 Selected sessions resume with `opencode -s <id>` from their recorded directory.
-That matters: resuming from the wrong directory can 404 or create a shadow
-session with the same ID (opencode issue #61947).
+Press Alt-M in the picker to resume with `opencode mini -s <id>` instead. That
+matters: resuming from the wrong directory can 404 or create a shadow session
+with the same ID (opencode issue #61947).
 
 Reads session_v2 from the local database (OPENCODE_DB is respected). Uses fzf
 when available and falls back to a numbered prompt.
@@ -53,7 +55,7 @@ SESSION_COLUMNS = """
 
 
 def fail(message, code=1):
-    print(f"ocs: {message}", file=sys.stderr)
+    print(f"ocp: {message}", file=sys.stderr)
     raise SystemExit(code)
 
 
@@ -374,11 +376,12 @@ def fzf_pick(rows, query, db):
         "--border=rounded",
         "--info=inline-right",
         "--prompt=opencode ❯ ",
-        f"--header=Enter resume · Ctrl-/ preview · {len(rows)} sessions",
+        f"--header=Enter resume · Alt-M mini · Ctrl-/ preview · {len(rows)} sessions",
         "--preview",
         preview,
         "--preview-window=right,55%,wrap",
         "--bind=ctrl-/:toggle-preview",
+        "--expect=alt-m",
     ]
     if query:
         command += ["--query", query]
@@ -397,12 +400,25 @@ def fzf_pick(rows, query, db):
     if not result.stdout.strip():
         return None
 
+    # --expect prints the pressed key as the first line (empty for Enter),
+    # followed by the selected row.
+    output = result.stdout.splitlines()
+    key = output[0].strip() if output else ""
+    if key == "alt-m":
+        mode = "mini"
+        output = output[1:]
+    elif key == "":
+        mode = "tui"
+        output = output[1:]
+    else:
+        mode = "tui"
+
     # Interactive fzf prints one line. --filter mode (handy for testing and
     # scripting) prints every match, so always take the first one.
-    fields = result.stdout.splitlines()[0].split("\t")
+    fields = output[0].split("\t") if output else []
     if len(fields) < 5:
         fail("unexpected output from fzf", 2)
-    return {"id": fields[3], "directory": fields[4]}
+    return {"id": fields[3], "directory": fields[4], "mode": mode}
 
 
 def numbered_pick(rows):
@@ -414,48 +430,62 @@ def numbered_pick(rows):
             title += "  [folder missing]"
         print(f"{number:3}  {ago(row['updated']):>4}  {short_dir(row['directory'])}  {title}")
     try:
-        choice = input("\nSession number (blank to cancel): ").strip()
+        choice = input("\nSession number (blank to cancel, m suffix for mini): ").strip()
     except (EOFError, KeyboardInterrupt):
         print()
         return None
     if not choice:
         return None
+
+    mode = "tui"
+    if choice.lower().endswith("m"):
+        mode = "mini"
+        choice = choice[:-1].strip()
     try:
         row = rows[int(choice) - 1]
     except (ValueError, IndexError):
         fail("invalid selection")
-    return {"id": row["id"], "directory": row["directory"]}
+    return {"id": row["id"], "directory": row["directory"], "mode": mode}
 
 
-def resume(selection, dry_run):
+def resume(selection, dry_run, mode="tui"):
     session_id = selection["id"]
     directory = selection["directory"]
 
     if not Path(directory).is_dir():
         fail(
             f"session directory no longer exists: {directory}\n"
-            f"  Inspect it with: ocs --show {session_id}"
+            f"  Inspect it with: ocp --show {session_id}"
         )
 
+    command = ["opencode"]
+    if mode == "mini":
+        command.append("mini")
+    command += ["-s", session_id]
+
     if dry_run:
-        print(f"cd {shlex.quote(directory)} && opencode -s {shlex.quote(session_id)}")
+        print(
+            f"cd {shlex.quote(directory)} && "
+            + " ".join(shlex.quote(part) for part in command)
+        )
         return
 
     os.chdir(directory)
     try:
-        os.execvp("opencode", ["opencode", "-s", session_id])
+        os.execvp("opencode", command)
     except FileNotFoundError:
         fail("opencode not found on PATH")
 
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="ocs",
+        prog="ocp",
         description="Browse and resume OpenCode sessions across every project.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=(
             "Selected sessions resume with `opencode -s <id>` from their recorded\n"
-            "directory. Use --dry-run to see the command."
+            "directory (or `opencode mini -s <id>` with --mini / Alt-M).\n"
+            "Use --dry-run to see the command."
         ),
     )
     parser.add_argument("query", nargs="?", help="initial fzf query")
@@ -474,6 +504,11 @@ def build_parser():
     )
     parser.add_argument(
         "-n", "--limit", type=int, metavar="N", help="show at most N sessions"
+    )
+    parser.add_argument(
+        "--mini",
+        action="store_true",
+        help="resume the selection with `opencode mini` instead of the full TUI",
     )
     parser.add_argument("--db", metavar="PATH", help="database path override")
     parser.add_argument(
@@ -513,7 +548,8 @@ def main():
     selection = fzf_pick(rows, args.query, db)
     if selection is None:
         return
-    resume(selection, args.dry_run)
+    mode = "mini" if args.mini else selection.get("mode", "tui")
+    resume(selection, args.dry_run, mode)
 
 
 if __name__ == "__main__":

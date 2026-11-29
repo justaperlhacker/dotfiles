@@ -29,3 +29,10 @@ fi
 
 # Pi
 export PATH="$HOME/.local/bin:$PATH"
+
+# >>> LazyDB installer >>>
+case ":$PATH:" in
+    *:/home/johnm/.local/bin:*) ;;
+    *) export PATH=/home/johnm/.local/bin:"$PATH" ;;
+esac
+# <<< LazyDB installer <<<

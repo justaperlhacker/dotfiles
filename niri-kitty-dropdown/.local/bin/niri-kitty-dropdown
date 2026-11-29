@@ -1,7 +1,17 @@
 #!/usr/bin/env bash
-# Launcher for the niri-kitty-dropdown source checkout.
-# Override the checkout location with NIRI_KITTY_DROPDOWN_SRC if needed.
+# Launcher for niri-kitty-dropdown: prefer the copy installed under
+# ~/.local/lib, fall back to a source checkout for development.
+# Override with NIRI_KITTY_DROPDOWN_LIB or NIRI_KITTY_DROPDOWN_SRC.
 set -euo pipefail
-app=${NIRI_KITTY_DROPDOWN_SRC:-$HOME/shared/dev/niri-kitty-dropdown}
-export PYTHONPATH="$app/src${PYTHONPATH:+:$PYTHONPATH}"
+
+lib=${NIRI_KITTY_DROPDOWN_LIB:-$HOME/.local/lib/niri-kitty-dropdown}
+if [[ -n ${NIRI_KITTY_DROPDOWN_SRC:-} ]]; then
+    lib=$NIRI_KITTY_DROPDOWN_SRC/src
+fi
+if [[ ! -d $lib/niri_kitty_dropdown ]]; then
+    echo "niri-kitty-dropdown: package not installed in $lib" >&2
+    echo "run install.sh from a checkout, or set NIRI_KITTY_DROPDOWN_SRC" >&2
+    exit 1
+fi
+export PYTHONPATH="$lib${PYTHONPATH:+:$PYTHONPATH}"
 exec python3 -m niri_kitty_dropdown "$@"

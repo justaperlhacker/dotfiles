@@ -3,4 +3,4 @@ set -euo pipefail
 if [[ $# -eq 0 ]]; then
     set -- --toggle
 fi
-exec "/home/johnm/.local/bin/niri-kitty-dropdown" "$@"
+exec "$HOME/.local/bin/niri-kitty-dropdown" "$@"

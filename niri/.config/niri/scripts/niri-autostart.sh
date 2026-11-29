@@ -139,10 +139,13 @@ fi
 
 # --- niri kitty dropdown tray ----------------------------------------------
 # start_bg closes the autostart lock fd so the long-lived tray does not keep
-# it. The app's tray lock makes this idempotent, and the hotkey starts the
-# tray on demand too.
+# it. Start it after the bar exports its StatusNotifierWatcher: Qt's tray
+# backend fails to register an icon when it initializes before the host exists
+# (and only retries unreliably), which made the icon miss the first login.
+# The app's tray lock makes this idempotent, and the hotkey starts the tray on
+# demand too.
 if [ -x "$HOME/.local/bin/niri-kitty-dropdown" ]; then
-    start_bg sh -c 'exec "$HOME/.local/bin/niri-kitty-dropdown" >/dev/null 2>&1'
+    start_bg "$script_dir/exec-after-sni" "$HOME/.local/bin/niri-kitty-dropdown"
 fi
 
 # --- host-specific extras --------------------------------------------------

@@ -48,6 +48,7 @@ format = '\[[$symbol$environment]($style)\]'
 
 [container]
 format = '\[[$symbol \[$name\]]($style)\]'
+style = "red bold"
 
 [cpp]
 #format = '\[[$symbol($version(-$name))]($style)\]'
@@ -185,7 +186,11 @@ format = '@[$hostname]($style) '
 [java]
 #format = '\[[$symbol($version)]($style)\]'
 format = '\[[$symbol]($style)\]'
+style = "red bold"
 symbol = "☕"
+
+[jj_change]
+suffix_style = "bold"
 
 [jobs]
 format = '\[[$symbol$number]($style)\]'
@@ -218,6 +223,7 @@ symbol = "🅼"
 
 [memory_usage]
 format = '\[$symbol[$ram( | $swap)]($style)\]'
+style = "white bold"
 
 [meson]
 format = '\[[$symbol$project]($style)\]'
@@ -235,6 +241,7 @@ format = '\[[$symbol$name]($style)\]'
 
 [netns]
 format = '\[[$symbol \[$name\]]($style)\]'
+style = "blue bold"
 
 [nim]
 #format = '\[[$symbol($version)]($style)\]'
@@ -346,6 +353,7 @@ format = '\[[$indicator]($style)\]'
 
 [singularity]
 format = '\[[$symbol\[$env\]]($style)\]'
+style = "blue bold"
 
 [solidity]
 #format = '\[[$symbol($version)]($style)\]'

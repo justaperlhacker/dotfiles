@@ -116,6 +116,24 @@ keymap through `xkbcomp` with `~/.config/xkb` on the include path because
 turns the X bell off. It runs from `autostart.conf` with `exec_always`, so
 `i3-msg reload` also re-applies the settings.
 
+## Dropdown terminal
+
+`$mod+F12` runs `~/.local/bin/i3-kitty-dropdown --toggle`, a tray-aware kitty
+dropdown adapted from `niri-kitty-dropdown`. The kitty process stays hidden
+between toggles, so the shell survives, and i3 places the floating window on
+the focused workspace using the workspace rect (which excludes i3bar).
+
+The tray service is started from `autostart.conf` next to `snixembed`; the
+icon appears in i3bar either through `snixembed` (Qt StatusNotifierItem) or
+i3bar's native XEmbed tray, depending on the Qt platform theme. Yakuake is
+disabled in `menu.conf` and `scripts/autostart/destro.sh`; its window rules
+remain for anyone who launches it manually.
+
+The application lives outside this repository at
+`~/shared/dev/i3-kitty-dropdown`; its `install.sh` writes the
+`~/.local/bin/i3-kitty-dropdown` launcher. Logs are under
+`~/.local/state/i3-kitty-dropdown/`.
+
 ## Host-specific autostart
 
 `autostart.conf` calls `scripts/autostart-host.sh`, which sources
@@ -125,9 +143,10 @@ Fragments are sourced, and long-lived programs must be backgrounded:
 ```sh
 # scripts/autostart/destro.sh
 discord --start-minimized >/dev/null 2>&1 &
-yakuake >/dev/null 2>&1 &
+# yakuake >/dev/null 2>&1 &   # disabled; $mod+F12 uses i3-kitty-dropdown
 ```
 
-`destro.sh` starts Discord and Yakuake; `blackslate.sh` is deliberately empty
+`destro.sh` starts Discord; its old Yakuake startup is commented out because
+`$mod+F12` now uses i3-kitty-dropdown. `blackslate.sh` is deliberately empty
 to keep the memory-constrained host minimal. Put anything only one machine
 needs in its fragment instead of the shared `autostart.conf`.

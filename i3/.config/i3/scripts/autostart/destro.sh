@@ -10,12 +10,14 @@ elif have discord; then
     discord --start-minimized >/dev/null 2>&1 &
 fi
 
-# Drop-down terminal. Guard so an i3 restart does not start a second copy.
-if is_running yakuake; then
-    :
-elif have yakuake; then
-    yakuake >/dev/null 2>&1 &
-fi
+# Drop-down terminal is now i3-kitty-dropdown, started on demand by the
+# $mod+F12 binding in menu.conf; its tray service lives in autostart.conf.
+# Yakuake disabled:
+# if is_running yakuake; then
+#     :
+# elif have yakuake; then
+#     yakuake >/dev/null 2>&1 &
+# fi
 
 # Other host-specific extras (examples, keep as needed):
 # nitrogen --restore &

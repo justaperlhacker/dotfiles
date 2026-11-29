@@ -1,6 +1,6 @@
 [Appearance]
 AntiAliasFonts=true
-BoldIntense=false
+BoldIntense=true
 BorderWhenActive=true
 ColorScheme=Nvim Dark
 DimmValue=29

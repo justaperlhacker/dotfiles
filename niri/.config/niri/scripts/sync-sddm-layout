@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Sync the SDDM (kwin_wayland) greeter's monitor layout to niri's current layout.
+
+KWin stores the greeter layout in the sddm user's kwinoutputconfig.json.
+Run this after rearranging monitors in niri/DMS so the login screen matches.
+
+Usage: sync-sddm-layout [--dry-run]
+"""
+import json
+import subprocess
+import sys
+
+CONFIG = "/var/lib/sddm/.config/kwinoutputconfig.json"
+
+TRANSFORMS = {
+    "Normal": "Normal",
+    "normal": "Normal",
+    "90": "Rotated90",
+    "180": "Rotated180",
+    "270": "Rotated270",
+    "Flipped": "Flipped",
+    "flipped": "Flipped",
+    "Flipped90": "Flipped90",
+    "flipped-90": "Flipped90",
+    "Flipped180": "Flipped180",
+    "flipped-180": "Flipped180",
+    "Flipped270": "Flipped270",
+    "flipped-270": "Flipped270",
+}
+
+
+def run(cmd, **kwargs):
+    try:
+        return subprocess.run(cmd, check=True, **kwargs)
+    except FileNotFoundError:
+        sys.exit(f"error: {cmd[0]} not found")
+    except subprocess.CalledProcessError as e:
+        sys.exit(f"error: {' '.join(cmd)} failed (exit {e.returncode})")
+
+
+def main():
+    dry_run = "--dry-run" in sys.argv[1:]
+
+    niri = json.loads(
+        run(["niri", "msg", "--json", "outputs"],
+            capture_output=True, text=True).stdout
+    )
+
+    # Only outputs that are enabled and placed have a "logical" entry.
+    desired = {}
+    for name, out in niri.items():
+        logical = out.get("logical")
+        if not logical:
+            continue
+        transform = TRANSFORMS.get(str(logical.get("transform", "Normal")))
+        if transform is None:
+            sys.exit(f"error: unknown niri transform {logical.get('transform')!r}")
+        desired[name] = {
+            "transform": transform,
+            "scale": logical.get("scale", 1.0),
+            "x": logical["x"],
+            "y": logical["y"],
+        }
+
+    if not desired:
+        sys.exit("error: niri reports no placed outputs")
+
+    cfg = json.loads(run(["sudo", "cat", CONFIG],
+                         capture_output=True, text=True).stdout)
+    outputs = cfg[0]["data"]
+    index_to_name = {i: o["connectorName"] for i, o in enumerate(outputs)}
+
+    for entry in outputs:
+        d = desired.get(entry["connectorName"])
+        if not d:
+            continue
+        if entry.get("transform") != d["transform"]:
+            print(f'{entry["connectorName"]}: transform '
+                  f'{entry.get("transform")} -> {d["transform"]}')
+            entry["transform"] = d["transform"]
+        if float(entry.get("scale", 1.0)) != float(d["scale"]):
+            print(f'{entry["connectorName"]}: scale {entry.get("scale")} -> {d["scale"]}')
+            entry["scale"] = d["scale"]
+
+    updated = 0
+    for block in cfg:
+        if block.get("name") != "setups":
+            continue
+        for setup in block["data"]:
+            names = {index_to_name.get(o["outputIndex"]) for o in setup["outputs"]}
+            if names != set(desired):
+                continue
+            for o in setup["outputs"]:
+                name = index_to_name[o["outputIndex"]]
+                d = desired[name]
+                pos = {"x": d["x"], "y": d["y"]}
+                if o.get("position") != pos:
+                    print(f'{name}: position {o.get("position")} -> {pos}')
+                    o["position"] = pos
+            updated += 1
+
+    if not updated:
+        sys.exit("error: no KWin setup matches the current set of niri outputs; "
+                 "log out once so KWin records it, then rerun")
+
+    if dry_run:
+        print("dry run: no changes written")
+        return
+
+    payload = json.dumps(cfg, indent=4) + "\n"
+    run(["sudo", "tee", CONFIG], input=payload, text=True, capture_output=True)
+    print(f"wrote {CONFIG}")
+
+
+if __name__ == "__main__":
+    main()

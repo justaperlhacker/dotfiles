@@ -123,11 +123,15 @@ dropdown adapted from `niri-kitty-dropdown`. The kitty process stays hidden
 between toggles, so the shell survives, and i3 places the floating window on
 the focused workspace using the workspace rect (which excludes i3bar).
 
-The tray service is started from `autostart.conf` next to `snixembed`; the
-icon appears in i3bar either through `snixembed` (Qt StatusNotifierItem) or
-i3bar's native XEmbed tray, depending on the Qt platform theme. Yakuake is
-disabled in `menu.conf` and `scripts/autostart/destro.sh`; its window rules
-remain for anyone who launches it manually.
+The tray service is started from `autostart.conf`. It is a small native X11
+XEmbed helper built by the project's `install.sh`, so i3bar hosts it directly
+without Qt, D-Bus or `snixembed`. Yakuake is disabled in `menu.conf` and
+`scripts/autostart/destro.sh`; its window rules remain for anyone who launches
+it manually.
+
+The tray helper is a few megabytes of RSS. On a machine where even that is
+unwanted, set `I3_KITTY_DROPDOWN_NO_TRAY=1` for the tray command (or omit the
+autostart line); `$mod+F12` still works.
 
 The application lives outside this repository at
 `~/shared/dev/i3-kitty-dropdown`; its `install.sh` writes the

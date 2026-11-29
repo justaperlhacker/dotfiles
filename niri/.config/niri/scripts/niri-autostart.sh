@@ -137,6 +137,14 @@ else
     log "Xwayland unavailable; skipped xset/xrdb"
 fi
 
+# --- niri kitty dropdown tray ----------------------------------------------
+# start_bg closes the autostart lock fd so the long-lived tray does not keep
+# it. The app's tray lock makes this idempotent, and the hotkey starts the
+# tray on demand too.
+if [ -x "$HOME/.local/bin/niri-kitty-dropdown" ]; then
+    start_bg sh -c 'exec "$HOME/.local/bin/niri-kitty-dropdown" >/dev/null 2>&1'
+fi
+
 # --- host-specific extras --------------------------------------------------
 # Prefer the short hostname, fall back to the full one.
 for host in "$(hostname -s 2>/dev/null)" "$(hostname 2>/dev/null)"; do

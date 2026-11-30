@@ -71,10 +71,11 @@ hypr/.config/hypr/local.lua
 # KDE secrets (device pairing keys/certs) — never commit
 kde/.config/kdeconnect/
 
-# Private config repositories. These live at ~/.pi and ~/.config/opencode,
-# are cloned separately, and are intentionally excluded from this public repo.
-/pi/
+# Private AI agent config repositories. These live at ~/.config/kilo,
+# ~/.config/opencode, and ~/.pi; cloned separately and excluded here.
+/kilo/
 /opencode/
+/pi/
 
 # Credentials — never commit. The private repos maintain their own ignore
 # lists and detect-secrets baselines.

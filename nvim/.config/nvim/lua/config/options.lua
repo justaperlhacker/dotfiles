@@ -24,13 +24,16 @@ opt.ruler = true -- show the cursor position all the time
 opt.signcolumn = "number" -- only show sign on linenumber column
 
 -- displays tabs, line-ends and displays when a line runs off-screen
+-- (`yol` from unimpaired toggles `list`). Spaces/trailing spaces use a middle
+-- dot rather than "." because a period is too easy to confuse with real text.
 opt.listchars = {
-  tab = ">-",
+  tab = "→ ",
   eol = "$",
-  trail = "-",
+  trail = "·",
   precedes = "<",
   extends = ">",
-  nbsp = "+",
+  nbsp = "␣",
+  space = "·",
 }
 -- From vim-sensible:
 -- opt.listchars = { tab = "> ", eol = "$", trail = "-", precedes = "<", extends = ">", nbsp = "+" }

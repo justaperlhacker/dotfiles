@@ -157,7 +157,8 @@ colorscheme.override = "dark"
 --colorscheme.light = "dms"
 
 colorscheme.light = "nord"
-colorscheme.dark = "nord"
+--colorscheme.dark = "nord"
+colorscheme.dark = "kanso"
 
 --colorscheme.dark = "base46-ayu_dark"
 --colorscheme.light = "base46-ayu_light"
@@ -207,9 +208,51 @@ end
 
 vim.keymap.set("n", "<S-F3>", toggle_underlined_cursorline, { desc = "Toggle underlined cursorline" })
 
+-- Themes often set WinSeparator's foreground to the window background and
+-- keep Whitespace (listchars space/trail) nearly invisible. Blend Normal's
+-- foreground into its background so these stay visible while matching the
+-- active theme. Higher ratio = brighter.
+local function blend(fg, bg, ratio)
+  local function channel(value, shift)
+    return math.floor(value / 2 ^ shift) % 256
+  end
+  local function mix(shift)
+    local f, b = channel(fg, shift), channel(bg, shift)
+    return math.floor(b + (f - b) * ratio + 0.5)
+  end
+  return mix(16) * 65536 + mix(8) * 256 + mix(0)
+end
+
+local function readable_color(ratio)
+  local normal = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
+  if normal.fg and normal.bg then
+    return blend(normal.fg, normal.bg, ratio)
+  end
+  -- Transparent background: fall back to the theme's "nontext" color.
+  return vim.api.nvim_get_hl(0, { name = "NonText", link = false }).fg
+end
+
+local function show_window_separator()
+  local color = readable_color(0.45)
+  if not color then
+    return
+  end
+  vim.api.nvim_set_hl(0, "WinSeparator", { fg = color })
+  vim.api.nvim_set_hl(0, "VertSplit", { link = "WinSeparator" })
+end
+
+local function show_whitespace()
+  local color = readable_color(0.55)
+  if not color then
+    return
+  end
+  vim.api.nvim_set_hl(0, "Whitespace", { fg = color })
+end
+
 local function apply_overrides()
   vim.cmd("highlight Comment gui=italic cterm=italic")
-  vim.api.nvim_set_hl(0, "VertSplit", {})
+  show_window_separator()
+  show_whitespace()
   strip_bold()
 end
 

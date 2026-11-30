@@ -5,11 +5,7 @@
     "telemetry.telemetryLevel": "off",
     "telemetry.feedback.enabled": false,
     "telemetry.editStats.enabled": false,
-    "telemetry.sendUsageData": false,
-    "telemetry.crashReporter.enabled": false,
     "redhat.telemetry.enabled": false,
-    "dotnet.telemetry.optout": true,
-    "powershell.telemetry.enabled": false,
     "workbench.enableExperiments": false,
     "workbench.settings.enableNaturalLanguageSearch": false,
     "extensions.autoCheckUpdates": false,
@@ -223,8 +219,7 @@
         "*/.hg/store/**": true,
         "**/__pycache__/**": true,
         "**/*.py[cod]": true,
-        "**/blib": true,
-        "**/inc": true
+        "**/blib": true
     },
     "files.exclude": {
         "**/.git": true,
@@ -234,8 +229,7 @@
         "**/Thumbs.db": true,
         "**/__pycache__/**": true,
         "**/*.py[cod]": true,
-        "**/blib": true,
-        "**/inc": true
+        "**/blib": true
     },
     "files.associations": {
         "**/.bashrc": "shellscript",
@@ -293,7 +287,18 @@
         "editor.tabSize": 4,
     },
 
-    "vsicons.dontShowNewVersionMessage": true,
+    // C / C++ — clangd provides formatting via the language server.
+    // Put the compile database where clangd looks for it after CMake configure.
+    "cmake.copyCompileCommands": "${workspaceFolder}/compile_commands.json",
+    "[c]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.formatOnSave": true
+    },
+    "[cpp]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.formatOnSave": true
+    },
+
     "workbench.colorTheme": "Nightjar",
     // Follow the desktop's light/dark scheme. KDE Plasma exposes its
     // day/night switch through the XDG desktop portal, so this tracks it.
@@ -324,7 +329,7 @@
     "llama-vscode.tool_web_browser_enabled": true,
     "llama-vscode.tool_search_tools_enabled": false,
     "editor.renderWhitespace": "all",
-    "zig.zls.enabled": "on",
     "chat.viewSessions.orientation": "stacked",
+    "C_Cpp.intelliSenseEngine": "disabled",
 
 }

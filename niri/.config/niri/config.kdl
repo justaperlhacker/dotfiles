@@ -151,7 +151,7 @@ overview {
     }
 }
 // All ordering-sensitive startup lives in niri-autostart.sh: wallet unlock,
-// xdg-desktop-portal-gnome restart, Xwayland settings and host-specific extras
+// xdg-desktop-portal restart, Xwayland settings and host-specific extras
 // (scripts/autostart/<hostname>.sh, e.g. Discord on destro only). Waits are
 // shared via scripts/wait-lib.sh.
 // The script is safe to re-run; it skips already-running processes.

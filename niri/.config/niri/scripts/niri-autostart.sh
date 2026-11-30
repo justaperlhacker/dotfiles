@@ -74,22 +74,38 @@ if have dbus-update-activation-environment; then
         QT_STYLE_OVERRIDE=Breeze
 fi
 
-# --- restart portal-gnome once niri exports Mutter.ScreenCast ---------------
+# --- restart portals once niri exports Mutter.ScreenCast --------------------
 # Fixes the startup race that otherwise leaves screencasting (OBS) with a
-# black screen / no source picker. At most once per session.
-if done_once screencast; then
+# black screen / no source picker. The main portal must be restarted too:
+# after a niri restart without a fresh login it can still be the old process,
+# started without XDG_CURRENT_DESKTOP, so it never loads niri-portals.conf
+# and never exposes org.freedesktop.portal.ScreenCast.
+#
+# Key the marker to this niri instance: XDG_RUNTIME_DIR survives niri
+# restarts, so a per-login marker would skip the restart and leave the stale
+# portal running. At most once per niri instance.
+niri_instance=${NIRI_SOCKET##*/}
+if done_once "screencast.$niri_instance"; then
     log "screencast portal restart already scheduled; skipping"
 else
-    mark_done screencast
+    mark_done "screencast.$niri_instance"
     (
         exec 9>&-
         wait_for_bus org.gnome.Mutter.ScreenCast 150 &&
-            wait_for_bus org.freedesktop.impl.portal.desktop.gnome 150 &&
             {
-                systemctl --user try-restart xdg-desktop-portal-gnome.service ||
+                systemctl --user restart xdg-desktop-portal-gnome.service ||
                     pkill -f xdg-desktop-portal-gnome
             } &&
-            log "restarted xdg-desktop-portal-gnome"
+            {
+                systemctl --user restart xdg-desktop-portal.service ||
+                    pkill -f '/usr/lib/xdg-desktop-portal$'
+            } &&
+            wait_for_bus org.freedesktop.impl.portal.desktop.gnome 150 &&
+            [ "$(busctl --user --no-pager get-property \
+                org.freedesktop.portal.Desktop \
+                /org/freedesktop/portal/desktop \
+                org.freedesktop.portal.ScreenCast version 2>/dev/null)" ] &&
+            log "restarted xdg-desktop-portal with ScreenCast support"
     ) &
 fi
 

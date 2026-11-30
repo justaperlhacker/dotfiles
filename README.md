@@ -60,7 +60,7 @@ stow -D bash          # remove symlinks
 | `nvim`            | `.config/nvim/`                                           |
 | `perl`            | `.perltidyrc`                                             |
 | `pi`              | `.pi/agent/settings.json`, `.pi/agent/models-store.json`  |
-| `plasma`          | `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/plasma-toggle-tmux@.service` |
+| `plasma`          | `.local/bin/plasma-toggle-tmux` (helper), `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/plasma-toggle-tmux@.service` |
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `gogh-kitty-themes`) |
 | `starship`        | `.config/starship.toml`                                   |
@@ -490,8 +490,8 @@ but `kanata.service` is disabled and nothing starts it.
 `plasma` packages a KWin script that binds **SUPER+F9** to a niri-style
 floating tmux scratchpad, mirroring niri's `Mod+F9` "OpenCode" binding. KWin
 cannot spawn processes, so the shortcut starts `plasma-toggle-tmux@.service`,
-which runs the `plasma-toggle-tmux` Perl helper (in the `scripts` package) to
-do the actual toggle. After stowing, run this once:
+which runs the `plasma-toggle-tmux` Perl helper (also in the `plasma` package)
+to do the actual toggle. After stowing, run this once:
 
 ```bash
 plasma-toggle-tmux --install

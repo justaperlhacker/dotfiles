@@ -59,9 +59,7 @@ stow -D bash          # remove symlinks
 | `noctalia`        | `.config/noctalia/`                                       |
 | `NvChad`          | `.config/NvChad/`                                         |
 | `nvim`            | `.config/nvim/`                                           |
-| `opencode`        | `.local/bin/gen-opencode-solarized-themes`                |
 | `perl`            | `.perltidyrc`                                             |
-| `pi`              | `.pi/agent/settings.json`, `.pi/agent/models-store.json`  |
 | `plasma`          | `.local/bin/plasma-toggle-tmux` (helper), `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/plasma-toggle-tmux@.service` |
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`)    |
@@ -70,6 +68,21 @@ stow -D bash          # remove symlinks
 | `tmux`            | `.config/tmux/`                                           |
 | `vscode`          | `.config/Code/User/`                                      |
 | `xresources`      | `.Xresources`, `.Xresources.d/`                           |
+
+### Private config repositories
+
+`~/.config/opencode` and `~/.pi` are standalone private Git repositories, not
+Stow packages and not part of this public repo. They are cloned directly at
+those paths and keep their own `.gitignore`, detect-secrets baseline, and
+pre-commit hook.
+
+Because they live outside `~/.dotfiles`, `install.pl` neither stows nor lists
+them. Their secrets (`.env`, `service.json`, `agent/auth.json`, generated
+themes, sessions, and caches) stay local and are ignored by each repo.
+
+Stow ignore lists are package-local: GNU Stow does **not** read the
+repo-root `.stow-local-ignore`. Add a `.stow-local-ignore` inside a package
+directory when it needs to keep generated or secret files out of `$HOME`.
 
 ### Default terminal (`xdg-terminal-exec`)
 

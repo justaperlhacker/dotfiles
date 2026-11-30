@@ -3,6 +3,10 @@
 # Comments and blank lines are allowed.
 #
 # See 'info stow' section "4 Ignore Lists" for more information
+#
+# NOTE: GNU Stow reads .stow-local-ignore from each package directory, not
+# from the stow directory root. This file is a shared reference; packages that
+# need ignores carry their own copy (for example opencode/.stow-local-ignore).
 
 RCS
 .+,v
@@ -50,12 +54,8 @@ _darcs
 #^mc/.config/mc/ini
 #^mc/.config/mc/panels\.ini
 
-# pi runtime / downloaded state
-^pi/.pi/agent/npm
-^pi/.pi/agent/sessions
-
-# pi agent credentials (API keys / OAuth tokens) — local only, never stow
-^pi/.pi/agent/auth\.json
+# pi and opencode configs are standalone private repos at ~/.pi and
+# ~/.config/opencode; they are not part of this stow directory.
 
 # Hyprland: DMS-generated fragments and per-host monitor overrides (never stow)
 ^hypr/.config/hypr/dms/
@@ -63,9 +63,3 @@ _darcs
 
 # KDE: device pairing secrets (never stow)
 ^kde/.config/kdeconnect/
-
-# OpenCode: never stow credentials or local runtime state into ~/.config
-^opencode/\.config/opencode/(service|cli|auth|account)\.json$
-^opencode/\.config/opencode/\.pi/
-^opencode/\.config/opencode/node_modules/
-^opencode/\.config/opencode/package(-lock)?\.json$

@@ -71,21 +71,14 @@ hypr/.config/hypr/local.lua
 # KDE secrets (device pairing keys/certs) — never commit
 kde/.config/kdeconnect/
 
-# pi agent secrets (API keys / OAuth tokens) — never commit, never stow
-pi/.pi/agent/auth.json
-auth.json
+# Private config repositories. These live at ~/.pi and ~/.config/opencode,
+# are cloned separately, and are intentionally excluded from this public repo.
+/pi/
+/opencode/
 
-# OpenCode credentials / runtime state — never commit, never stow.
-# service.json holds the local server password; cli.json and .pi/ are local
-# state; auth/account files hold provider credentials.
-opencode/.config/opencode/service.json
-opencode/.config/opencode/cli.json
-opencode/.config/opencode/auth.json
-opencode/.config/opencode/account.json
-opencode/.config/opencode/.pi/
-opencode/.config/opencode/node_modules/
-opencode/.config/opencode/package.json
-opencode/.config/opencode/package-lock.json
+# Credentials — never commit. The private repos maintain their own ignore
+# lists and detect-secrets baselines.
+auth.json
 account.json
 
 # OpenWeatherMap API key — never commit; still deployed by stow

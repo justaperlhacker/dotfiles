@@ -75,6 +75,19 @@ kde/.config/kdeconnect/
 pi/.pi/agent/auth.json
 auth.json
 
+# OpenCode credentials / runtime state — never commit, never stow.
+# service.json holds the local server password; cli.json and .pi/ are local
+# state; auth/account files hold provider credentials.
+opencode/.config/opencode/service.json
+opencode/.config/opencode/cli.json
+opencode/.config/opencode/auth.json
+opencode/.config/opencode/account.json
+opencode/.config/opencode/.pi/
+opencode/.config/opencode/node_modules/
+opencode/.config/opencode/package.json
+opencode/.config/opencode/package-lock.json
+account.json
+
 # OpenWeatherMap API key — never commit; still deployed by stow
 i3/.config/i3/scripts/.env
 .env

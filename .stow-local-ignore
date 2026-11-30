@@ -63,3 +63,9 @@ _darcs
 
 # KDE: device pairing secrets (never stow)
 ^kde/.config/kdeconnect/
+
+# OpenCode: never stow credentials or local runtime state into ~/.config
+^opencode/\.config/opencode/(service|cli|auth|account)\.json$
+^opencode/\.config/opencode/\.pi/
+^opencode/\.config/opencode/node_modules/
+^opencode/\.config/opencode/package(-lock)?\.json$

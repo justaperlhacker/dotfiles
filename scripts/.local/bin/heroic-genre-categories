@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""heroic-genre-categories - create Heroic library categories from genres.
+
+  heroic-genre-categories --dry-run     preview categories, change nothing
+  heroic-genre-categories               write categories (Heroic must be closed)
+  heroic-genre-categories --prefix ""   use bare genre names instead of "Genre: "
+  heroic-genre-categories -i            only installed games
+  heroic-genre-categories -s gog        only GOG games (repeatable)
+  heroic-genre-categories --fetch       refresh missing genres first
+
+Genres are read from `gamefind --list --json`, so the same Steam/Heroic/GOG/
+Amazon metadata and caches are used.  Existing non-managed categories are kept.
+"""
+
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+HOME = Path.home()
+
+HEROIC_CONFIGS = [
+    HOME / ".config/heroic/store/config.json",
+    HOME / ".var/app/com.heroicgameslauncher.hgl/config/heroic/store/config.json",
+]
+
+HEROIC_RUNNERS = {"steam", "legendary", "gog", "nile", "zoom", "sideload", "itchio"}
+DEFAULT_PREFIX = "Genre: "
+
+
+def find_gamefind():
+    beside = Path(__file__).resolve().with_name("gamefind")
+    if beside.is_file():
+        return beside
+    found = shutil.which("gamefind")
+    return Path(found) if found else None
+
+
+def run_gamefind(gamefind, args, capture=True):
+    cmd = [str(gamefind), *args]
+    try:
+        return subprocess.run(
+            cmd,
+            check=False,
+            text=True,
+            capture_output=capture,
+        )
+    except OSError as exc:
+        sys.exit(f"heroic-genre-categories: could not run {gamefind}: {exc}")
+
+
+def load_games(gamefind, args):
+    cmd = ["--list", "--json"]
+    if args.installed:
+        cmd.append("--installed")
+    for source in args.source or []:
+        cmd.extend(["--source", source])
+
+    proc = run_gamefind(gamefind, cmd)
+    if proc.returncode != 0:
+        if proc.stderr:
+            sys.stderr.write(proc.stderr)
+        sys.exit("heroic-genre-categories: gamefind failed")
+    try:
+        games = json.loads(proc.stdout)
+    except ValueError as exc:
+        sys.exit(f"heroic-genre-categories: bad gamefind JSON: {exc}")
+    if not isinstance(games, list):
+        sys.exit("heroic-genre-categories: gamefind returned unexpected JSON")
+    return games
+
+
+def fetch_genres(gamefind, args):
+    cmd = ["--fetch-genres"]
+    if args.installed:
+        cmd.append("--installed")
+    for source in args.source or []:
+        cmd.extend(["--source", source])
+    if args.fetch_limit:
+        cmd.extend(["--fetch-limit", str(args.fetch_limit)])
+    print("Refreshing missing genres first...", flush=True)
+    proc = run_gamefind(gamefind, cmd, capture=False)
+    if proc.returncode != 0:
+        print("warning: genre fetch failed; continuing with cached genres", file=sys.stderr)
+
+
+def heroic_running():
+    try:
+        proc = subprocess.run(
+            [
+                "pgrep",
+                "-af",
+                (
+                    r"heroic-games-launcher|com\.heroicgameslauncher\.hgl|"
+                    r"Heroic\.app|/app/bin/heroic"
+                ),
+            ],
+            check=False,
+            text=True,
+            capture_output=True,
+        )
+    except OSError:
+        return []
+    return [line for line in proc.stdout.splitlines() if line.strip()]
+
+
+def find_config(explicit):
+    if explicit:
+        path = Path(explicit).expanduser()
+        if not path.is_file():
+            sys.exit(f"heroic-genre-categories: config not found: {path}")
+        return path
+
+    existing = [path for path in HEROIC_CONFIGS if path.is_file()]
+    if not existing:
+        sys.exit(
+            "heroic-genre-categories: Heroic config not found "
+            f"(looked in {', '.join(str(p) for p in HEROIC_CONFIGS)})"
+        )
+    return max(existing, key=lambda path: path.stat().st_mtime)
+
+
+def build_categories(games, prefix, min_games):
+    categories = {}
+    scanned = skipped = 0
+
+    for game in games:
+        if not isinstance(game, dict):
+            continue
+        store = game.get("store")
+        gid = game.get("gid")
+        genres = game.get("genres")
+        if store not in HEROIC_RUNNERS or not isinstance(gid, str) or not gid:
+            continue
+        scanned += 1
+        if not isinstance(genres, list) or not genres:
+            skipped += 1
+            continue
+
+        key = f"{gid}_{store}"
+        for genre in genres:
+            if not isinstance(genre, str) or not genre.strip():
+                continue
+            category = f"{prefix}{genre.strip()}"
+            categories.setdefault(category, set()).add(key)
+
+    kept = {
+        category: sorted(keys)
+        for category, keys in categories.items()
+        if len(keys) >= min_games
+    }
+    dropped = len(categories) - len(kept)
+    return kept, scanned, skipped, dropped
+
+
+def main():
+    ap = argparse.ArgumentParser(
+        prog="heroic-genre-categories",
+        description="Create Heroic library categories from game genres.",
+    )
+    ap.add_argument("--config", metavar="PATH",
+                    help="Heroic store/config.json to edit")
+    ap.add_argument("--prefix", default=DEFAULT_PREFIX,
+                    help=f"category name prefix (default: {DEFAULT_PREFIX!r})")
+    ap.add_argument("--min-games", type=int, default=1, metavar="N",
+                    help="skip categories with fewer than N games (default 1)")
+    ap.add_argument("-i", "--installed", action="store_true",
+                    help="only categorize installed games")
+    ap.add_argument("-s", "--source", action="append", default=None,
+                    metavar="STORE",
+                    help="limit to a store: steam, epic/legendary, gog, amazon/nile")
+    ap.add_argument("--fetch", action="store_true",
+                    help="run `gamefind --fetch-genres` first (network)")
+    ap.add_argument("--fetch-limit", type=int, default=0, metavar="N",
+                    help="with --fetch, stop after N games")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="print the categories but do not write config")
+    ap.add_argument("--force", action="store_true",
+                    help="write even if Heroic appears to be running")
+    args = ap.parse_args()
+
+    gamefind = find_gamefind()
+    if gamefind is None:
+        sys.exit("heroic-genre-categories: gamefind not found")
+
+    config_path = find_config(args.config)
+
+    running = heroic_running()
+    if running and not args.dry_run and not args.force:
+        sys.exit(
+            "heroic-genre-categories: Heroic is running; close it first "
+            "(or pass --force). Restart Heroic after writing categories."
+        )
+
+    if args.fetch:
+        fetch_genres(gamefind, args)
+
+    games = load_games(gamefind, args)
+    categories, scanned, skipped, dropped = build_categories(
+        games, args.prefix, args.min_games
+    )
+    if not categories:
+        sys.exit("heroic-genre-categories: no genre categories to create")
+
+    try:
+        data = json.loads(config_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        sys.exit(f"heroic-genre-categories: could not read {config_path}: {exc}")
+    if not isinstance(data, dict):
+        sys.exit("heroic-genre-categories: Heroic config has unexpected shape")
+
+    games_section = data.setdefault("games", {})
+    if not isinstance(games_section, dict):
+        sys.exit("heroic-genre-categories: Heroic config games section is invalid")
+
+    existing = games_section.get("customCategories") or {}
+    if not isinstance(existing, dict):
+        sys.exit("heroic-genre-categories: customCategories is not an object")
+
+    if args.prefix:
+        preserved = {
+            name: value
+            for name, value in existing.items()
+            if not name.startswith(args.prefix)
+        }
+    else:
+        # With no prefix, only replace categories whose names we generate.
+        preserved = {
+            name: value
+            for name, value in existing.items()
+            if name not in categories
+        }
+
+    merged = dict(preserved)
+    merged.update(categories)
+    merged = dict(sorted(merged.items(), key=lambda item: item[0].lower()))
+
+    print(f"Heroic config: {config_path}")
+    print(
+        f"Games scanned: {scanned}  "
+        f"(without genres: {skipped}, skipped small categories: {dropped})"
+    )
+    print(f"Genre categories: {len(categories)}")
+    for name in sorted(categories, key=str.lower):
+        print(f"  {name:<28} {len(categories[name]):4d} games")
+    print(f"Preserved other categories: {len(preserved)}")
+
+    if args.dry_run:
+        print("\nDry run: no changes written.")
+        return
+
+    backup = config_path.with_name(
+        f"{config_path.name}.bak-{time.strftime('%Y%m%d-%H%M%S')}"
+    )
+    try:
+        shutil.copy2(config_path, backup)
+    except OSError as exc:
+        sys.exit(f"heroic-genre-categories: could not create backup: {exc}")
+
+    games_section["customCategories"] = merged
+    text = json.dumps(data, indent="\t", ensure_ascii=False) + "\n"
+    tmp = config_path.with_name(f".{config_path.name}.{os.getpid()}.tmp")
+    try:
+        tmp.write_text(text, encoding="utf-8")
+        try:
+            shutil.copymode(config_path, tmp)
+        except OSError:
+            pass
+        os.replace(tmp, config_path)
+    except OSError as exc:
+        try:
+            tmp.unlink()
+        except OSError:
+            pass
+        sys.exit(f"heroic-genre-categories: could not write config: {exc}")
+
+    print(f"\nWrote {len(merged)} categories.")
+    print(f"Backup: {backup}")
+    print("Start Heroic to see them under the category filter.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit(130)

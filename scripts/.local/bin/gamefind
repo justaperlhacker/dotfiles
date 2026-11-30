@@ -7,7 +7,13 @@
   gamefind -l witcher         pick a game and launch it
   gamefind --source gog -q doom
   gamefind --installed        only installed games
-  gamefind --any -q gog       match store / app id too, not just the name
+  gamefind -g rpg -q witcher  only games tagged RPG
+  gamefind --any -q gog       match store / app id / genre too, not just the name
+  gamefind --fetch-genres -s epic   prefetch missing Epic genres (network)
+
+Genres come from Steam's local appinfo cache, Heroic's GOG/Amazon library
+metadata, and Heroic's details-page cache (gog_api_info.json); Epic gaps are
+filled by matching titles against the other stores.
 """
 
 import argparse
@@ -15,8 +21,13 @@ import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -34,6 +45,15 @@ HEROIC_DIRS = [
     HOME / ".var/app/com.heroicgameslauncher.hgl/config/heroic",
 ]
 
+CACHE_DIR = Path(os.environ.get("XDG_CACHE_HOME") or HOME / ".cache") / "gamefind"
+STEAM_GENRE_CACHE = CACHE_DIR / "steam_genres.json"
+STEAM_GENRE_CACHE_VERSION = 2
+GAMESDB_GENRE_CACHE = CACHE_DIR / "gamesdb_genres.json"
+GAMESDB_GENRE_CACHE_VERSION = 1
+GAMESDB_URL = (
+    "https://gamesdb.gog.com/platforms/{store}/external_releases/{game_id}"
+)
+
 STORE_LABEL = {
     "steam": "Steam",
     "legendary": "Epic",
@@ -43,12 +63,122 @@ STORE_LABEL = {
     "sideload": "Sideload",
 }
 
+# Heroic caches GOG/IGDB metadata in store_cache/gog_api_info.json when a
+# details page is opened.  Keys use the store prefix plus the store's game id.
+HEROIC_API_PREFIX = {"legendary": "epic", "gog": "gog", "nile": "amazon"}
+
+# GOG's public GamesDB endpoint accepts these store names.
+GAMESDB_PREFIX = {
+    "steam": "steam",
+    "legendary": "epic",
+    "gog": "gog",
+    "nile": "amazon",
+    "zoom": "zoom",
+}
+
+# Steam's numeric genres, as they appear in appcache/appinfo.vdf.
+# 37 (Free to Play) and 70 (Early Access) are store flags, not genres.
+STEAM_GENRES = {
+    1: "Action",
+    2: "Strategy",
+    3: "RPG",
+    4: "Casual",
+    9: "Racing",
+    18: "Simulation",
+    23: "Indie",
+    25: "Adventure",
+    28: "Sports",
+    29: "MMO",
+}
+
+# Heroic/GOG/Amazon use IGDB genre names; fold them into the same vocabulary.
+GENRE_ALIASES = {
+    "role-playing (rpg)": "RPG",
+    "simulator": "Simulation",
+    "sport": "Sports",
+    "massively multiplayer": "MMO",
+    "real time strategy (rts)": "RTS",
+    "turn-based strategy (tbs)": "Turn-based",
+    "hack and slash/beat 'em up": "Hack & Slash",
+    "card & board game": "Card & Board",
+    "point-and-click": "Point & Click",
+    "platform": "Platformer",
+}
+
+GENRE_SKIP = {"free to play", "early access"}
+
+GENRE_ORDER = [
+    "Action", "Adventure", "RPG", "Strategy", "Shooter", "Simulation",
+    "Indie", "Casual", "Puzzle", "Platformer", "Racing", "Sports", "MMO",
+    "Tactical", "RTS", "Turn-based", "Fighting", "Hack & Slash",
+    "Point & Click", "Visual Novel", "Arcade", "Card & Board", "Music",
+    "Pinball", "Quiz/Trivia",
+]
+
 # Steam entries that are runtimes / tools rather than games.
 STEAM_NOISE = re.compile(
-    r"^(Proton|Steam Linux Runtime|Steamworks Common Redistributables)", re.I
+    r"^(Proton|Steam Linux Runtime|Steamworks Common Redistributables)",
+    re.IGNORECASE,
 )
 
 WORD_BREAK = set(" -_.:/\\|()[]{}'&+,")
+
+
+def _clip(text, width):
+    if len(text) <= width:
+        return text
+    return text[: max(0, width - 1)].rstrip() + "…"
+
+
+def normalize_title(title):
+    """Loose title key for matching the same game across stores."""
+    text = unicodedata.normalize("NFKD", title.lower().replace("&", " and "))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = re.sub(r"[\u2122\u00ae\u00a9]", "", text)
+    text = re.sub(r"\((?:19|20)\d{2}\)", " ", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text).strip()
+    text = re.sub(
+        r"\b\d+(?:st|nd|rd|th) anniversary(?: edition| remaster(?:ed)?)?\b",
+        " ",
+        text,
+    )
+    text = re.sub(
+        r"\b(?:remastered|remaster|definitive edition|enhanced edition|"
+        r"game of the year edition|goty edition|complete edition|"
+        r"ultimate edition|deluxe edition|gold edition|anniversary edition)\b",
+        " ",
+        text,
+    )
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _genre_sort_key(name):
+    try:
+        return (0, GENRE_ORDER.index(name))
+    except ValueError:
+        return (1, name.lower())
+
+
+def normalize_genres(values, primary=None):
+    """Deduplicate, alias and order genre names from any store."""
+    if isinstance(values, str):
+        values = [values]
+    genres = []
+    for value in values:
+        if not isinstance(value, str):
+            continue
+        name = GENRE_ALIASES.get(value.strip().lower(), value.strip())
+        if not name or name.lower() in GENRE_SKIP:
+            continue
+        if name not in genres:
+            genres.append(name)
+    genres.sort(key=_genre_sort_key)
+    if isinstance(primary, str) and primary.strip():
+        pname = GENRE_ALIASES.get(primary.strip().lower(), primary.strip())
+        if pname in genres:
+            genres.remove(pname)
+            genres.insert(0, pname)
+    return tuple(genres)
 
 
 @dataclass
@@ -57,13 +187,363 @@ class Game:
     store: str          # steam / legendary / gog / nile / zoom / sideload
     gid: str            # appid for steam, app_name for heroic
     installed: bool = True
+    genres: tuple = ()
 
     @property
     def label(self):
         return STORE_LABEL.get(self.store, self.store.title())
 
+    @property
+    def genre_text(self):
+        if not self.genres:
+            return ""
+        shown = ", ".join(self.genres[:3])
+        if len(self.genres) > 3:
+            shown += f" +{len(self.genres) - 3}"
+        return shown
+
 
 # --------------------------------------------------------------------------- steam
+
+def _u32(data, offset):
+    return struct.unpack_from("<I", data, offset)[0]
+
+
+def _read_cstring(data, offset):
+    end = data.index(b"\0", offset)
+    return data[offset:end].decode("utf-8", "replace"), end + 1
+
+
+def _read_vdf_dict(data, offset, read_key):
+    """Read one binary-VDF dictionary; keys come from a string table in v41."""
+    result = {}
+    while True:
+        type_byte = data[offset]
+        offset += 1
+        if type_byte in (8, 11):  # End / AlternateEnd
+            return result, offset
+        key, offset = read_key(offset)
+        if type_byte == 0:
+            value, offset = _read_vdf_dict(data, offset, read_key)
+        elif type_byte == 1:
+            value, offset = _read_cstring(data, offset)
+        elif type_byte == 2:
+            value = _u32(data, offset)
+            offset += 4
+        elif type_byte == 3:
+            value = struct.unpack_from("<f", data, offset)[0]
+            offset += 4
+        elif type_byte in (4, 6):  # Pointer / Color
+            value = _u32(data, offset)
+            offset += 4
+        elif type_byte == 7:
+            value = struct.unpack_from("<Q", data, offset)[0]
+            offset += 8
+        elif type_byte == 10:
+            value = struct.unpack_from("<q", data, offset)[0]
+            offset += 8
+        elif type_byte == 5:  # UTF-16LE, double-null terminated
+            end = offset
+            while end + 1 < len(data) and data[end:end + 2] != b"\0\0":
+                end += 2
+            value = data[offset:end].decode("utf-16-le", "replace")
+            offset = end + 2
+        else:
+            raise ValueError(f"unknown VDF type {type_byte}")
+        result.setdefault(key, []).append(value)
+
+
+def _first_dict(value):
+    if isinstance(value, list):
+        for item in value:
+            if isinstance(item, dict):
+                return item
+    elif isinstance(value, dict):
+        return value
+    return {}
+
+
+def _first_str(value):
+    if isinstance(value, list):
+        for item in value:
+            if isinstance(item, str):
+                return item
+    elif isinstance(value, str):
+        return value
+    return ""
+
+
+def _flatten_ints(value):
+    if isinstance(value, bool):
+        return []
+    if isinstance(value, int):
+        return [value]
+    if isinstance(value, list):
+        out = []
+        for item in value:
+            out.extend(_flatten_ints(item))
+        return out
+    if isinstance(value, dict):
+        out = []
+        keys = sorted(
+            value,
+            key=lambda key: (0, int(key)) if str(key).isdigit() else (1, str(key)),
+        )
+        for key in keys:
+            out.extend(_flatten_ints(value[key]))
+        return out
+    return []
+
+
+def _steam_genres_from_common(common):
+    ids = _flatten_ints(common.get("genres", []))
+    primary_ids = _flatten_ints(common.get("primary_genre", []))
+    primary = STEAM_GENRES.get(primary_ids[0]) if primary_ids else None
+    names = [STEAM_GENRES[gid] for gid in ids if gid in STEAM_GENRES]
+    if primary and primary not in names:
+        names.append(primary)
+    return normalize_genres(names, primary=primary)
+
+
+def _steam_app_record(appid, record):
+    """Extract the interesting bits from one parsed appinfo record."""
+    app = _first_dict(record.get("appinfo"))
+    common = _first_dict(app.get("common"))
+    genres = _steam_genres_from_common(common)
+    if not genres:
+        return None
+    return str(appid), {
+        "name": _first_str(common.get("name")),
+        "type": _first_str(common.get("type")),
+        "genres": list(genres),
+    }
+
+
+def _parse_steam_appinfo_shard(data):
+    """Parse a v42 shard file: header, index, string table, then data."""
+    if len(data) < 44:
+        return {}
+    app_count = _u32(data, 16)
+    index_size = _u32(data, 20)
+    string_count = _u32(data, 24)
+    string_table_size = _u32(data, 28)
+
+    index_start = 44
+    string_start = index_start + index_size
+    data_start = string_start + string_table_size
+
+    try:
+        pos = string_start
+        strings = []
+        for _ in range(string_count):
+            value, pos = _read_cstring(data, pos)
+            strings.append(value)
+    except (ValueError, struct.error, IndexError):
+        return {}
+
+    def read_key(offset):
+        return strings[_u32(data, offset)], offset + 4
+
+    apps = {}
+    pos = index_start
+    for _ in range(app_count):
+        if pos + 16 > len(data):
+            break
+        appid = _u32(data, pos)
+        data_offset = _u32(data, pos + 4)
+        data_size = _u32(data, pos + 8)
+        summary_size = _u32(data, pos + 12)
+        next_entry = pos + 16 + summary_size
+        record_start = data_start + data_offset
+        if data_size < 20 or record_start + data_size > len(data):
+            pos = next_entry
+            continue
+        try:
+            record, _ = _read_vdf_dict(data, record_start + 20, read_key)
+            item = _steam_app_record(appid, record)
+            if item:
+                apps[item[0]] = item[1]
+        except (ValueError, struct.error, IndexError):
+            pass
+        pos = next_entry
+    return apps
+
+
+def _parse_steam_appinfo(path):
+    """Return {appid: {"name", "type", "genres"}} from appinfo.vdf (v40-v42)."""
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return {}
+    if len(data) < 16:
+        return {}
+
+    magic = _u32(data, 0)
+    if magic == 0x0756442A:  # v42: shard file
+        return _parse_steam_appinfo_shard(data)
+
+    if magic == 0x07564429:  # v41: shared string table
+        try:
+            string_offset = struct.unpack_from("<Q", data, 8)[0]
+            string_count = _u32(data, string_offset)
+            pos = string_offset + 4
+            strings = []
+            for _ in range(string_count):
+                value, pos = _read_cstring(data, pos)
+                strings.append(value)
+        except (ValueError, struct.error, IndexError):
+            return {}
+
+        def read_key(offset):
+            return strings[_u32(data, offset)], offset + 4
+
+        pos = 16
+    elif magic == 0x07564428:  # v40: inline null-terminated keys
+        def read_key(offset):
+            return _read_cstring(data, offset)
+
+        pos = 8
+    else:
+        return {}
+
+    apps = {}
+    end_of_file = len(data)
+    while pos + 8 <= end_of_file:
+        appid = _u32(data, pos)
+        if appid == 0:
+            break
+        size = _u32(data, pos + 4)
+        data_end = pos + 8 + size
+        if size < 60 or data_end > end_of_file:
+            break
+        try:
+            record, _ = _read_vdf_dict(data, pos + 68, read_key)
+            item = _steam_app_record(appid, record)
+            if item:
+                apps[item[0]] = item[1]
+        except (ValueError, struct.error, IndexError):
+            pass
+        pos = data_end
+    return apps
+
+
+def _steam_appinfo_sources():
+    legacy, shards = [], []
+    for root in STEAM_ROOTS:
+        appcache = root / "appcache"
+        path = appcache / "appinfo.vdf"
+        if path.is_file():
+            legacy.append(path)
+        directory = appcache / "appinfo"
+        if directory.is_dir():
+            shards.extend(sorted(directory.glob("appinfo_*.vdf")))
+
+    paths = legacy or shards
+    unique = []
+    for path in paths:
+        try:
+            path = path.resolve()
+        except OSError:
+            pass
+        if path not in unique:
+            unique.append(path)
+    return unique
+
+
+def _steam_appinfo_fingerprint(paths):
+    parts = []
+    for path in paths:
+        try:
+            stat = path.stat()
+        except OSError:
+            continue
+        parts.append(f"{path}:{stat.st_mtime_ns}:{stat.st_size}")
+    return "|".join(parts)
+
+
+def _load_steam_appinfo_cache(fingerprint):
+    try:
+        raw = json.loads(STEAM_GENRE_CACHE.read_text(encoding="utf-8"))
+        if (
+            raw.get("version") != STEAM_GENRE_CACHE_VERSION
+            or raw.get("fingerprint") != fingerprint
+        ):
+            return None
+        apps = raw.get("apps")
+        return apps if isinstance(apps, dict) else None
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
+def _write_json_cache(path, payload):
+    tmp = None
+    try:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+        tmp.write_text(
+            json.dumps(payload, separators=(",", ":"), ensure_ascii=False),
+            encoding="utf-8",
+        )
+        os.replace(tmp, path)
+    except OSError:
+        if tmp is not None:
+            try:
+                tmp.unlink()
+            except OSError:
+                pass
+
+
+def _save_steam_appinfo_cache(fingerprint, apps):
+    _write_json_cache(
+        STEAM_GENRE_CACHE,
+        {
+            "version": STEAM_GENRE_CACHE_VERSION,
+            "fingerprint": fingerprint,
+            "apps": apps,
+        },
+    )
+
+
+def load_steam_genres():
+    """Return (genres_by_appid, genres_by_normalized_title) from local Steam data."""
+    paths = _steam_appinfo_sources()
+    if not paths:
+        return {}, {}
+
+    fingerprint = _steam_appinfo_fingerprint(paths)
+    apps = _load_steam_appinfo_cache(fingerprint)
+    if apps is None:
+        apps = {}
+        for path in paths:
+            apps.update(_parse_steam_appinfo(path))
+        _save_steam_appinfo_cache(fingerprint, apps)
+
+    by_id = {}
+    by_title = {}
+    for key, app in apps.items():
+        if not isinstance(app, dict):
+            continue
+        try:
+            appid = int(key)
+        except (TypeError, ValueError):
+            continue
+        genres = normalize_genres(app.get("genres") or [])
+        if not genres:
+            continue
+        by_id[appid] = genres
+        name = app.get("name")
+        kind = str(app.get("type") or "").lower()
+        if isinstance(name, str) and name and kind == "game":
+            title = normalize_title(name)
+            if title:
+                by_title.setdefault(title, set()).add(genres)
+
+    return by_id, {
+        title: next(iter(genres))
+        for title, genres in by_title.items()
+        if len(genres) == 1
+    }
+
 
 def _steam_library_paths():
     paths = set()
@@ -83,6 +563,7 @@ def _steam_library_paths():
 
 
 def collect_steam(include_tools=False):
+    genres_by_id, genres_by_title = load_steam_genres()
     games = []
     for lib in sorted(_steam_library_paths()):
         for acf in (lib / "steamapps").glob("appmanifest_*.acf"):
@@ -96,8 +577,17 @@ def collect_steam(include_tools=False):
                 continue
             if not include_tools and STEAM_NOISE.match(name.group(1)):
                 continue
-            games.append(Game(name.group(1).strip(), "steam", appid.group(1), True))
-    return games
+            appid_str = appid.group(1)
+            games.append(
+                Game(
+                    name.group(1).strip(),
+                    "steam",
+                    appid_str,
+                    True,
+                    genres_by_id.get(int(appid_str), ()),
+                )
+            )
+    return games, genres_by_title
 
 
 # -------------------------------------------------------------------------- heroic
@@ -117,7 +607,206 @@ def _iter_entries(node):
             yield from _iter_entries(value)
 
 
+def _api_cache_genres(entry):
+    """Extract genres from a Heroic gog_api_info.json entry."""
+    game = entry.get("game")
+    if not isinstance(game, dict):
+        return ()
+    genres = game.get("genres")
+    if not isinstance(genres, list):
+        return ()
+    names = []
+    for genre in genres:
+        if isinstance(genre, str):
+            names.append(genre)
+            continue
+        if not isinstance(genre, dict):
+            continue
+        name = genre.get("name")
+        if isinstance(name, dict):
+            name = name.get("en-US") or name.get("*")
+        if isinstance(name, str):
+            names.append(name)
+    return normalize_genres(names)
+
+
+def load_heroic_api_genres():
+    """Return {storeprefix_gid: genres} from Heroic's details-page cache."""
+    found = {}
+    for base in HEROIC_DIRS:
+        path = base / "store_cache" / "gog_api_info.json"
+        try:
+            data = json.loads(path.read_text(errors="replace"))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(data, dict):
+            continue
+        for key, entry in data.items():
+            if not key.startswith(("epic_", "gog_", "amazon_")):
+                continue
+            if not isinstance(entry, dict):
+                continue
+            genres = _api_cache_genres(entry)
+            if genres:
+                found[key] = genres
+    return found
+
+
+def load_gamesdb_genres():
+    """Return genres we fetched ourselves, keyed like Heroic's api cache."""
+    try:
+        raw = json.loads(GAMESDB_GENRE_CACHE.read_text(encoding="utf-8"))
+        if raw.get("version") != GAMESDB_GENRE_CACHE_VERSION:
+            return {}
+        values = raw.get("genres")
+        if not isinstance(values, dict):
+            return {}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {}
+
+    found = {}
+    for key, genres in values.items():
+        if not isinstance(key, str):
+            continue
+        normalized = normalize_genres(genres)
+        if normalized:
+            found[key] = normalized
+    return found
+
+
+def _save_gamesdb_genres(cache):
+    _write_json_cache(
+        GAMESDB_GENRE_CACHE,
+        {
+            "version": GAMESDB_GENRE_CACHE_VERSION,
+            "genres": {key: list(genres) for key, genres in cache.items()},
+        },
+    )
+
+
+def apply_cached_genres(games):
+    """Attach genres from our own GOG GamesDB cache to blank entries."""
+    cache = load_gamesdb_genres()
+    if not cache:
+        return games
+    for game in games:
+        if game.genres:
+            continue
+        prefix = GAMESDB_PREFIX.get(game.store)
+        if not prefix:
+            continue
+        genres = cache.get(f"{prefix}_{game.gid}")
+        if genres:
+            game.genres = genres
+    return games
+
+
+def _fetch_gamesdb_genres(store, game_id):
+    url = GAMESDB_URL.format(store=store, game_id=game_id)
+    request = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "gamefind/1.0",
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=15) as response:
+        data = json.load(response)
+    if not isinstance(data, dict):
+        return ()
+    return _api_cache_genres(data)
+
+
+def fetch_missing_genres(games, limit=0):
+    """Fetch blank genres from GOG's public GamesDB endpoint."""
+    cache = load_gamesdb_genres()
+    pending = []
+    for game in games:
+        if game.genres:
+            continue
+        prefix = GAMESDB_PREFIX.get(game.store)
+        if not prefix:
+            continue
+        key = f"{prefix}_{game.gid}"
+        if key in cache:
+            game.genres = cache[key]
+            continue
+        pending.append((key, prefix, game.gid, game))
+
+    if limit > 0:
+        pending = pending[:limit]
+    if not pending:
+        print("gamefind: no missing genres to fetch")
+        return 0
+
+    print(
+        f"gamefind: fetching genres for {len(pending)} game(s) "
+        f"from GOG GamesDB",
+        flush=True,
+    )
+    filled = missing = empty = errors = checked = 0
+    try:
+        for key, prefix, gid, game in pending:
+            checked += 1
+            returned = False
+            try:
+                genres = _fetch_gamesdb_genres(prefix, gid)
+                returned = True
+            except urllib.error.HTTPError as exc:
+                if exc.code == 404:
+                    missing += 1
+                else:
+                    errors += 1
+                    print(f"  ! {game.name}: HTTP {exc.code}", flush=True)
+                genres = ()
+            except (urllib.error.URLError, OSError, ValueError) as exc:
+                errors += 1
+                print(f"  ! {game.name}: {exc}", flush=True)
+                genres = ()
+            if genres:
+                cache[key] = genres
+                game.genres = genres
+                filled += 1
+            elif returned:
+                empty += 1
+            if checked % 25 == 0 or checked == len(pending):
+                _save_gamesdb_genres(cache)
+                print(
+                    f"  {checked}/{len(pending)} checked, "
+                    f"{filled} filled, {missing} not found, "
+                    f"{empty} without genre data, {errors} errors",
+                    flush=True,
+                )
+            time.sleep(0.15)
+    except KeyboardInterrupt:
+        _save_gamesdb_genres(cache)
+        raise
+
+    _save_gamesdb_genres(cache)
+    print(
+        f"gamefind: added genres for {filled} game(s); "
+        f"{missing} not found, {empty} without genre data, {errors} errors",
+        flush=True,
+    )
+    return filled
+
+
+def _heroic_genres(entry):
+    for source in (entry.get("extra"), entry):
+        if not isinstance(source, dict):
+            continue
+        genres = source.get("genres")
+        if isinstance(genres, str):
+            genres = [genres]
+        if isinstance(genres, list):
+            normalized = normalize_genres(genres)
+            if normalized:
+                return normalized
+    return ()
+
+
 def collect_heroic():
+    api_genres = load_heroic_api_genres()
     games = []
     for base in HEROIC_DIRS:
         cache = base / "store_cache"
@@ -140,14 +829,60 @@ def collect_heroic():
                     continue
                 if app in ("gog-redist",) or "Redistributable" in name:
                     continue
+                store = entry.get("runner") or runner
+                genres = _heroic_genres(entry)
+                if not genres:
+                    prefix = HEROIC_API_PREFIX.get(store, store)
+                    genres = api_genres.get(f"{prefix}_{app}", ())
                 games.append(
                     Game(
                         name.strip(),
-                        entry.get("runner") or runner,
+                        store,
                         app,
                         bool(entry.get("is_installed")),
+                        genres,
                     )
                 )
+    return games
+
+
+def fill_missing_genres(games, steam_titles=None):
+    """Fill gaps (notably Epic) from matching titles in other stores.
+
+    GOG/Amazon genre data (IGDB) is preferred over Steam's broader labels when
+    both exist.  Matching is by normalized title only, so this is deliberately
+    conservative for ambiguous or very short names.
+    """
+    by_title = {}
+
+    def add(title, priority, genres):
+        if not title or len(title) < 3 or not genres:
+            return
+        by_title.setdefault(title, {}).setdefault(priority, []).append(tuple(genres))
+
+    for title, genres in (steam_titles or {}).items():
+        add(title, 1, genres)
+    for game in games:
+        if not game.genres:
+            continue
+        if game.store in ("gog", "nile"):
+            priority = 0
+        elif game.store == "steam":
+            priority = 1
+        else:
+            priority = 2
+        add(normalize_title(game.name), priority, game.genres)
+
+    resolved = {}
+    for title, sources in by_title.items():
+        best = min(sources)
+        resolved[title] = normalize_genres(
+            [genre for genres in sources[best] for genre in genres]
+        )
+
+    for game in games:
+        if not game.genres:
+            game.genres = resolved.get(normalize_title(game.name), ())
     return games
 
 
@@ -188,7 +923,9 @@ def score(query, target):
 def rank(games, query, match_any=False):
     hits = []
     for g in games:
-        hay = g.name if not match_any else f"{g.name} {g.label} {g.gid}"
+        hay = g.name
+        if match_any:
+            hay = f"{g.name} {g.label} {g.gid} {' '.join(g.genres)}"
         s = score(query, hay)
         if s is not None:
             hits.append((s, g))
@@ -220,21 +957,28 @@ def launch(game, dry_run=False):
 
 # --------------------------------------------------------------------------- picker
 
-def _row(g, width):
+def _row(g, width, genre_width):
     status = "installed" if g.installed else "not installed"
-    return f"{g.name:<{width}}\t{g.label} · {status}\t{g.gid}\t{g.store}"
+    genres = _clip(g.genre_text or "-", genre_width)
+    return (
+        f"{g.name:<{width}}\t{g.label} · {status}\t"
+        f"{genres:<{genre_width}}\t{g.gid}\t{g.store}"
+    )
 
 
 def pick_fzf(games, query, match_any):
     width = min(max((len(g.name) for g in games), default=10), 60)
-    payload = "\n".join(_row(g, width) for g in games)
+    genre_width = min(
+        max((len(g.genre_text or "-") for g in games), default=1), 32
+    )
+    payload = "\n".join(_row(g, width, genre_width) for g in games)
     cmd = [
         "fzf",
         "--prompt=game> ",
         "--height=70%",
         "--reverse",
         "--delimiter=\t",
-        "--with-nth=1,2",
+        "--with-nth=1,2,3",
         "--tiebreak=index",
         "--header=type to fuzzy-match a name  ·  enter to select  ·  esc to quit",
     ]
@@ -242,13 +986,15 @@ def pick_fzf(games, query, match_any):
         cmd.append("--nth=1")  # search names only
     if query:
         cmd.append(f"--query={query}")
-    proc = subprocess.run(cmd, input=payload, text=True, capture_output=True)
+    proc = subprocess.run(
+        cmd, check=False, input=payload, text=True, capture_output=True
+    )
     if proc.returncode != 0:
         return None
     fields = proc.stdout.rstrip("\n").split("\t")
-    if len(fields) < 4:
+    if len(fields) < 5:
         return None
-    gid, store = fields[2], fields[3]
+    gid, store = fields[3], fields[4]
     return next((g for g in games if g.gid == gid and g.store == store), None)
 
 
@@ -258,9 +1004,14 @@ def pick_builtin(games, query, match_any, limit=15):
         if not hits:
             print(f"no match for {query!r}")
         else:
+            name_width = min(max((len(g.name) for g in hits), default=10), 60)
             for i, g in enumerate(hits[:limit], 1):
                 status = "installed" if g.installed else "not installed"
-                print(f"{i:2}) {g.name}  [{g.label} · {status}]")
+                genre = g.genre_text or "-"
+                print(
+                    f"{i:2}) {g.name:<{name_width}}  "
+                    f"[{g.label} · {status}]  {genre}"
+                )
             if len(hits) > limit:
                 print(f"    … {len(hits) - limit} more, keep typing to narrow down")
         try:
@@ -296,15 +1047,25 @@ def main():
     ap.add_argument("-a", "--all", action="store_true",
                     help="include Steam runtimes/Proton and other tools")
     ap.add_argument("--any", action="store_true",
-                    help="match store and app id too, not just the name")
+                    help="match store, app id and genre too, not just the name")
+    ap.add_argument("-g", "--genre", action="append", default=None,
+                    metavar="GENRE",
+                    help="only show games matching a genre (repeatable/comma-separated)")
     ap.add_argument("--list", action="store_true",
-                    help="dump every game as name<TAB>store<TAB>id and exit")
+                    help="dump every game as name<TAB>store<TAB>id<TAB>genres and exit")
     ap.add_argument("--json", action="store_true", help="json output for -q/--list")
     ap.add_argument("--dry-run", action="store_true",
                     help="with -l, print the launch command instead of running it")
+    ap.add_argument("--fetch-genres", action="store_true",
+                    help="fetch missing genres from GOG GamesDB and exit (network)")
+    ap.add_argument("--fetch-limit", type=int, default=0, metavar="N",
+                    help="with --fetch-genres, stop after N games (default all)")
     args = ap.parse_args()
 
-    games = collect_steam(include_tools=args.all) + collect_heroic()
+    steam_games, steam_titles = collect_steam(include_tools=args.all)
+    games = apply_cached_genres(steam_games + collect_heroic())
+    if not args.fetch_genres:
+        games = fill_missing_genres(games, steam_titles)
 
     if args.source:
         wanted = {s.lower() for s in args.source}
@@ -319,12 +1080,40 @@ def main():
     seen, unique = set(), []
     for g in games:
         key = (g.name.lower(), g.store)
-        if key not in seen:
-            seen.add(key)
-            unique.append(g)
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(g)
     games = unique
 
+    if args.fetch_genres:
+        if not games:
+            sys.exit("gamefind: no games match the given filters")
+        if args.query:
+            games = rank(games, args.query, args.any)
+        fetch_missing_genres(games, args.fetch_limit)
+        return
+
+    if args.genre:
+        wanted_genres = [
+            part.strip().lower()
+            for value in args.genre
+            for part in value.split(",")
+            if part.strip()
+        ]
+        if wanted_genres:
+            games = [
+                g for g in games
+                if any(
+                    wanted in genre.lower()
+                    for wanted in wanted_genres
+                    for genre in g.genres
+                )
+            ]
+
     if not games:
+        if args.source or args.installed or args.genre:
+            sys.exit("gamefind: no games match the given filters")
         sys.exit("gamefind: no games found (check Steam / Heroic paths)")
 
     if args.list:
@@ -332,7 +1121,7 @@ def main():
             print(json.dumps([g.__dict__ for g in games], indent=2))
         else:
             for g in sorted(games, key=lambda g: g.name.lower()):
-                print(f"{g.name}\t{g.label}\t{g.gid}")
+                print(f"{g.name}\t{g.label}\t{g.gid}\t{g.genre_text}")
         return
 
     if args.query_only:
@@ -342,7 +1131,7 @@ def main():
         else:
             for g in hits:
                 status = "" if g.installed else "  (not installed)"
-                print(f"{g.name}\t{g.label}{status}")
+                print(f"{g.name}\t{g.label}{status}\t{g.genre_text}")
         sys.exit(0 if hits else 1)
 
     use_fzf = bool(shutil.which("fzf")) and sys.stdin.isatty()
@@ -353,7 +1142,8 @@ def main():
     )
     if game is None:
         return
-    print(f"{game.name}  [{game.label} · {game.gid}]")
+    genre = f" · {game.genre_text}" if game.genre_text else ""
+    print(f"{game.name}  [{game.label} · {game.gid}{genre}]")
     if args.launch:
         launch(game, dry_run=args.dry_run)
 
@@ -363,3 +1153,7 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         sys.exit(130)
+    except BrokenPipeError:
+        # `--list | head` closes stdout early; exit quietly.
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
+        sys.exit(0)

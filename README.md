@@ -310,7 +310,8 @@ minimal without disabling programs for every host:
   `~/.config/i3/scripts/autostart/<hostname>.sh`. Discord and Yakuake live in
   `destro.sh`; `blackslate.sh` is intentionally empty.
 - **niri**: `niri-autostart.sh` sources
-  `~/.config/niri/scripts/autostart/<hostname>.sh` (Discord is in `destro.sh`).
+  `~/.config/niri/scripts/autostart/<hostname>.sh`. Discord's block is in
+  `destro.sh`, currently commented out; uncomment it there to start it again.
   Yakuake is started by its XDG autostart entry, so that systemd unit is gated
   to destro with
   `~/.config/systemd/user/app-org.kde.yakuake@autostart.service.d/10-host.conf`

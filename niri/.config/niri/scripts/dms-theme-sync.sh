@@ -238,6 +238,100 @@ apply_kde_scheme() {
     fi
 }
 
+# Heroic keeps its selected theme in its own electron-store file and only
+# reads it at startup.  A small custom CSS stylesheet overrides the built-in
+# Nord palettes through prefers-color-scheme, so a running launcher still
+# follows the system.  Both files are written only while Heroic is closed:
+# the running app keeps its store in memory and would overwrite external
+# changes on exit.  Leave non-Nord themes alone so an explicitly chosen theme
+# is not replaced on every mode change.
+heroic_store=${XDG_CONFIG_HOME:-$HOME/.config}/heroic/store/config.json
+heroic_config=${XDG_CONFIG_HOME:-$HOME/.config}/heroic/config.json
+heroic_css=$HOME/.config/niri/scripts/heroic-nord-auto.css
+heroic_applied=
+heroic_css_checked=
+heroic_theme() {
+    case $mode in
+        dark)  printf '%s\n' nord-dark ;;
+        light) printf '%s\n' nord-light ;;
+        *)     return 1 ;;
+    esac
+}
+
+heroic_running() {
+    pgrep -f '/usr/lib/heroic-games-launcher/app.asar' >/dev/null 2>&1
+}
+
+# Rewrite a JSON file atomically without changing its permissions.
+heroic_write_json() {
+    heroic_file=$1
+    shift
+    heroic_tmp=$(mktemp "$heroic_file.XXXXXX" 2>/dev/null) || return 1
+    if jq "$@" "$heroic_file" > "$heroic_tmp" 2>/dev/null && [ -s "$heroic_tmp" ]; then
+        chmod --reference="$heroic_file" "$heroic_tmp" 2>/dev/null
+        if mv -f "$heroic_tmp" "$heroic_file"; then
+            return 0
+        fi
+    fi
+    rm -f "$heroic_tmp"
+    return 1
+}
+
+# customCSS lives in Heroic's global config, not the theme store.  Keep an
+# empty value or a previous copy generated here in sync; never replace a
+# stylesheet the user wrote.
+ensure_heroic_custom_css() {
+    [ "$heroic_css_checked" = 1 ] && return 0
+    [ -r "$heroic_css" ] && [ -r "$heroic_config" ] || return 0
+
+    heroic_want_css=$(cat "$heroic_css" 2>/dev/null)
+    [ -n "$heroic_want_css" ] || return 0
+    heroic_have_css=$(jq -r '.defaultSettings.customCSS // empty' "$heroic_config" 2>/dev/null)
+    if [ "$heroic_have_css" = "$heroic_want_css" ]; then
+        heroic_css_checked=1
+        return 0
+    fi
+    case $heroic_have_css in
+        ''|'/* Managed by dms-theme-sync:'*) ;;
+        *)
+            echo "heroic: custom CSS is user-managed, not replacing it"
+            heroic_css_checked=1
+            return 0
+            ;;
+    esac
+
+    if heroic_write_json "$heroic_config" --arg css "$heroic_want_css" \
+        '.defaultSettings.customCSS = $css'; then
+        echo "heroic: custom CSS sync (next start)"
+        heroic_css_checked=1
+    fi
+}
+
+apply_heroic_theme() {
+    [ -r "$heroic_store" ] || return 0
+    heroic_target=$(heroic_theme) || return 0
+    [ "$heroic_applied" = "$heroic_target" ] && return 0
+    heroic_running && return 0
+
+    heroic_current=$(jq -r '.theme // empty' "$heroic_store" 2>/dev/null)
+    case $heroic_current in
+        nord-light|nord-dark) ;;
+        *) return 0 ;;
+    esac
+
+    if [ "$heroic_current" != "$heroic_target" ]; then
+        if heroic_write_json "$heroic_store" --arg theme "$heroic_target" \
+            '.theme = $theme'; then
+            echo "heroic: theme $heroic_current -> $heroic_target (next start)"
+        else
+            return 0
+        fi
+    fi
+
+    ensure_heroic_custom_css
+    heroic_applied=$heroic_target
+}
+
 while :; do
     mode=$(dms ipc call theme getMode 2>/dev/null) || mode=
 
@@ -258,6 +352,7 @@ while :; do
         set_gtk_dark "$gtk_dark"
         restart_gtk_portal
         apply_kde_scheme
+        apply_heroic_theme
     fi
 
     set_gtk_css

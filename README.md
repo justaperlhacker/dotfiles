@@ -320,7 +320,7 @@ minimal without disabling programs for every host:
 Add new per-host programs to the matching fragment. Keep the shared config for
 things every machine needs.
 
-### DMS light/dark sync (niri + GTK + KDE + Ghostty)
+### DMS light/dark sync (niri + GTK + KDE + Ghostty + Heroic)
 
 The `niri` package ships `dms-theme-sync.service`. It is enabled through
 `niri.service.wants` (a local `systemctl --user enable` symlink, not stowed),
@@ -342,6 +342,14 @@ and keeps the rest of the session in step with DMS's location/sunset mode:
   portal's dialogs repaint.
 - sends `SIGUSR2` to running Ghostty instances when DMS regenerates
   `~/.config/ghostty/themes/dankcolors` (Ghostty does not watch theme files).
+- switches Heroic's built-in `nord-light`/`nord-dark` theme in its
+  electron-store file (`~/.config/heroic/store/config.json`). Heroic only
+  reads that selection at startup, so the service rewrites it only while the
+  launcher is closed and leaves non-Nord themes untouched. A generated
+  `~/.config/niri/scripts/heroic-nord-auto.css` is installed as Heroic's
+  `customCSS`; its `prefers-color-scheme` rules repaint the Nord palette live,
+  so a running launcher follows DMS without a restart. User-authored
+  `customCSS` is never replaced.
 
 After stowing on a new machine:
 

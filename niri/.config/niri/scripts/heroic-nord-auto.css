@@ -1,0 +1,193 @@
+/* Managed by dms-theme-sync: heroic-nord-auto.css
+ *
+ * Heroic applies its theme body class once at startup.  These media
+ * queries repaint the built-in Nord Light/Nord Dark palettes when the
+ * system light/dark preference changes, so a running launcher follows
+ * DMS without a restart.
+ */
+
+@media (prefers-color-scheme: dark) {
+  body.nord-light {
+    --accent: #a5dceb;
+    --accent-overlay: #cbeef8;
+    --navbar-accent: #afc4eb;
+    --background: #191c22;
+    --body-background: var(--background);
+    --background-darker: var(--body-background);
+    --current-background: var(--body-background);
+    --navbar-background: #2e3440;
+    --navbar-active-background: #191c22;
+    --gradient-body-background: linear-gradient( 90deg, var(--background-darker) -32px, var(--body-background) 64px, var(--body-background) 100% );
+    --input-background: #2e3440;
+    --modal-background: var(--body-background);
+    --modal-border: var(--body-background);
+    --success: #94f1ab;
+    --success-hover: #75e08f;
+    --primary: #b48ead;
+    --primary-hover: #a17399;
+    --danger: #bf616a;
+    --text-title: var(--brand-text-01);
+    --text-default: var(--text-title);
+    --text-secondary: #ffffff;
+    --osk-background: var(--body-background);
+    --osk-button-background: var(--input-background);
+    --osk-button-border: var(--navbar-background);
+    --action-icon: #748aa0;
+    --action-icon-hover: var(--accent-overlay);
+    --action-icon-active: var(--text-default);
+    --download-button: var(--brand-primary);
+    --success-button: #94f1ab;
+    --secondary-button: #a5dceb;
+    /* not part of the dark palette, but light component rules use it */
+    --background-light: #191c22;
+  }
+
+  /* the light theme paints these hard-coded; restore the base dark */
+  body.nord-light .progressDialog.log-box,
+  body.nord-light .errorDialog.error-box {
+    background-color: #1e1e1e;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  body.nord-dark {
+    --background-light: #eceff4;
+    --body-background: var(--background-light);
+    --accent-overlay: #81a1c1;
+    --navbar-accent: #81a1c1;
+    --background-darker: var(--body-background);
+    --current-background: var(--body-background);
+    --navbar-active-background: #2e3440;
+    --gradient-body-background: linear-gradient( 90deg, var(--background-light) -32px, var(--body-background) 64px, var(--body-background) 100% );
+    --modal-background: var(--body-background);
+    --modal-border: var(--body-background);
+    --primary: #b48ead;
+    --primary-hover: #a17399;
+    --danger: #bf616a;
+    --text-tertiary: var(--brand-text-01);
+    --osk-background: var(--body-background);
+    --osk-button-background: var(--input-background);
+    --osk-button-border: var(--navbar-background);
+    --action-icon-hover: var(--accent);
+    --action-icon-active: var(--text-default);
+    --navbar-inactive: #ffffff;
+    --navbar-active: #d0ddff;
+    --success-button: #3687a9;
+    --secondary-button: #15a3e0;
+    --icons-background: #6f738f;
+    --tertiary-button: #6f738f;
+    --brand-text-01: #e0f9ff;
+    --neutral-06: #2e3440;
+    --neutral-03: #429ec5;
+    --accent: #30444a;
+    --background: var(--background-light);
+    --navbar-background: #4c566a;
+    --input-background: #d8dee9;
+    --success: #3e532d;
+    --success-hover: #617550;
+    --text-title: #20242c;
+    --text-default: var(--text-title);
+    --text-secondary: #393b41;
+    --text-hover: #5e81ac;
+    --action-icon: #748aa0;
+    --status-warning: #b86901;
+    --gamecard-title-color: #ccdaf8cc;
+    --install-button: var(--primary);
+    --status-success-hover: #5e81ac;
+    --text-log: var(--status-warning);
+    --tour-popup-background: var(--input-background);
+    --tour-bullet-active: var(--accent);
+    --tour-bullet-inactive: var(--accent-overlay);
+    --tour-popup-title: var(--text-title);
+    --tour-popup-skip-color: var(--text-secondary);
+    --tour-popup-skip-color-hover: var(--text-title);
+  }
+
+  body.nord-dark .developer, body.nord-dark .releaseDate, body.nord-dark .timeContainerLabel {
+    color:var(--text-default)!important;
+  }
+
+  body.nord-dark .MuiDialog-paper {
+    background-color:var(--background-light);
+    color:var(--text-default);
+  }
+
+  body.nord-dark .runnerIcon {
+    background:#88c0d0;
+  }
+
+  body.nord-dark .genre {
+    background:#2e3440!important;
+    color:#e5e9f0!important;
+  }
+
+  body.nord-dark button.is-primary {
+    color:var(--text-default);
+  }
+
+  body.nord-dark .button.is-success {
+    color:var(--text-default);
+    background-color:#81a1c1;
+  }
+
+  body.nord-dark .playIcon circle {
+    fill:var(--status-success);
+  }
+
+  body.nord-dark .downIcon circle {
+    fill:var(--primary-active);
+  }
+
+  body.nord-dark .button.is-link {
+    color:var(--navbar-active);
+  }
+
+  body.nord-dark .currentDownload {
+    color:var(--navbar-active);
+    --success: var(--status-success);
+  }
+
+  body.nord-dark .selectFieldWrapper select>option {
+    background:var(--background);
+  }
+
+  body.nord-dark .searchBarInput::placeholder {
+    color:var(--text-default);
+    opacity:1;
+  }
+
+  body.nord-dark .heroicVersion:hover {
+    color:var(--navbar-active);
+  }
+
+  body.nord-dark .contextMenu>.MuiPaper-root, body.nord-dark .contextMenu>.MuiPaper-root>.MuiMenu-list {
+    background-color:var(--input-background);
+  }
+
+  body.nord-dark .contextMenu>.MuiPaper-root .MuiMenuItem-root:hover, body.nord-dark .contextMenu>.MuiPaper-root>.MuiMenu-list .MuiMenuItem-root:hover {
+    background-color:var(--navbar-accent);
+  }
+
+  body.nord-dark .progressDialog.log-box, body.nord-dark .errorDialog.error-box {
+    background-color:#dde1e7;
+  }
+
+  body.nord-dark .gameCard>.gameCardStatus {
+    color:var(--navbar-active);
+  }
+
+  body.nord-dark .CategoriesManager__Dialog .MuiDialogContent-root .Category:hover, body.nord-dark .CategoriesManager__Dialog .MuiDialogContent-root .Category:focus-within {
+    background-color:#0000000d;
+  }
+
+  body.nord-dark .tour-button {
+    --tour-button-color: var(--accent);
+  }
+
+  body.nord-dark .Sidebar .tour-button {
+    --tour-button-color: var(--primary-active);
+  }
+
+  body.nord-dark .alternative>svg {
+    fill:var(--accent)!important;
+  }

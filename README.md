@@ -54,7 +54,7 @@ stow -D bash          # remove symlinks
 | `LazyVim`         | `.config/LazyVim/`                                        |
 | `nano`            | `.config/nano/`                                           |
 | `neovide`         | `.config/neovide/`                                        |
-| `niri`            | `.config/niri/`, `.config/xdg-desktop-portal/`, `.config/autostart/OneDriveGUI.desktop`, `.config/environment.d/`, `.config/systemd/user/{xembedsniproxy,dms-theme-sync}.service`, `niri.service.d/`, `dms.service.d/` |
+| `niri`            | `.config/niri/`, `.config/xdg-desktop-portal/`, `.config/autostart/onedrivegui-dotfiles.desktop`, `.config/environment.d/`, `.config/systemd/user/{xembedsniproxy,dms-theme-sync}.service`, `niri.service.d/`, `dms.service.d/` |
 | `noctalia`        | `.config/noctalia/`                                       |
 | `NvChad`          | `.config/NvChad/`                                         |
 | `nvim`            | `.config/nvim/`                                           |
@@ -239,10 +239,14 @@ sudo pacman -S --needed plasma-workspace   # provides /usr/bin/xembedsniproxy
 systemctl --user enable --now xembedsniproxy.service
 ```
 
-The `OneDriveGUI.desktop` autostart entry starts via
+The `onedrivegui-dotfiles.desktop` autostart entry starts via
 `~/.config/niri/scripts/exec-after-sni` because OneDriveGUI checks
 `QSystemTrayIcon.isSystemTrayAvailable()` once at startup and silently skips
-creating its icon if DMS's SNI host isn't registered yet.
+creating its icon if DMS's SNI host isn't registered yet. It deliberately uses
+a different filename from the one OneDriveGUI writes (`OneDriveGUI.desktop`) so
+the app's own "Start automatically" setting cannot overwrite the
+dotfiles-managed entry; leave that setting off and let this entry handle
+autostart.
 
 ### Hyprland + Noctalia + KDE (CachyOS)
 

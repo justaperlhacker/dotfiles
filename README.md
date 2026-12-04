@@ -54,7 +54,7 @@ stow -D bash          # remove symlinks
 | `LazyVim`         | `.config/LazyVim/`                                        |
 | `nano`            | `.config/nano/`                                           |
 | `neovide`         | `.config/neovide/`                                        |
-| `niri`            | `.config/niri/`, `.config/xdg-desktop-portal/`, `.config/autostart/onedrivegui-dotfiles.desktop`, `.config/environment.d/`, `.config/systemd/user/{xembedsniproxy,dms-theme-sync}.service`, `niri.service.d/`, `dms.service.d/` |
+| `niri`            | `.config/niri/`, `.config/xdg-desktop-portal/`, `.config/autostart/onedrivegui-dotfiles.desktop`, `.local/bin/onedrivegui-launch`, `.config/environment.d/`, `.config/systemd/user/{xembedsniproxy,dms-theme-sync}.service`, `niri.service.d/`, `dms.service.d/` |
 | `noctalia`        | `.config/noctalia/`                                       |
 | `NvChad`          | `.config/NvChad/`                                         |
 | `nvim`            | `.config/nvim/`                                           |
@@ -246,7 +246,10 @@ creating its icon if DMS's SNI host isn't registered yet. It deliberately uses
 a different filename from the one OneDriveGUI writes (`OneDriveGUI.desktop`) so
 the app's own "Start automatically" setting cannot overwrite the
 dotfiles-managed entry; leave that setting off and let this entry handle
-autostart.
+autostart. The `onedrivegui-launch` wrapper picks the newest
+`OneDriveGUI-*.AppImage` in `~/.local/bin`, so upgrading the AppImage does not
+require editing the desktop entry. i3 uses the same wrapper from its
+`autostart.conf`.
 
 ### Hyprland + Noctalia + KDE (CachyOS)
 

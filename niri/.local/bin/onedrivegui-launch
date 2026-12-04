@@ -1,5 +1,10 @@
 #!/bin/sh
-# Wait for the DMS tray host, then start OneDriveGUI. The wrapper keeps the
-# .desktop entry free of a hardcoded /home path.
-exec "$HOME/.config/niri/scripts/exec-after-sni" \
-    "$HOME/.local/bin/OneDriveGUI-1.3.2-x86_64.AppImage"
+# Wait for the shell/bar tray host, then start the newest OneDriveGUI
+# AppImage. Version lookup lives here so desktop entries and i3 autostart do
+# not need editing when the AppImage is upgraded.
+appimage=$(ls -1 "$HOME"/.local/bin/OneDriveGUI-*.AppImage 2>/dev/null | sort -V | tail -n 1)
+if [ -z "$appimage" ]; then
+    echo "onedrivegui-launch: no OneDriveGUI AppImage found in ~/.local/bin" >&2
+    exit 1
+fi
+exec "$HOME/.config/niri/scripts/exec-after-sni" "$appimage"

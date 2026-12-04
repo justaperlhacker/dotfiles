@@ -116,6 +116,10 @@
           "showOccupiedWorkspacesOnly": true
         },
         {
+          "id": "dankPomodoroTimer",
+          "enabled": false
+        },
+        {
           "id": "focusedWindow",
           "enabled": true,
           "focusedWindowCompactMode": false,

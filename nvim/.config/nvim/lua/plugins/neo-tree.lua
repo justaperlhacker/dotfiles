@@ -65,7 +65,7 @@ return {
     require("neo-tree").setup({
       close_if_last_window = true,
       window = {
-        width = 35,
+        width = 28,
       },
       sources = { "filesystem", "buffers", "git_status", "document_symbols" },
       default_source = "filesystem",

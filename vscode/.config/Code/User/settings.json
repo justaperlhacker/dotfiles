@@ -1,6 +1,6 @@
 {
     // General / UI
-    // disable all telemetry / online experiments / update checks
+    // app updates stay off; extensions update on their own
     "update.mode": "none",
     "telemetry.telemetryLevel": "off",
     "telemetry.feedback.enabled": false,
@@ -8,8 +8,8 @@
     "redhat.telemetry.enabled": false,
     "workbench.enableExperiments": false,
     "workbench.settings.enableNaturalLanguageSearch": false,
-    "extensions.autoCheckUpdates": false,
-    "extensions.autoUpdate": "off",
+    "extensions.autoCheckUpdates": true,
+    "extensions.autoUpdate": "on",
     "npm.fetchOnlinePackageInfo": false,
     "js/ts.tsserver.automaticTypeAcquisition.enabled": false,
     "extensions.ignoreRecommendations": true,
@@ -167,8 +167,8 @@
     },
 
     // Editor
-    "editor.fontFamily": "BerkeleyMono Nerd Font",
-    //"editor.fontFamily": "HE_TERMINAL Nerd Font",
+    //"editor.fontFamily": "BerkeleyMono Nerd Font",
+    "editor.fontFamily": "HE_TERMINAL Nerd Font",
     // "editor.fontFamily": "Terminess Nerd Font",
     // "editor.fontFamily": "'Droid Sans Mono', monospace",
     //"editor.fontFamily": "JetBrainsMono Nerd Font",
@@ -206,6 +206,7 @@
 
     // Terminal
     "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+    "terminal.integrated.fontSize": 15,
     "terminal.integrated.fontLigatures.enabled": false,
     "terminal.integrated.stickyScroll.enabled": false,
 
@@ -303,7 +304,7 @@
     // Follow the desktop's light/dark scheme. KDE Plasma exposes its
     // day/night switch through the XDG desktop portal, so this tracks it.
     "window.autoDetectColorScheme": true,
-    "workbench.preferredDarkColorTheme": "Nightjar",
+    "workbench.preferredDarkColorTheme": "Kimbie Dark",
     "workbench.preferredLightColorTheme": "DankShell Light",
     "window.density.layout": "compact",
     "pendant.subagents.delegation": "automatic",
@@ -328,7 +329,6 @@
     "llama-vscode.tool_multi_edit_file_enabled": true,
     "llama-vscode.tool_web_browser_enabled": true,
     "llama-vscode.tool_search_tools_enabled": false,
-    "editor.renderWhitespace": "all",
     "chat.viewSessions.orientation": "stacked",
     "C_Cpp.intelliSenseEngine": "disabled",
 

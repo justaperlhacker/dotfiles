@@ -176,4 +176,59 @@ for host in "$(hostname -s 2>/dev/null)" "$(hostname 2>/dev/null)"; do
     fi
 done
 
+# --- DMS: show the BT 3.0-1 keyboard as connected -------------------------
+# The kernel never reports this keyboard's device-initiated BR/EDR
+# connections to BlueZ (commit 48adce305dc6), so Device1.Connected stays
+# false while the HID link is live. Reapply the display-only DMS QML patch
+# after DMS extracts its tree, then restart DMS once so the running shell
+# reloads it. The patcher is idempotent and skips if DMS changed its QML.
+(
+    exec 9>&-
+    i=0
+    while [ "$i" -lt 360 ] && ! systemctl --user is-active --quiet dms.service 2>/dev/null; do
+        sleep 0.25
+        i=$((i + 1))
+    done
+    if ! systemctl --user is-active --quiet dms.service 2>/dev/null; then
+        log "dms.service not active; skipping BT keyboard patch"
+        exit 0
+    fi
+
+    tree=
+    i=0
+    while [ "$i" -lt 40 ]; do
+        tree=$(ls -d "$runtime"/dms-shell/*/Services/BluetoothService.qml 2>/dev/null | head -n 1)
+        [ -n "$tree" ] && break
+        sleep 0.25
+        i=$((i + 1))
+    done
+    if [ -z "$tree" ]; then
+        log "DMS UI tree not found; skipping BT keyboard patch"
+        exit 0
+    fi
+
+    if out=$("$script_dir/dms-bt-keyboard-patch.py" 2>&1); then
+        case "$out" in
+            *CHANGED*)
+                log "patched DMS Bluetooth display for BT 3.0-1; restarting DMS"
+                if systemctl --user restart dms.service >/dev/null 2>&1; then
+                    :
+                elif dms restart >/dev/null 2>&1; then
+                    :
+                else
+                    log "failed to restart DMS after BT keyboard patch"
+                fi
+                ;;
+            *SKIPPED*|*ERROR*)
+                log "BT keyboard patch not applied: $out"
+                ;;
+            *)
+                log "BT keyboard display patch already applied"
+                ;;
+        esac
+    else
+        log "BT keyboard patch failed: $out"
+    fi
+) &
+
 log "startup complete"

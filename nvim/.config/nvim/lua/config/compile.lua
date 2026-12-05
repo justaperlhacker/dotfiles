@@ -3,6 +3,7 @@ local M = {}
 local c_exts = { c = true }
 local cpp_exts = { cpp = true, cc = true, cxx = true, ["c++"] = true }
 local zig_exts = { zig = true }
+local raku_exts = { raku = true, rakumod = true, rakutest = true, p6 = true, pm6 = true }
 
 local term ---@type snacks.win?
 
@@ -18,13 +19,36 @@ local function file()
   return name
 end
 
+-- `.t` is shared with Perl, so only claim it for Raku when the buffer's own
+-- filetype says so, or the content looks like Raku (`use v6`, `use Test;`).
+-- `use Test::More;` is Perl and does not match because of the `::`.
+local function is_raku_test(name)
+  if vim.bo.filetype == "raku" then
+    return true
+  end
+  local ok, lines = pcall(vim.fn.readfile, name, "", 20)
+  if not ok then
+    return false
+  end
+  for _, line in ipairs(lines) do
+    if line:match("^%s*use%s+v6") or line:match("^%s*use%s+Test%s*;") then
+      return true
+    end
+  end
+  return false
+end
+
 local function lang()
   local name = file()
   if not name then
     return nil
   end
   local ext = vim.fn.fnamemodify(name, ":e"):lower()
-  if ext == "pl" or ext == "pm" or ext == "t" then
+  if raku_exts[ext] then
+    return "raku"
+  elseif ext == "t" then
+    return is_raku_test(name) and "raku" or "perl"
+  elseif ext == "pl" or ext == "pm" then
     return "perl"
   elseif c_exts[ext] then
     return "c"
@@ -44,6 +68,7 @@ local function root()
     "meson.build",
     "build.zig",
     "build.sh",
+    "META6.json",
     ".git",
   }) or vim.fn.getcwd()
 end
@@ -69,12 +94,61 @@ local function run(cmd)
   })
 end
 
+-- C++ driver derived from a C driver: clang -> clang++, gcc -> g++, and the
+-- versioned spellings (clang-18 -> clang++-18, gcc-16 -> g++-16).
+local function cxx_from_cc(cc)
+  if cc:find("clang$") then
+    return (cc:gsub("clang$", "clang++"))
+  elseif cc:find("clang%-[%d.]+$") then
+    return (cc:gsub("clang%-([%d.]+)$", "clang++-%1"))
+  elseif cc:find("gcc$") then
+    return (cc:gsub("gcc$", "g++"))
+  elseif cc:find("gcc%-[%d.]+$") then
+    return (cc:gsub("gcc%-([%d.]+)$", "g++-%1"))
+  end
+  return nil
+end
+
+-- Compiler selection: $CC / $CXX win, then the C++ driver is derived from
+-- $CC, then the system cc/c++. gcc and clang accept the same flags below, so
+-- either works via `CC=clang CXX=clang++ nvim` or `CC=clang nvim` (C++ derived).
+local function compiler_for(l)
+  local cc, cxx = vim.env.CC, vim.env.CXX
+  if l == "c" then
+    if cc then
+      return cc
+    end
+    if cxx then
+      return (cxx:gsub("%+%+$", ""))
+    end
+    return "cc"
+  end
+  if cxx then
+    return cxx
+  end
+  if cc then
+    return cxx_from_cc(cc) or "c++"
+  end
+  return "c++"
+end
+
+-- Match the project Makefile: C23/C++23, with NDEBUG as the only build-mode
+-- macro (debug = no -DNDEBUG, the same switch assert() uses). -lm keeps
+-- math.h callers from hitting link errors.
+local std_flag = { c = "-std=c23", cpp = "-std=c++23" }
+
 local function cc_cmd(with_debug)
+  local l = lang()
   local src = vim.fn.shellescape(file())
-  local compiler = lang() == "c" and "gcc" or "g++"
   local out = vim.fn.fnamemodify(file(), ":r") .. (with_debug and "_debug" or "")
-  local flags = with_debug and "-g -O0 -Wall -Wextra" or "-O2 -Wall -Wextra"
-  local cmd = ("%s %s -o %s %s"):format(compiler, flags, vim.fn.shellescape(out), src)
+  local flags = with_debug and "-g -O0" or "-O2 -DNDEBUG"
+  local cmd = ("%s %s %s -Wall -Wextra -o %s %s -lm"):format(
+    compiler_for(l),
+    flags,
+    std_flag[l] or "",
+    vim.fn.shellescape(out),
+    src
+  )
   return cmd, out
 end
 
@@ -101,10 +175,83 @@ local function perl_cmd(check)
   return ("perl %s %s"):format(flags, vim.fn.shellescape(file()))
 end
 
+-- rakubrew in MODE=env only exports its bin dirs in interactive shells, so
+-- resolve tools by hand: the compiler lives in install/bin, while Raku-module
+-- tools (zef, prove6, installed scripts) land in share/perl6/{site,vendor}/bin.
+-- ~/.raku/bin is the default home for raku-level user installs.
+local function raku_tool(name)
+  if vim.fn.executable(name) == 1 then
+    return name
+  end
+  local home = vim.env.HOME or vim.fn.expand("~")
+  local layouts = {
+    "/.rakubrew/versions/%s/install/bin/" .. name,
+    "/.rakubrew/versions/%s/install/share/perl6/site/bin/" .. name,
+    "/.rakubrew/versions/%s/install/share/perl6/vendor/bin/" .. name,
+  }
+  local versions = {}
+  local ok, current = pcall(vim.fn.readfile, home .. "/.rakubrew/CURRENT")
+  if ok and current[1] and current[1] ~= "" then
+    versions[1] = current[1]
+  end
+  -- Newest first as the fallback, after CURRENT. table.sort is ascending, so
+  -- walk the directory list backwards (vim.fn.sort's 2nd arg is a comparator
+  -- function name, not a flag string).
+  local dirs = vim.fn.glob(home .. "/.rakubrew/versions/*", false, true)
+  table.sort(dirs)
+  for i = #dirs, 1, -1 do
+    versions[#versions + 1] = vim.fn.fnamemodify(dirs[i], ":t")
+  end
+  for _, version in ipairs(versions) do
+    for _, layout in ipairs(layouts) do
+      local path = home .. layout:format(version)
+      if vim.fn.executable(path) == 1 then
+        return path
+      end
+    end
+  end
+  local user_bin = home .. "/.raku/bin/" .. name
+  if vim.fn.executable(user_bin) == 1 then
+    return user_bin
+  end
+  return nil
+end
+
+local function raku_bin()
+  return vim.env.RAKU or raku_tool("raku")
+end
+
+local function zef_bin()
+  return vim.env.ZEF or raku_tool("zef")
+end
+
+local function raku_cmd(check)
+  local bin = raku_bin()
+  if not bin then
+    return nil
+  end
+  local flags = "-Ilib"
+  local r = root()
+  if vim.fn.isdirectory(r .. "/t/lib") == 1 then
+    flags = flags .. " -It/lib"
+  end
+  if check then
+    flags = flags .. " -c"
+  end
+  return ("%s %s %s"):format(vim.fn.shellescape(bin), flags, vim.fn.shellescape(file()))
+end
+
 local function compile()
   local l = lang()
   if l == "perl" then
     run(perl_cmd(true))
+  elseif l == "raku" then
+    local cmd = raku_cmd(true)
+    if cmd then
+      run(cmd)
+    else
+      notify("raku not found: install rakudo or set $RAKU")
+    end
   elseif l == "zig" then
     run((zig_cmd(false)))
   elseif l then
@@ -116,7 +263,7 @@ end
 
 local function compile_debug()
   local l = lang()
-  if l == "perl" then
+  if l == "perl" or l == "raku" then
     notify("Debug builds are only available for C/C++ and Zig")
   elseif l == "zig" then
     run((zig_cmd(true)))
@@ -134,6 +281,13 @@ local function run_current()
       run(in_dir(root(), "prove -lv " .. vim.fn.shellescape(file())))
     else
       run(perl_cmd())
+    end
+  elseif l == "raku" then
+    local cmd = raku_cmd(false)
+    if cmd then
+      run(cmd)
+    else
+      notify("raku not found: install rakudo or set $RAKU")
     end
   elseif l == "zig" then
     run("zig run " .. vim.fn.shellescape(file()))
@@ -160,6 +314,13 @@ local function build()
     cmd = "cmake -S . -B build && cmake --build build"
   elseif vim.fn.filereadable(r .. "/meson.build") == 1 then
     cmd = "meson setup build && meson compile -C build"
+  elseif vim.fn.filereadable(r .. "/META6.json") == 1 then
+    local zef = zef_bin()
+    if not zef then
+      notify("zef not found: install zef or set $ZEF")
+      return
+    end
+    cmd = ("%s build ."):format(vim.fn.shellescape(zef))
   end
   if not cmd then
     notify("No build system found")
@@ -177,6 +338,32 @@ local function test()
   end
   if l == "zig" then
     run("zig test " .. vim.fn.shellescape(file()))
+    return
+  end
+  if l == "raku" or vim.fn.filereadable(r .. "/META6.json") == 1 then
+    local bin = raku_bin()
+    if not bin then
+      notify("raku not found: install rakudo or set $RAKU")
+      return
+    end
+    local p6 = vim.fn.executable("prove6") == 1 and "prove6" or raku_tool("prove6")
+    local ext = file() and vim.fn.fnamemodify(file(), ":e"):lower()
+    if ext == "rakutest" or (ext == "t" and l == "raku") then
+      run(in_dir(r, ("%s -Ilib %s"):format(vim.fn.shellescape(bin), vim.fn.shellescape(file()))))
+    elseif p6 then
+      run(in_dir(r, ("%s -Ilib t"):format(vim.fn.shellescape(p6))))
+    elseif vim.fn.isdirectory(r .. "/t") == 1 then
+      -- Without prove6, run each test file; Raku tests print TAP and
+      -- `done-testing` sets a non-zero exit on failure.
+      run(
+        in_dir(
+          r,
+          ('for f in t/*.rakutest; do %s -Ilib "$f" || exit 1; done'):format(vim.fn.shellescape(bin))
+        )
+      )
+    else
+      notify("No Raku tests found (no t/*.rakutest and no prove6)")
+    end
     return
   end
   if l == "perl" or vim.fn.filereadable(r .. "/Makefile.PL") == 1 then

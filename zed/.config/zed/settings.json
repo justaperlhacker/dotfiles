@@ -7,7 +7,14 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "opencode": {
+      "type": "registry"
+    }
+  },
+  "buffer_line_height": "standard",
   "project_panel": {
+    "bold_folder_labels": true,
     "dock": "left"
   },
   "outline_panel": {
@@ -176,6 +183,16 @@
     "Raku": {
       "language_servers": ["raku-navigator", "..."],
       "tab_size": 4,
+    },
+    // Recipe lines need a literal tab. The make extension already sets
+    // hard_tabs = true; pinning it here keeps the intent explicit. The
+    // language name is "Make", not "Makefile" (from the extension manifest).
+    // show_whitespaces renders tab as → and space as •, matching nvim's
+    // listchars, so a pasted space-indented recipe is visible immediately.
+    "Make": {
+      "hard_tabs": true,
+      "tab_size": 4,
+      "show_whitespaces": "all",
     },
   },
   // Mirror the VS Code perl-lsp.* settings (server receives these as its

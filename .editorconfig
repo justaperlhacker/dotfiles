@@ -12,12 +12,11 @@ charset = utf-8
 trim_trailing_whitespace = false
 insert_final_newline = false
 
-# C / C++: 2-wide spaces (LLVM / GNU / modern-C camp, e.g. raddbg & mr4th).
-# Projects providing their own root .editorconfig (Google, Unreal, LLVM...)
-# override this where conventions differ.
+# C / C++: 4-wide spaces, matching .clang-format's IndentWidth so the editor
+# and the formatter agree. A project-specific .editorconfig can still override.
 [*.{c,h,cpp,hpp,cc,cxx,hxx}]
 indent_style = space
-indent_size = 2
+indent_size = 4
 
 # Lua / web / data: 2-wide spaces (ecosystem conventions: prettier, Google,
 # VS Code defaults).
@@ -44,7 +43,9 @@ indent_size = 4
 indent_style = space
 indent_size = 4
 
-# Makefiles: recipe lines require hard tabs.
-[{GNUmakefile,BSDmakefile,Kbuild,Kbuild.*,mkfile,[Mm]akefile,[Mm]akefile.*,*.mk,*.mak,*.make,*.makefile,*.mkfile}]
+# Makefiles: recipe lines require hard tabs. `[Mm]akefile.*` already matches
+# Makefile.in / Makefile.am; Makefile.in is listed explicitly too, so the
+# intent survives editors with incomplete glob support.
+[{GNUmakefile,BSDmakefile,Kbuild,Kbuild.*,mkfile,[Mm]akefile,[Mm]akefile.*,Makefile.in,*.mk,*.mak,*.make,*.makefile,*.mkfile}]
 indent_style = tab
 tab_width = 4

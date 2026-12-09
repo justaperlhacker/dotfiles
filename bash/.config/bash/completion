@@ -6,6 +6,10 @@
 [[ -f "$HOME/.config/bash/git-completion.bash" ]] && \
     source "$HOME/.config/bash/git-completion.bash"
 
+# Bitwarden CLI completion (derived from `bw completion --shell zsh`)
+[[ -f "$HOME/.config/bash/bw-completion.bash" ]] && \
+    source "$HOME/.config/bash/bw-completion.bash"
+
 # kubectl completion
 if command -v kubectl >/dev/null 2>&1; then
     source <(kubectl completion bash)

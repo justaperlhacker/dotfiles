@@ -304,6 +304,13 @@ After first setting this up (or after switching the GTK theme in a running
 session), restart Brave once so it starts with the flag cleared; later
 light/dark transitions are live.
 
+### Bitwarden CLI completion
+
+Bitwarden ships only a zsh completion generator (`bw completion --shell zsh`).
+`bash/.config/bash/bw-completion.bash` is a bash conversion of that output,
+loaded from `~/.config/bash/completion`. Refresh it when the CLI's command tree
+changes. The `bw` binary itself lives in `~/.local/bin` and is not tracked here.
+
 ### Per-machine overrides
 
 Create `~/.config/bash/local` for machine-specific settings (gitignored).

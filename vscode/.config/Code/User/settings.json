@@ -36,8 +36,17 @@
     "llama-vscode.endpoint": "http://127.0.0.1:8082",
     "llama-vscode.ask_install_llamacpp": false,
     "llama-vscode.auto": true,
+    "llama-vscode.health_check_compl_enabled": true,
     "llama-vscode.debounce_ms": 150,
     "llama-vscode.n_predict": 128,
+    // RAG is off: it has no embeddings server here, and its stdout pre-warm
+    // sends input_extra chunks (4-5k tokens) to /infill. The FIM server runs
+    // -np 1, so those warmups block the only slot for ~35 s and starve real
+    // completions. Without RAG, FIM prompts stay around n_prefix+n_suffix.
+    "llama-vscode.rag_enabled": false,
+    // Only skip mid-line completions when the rest of the line is very long.
+    // The default of 8 silently returns nothing when the cursor is mid-line.
+    "llama-vscode.max_line_suffix": 120,
     // The FIM server runs with -np 1 (a single slot), so the extension must ask
     // for exactly one completion. Its default of 3 makes llama.cpp return
     // HTTP 400: "Field 'n_cmpl': Value must be between 1 <= value <= 1".
@@ -190,11 +199,15 @@
     // sometimes I like it a bit bolder
     //"editor.fontWeight": "600",
     //"editor.fontWeight": "500",
+    "editor.fontWeight": "normal",
+    //"editor.fontWeight": "300",
     //"editor.fontWeight": "100",
     // HE_TERMINAL's default face is heavy; "300" selects its lighter "Roman" face
     //"editor.fontWeight": "300",
     // at zoom -1 fontsize 17 approx matches 14 (default)
-    "editor.fontSize": 16,
+    "editor.fontSize": 15,
+    // HE_TERMINAL lineheight is too spacious set to 1.3
+    //"editor.lineHeight": 1.3,
     //"editor.fontSize": 18,
     //"editor.lineHeight": 1.3,
     //"editor.lineHeight": 1.4,
@@ -207,6 +220,8 @@
     // Terminal
     "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
     "terminal.integrated.fontSize": 15,
+    "terminal.integrated.fontWeight": "normal",
+    "terminal.integrated.fontWeightBold": "normal",
     "terminal.integrated.fontLigatures.enabled": false,
     "terminal.integrated.stickyScroll.enabled": false,
 
@@ -304,8 +319,7 @@
     // Follow the desktop's light/dark scheme. KDE Plasma exposes its
     // day/night switch through the XDG desktop portal, so this tracks it.
     "window.autoDetectColorScheme": true,
-    "workbench.preferredDarkColorTheme": "Kimbie Dark",
-    "workbench.preferredLightColorTheme": "DankShell Light",
+    "workbench.preferredDarkColorTheme": "Gruvbox Dark Hard",
     "window.density.layout": "compact",
     "pendant.subagents.delegation": "automatic",
     "pendant.sessionRailPosition": "right",
@@ -329,7 +343,16 @@
     "llama-vscode.tool_multi_edit_file_enabled": true,
     "llama-vscode.tool_web_browser_enabled": true,
     "llama-vscode.tool_search_tools_enabled": false,
-    "chat.viewSessions.orientation": "stacked",
     "C_Cpp.intelliSenseEngine": "disabled",
+    "workbench.preferredLightColorTheme": "10x Sunset",
+    "chat.tools.terminal.autoApprove": {
+        "clang-format": true,
+        "cp": true,
+        "awk": true,
+        "git -C .": true
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "chat.agentsWindowBanner.enabled": false,
+    "chat.planAgent.defaultModel": "DeepSeek V4.1 Flash (customendpoint)",
 
 }

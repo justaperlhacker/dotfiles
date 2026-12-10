@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hipster Green
+# Generated from Gogh's 'Hipster Green.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hipster%20Green.yml
+
+[metadata]
+name = "Gogh Hipster Green"
+author = "Unkulunkulu (https://github.com/Unkulunkulu)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#100b05"
+foreground = "#84c138"
+
+cursor_bg = "#23ff18"
+cursor_fg = "#100b05"
+cursor_border = "#23ff18"
+
+selection_bg = "#2c3711"
+selection_fg = "#84c138"
+
+ansi = [
+  "#000000",
+  "#b6214a",
+  "#00a600",
+  "#bfbf00",
+  "#246eb2",
+  "#b200b2",
+  "#00a6b2",
+  "#bfbfbf",
+]
+
+brights = [
+  "#666666",
+  "#e50000",
+  "#86a93e",
+  "#e5e500",
+  "#0000ff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]

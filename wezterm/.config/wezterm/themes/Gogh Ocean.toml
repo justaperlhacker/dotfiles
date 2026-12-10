@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ocean
+# Generated from Gogh's 'Ocean.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ocean.yml
+
+[metadata]
+name = "Gogh Ocean"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#224fbc"
+foreground = "#ffffff"
+
+cursor_bg = "#7f7f7f"
+cursor_fg = "#000000"
+cursor_border = "#7f7f7f"
+
+selection_bg = "#5779cc"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#990000",
+  "#00a600",
+  "#999900",
+  "#0000b2",
+  "#b200b2",
+  "#00a6b2",
+  "#bfbfbf",
+]
+
+brights = [
+  "#666666",
+  "#e50000",
+  "#00d900",
+  "#e5e500",
+  "#0000ff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]

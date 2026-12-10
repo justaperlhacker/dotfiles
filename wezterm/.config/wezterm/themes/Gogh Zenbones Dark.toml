@@ -1,0 +1,41 @@
+# Color scheme: Gogh Zenbones Dark
+# Generated from Gogh's 'Zenbones Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Zenbones%20Dark.yml
+
+[metadata]
+name = "Gogh Zenbones Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1917"
+foreground = "#b4bdc3"
+
+cursor_bg = "#c4cacf"
+cursor_fg = "#1c1917"
+cursor_border = "#c4cacf"
+
+selection_bg = "#404040"
+selection_fg = "#b4bdc3"
+
+ansi = [
+  "#1c1917",
+  "#de6e7c",
+  "#819b69",
+  "#b77e64",
+  "#6099c0",
+  "#b279a7",
+  "#66a5ad",
+  "#b4bdc3",
+]
+
+brights = [
+  "#403833",
+  "#e8838f",
+  "#8bae68",
+  "#d68c67",
+  "#61abda",
+  "#cf86c1",
+  "#65b8c1",
+  "#888f94",
+]

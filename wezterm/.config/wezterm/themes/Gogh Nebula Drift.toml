@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nebula Drift
+# Generated from Gogh's 'Nebula Drift.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nebula%20Drift.yml
+
+[metadata]
+name = "Gogh Nebula Drift"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a0420"
+foreground = "#e2e0fa"
+
+cursor_bg = "#d58bff"
+cursor_fg = "#0a0420"
+cursor_border = "#d58bff"
+
+selection_bg = "#3e3954"
+selection_fg = "#e2e0fa"
+
+ansi = [
+  "#1a0e38",
+  "#ff5c8d",
+  "#66e6a8",
+  "#ffcb6b",
+  "#7c9bff",
+  "#c77dff",
+  "#57e6f0",
+  "#c8c6e8",
+]
+
+brights = [
+  "#5c5a88",
+  "#ff5c8d",
+  "#66e6a8",
+  "#ff9e64",
+  "#7c9bff",
+  "#c77dff",
+  "#57e6f0",
+  "#e2e0fa",
+]

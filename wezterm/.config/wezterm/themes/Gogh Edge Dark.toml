@@ -1,0 +1,41 @@
+# Color scheme: Gogh Edge Dark
+# Generated from Gogh's 'Edge Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Edge%20Dark.yml
+
+[metadata]
+name = "Gogh Edge Dark"
+author = "cjayross, Tinted Theming (https://github.com/cjayross)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262729"
+foreground = "#afb2b5"
+
+cursor_bg = "#afb2b5"
+cursor_fg = "#262729"
+cursor_border = "#afb2b5"
+
+selection_bg = "#47484b"
+selection_fg = "#e4e5e6"
+
+ansi = [
+  "#262729",
+  "#e77171",
+  "#a1bf78",
+  "#dbb774",
+  "#73b3e7",
+  "#d390e7",
+  "#5ebaa5",
+  "#afb2b5",
+]
+
+brights = [
+  "#4a4c4f",
+  "#e77171",
+  "#a1bf78",
+  "#dbb774",
+  "#73b3e7",
+  "#d390e7",
+  "#5ebaa5",
+  "#e4e5e6",
+]

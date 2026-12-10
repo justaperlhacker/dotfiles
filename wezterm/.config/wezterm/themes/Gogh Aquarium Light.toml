@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aquarium Light
+# Generated from Gogh's 'Aquarium Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aquarium%20Light.yml
+
+[metadata]
+name = "Gogh Aquarium Light"
+author = "ragdoll2iguess"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e6e6f1"
+foreground = "#708190"
+
+cursor_bg = "#708190"
+cursor_fg = "#000000"
+cursor_border = "#708190"
+
+selection_bg = "#d5d8e3"
+selection_fg = "#313449"
+
+ansi = [
+  "#d5d4e0",
+  "#c34864",
+  "#7d9685",
+  "#de956f",
+  "#6a8cbc",
+  "#8787bf",
+  "#829fb0",
+  "#313449",
+]
+
+brights = [
+  "#cccbd9",
+  "#b7435e",
+  "#7e8f80",
+  "#d88b72",
+  "#6e7ebf",
+  "#7170c2",
+  "#728a9a",
+  "#414560",
+]

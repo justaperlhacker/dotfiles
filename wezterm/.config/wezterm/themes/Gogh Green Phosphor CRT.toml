@@ -1,0 +1,41 @@
+# Color scheme: Gogh Green Phosphor CRT
+# Generated from Gogh's 'Green Phosphor CRT.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Green%20Phosphor%20CRT.yml
+
+[metadata]
+name = "Gogh Green Phosphor CRT"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b0f0b"
+foreground = "#33ff33"
+
+cursor_bg = "#33ff33"
+cursor_fg = "#0b0f0b"
+cursor_border = "#33ff33"
+
+selection_bg = "#154915"
+selection_fg = "#33ff33"
+
+ansi = [
+  "#002200",
+  "#00aa00",
+  "#33ff33",
+  "#66ff66",
+  "#00cc44",
+  "#00ff88",
+  "#66ffaa",
+  "#b6ffb6",
+]
+
+brights = [
+  "#0a5a0a",
+  "#19cc19",
+  "#66ff66",
+  "#99ff99",
+  "#33ff77",
+  "#66ffaa",
+  "#99ffcc",
+  "#e6ffe6",
+]

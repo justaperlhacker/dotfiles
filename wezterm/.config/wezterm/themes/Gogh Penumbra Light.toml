@@ -1,0 +1,41 @@
+# Color scheme: Gogh Penumbra Light
+# Generated from Gogh's 'Penumbra Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Penumbra%20Light.yml
+
+[metadata]
+name = "Gogh Penumbra Light"
+author = "Zachary Weiss (https://github.com/zacharyweiss)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fffdfb"
+foreground = "#636363"
+
+cursor_bg = "#636363"
+cursor_fg = "#fffdfb"
+cursor_border = "#636363"
+
+selection_bg = "#e9e7e6"
+selection_fg = "#636363"
+
+ansi = [
+  "#fffdfb",
+  "#ca736c",
+  "#47a477",
+  "#8d9741",
+  "#5794d0",
+  "#9481cc",
+  "#00a2af",
+  "#636363",
+]
+
+brights = [
+  "#bebebe",
+  "#ca736c",
+  "#47a477",
+  "#8d9741",
+  "#5794d0",
+  "#9481cc",
+  "#00a2af",
+  "#24272b",
+]

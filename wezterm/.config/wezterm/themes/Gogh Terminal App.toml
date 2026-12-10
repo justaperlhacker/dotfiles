@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terminal App
+# Generated from Gogh's 'Terminal App.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terminal%20App.yml
+
+[metadata]
+name = "Gogh Terminal App"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#b6b6b6"
+
+cursor_bg = "#b6b6b6"
+cursor_fg = "#000000"
+cursor_border = "#b6b6b6"
+
+selection_bg = "#2c2c2c"
+selection_fg = "#b6b6b6"
+
+ansi = [
+  "#000000",
+  "#990000",
+  "#00a600",
+  "#999900",
+  "#0000b2",
+  "#b200b2",
+  "#00a6b2",
+  "#bfbfbf",
+]
+
+brights = [
+  "#666666",
+  "#e50000",
+  "#00d900",
+  "#e5e500",
+  "#0000ff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]

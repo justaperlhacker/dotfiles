@@ -1,0 +1,41 @@
+# Color scheme: Gogh London Columbia Road
+# Generated from Gogh's 'London Columbia Road.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/London%20Columbia%20Road.yml
+
+[metadata]
+name = "Gogh London Columbia Road"
+author = "Scott Matthews (https://github.com/scottmatthews7)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f5ec"
+foreground = "#1f3a2f"
+
+cursor_bg = "#d4708e"
+cursor_fg = "#2a2520"
+cursor_border = "#d4708e"
+
+selection_bg = "#dadbd2"
+selection_fg = "#1f3a2f"
+
+ansi = [
+  "#2a2520",
+  "#c14a4a",
+  "#5a8a3a",
+  "#d4a82c",
+  "#3a7a8a",
+  "#c45f8a",
+  "#5fa89a",
+  "#1f3a2f",
+]
+
+brights = [
+  "#756a55",
+  "#d96a6a",
+  "#6ea050",
+  "#e5bc40",
+  "#5598ab",
+  "#d97aa3",
+  "#7ac0b0",
+  "#142217",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Thelovelace
+# Generated from Gogh's 'Thelovelace.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Thelovelace.yml
+
+[metadata]
+name = "Gogh Thelovelace"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1f28"
+foreground = "#fdfdfd"
+
+cursor_bg = "#fdfdfd"
+cursor_fg = "#1d1f28"
+cursor_border = "#fdfdfd"
+
+selection_bg = "#53545b"
+selection_fg = "#fdfdfd"
+
+ansi = [
+  "#282a36",
+  "#f37f97",
+  "#5adecd",
+  "#f2a272",
+  "#8897f4",
+  "#c574dd",
+  "#79e6f3",
+  "#fdfdfd",
+]
+
+brights = [
+  "#414458",
+  "#ff4971",
+  "#18e3c8",
+  "#ebcb8b",
+  "#ff8037",
+  "#556fff",
+  "#3fdcee",
+  "#bebec1",
+]

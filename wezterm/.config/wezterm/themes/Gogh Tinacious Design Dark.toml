@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tinacious Design Dark
+# Generated from Gogh's 'Tinacious Design Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tinacious%20Design%20Dark.yml
+
+[metadata]
+name = "Gogh Tinacious Design Dark"
+author = "Tina Holly (https://tinaciousdesign.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1d26"
+foreground = "#cbcbf0"
+
+cursor_bg = "#cbcbf0"
+cursor_fg = "#1d1d26"
+cursor_border = "#cbcbf0"
+
+selection_bg = "#474756"
+selection_fg = "#cbcbf0"
+
+ansi = [
+  "#1d1d26",
+  "#ff3399",
+  "#00d364",
+  "#ffcc66",
+  "#00cbff",
+  "#cc66ff",
+  "#00ceca",
+  "#cbcbf0",
+]
+
+brights = [
+  "#636667",
+  "#ff2f92",
+  "#00d364",
+  "#ffd479",
+  "#00cbff",
+  "#d783ff",
+  "#00d5d4",
+  "#d5d6f3",
+]

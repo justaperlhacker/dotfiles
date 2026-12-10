@@ -1,0 +1,41 @@
+# Color scheme: Gogh Boo Shnickle
+# Generated from Gogh's 'Boo Shnickle.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Boo%20Shnickle.yml
+
+[metadata]
+name = "Gogh Boo Shnickle"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#191914"
+foreground = "#bdbd97"
+
+cursor_bg = "#bdbd97"
+cursor_fg = "#191914"
+cursor_border = "#bdbd97"
+
+selection_bg = "#404033"
+selection_fg = "#bdbd97"
+
+ansi = [
+  "#191914",
+  "#ffbfa5",
+  "#e7ff99",
+  "#fff299",
+  "#bfbfd9",
+  "#f2bfd9",
+  "#bfffc5",
+  "#bdbd97",
+]
+
+brights = [
+  "#7c7c63",
+  "#ffbfa5",
+  "#e7ff99",
+  "#fff299",
+  "#bfbfd9",
+  "#f2bfd9",
+  "#bfffc5",
+  "#ffffcc",
+]

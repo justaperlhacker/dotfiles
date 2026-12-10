@@ -1,0 +1,41 @@
+# Color scheme: Gogh Corvine
+# Generated from Gogh's 'Corvine.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Corvine.yml
+
+[metadata]
+name = "Gogh Corvine"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262626"
+foreground = "#c6c6c6"
+
+cursor_bg = "#c6c6c6"
+cursor_fg = "#262626"
+cursor_border = "#c6c6c6"
+
+selection_bg = "#4c4c4c"
+selection_fg = "#c6c6c6"
+
+ansi = [
+  "#3a3a3a",
+  "#d78787",
+  "#87af5f",
+  "#d7d7af",
+  "#87afd7",
+  "#afafd7",
+  "#87d7d7",
+  "#c6c6c6",
+]
+
+brights = [
+  "#626262",
+  "#ffafaf",
+  "#afd787",
+  "#d7d787",
+  "#87d7ff",
+  "#d7afd7",
+  "#5fd7d7",
+  "#eeeeee",
+]

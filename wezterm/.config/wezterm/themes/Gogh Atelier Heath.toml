@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Heath
+# Generated from Gogh's 'Atelier Heath.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Heath.yml
+
+[metadata]
+name = "Gogh Atelier Heath"
+author = "Bram de Haan (http://atelierbram.github.io/syntax-highlighting/atelier-schemes/heath)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b181b"
+foreground = "#9e8f9e"
+
+cursor_bg = "#9e8f9e"
+cursor_fg = "#1b181b"
+cursor_border = "#9e8f9e"
+
+selection_bg = "#3a353a"
+selection_fg = "#ab9bab"
+
+ansi = [
+  "#1b181b",
+  "#ca402b",
+  "#918b3b",
+  "#bb8a35",
+  "#516aec",
+  "#7b59c0",
+  "#159393",
+  "#ab9bab",
+]
+
+brights = [
+  "#776977",
+  "#a65926",
+  "#918b3b",
+  "#bb8a35",
+  "#516aec",
+  "#7b59c0",
+  "#159393",
+  "#f7f3f7",
+]

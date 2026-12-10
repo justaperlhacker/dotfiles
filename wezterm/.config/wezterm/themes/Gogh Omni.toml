@@ -1,0 +1,41 @@
+# Color scheme: Gogh Omni
+# Generated from Gogh's 'Omni.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Omni.yml
+
+[metadata]
+name = "Gogh Omni"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#191622"
+foreground = "#abb2bf"
+
+cursor_bg = "#abb2bf"
+cursor_fg = "#191622"
+cursor_border = "#abb2bf"
+
+selection_bg = "#3c3b48"
+selection_fg = "#abb2bf"
+
+ansi = [
+  "#191622",
+  "#e96379",
+  "#67e480",
+  "#e89e64",
+  "#78d1e1",
+  "#988bc7",
+  "#ff79c6",
+  "#abb2bf",
+]
+
+brights = [
+  "#000000",
+  "#e96379",
+  "#67e480",
+  "#e89e64",
+  "#78d1e1",
+  "#988bc7",
+  "#ff79c6",
+  "#ffffff",
+]

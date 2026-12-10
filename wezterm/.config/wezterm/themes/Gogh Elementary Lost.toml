@@ -1,0 +1,41 @@
+# Color scheme: Gogh Elementary Lost
+# Generated from Gogh's 'Elementary Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Elementary%20Lost.yml
+
+[metadata]
+name = "Gogh Elementary Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101010"
+foreground = "#f2f2f2"
+
+cursor_bg = "#f2f2f2"
+cursor_fg = "#101010"
+cursor_border = "#f2f2f2"
+
+selection_bg = "#464646"
+selection_fg = "#f2f2f2"
+
+ansi = [
+  "#303030",
+  "#e1321a",
+  "#6ab017",
+  "#ffc005",
+  "#004f9e",
+  "#ec0048",
+  "#2aa7e7",
+  "#f2f2f2",
+]
+
+brights = [
+  "#5d5d5d",
+  "#ff361e",
+  "#7bc91f",
+  "#ffd00a",
+  "#0071ff",
+  "#ff1d62",
+  "#4bb8fd",
+  "#a020f0",
+]

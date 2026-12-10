@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tomorrow Night Eighties
+# Generated from Gogh's 'Tomorrow Night Eighties.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tomorrow%20Night%20Eighties.yml
+
+[metadata]
+name = "Gogh Tomorrow Night Eighties"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d2d2d"
+foreground = "#cccccc"
+
+cursor_bg = "#cccccc"
+cursor_fg = "#2d2d2d"
+cursor_border = "#cccccc"
+
+selection_bg = "#535353"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#000000",
+  "#f2777a",
+  "#99cc99",
+  "#ffcc66",
+  "#6699cc",
+  "#cc99cc",
+  "#66cccc",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#f2777a",
+  "#99cc99",
+  "#ffcc66",
+  "#6699cc",
+  "#cc99cc",
+  "#66cccc",
+  "#ffffff",
+]

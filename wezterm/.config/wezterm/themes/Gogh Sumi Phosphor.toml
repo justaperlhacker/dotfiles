@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sumi Phosphor
+# Generated from Gogh's 'Sumi Phosphor.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sumi%20Phosphor.yml
+
+[metadata]
+name = "Gogh Sumi Phosphor"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#12100e"
+foreground = "#bab4a8"
+
+cursor_bg = "#2ec4b6"
+cursor_fg = "#12100e"
+cursor_border = "#2ec4b6"
+
+selection_bg = "#3a3733"
+selection_fg = "#bab4a8"
+
+ansi = [
+  "#1e1a16",
+  "#d45848",
+  "#5ca868",
+  "#d4a03c",
+  "#5a82b8",
+  "#9870b0",
+  "#2ec4b6",
+  "#8a8478",
+]
+
+brights = [
+  "#474139",
+  "#e87060",
+  "#72c078",
+  "#e8b84c",
+  "#70a0d8",
+  "#b088c8",
+  "#48d8c8",
+  "#e0dcd4",
+]

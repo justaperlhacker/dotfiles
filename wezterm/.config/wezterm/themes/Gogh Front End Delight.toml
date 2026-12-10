@@ -1,0 +1,41 @@
+# Color scheme: Gogh Front End Delight
+# Generated from Gogh's 'Front End Delight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Front%20End%20Delight.yml
+
+[metadata]
+name = "Gogh Front End Delight"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1c1d"
+foreground = "#adadad"
+
+cursor_bg = "#cdcdcd"
+cursor_fg = "#1b1c1d"
+cursor_border = "#cdcdcd"
+
+selection_bg = "#3e3f40"
+selection_fg = "#adadad"
+
+ansi = [
+  "#242526",
+  "#f8511b",
+  "#565747",
+  "#fa771d",
+  "#2c70b7",
+  "#f02e4f",
+  "#3ca1a6",
+  "#adadad",
+]
+
+brights = [
+  "#5fac6d",
+  "#f74319",
+  "#74ec4c",
+  "#fdc325",
+  "#3393ca",
+  "#e75e4f",
+  "#4fbce6",
+  "#8c735b",
+]

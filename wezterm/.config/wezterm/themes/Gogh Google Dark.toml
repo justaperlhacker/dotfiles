@@ -1,0 +1,41 @@
+# Color scheme: Gogh Google Dark
+# Generated from Gogh's 'Google Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Google%20Dark.yml
+
+[metadata]
+name = "Gogh Google Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202124"
+foreground = "#e8eaed"
+
+cursor_bg = "#e8eaed"
+cursor_fg = "#202124"
+cursor_border = "#e8eaed"
+
+selection_bg = "#505154"
+selection_fg = "#e8eaed"
+
+ansi = [
+  "#202124",
+  "#ea4335",
+  "#34a853",
+  "#fbbc04",
+  "#4285f4",
+  "#a142f4",
+  "#24c1e0",
+  "#e8eaed",
+]
+
+brights = [
+  "#5f6368",
+  "#ea4335",
+  "#34a853",
+  "#fbbc05",
+  "#4285f4",
+  "#a142f4",
+  "#24c1e0",
+  "#ffffff",
+]

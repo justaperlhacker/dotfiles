@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nvim Light
+# Generated from Gogh's 'Nvim Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nvim%20Light.yml
+
+[metadata]
+name = "Gogh Nvim Light"
+author = "slavamak (https://github.com/slavamak)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e0e2ea"
+foreground = "#14161b"
+
+cursor_bg = "#9b9ea4"
+cursor_fg = "#07080d"
+cursor_border = "#9b9ea4"
+
+selection_bg = "#c3c5cd"
+selection_fg = "#14161b"
+
+ansi = [
+  "#07080d",
+  "#590008",
+  "#005523",
+  "#6b5300",
+  "#004c73",
+  "#470045",
+  "#007373",
+  "#eef1f8",
+]
+
+brights = [
+  "#4f5258",
+  "#590008",
+  "#005523",
+  "#6b5300",
+  "#004c73",
+  "#470045",
+  "#007373",
+  "#eef1f8",
+]

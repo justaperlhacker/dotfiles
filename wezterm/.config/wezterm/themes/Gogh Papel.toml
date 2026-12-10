@@ -1,0 +1,41 @@
+# Color scheme: Gogh Papel
+# Generated from Gogh's 'Papel.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Papel.yml
+
+[metadata]
+name = "Gogh Papel"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f5efe2"
+foreground = "#3a2e20"
+
+cursor_bg = "#3a2e20"
+cursor_fg = "#f5efe2"
+cursor_border = "#3a2e20"
+
+selection_bg = "#dbd4c7"
+selection_fg = "#3a2e20"
+
+ansi = [
+  "#f5efe2",
+  "#c0392b",
+  "#5e7a28",
+  "#a8761a",
+  "#2c6ca0",
+  "#9b4d8e",
+  "#2a8a7a",
+  "#3a2e20",
+]
+
+brights = [
+  "#9a8c76",
+  "#c0392b",
+  "#5e7a28",
+  "#a8761a",
+  "#2c6ca0",
+  "#9b4d8e",
+  "#2a8a7a",
+  "#efe8d8",
+]

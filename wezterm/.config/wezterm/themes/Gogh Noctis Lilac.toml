@@ -1,0 +1,41 @@
+# Color scheme: Gogh Noctis Lilac
+# Generated from Gogh's 'Noctis Lilac.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Noctis%20Lilac.yml
+
+[metadata]
+name = "Gogh Noctis Lilac"
+author = "Liviu Schera (https://github.com/liviuschera)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2f1f8"
+foreground = "#0c006b"
+
+cursor_bg = "#0c006b"
+cursor_fg = "#f2f1f8"
+cursor_border = "#0c006b"
+
+selection_bg = "#d2cfe4"
+selection_fg = "#0c006b"
+
+ansi = [
+  "#0c006b",
+  "#e34e1c",
+  "#00b368",
+  "#f49725",
+  "#0094f0",
+  "#ff5792",
+  "#00bdd6",
+  "#8ca6a6",
+]
+
+brights = [
+  "#0f0080",
+  "#ff4000",
+  "#00d17a",
+  "#ff8c00",
+  "#0fa3ff",
+  "#ff6b9f",
+  "#00cbe6",
+  "#bbc3c4",
+]

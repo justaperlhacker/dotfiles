@@ -1,0 +1,41 @@
+# Color scheme: Gogh Obsidian
+# Generated from Gogh's 'Obsidian.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Obsidian.yml
+
+[metadata]
+name = "Gogh Obsidian"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#283033"
+foreground = "#cdcdcd"
+
+cursor_bg = "#c0cad0"
+cursor_fg = "#283033"
+cursor_border = "#c0cad0"
+
+selection_bg = "#505658"
+selection_fg = "#cdcdcd"
+
+ansi = [
+  "#000000",
+  "#a60001",
+  "#00bb00",
+  "#fecd22",
+  "#3a9bdb",
+  "#bb00bb",
+  "#00bbbb",
+  "#bbbbbb",
+]
+
+brights = [
+  "#555555",
+  "#ff0003",
+  "#93c863",
+  "#fef874",
+  "#a1d7ff",
+  "#ff55ff",
+  "#55ffff",
+  "#ffffff",
+]

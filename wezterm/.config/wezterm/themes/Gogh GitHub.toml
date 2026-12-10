@@ -1,0 +1,41 @@
+# Color scheme: Gogh GitHub
+# Generated from Gogh's 'GitHub.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/GitHub.yml
+
+[metadata]
+name = "Gogh GitHub"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f4f4f4"
+foreground = "#3e3e3e"
+
+cursor_bg = "#3f3f3f"
+cursor_fg = "#f4f4f4"
+cursor_border = "#3f3f3f"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#3e3e3e"
+
+ansi = [
+  "#3e3e3e",
+  "#970b16",
+  "#07962a",
+  "#f8eec7",
+  "#003e8a",
+  "#e94691",
+  "#89d1ec",
+  "#ffffff",
+]
+
+brights = [
+  "#666666",
+  "#de0000",
+  "#87d5a2",
+  "#f1d007",
+  "#2e6cba",
+  "#ffa29f",
+  "#1cfafe",
+  "#ffffff",
+]

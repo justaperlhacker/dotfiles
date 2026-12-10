@@ -1,0 +1,41 @@
+# Color scheme: Gogh iTerm2 Solarized Dark
+# Generated from Gogh's 'iTerm2 Solarized Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/iTerm2%20Solarized%20Dark.yml
+
+[metadata]
+name = "Gogh iTerm2 Solarized Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002b36"
+foreground = "#839496"
+
+cursor_bg = "#839496"
+cursor_fg = "#002b36"
+cursor_border = "#839496"
+
+selection_bg = "#1f444d"
+selection_fg = "#eee8d5"
+
+ansi = [
+  "#073642",
+  "#dc322f",
+  "#859900",
+  "#b58900",
+  "#268bd2",
+  "#d33682",
+  "#2aa198",
+  "#eee8d5",
+]
+
+brights = [
+  "#002b36",
+  "#cb4b16",
+  "#586e75",
+  "#657b83",
+  "#839496",
+  "#6c71c4",
+  "#93a1a1",
+  "#fdf6e3",
+]

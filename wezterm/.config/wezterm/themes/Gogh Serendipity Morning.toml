@@ -1,0 +1,41 @@
+# Color scheme: Gogh Serendipity Morning
+# Generated from Gogh's 'Serendipity Morning.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Serendipity%20Morning.yml
+
+[metadata]
+name = "Gogh Serendipity Morning"
+author = "Michael Andreuzza (https://github.com/michael-andreuzza)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f6f7fb"
+foreground = "#3f4363"
+
+cursor_bg = "#6d7296"
+cursor_fg = "#ffffff"
+cursor_border = "#6d7296"
+
+selection_bg = "#dcdee6"
+selection_fg = "#3f4363"
+
+ansi = [
+  "#ccd0dc",
+  "#c25a4d",
+  "#2f7aab",
+  "#785fd0",
+  "#6288d8",
+  "#629aa5",
+  "#e58678",
+  "#3f4363",
+]
+
+brights = [
+  "#505575",
+  "#c25a4d",
+  "#2f7aab",
+  "#785fd0",
+  "#6288d8",
+  "#629aa5",
+  "#e58678",
+  "#3f4363",
+]

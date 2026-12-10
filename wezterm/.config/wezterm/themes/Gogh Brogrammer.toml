@@ -1,0 +1,41 @@
+# Color scheme: Gogh Brogrammer
+# Generated from Gogh's 'Brogrammer.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Brogrammer.yml
+
+[metadata]
+name = "Gogh Brogrammer"
+author = "bahlo (https://github.com/bahlo/iterm-colors)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#131313"
+foreground = "#d6dbe5"
+
+cursor_bg = "#b9b9b9"
+cursor_fg = "#131313"
+cursor_border = "#b9b9b9"
+
+selection_bg = "#424345"
+selection_fg = "#d6dbe5"
+
+ansi = [
+  "#1f1f1f",
+  "#f81118",
+  "#2dc55e",
+  "#ecba0f",
+  "#2a84d2",
+  "#4e5ab7",
+  "#1081d6",
+  "#d6dbe5",
+]
+
+brights = [
+  "#d6dbe5",
+  "#de352e",
+  "#1dd361",
+  "#f3bd09",
+  "#1081d6",
+  "#5350b9",
+  "#0f7ddb",
+  "#ffffff",
+]

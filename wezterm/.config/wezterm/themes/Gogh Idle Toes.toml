@@ -1,0 +1,41 @@
+# Color scheme: Gogh Idle Toes
+# Generated from Gogh's 'Idle Toes.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Idle%20Toes.yml
+
+[metadata]
+name = "Gogh Idle Toes"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#323232"
+foreground = "#ffffff"
+
+cursor_bg = "#d6d6d6"
+cursor_fg = "#323232"
+cursor_border = "#d6d6d6"
+
+selection_bg = "#636363"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#323232",
+  "#d25252",
+  "#7fe173",
+  "#ffc66d",
+  "#4099ff",
+  "#f680ff",
+  "#bed6ff",
+  "#eeeeec",
+]
+
+brights = [
+  "#535353",
+  "#f07070",
+  "#9dff91",
+  "#ffe48b",
+  "#5eb7f7",
+  "#ff9dff",
+  "#dcf4ff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Darker
+# Generated from Gogh's 'Material Darker.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Darker.yml
+
+[metadata]
+name = "Gogh Material Darker"
+author = "jos3s (https://github.com/jos3s)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#eeffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#212121"
+cursor_border = "#ffffff"
+
+selection_bg = "#525656"
+selection_fg = "#eeffff"
+
+ansi = [
+  "#000000",
+  "#ff5370",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#ffffff",
+]
+
+brights = [
+  "#545454",
+  "#ff5370",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#ffffff",
+]

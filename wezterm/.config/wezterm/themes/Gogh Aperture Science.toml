@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aperture Science
+# Generated from Gogh's 'Aperture Science.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aperture%20Science.yml
+
+[metadata]
+name = "Gogh Aperture Science"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#6f3d00"
+foreground = "#a66900"
+
+cursor_bg = "#a66900"
+cursor_fg = "#000000"
+cursor_border = "#a66900"
+
+selection_bg = "#7c4800"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+]
+
+brights = [
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+  "#a66900",
+]

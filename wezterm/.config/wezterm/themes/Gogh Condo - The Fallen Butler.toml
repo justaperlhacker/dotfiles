@@ -1,0 +1,41 @@
+# Color scheme: Gogh Condo - The Fallen Butler
+# Generated from Gogh's 'Condo - The Fallen Butler.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Condo%20-%20The%20Fallen%20Butler.yml
+
+[metadata]
+name = "Gogh Condo - The Fallen Butler"
+author = "Gallery Zero (https://bigcactuslabs.github.io/gallery-zero/#condo-the-fallen-butler)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#221227"
+foreground = "#e3e1db"
+
+cursor_bg = "#efa187"
+cursor_fg = "#221227"
+cursor_border = "#efa187"
+
+selection_bg = "#504452"
+selection_fg = "#e3e1db"
+
+ansi = [
+  "#3c2b42",
+  "#eb7e63",
+  "#88b24b",
+  "#c49a4a",
+  "#7ba4d9",
+  "#b590d0",
+  "#74adb0",
+  "#e3e1db",
+]
+
+brights = [
+  "#75657c",
+  "#ffad8d",
+  "#b7d176",
+  "#e2bf7d",
+  "#a3c7f6",
+  "#d5b5ee",
+  "#9ecfd1",
+  "#f6f5f1",
+]

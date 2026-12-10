@@ -1,0 +1,41 @@
+# Color scheme: Gogh Catppuccin Mocha
+# Generated from Gogh's 'Catppuccin Mocha.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Catppuccin%20Mocha.yml
+
+[metadata]
+name = "Gogh Catppuccin Mocha"
+author = "Catppuccin (https://github.com/catppuccin)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+
+cursor_bg = "#f5e0dc"
+cursor_fg = "#1e1e2e"
+cursor_border = "#f5e0dc"
+
+selection_bg = "#484a5e"
+selection_fg = "#cdd6f4"
+
+ansi = [
+  "#45475a",
+  "#f38ba8",
+  "#a6e3a1",
+  "#f9e2af",
+  "#89b4fa",
+  "#f5c2e7",
+  "#94e2d5",
+  "#a6adc8",
+]
+
+brights = [
+  "#585b70",
+  "#f37799",
+  "#89d88b",
+  "#ebd391",
+  "#74a8fc",
+  "#f2aede",
+  "#6bd7ca",
+  "#bac2de",
+]

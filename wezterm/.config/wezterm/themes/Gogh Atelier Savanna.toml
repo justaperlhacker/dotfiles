@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Savanna
+# Generated from Gogh's 'Atelier Savanna.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Savanna.yml
+
+[metadata]
+name = "Gogh Atelier Savanna"
+author = "Bram de Haan (http://atelierbram.github.io/syntax-highlighting/atelier-schemes/savanna)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171c19"
+foreground = "#78877d"
+
+cursor_bg = "#78877d"
+cursor_fg = "#171c19"
+cursor_border = "#78877d"
+
+selection_bg = "#2e3631"
+selection_fg = "#ecf4ee"
+
+ansi = [
+  "#171c19",
+  "#b16139",
+  "#489963",
+  "#a07e3b",
+  "#478c90",
+  "#55859b",
+  "#1c9aa0",
+  "#87928a",
+]
+
+brights = [
+  "#5f6d64",
+  "#9f713c",
+  "#489963",
+  "#a07e3b",
+  "#478c90",
+  "#55859b",
+  "#1c9aa0",
+  "#ecf4ee",
+]

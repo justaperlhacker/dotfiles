@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gogh Lost
+# Generated from Gogh's 'Gogh Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gogh%20Lost.yml
+
+[metadata]
+name = "Gogh Gogh Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292d3e"
+foreground = "#bfc7d5"
+
+cursor_bg = "#bfc7d5"
+cursor_fg = "#292d3e"
+cursor_border = "#bfc7d5"
+
+selection_bg = "#4d5262"
+selection_fg = "#bfc7d5"
+
+ansi = [
+  "#292d3e",
+  "#f07178",
+  "#62de84",
+  "#ffcb6b",
+  "#75a1ff",
+  "#f580ff",
+  "#60baec",
+  "#abb2bf",
+]
+
+brights = [
+  "#959dcb",
+  "#f07178",
+  "#c3e88d",
+  "#ff5572",
+  "#82aaff",
+  "#ffcb6b",
+  "#676e95",
+  "#fffefe",
+]

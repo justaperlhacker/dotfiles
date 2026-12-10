@@ -1,0 +1,41 @@
+# Color scheme: Gogh Precious Dark Fifteen
+# Generated from Gogh's 'Precious Dark Fifteen.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Precious%20Dark%20Fifteen.yml
+
+[metadata]
+name = "Gogh Precious Dark Fifteen"
+author = "4lex4"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#23262b"
+foreground = "#bab9b6"
+
+cursor_bg = "#bab9b6"
+cursor_fg = "#23262b"
+cursor_border = "#bab9b6"
+
+selection_bg = "#47494c"
+selection_fg = "#bab9b6"
+
+ansi = [
+  "#23262b",
+  "#ff8782",
+  "#95b659",
+  "#cfa546",
+  "#66b0ef",
+  "#b799ff",
+  "#42bda7",
+  "#bab9b6",
+]
+
+brights = [
+  "#898989",
+  "#ff8782",
+  "#95b659",
+  "#cfa546",
+  "#66b0ef",
+  "#b799ff",
+  "#42bda7",
+  "#bab9b6",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ys Dark
+# Generated from Gogh's 'Ys Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ys%20Dark.yml
+
+[metadata]
+name = "Gogh Ys Dark"
+author = "Ya-suke"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1e35"
+foreground = "#bbc5ff"
+
+cursor_bg = "#bbc5ff"
+cursor_fg = "#1b1e35"
+cursor_border = "#bbc5ff"
+
+selection_bg = "#414665"
+selection_fg = "#bbc5ff"
+
+ansi = [
+  "#101010",
+  "#f07178",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#e1acff",
+  "#89ddff",
+  "#d0d0d0",
+]
+
+brights = [
+  "#434758",
+  "#ff8b92",
+  "#ddffa7",
+  "#ffe585",
+  "#9cc4ff",
+  "#c792ea",
+  "#a3f7ff",
+  "#ffffff",
+]

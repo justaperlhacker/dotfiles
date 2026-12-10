@@ -1,0 +1,41 @@
+# Color scheme: Gogh Crayon Pony Fish
+# Generated from Gogh's 'Crayon Pony Fish.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Crayon%20Pony%20Fish.yml
+
+[metadata]
+name = "Gogh Crayon Pony Fish"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#150707"
+foreground = "#68525a"
+
+cursor_bg = "#68525a"
+cursor_fg = "#ffffff"
+cursor_border = "#68525a"
+
+selection_bg = "#29191b"
+selection_fg = "#b0949d"
+
+ansi = [
+  "#2b1b1d",
+  "#91002b",
+  "#579524",
+  "#ab311b",
+  "#8c87b0",
+  "#692f50",
+  "#e8a866",
+  "#68525a",
+]
+
+brights = [
+  "#3d2b2e",
+  "#c5255d",
+  "#8dff57",
+  "#c8381d",
+  "#cfc9ff",
+  "#fc6cba",
+  "#ffceaf",
+  "#b0949d",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh IC Orange PPL
+# Generated from Gogh's 'IC Orange PPL.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/IC%20Orange%20PPL.yml
+
+[metadata]
+name = "Gogh IC Orange PPL"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262626"
+foreground = "#ffcb83"
+
+cursor_bg = "#fc531d"
+cursor_fg = "#262626"
+cursor_border = "#fc531d"
+
+selection_bg = "#5a4e3c"
+selection_fg = "#ffcb83"
+
+ansi = [
+  "#000000",
+  "#c13900",
+  "#a4a900",
+  "#caaf00",
+  "#bd6d00",
+  "#fc5e00",
+  "#f79500",
+  "#ffc88a",
+]
+
+brights = [
+  "#6a4f2a",
+  "#ff8c68",
+  "#f6ff40",
+  "#ffe36e",
+  "#ffbe55",
+  "#fc874f",
+  "#c69752",
+  "#fafaff",
+]

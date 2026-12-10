@@ -1,0 +1,41 @@
+# Color scheme: Gogh Verdigris
+# Generated from Gogh's 'Verdigris.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Verdigris.yml
+
+[metadata]
+name = "Gogh Verdigris"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#14110b"
+foreground = "#e8dcc6"
+
+cursor_bg = "#ce8b45"
+cursor_fg = "#14110b"
+cursor_border = "#ce8b45"
+
+selection_bg = "#474238"
+selection_fg = "#e8dcc6"
+
+ansi = [
+  "#221c12",
+  "#d9604f",
+  "#a8b86a",
+  "#d9a441",
+  "#5fbfb0",
+  "#b98fb0",
+  "#8fd6b0",
+  "#bfb29a",
+]
+
+brights = [
+  "#6e6450",
+  "#d9604f",
+  "#a8b86a",
+  "#c97a45",
+  "#5fbfb0",
+  "#b98fb0",
+  "#8fd6b0",
+  "#e8dcc6",
+]

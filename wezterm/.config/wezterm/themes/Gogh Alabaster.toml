@@ -1,0 +1,41 @@
+# Color scheme: Gogh Alabaster
+# Generated from Gogh's 'Alabaster.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Alabaster.yml
+
+[metadata]
+name = "Gogh Alabaster"
+author = "mkaschenko (https://github.com/mkaschenko)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f7f7f7"
+foreground = "#000000"
+
+cursor_bg = "#007acc"
+cursor_fg = "#000000"
+cursor_border = "#007acc"
+
+selection_bg = "#d4d4d4"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#aa3731",
+  "#448c27",
+  "#cb9000",
+  "#325cc0",
+  "#7a3e9d",
+  "#0083b2",
+  "#f7f7f7",
+]
+
+brights = [
+  "#777777",
+  "#f05050",
+  "#60cb00",
+  "#ffbc5d",
+  "#007acc",
+  "#e64ce6",
+  "#00aacb",
+  "#f7f7f7",
+]

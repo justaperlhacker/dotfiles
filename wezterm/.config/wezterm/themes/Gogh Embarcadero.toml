@@ -1,0 +1,41 @@
+# Color scheme: Gogh Embarcadero
+# Generated from Gogh's 'Embarcadero.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Embarcadero.yml
+
+[metadata]
+name = "Gogh Embarcadero"
+author = "Thomas Leon Highbaugh"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#252a2f"
+foreground = "#bcbdc0"
+
+cursor_bg = "#bcbdc0"
+cursor_fg = "#252a2f"
+cursor_border = "#bcbdc0"
+
+selection_bg = "#494d52"
+selection_fg = "#bcbdc0"
+
+ansi = [
+  "#252a2f",
+  "#ed5d86",
+  "#20c290",
+  "#eb824d",
+  "#4080d0",
+  "#a070d0",
+  "#02efef",
+  "#bcbdc0",
+]
+
+brights = [
+  "#7f8285",
+  "#f57d9a",
+  "#a0d0a0",
+  "#ffe089",
+  "#80b0f0",
+  "#c090f0",
+  "#40c0c0",
+  "#f8f8f8",
+]

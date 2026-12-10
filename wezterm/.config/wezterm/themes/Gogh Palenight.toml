@@ -1,0 +1,41 @@
+# Color scheme: Gogh Palenight
+# Generated from Gogh's 'Palenight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Palenight.yml
+
+[metadata]
+name = "Gogh Palenight"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292d3e"
+foreground = "#bfc7d5"
+
+cursor_bg = "#bfc7d5"
+cursor_fg = "#292d3e"
+cursor_border = "#bfc7d5"
+
+selection_bg = "#4d5262"
+selection_fg = "#bfc7d5"
+
+ansi = [
+  "#292d3e",
+  "#f07178",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#60adec",
+  "#abb2bf",
+]
+
+brights = [
+  "#959dcb",
+  "#f07178",
+  "#c3e88d",
+  "#ff5572",
+  "#82aaff",
+  "#ffcb6b",
+  "#676e95",
+  "#fffefe",
+]

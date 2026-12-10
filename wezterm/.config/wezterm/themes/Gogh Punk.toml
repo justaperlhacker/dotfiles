@@ -1,0 +1,41 @@
+# Color scheme: Gogh Punk
+# Generated from Gogh's 'Punk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Punk.yml
+
+[metadata]
+name = "Gogh Punk"
+author = "Alex Bachlej (https://alexbachlej.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c031f"
+foreground = "#e9fdff"
+
+cursor_bg = "#e01a4f"
+cursor_fg = "#ffffff"
+cursor_border = "#e01a4f"
+
+selection_bg = "#413f55"
+selection_fg = "#e9fdff"
+
+ansi = [
+  "#2e3436",
+  "#fd3057",
+  "#970230",
+  "#c4a000",
+  "#70a1e0",
+  "#510a34",
+  "#076a7f",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#ad0b44",
+  "#f63d5c",
+  "#fce94f",
+  "#4c8b8c",
+  "#921e65",
+  "#51aac8",
+  "#eeeeec",
+]

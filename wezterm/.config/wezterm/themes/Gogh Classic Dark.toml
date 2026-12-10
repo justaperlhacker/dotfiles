@@ -1,0 +1,41 @@
+# Color scheme: Gogh Classic Dark
+# Generated from Gogh's 'Classic Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Classic%20Dark.yml
+
+[metadata]
+name = "Gogh Classic Dark"
+author = "Jason Heeris (http://heeris.id.au)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151515"
+foreground = "#d0d0d0"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#151515"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#424242"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#151515",
+  "#ac4142",
+  "#90a959",
+  "#f4bf75",
+  "#6a9fb5",
+  "#aa759f",
+  "#75b5aa",
+  "#d0d0d0",
+]
+
+brights = [
+  "#505050",
+  "#ac4142",
+  "#90a959",
+  "#f4bf75",
+  "#6a9fb5",
+  "#aa759f",
+  "#75b5aa",
+  "#f5f5f5",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Jellybeans
+# Generated from Gogh's 'Jellybeans.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Jellybeans.yml
+
+[metadata]
+name = "Gogh Jellybeans"
+author = "qtpi (https://github.com/qtpi/Jellybeans.itermcolors)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#dedede"
+
+cursor_bg = "#ffa560"
+cursor_fg = "#121212"
+cursor_border = "#ffa560"
+
+selection_bg = "#434343"
+selection_fg = "#dedede"
+
+ansi = [
+  "#929292",
+  "#e27373",
+  "#94b979",
+  "#ffba7b",
+  "#97bedc",
+  "#e1c0fa",
+  "#00988e",
+  "#dedede",
+]
+
+brights = [
+  "#bdbdbd",
+  "#ffa1a1",
+  "#bddeab",
+  "#ffdca0",
+  "#b1d8f6",
+  "#fbdaff",
+  "#1ab2a8",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Canopy
+# Generated from Gogh's 'SeedFlip Canopy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Canopy.yml
+
+[metadata]
+name = "Gogh SeedFlip Canopy"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f1714"
+foreground = "#ededed"
+
+cursor_bg = "#3ecf8e"
+cursor_fg = "#0f1714"
+cursor_border = "#3ecf8e"
+
+selection_bg = "#444a48"
+selection_fg = "#ededed"
+
+ansi = [
+  "#0b110f",
+  "#d65c5c",
+  "#5cd685",
+  "#d6c25c",
+  "#5c8fd6",
+  "#d65cd6",
+  "#5cd6d6",
+  "#fafafa",
+]
+
+brights = [
+  "#2d453c",
+  "#e69999",
+  "#99e6b2",
+  "#e6d999",
+  "#99b9e6",
+  "#e699e6",
+  "#99e6e6",
+  "#ffffff",
+]

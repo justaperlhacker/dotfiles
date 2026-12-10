@@ -1,0 +1,41 @@
+# Color scheme: Gogh Moonwalk
+# Generated from Gogh's 'Moonwalk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Moonwalk.yml
+
+[metadata]
+name = "Gogh Moonwalk"
+author = "Jian (https://github.com/thejian)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e4e2e0"
+foreground = "#061f4a"
+
+cursor_bg = "#061f4a"
+cursor_fg = "#e4e2e0"
+cursor_border = "#061f4a"
+
+selection_bg = "#c5c7cb"
+selection_fg = "#061f4a"
+
+ansi = [
+  "#080808",
+  "#7a0047",
+  "#145b0e",
+  "#733a11",
+  "#002fa7",
+  "#5400a8",
+  "#00566b",
+  "#9c958d",
+]
+
+brights = [
+  "#494440",
+  "#af1608",
+  "#4c6129",
+  "#7a5000",
+  "#0d50c5",
+  "#952197",
+  "#006092",
+  "#ffffff",
+]

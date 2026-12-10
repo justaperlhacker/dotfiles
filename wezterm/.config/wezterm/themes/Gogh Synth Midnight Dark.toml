@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synth Midnight Dark
+# Generated from Gogh's 'Synth Midnight Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synth%20Midnight%20Dark.yml
+
+[metadata]
+name = "Gogh Synth Midnight Dark"
+author = "Michaël Ball (http://github.com/michael-ball/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#050608"
+foreground = "#c1c3c4"
+
+cursor_bg = "#c1c3c4"
+cursor_fg = "#050608"
+cursor_border = "#c1c3c4"
+
+selection_bg = "#323335"
+selection_fg = "#c1c3c4"
+
+ansi = [
+  "#050608",
+  "#b53b50",
+  "#06ea61",
+  "#c9d364",
+  "#03aeff",
+  "#ea5ce2",
+  "#42fff9",
+  "#c1c3c4",
+]
+
+brights = [
+  "#474849",
+  "#b53b50",
+  "#06ea61",
+  "#c9d364",
+  "#03aeff",
+  "#ea5ce2",
+  "#42fff9",
+  "#dddfe0",
+]

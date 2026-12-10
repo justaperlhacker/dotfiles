@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nvim Dark
+# Generated from Gogh's 'Nvim Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nvim%20Dark.yml
+
+[metadata]
+name = "Gogh Nvim Dark"
+author = "slavamak (https://github.com/slavamak)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#14161b"
+foreground = "#e0e2ea"
+
+cursor_bg = "#9b9ea4"
+cursor_fg = "#14161b"
+cursor_border = "#9b9ea4"
+
+selection_bg = "#45474d"
+selection_fg = "#e0e2ea"
+
+ansi = [
+  "#07080d",
+  "#ffc0b9",
+  "#b3f6c0",
+  "#fce094",
+  "#a6dbff",
+  "#ffcaff",
+  "#8cf8f7",
+  "#eef1f8",
+]
+
+brights = [
+  "#4f5258",
+  "#ffc0b9",
+  "#b3f6c0",
+  "#fce094",
+  "#a6dbff",
+  "#ffcaff",
+  "#8cf8f7",
+  "#eef1f8",
+]

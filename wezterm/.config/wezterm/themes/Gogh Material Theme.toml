@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Theme
+# Generated from Gogh's 'Material Theme.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Theme.yml
+
+[metadata]
+name = "Gogh Material Theme"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e282d"
+foreground = "#c4c7d1"
+
+cursor_bg = "#c4c7d1"
+cursor_fg = "#1e282d"
+cursor_border = "#c4c7d1"
+
+selection_bg = "#464e54"
+selection_fg = "#c4c7d1"
+
+ansi = [
+  "#666666",
+  "#eb606b",
+  "#c3e88d",
+  "#f7eb95",
+  "#80cbc4",
+  "#ff2f90",
+  "#aeddff",
+  "#ffffff",
+]
+
+brights = [
+  "#ff262b",
+  "#eb606b",
+  "#c3e88d",
+  "#f7eb95",
+  "#7dc6bf",
+  "#6c71c4",
+  "#35434d",
+  "#ffffff",
+]

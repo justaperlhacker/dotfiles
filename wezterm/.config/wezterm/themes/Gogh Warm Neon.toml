@@ -1,0 +1,41 @@
+# Color scheme: Gogh Warm Neon
+# Generated from Gogh's 'Warm Neon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Warm%20Neon.yml
+
+[metadata]
+name = "Gogh Warm Neon"
+author = "firewut (https://github.com/firewut)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#404040"
+foreground = "#afdab6"
+
+cursor_bg = "#30ff24"
+cursor_fg = "#404040"
+cursor_border = "#30ff24"
+
+selection_bg = "#5b655c"
+selection_fg = "#fefcfc"
+
+ansi = [
+  "#000000",
+  "#e24346",
+  "#39b13a",
+  "#dae145",
+  "#4261c5",
+  "#f920fb",
+  "#2abbd4",
+  "#d0b8a3",
+]
+
+brights = [
+  "#fefcfc",
+  "#e97071",
+  "#9cc090",
+  "#ddda7a",
+  "#7b91d6",
+  "#f674ba",
+  "#5ed1e5",
+  "#d8c8bb",
+]

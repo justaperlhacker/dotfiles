@@ -1,0 +1,41 @@
+# Color scheme: Gogh Miramare
+# Generated from Gogh's 'Miramare.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Miramare.yml
+
+[metadata]
+name = "Gogh Miramare"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a2426"
+foreground = "#e6d6ac"
+
+cursor_bg = "#e6d6ac"
+cursor_fg = "#2a2426"
+cursor_border = "#e6d6ac"
+
+selection_bg = "#574f46"
+selection_fg = "#e6d6ac"
+
+ansi = [
+  "#242021",
+  "#e68183",
+  "#a7c080",
+  "#d9bb80",
+  "#89beba",
+  "#d3a0bc",
+  "#87c095",
+  "#d8caac",
+]
+
+brights = [
+  "#444444",
+  "#e39b7b",
+  "#a7c080",
+  "#d9bb80",
+  "#89beba",
+  "#d3a0bc",
+  "#87c095",
+  "#e6d6ac",
+]

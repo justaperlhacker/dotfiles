@@ -1,0 +1,41 @@
+# Color scheme: Gogh iTerm2 Default
+# Generated from Gogh's 'iTerm2 Default.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/iTerm2%20Default.yml
+
+[metadata]
+name = "Gogh iTerm2 Default"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#e5e5e5"
+cursor_fg = "#000000"
+cursor_border = "#e5e5e5"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#c91b00",
+  "#00c200",
+  "#c7c400",
+  "#2225c4",
+  "#ca30c7",
+  "#00c5c7",
+  "#ffffff",
+]
+
+brights = [
+  "#686868",
+  "#ff6e67",
+  "#5ffa68",
+  "#fffc67",
+  "#6871ff",
+  "#ff77ff",
+  "#60fdff",
+  "#ffffff",
+]

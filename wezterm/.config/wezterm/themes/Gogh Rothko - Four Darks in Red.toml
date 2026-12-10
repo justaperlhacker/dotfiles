@@ -1,0 +1,41 @@
+# Color scheme: Gogh Rothko - Four Darks in Red
+# Generated from Gogh's 'Rothko - Four Darks in Red.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Rothko%20-%20Four%20Darks%20in%20Red.yml
+
+[metadata]
+name = "Gogh Rothko - Four Darks in Red"
+author = "Gallery Zero (https://bigcactuslabs.github.io/gallery-zero/#rothko-four-darks-in-red)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#34120f"
+foreground = "#e1d0cb"
+
+cursor_bg = "#f0574e"
+cursor_fg = "#34120f"
+cursor_border = "#f0574e"
+
+selection_bg = "#5e403c"
+selection_fg = "#e1d0cb"
+
+ansi = [
+  "#240b08",
+  "#e15a50",
+  "#a79d91",
+  "#e8af96",
+  "#a77971",
+  "#c8787b",
+  "#cca2a0",
+  "#cdb9b1",
+]
+
+brights = [
+  "#836560",
+  "#ff685d",
+  "#beb1a2",
+  "#ffc3a9",
+  "#c5887d",
+  "#ec8287",
+  "#eab3b0",
+  "#f6ece8",
+]

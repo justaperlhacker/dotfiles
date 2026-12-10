@@ -1,0 +1,41 @@
+# Color scheme: Gogh Violet Dark
+# Generated from Gogh's 'Violet Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Violet%20Dark.yml
+
+[metadata]
+name = "Gogh Violet Dark"
+author = "ashfinal (https://github.com/ashfinal/vim-colors-violet)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1d1f"
+foreground = "#708284"
+
+cursor_bg = "#708284"
+cursor_fg = "#000000"
+cursor_border = "#708284"
+
+selection_bg = "#303537"
+selection_fg = "#c9c6bd"
+
+ansi = [
+  "#56595c",
+  "#c94c22",
+  "#85981c",
+  "#b4881d",
+  "#2e8bce",
+  "#d13a82",
+  "#32a198",
+  "#c9c6bd",
+]
+
+brights = [
+  "#45484b",
+  "#bd3613",
+  "#738a04",
+  "#a57705",
+  "#2176c7",
+  "#c61c6f",
+  "#259286",
+  "#c9c6bd",
+]

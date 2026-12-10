@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tube
+# Generated from Gogh's 'Tube.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tube.yml
+
+[metadata]
+name = "Gogh Tube"
+author = "Jan T. Sott"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#231f20"
+foreground = "#d9d8d8"
+
+cursor_bg = "#d9d8d8"
+cursor_fg = "#231f20"
+cursor_border = "#d9d8d8"
+
+selection_bg = "#4f4b4c"
+selection_fg = "#d9d8d8"
+
+ansi = [
+  "#231f20",
+  "#ee2e24",
+  "#00853e",
+  "#ffd204",
+  "#009ddc",
+  "#98005d",
+  "#85cebc",
+  "#d9d8d8",
+]
+
+brights = [
+  "#737171",
+  "#ee2e24",
+  "#00853e",
+  "#ffd204",
+  "#009ddc",
+  "#98005d",
+  "#85cebc",
+  "#ffffff",
+]

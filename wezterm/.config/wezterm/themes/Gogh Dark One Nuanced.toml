@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dark One Nuanced
+# Generated from Gogh's 'Dark One Nuanced.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dark%20One%20Nuanced.yml
+
+[metadata]
+name = "Gogh Dark One Nuanced"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282c34"
+foreground = "#abb2bf"
+
+cursor_bg = "#abb2bf"
+cursor_fg = "#282c34"
+cursor_border = "#abb2bf"
+
+selection_bg = "#474c55"
+selection_fg = "#e6e6e6"
+
+ansi = [
+  "#3f4451",
+  "#e06c75",
+  "#98c379",
+  "#d19a66",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#e6e6e6",
+]
+
+brights = [
+  "#4f5666",
+  "#ff7b86",
+  "#b1e18b",
+  "#efb074",
+  "#67cdff",
+  "#e48bff",
+  "#63d4e0",
+  "#ffffff",
+]

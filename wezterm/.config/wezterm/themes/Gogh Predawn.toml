@@ -1,0 +1,41 @@
+# Color scheme: Gogh Predawn
+# Generated from Gogh's 'Predawn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Predawn.yml
+
+[metadata]
+name = "Gogh Predawn"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282828"
+foreground = "#f1f1f1"
+
+cursor_bg = "#f1f1f1"
+cursor_fg = "#282828"
+cursor_border = "#f1f1f1"
+
+selection_bg = "#585858"
+selection_fg = "#f1f1f1"
+
+ansi = [
+  "#f18260",
+  "#b51a20",
+  "#a6cc75",
+  "#fed33a",
+  "#81b2b1",
+  "#eb6c4e",
+  "#81b2b1",
+  "#eaeaea",
+]
+
+brights = [
+  "#666666",
+  "#ff000b",
+  "#c4ee94",
+  "#e8e06d",
+  "#a5ebea",
+  "#ef8a50",
+  "#a5ebea",
+  "#ffffff",
+]

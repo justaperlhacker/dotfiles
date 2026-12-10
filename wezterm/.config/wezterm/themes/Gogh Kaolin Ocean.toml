@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kaolin Ocean
+# Generated from Gogh's 'Kaolin Ocean.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kaolin%20Ocean.yml
+
+[metadata]
+name = "Gogh Kaolin Ocean"
+author = "Ogden Webb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#14141e"
+foreground = "#e6e6e8"
+
+cursor_bg = "#e6e6e8"
+cursor_fg = "#14141e"
+cursor_border = "#e6e6e8"
+
+selection_bg = "#46464e"
+selection_fg = "#e6e6e8"
+
+ansi = [
+  "#14141e",
+  "#e84c58",
+  "#35bf88",
+  "#dbac66",
+  "#4ca6e8",
+  "#c79af4",
+  "#6bd9db",
+  "#e6e6e8",
+]
+
+brights = [
+  "#545c5e",
+  "#e84c58",
+  "#7cf083",
+  "#eed891",
+  "#53859d",
+  "#cea2ca",
+  "#4d9391",
+  "#bebec4",
+]

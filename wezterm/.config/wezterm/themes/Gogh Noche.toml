@@ -1,0 +1,41 @@
+# Color scheme: Gogh Noche
+# Generated from Gogh's 'Noche.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Noche.yml
+
+[metadata]
+name = "Gogh Noche"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0e16"
+foreground = "#cbd4ec"
+
+cursor_bg = "#cbd4ec"
+cursor_fg = "#0c0e16"
+cursor_border = "#cbd4ec"
+
+selection_bg = "#3a3e49"
+selection_fg = "#cbd4ec"
+
+ansi = [
+  "#0c0e16",
+  "#e2727e",
+  "#7cc596",
+  "#d8c062",
+  "#7aa0e8",
+  "#b79ae0",
+  "#6dd8d0",
+  "#cbd4ec",
+]
+
+brights = [
+  "#5a6178",
+  "#e2727e",
+  "#7cc596",
+  "#d8c062",
+  "#7aa0e8",
+  "#b79ae0",
+  "#6dd8d0",
+  "#e6ecfa",
+]

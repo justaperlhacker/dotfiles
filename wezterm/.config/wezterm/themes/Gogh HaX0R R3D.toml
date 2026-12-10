@@ -1,0 +1,41 @@
+# Color scheme: Gogh HaX0R R3D
+# Generated from Gogh's 'HaX0R R3D.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/HaX0R%20R3D.yml
+
+[metadata]
+name = "Gogh HaX0R R3D"
+author = "Pratik (https://github.com/pratikmullick)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#200101"
+foreground = "#b10e0e"
+
+cursor_bg = "#b00d0d"
+cursor_fg = "#fafafa"
+cursor_border = "#b00d0d"
+
+selection_bg = "#430404"
+selection_fg = "#fafafa"
+
+ansi = [
+  "#1f0000",
+  "#b00d0d",
+  "#b00d0d",
+  "#b00d0d",
+  "#b00d0d",
+  "#b00d0d",
+  "#b00d0d",
+  "#fafafa",
+]
+
+brights = [
+  "#150000",
+  "#ff1111",
+  "#ff1010",
+  "#ff1010",
+  "#ff1010",
+  "#ff1010",
+  "#ff1010",
+  "#fefefe",
+]

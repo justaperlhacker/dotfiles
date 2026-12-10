@@ -1,0 +1,41 @@
+# Color scheme: Gogh Snazzy
+# Generated from Gogh's 'Snazzy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Snazzy.yml
+
+[metadata]
+name = "Gogh Snazzy"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1f29"
+foreground = "#ebece6"
+
+cursor_bg = "#e4e4e4"
+cursor_fg = "#1e1f29"
+cursor_border = "#e4e4e4"
+
+selection_bg = "#4f5056"
+selection_fg = "#ebece6"
+
+ansi = [
+  "#000000",
+  "#fc4346",
+  "#50fb7c",
+  "#f0fb8c",
+  "#49baff",
+  "#fc4cb4",
+  "#8be9fe",
+  "#ededec",
+]
+
+brights = [
+  "#555555",
+  "#fc4346",
+  "#50fb7c",
+  "#f0fb8c",
+  "#49baff",
+  "#fc4cb4",
+  "#8be9fe",
+  "#ededec",
+]

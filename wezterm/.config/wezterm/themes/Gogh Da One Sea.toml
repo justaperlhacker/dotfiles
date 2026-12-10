@@ -1,0 +1,41 @@
+# Color scheme: Gogh Da One Sea
+# Generated from Gogh's 'Da One Sea.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Da%20One%20Sea.yml
+
+[metadata]
+name = "Gogh Da One Sea"
+author = "NNB (https://github.com/NNBnh)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#22273d"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#22273d"
+cursor_border = "#ffffff"
+
+selection_bg = "#575b6c"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#22273d",
+  "#fa7883",
+  "#98c379",
+  "#ff9470",
+  "#6bb8ff",
+  "#e799ff",
+  "#8af5ff",
+  "#ffffff",
+]
+
+brights = [
+  "#878d96",
+  "#fa7883",
+  "#98c379",
+  "#ff9470",
+  "#6bb8ff",
+  "#e799ff",
+  "#8af5ff",
+  "#ffffff",
+]

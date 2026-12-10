@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gruber Darker
+# Generated from Gogh's 'Gruber Darker.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gruber%20Darker.yml
+
+[metadata]
+name = "Gogh Gruber Darker"
+author = "Alexey Kutepov (https://github.com/rexim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181818"
+foreground = "#e4e4e4"
+
+cursor_bg = "#ffdd33"
+cursor_fg = "#181818"
+cursor_border = "#ffdd33"
+
+selection_bg = "#494949"
+selection_fg = "#e4e4e4"
+
+ansi = [
+  "#181818",
+  "#f43841",
+  "#73d936",
+  "#ffdd33",
+  "#96a6c8",
+  "#9e95c7",
+  "#95a99f",
+  "#e4e4e4",
+]
+
+brights = [
+  "#52494e",
+  "#ff4f58",
+  "#73d936",
+  "#ffdd33",
+  "#96a6c8",
+  "#afafd7",
+  "#95a99f",
+  "#f5f5f5",
+]

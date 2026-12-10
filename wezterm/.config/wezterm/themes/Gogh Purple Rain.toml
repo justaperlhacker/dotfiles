@@ -1,0 +1,41 @@
+# Color scheme: Gogh Purple Rain
+# Generated from Gogh's 'Purple Rain.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Purple%20Rain.yml
+
+[metadata]
+name = "Gogh Purple Rain"
+author = "msorre2 (https://github.com/msorre2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#21084a"
+foreground = "#fffbf6"
+
+cursor_bg = "#ff271d"
+cursor_fg = "#21084a"
+cursor_border = "#ff271d"
+
+selection_bg = "#564273"
+selection_fg = "#fffbf6"
+
+ansi = [
+  "#000000",
+  "#ff260e",
+  "#9be205",
+  "#ffc400",
+  "#00a2fa",
+  "#815bb5",
+  "#00deef",
+  "#ffffff",
+]
+
+brights = [
+  "#565656",
+  "#ff4250",
+  "#b8e36e",
+  "#ffd852",
+  "#00a6ff",
+  "#ac7bf0",
+  "#74fdf3",
+  "#ffffff",
+]

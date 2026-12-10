@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pastel Cyberpunk
+# Generated from Gogh's 'Pastel Cyberpunk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pastel%20Cyberpunk.yml
+
+[metadata]
+name = "Gogh Pastel Cyberpunk"
+author = "chuck (based on Cyberpunk Neon by Theo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#333b4b"
+foreground = "#3fcbd2"
+
+cursor_bg = "#3fcbd2"
+cursor_fg = "#333b4b"
+cursor_border = "#3fcbd2"
+
+selection_bg = "#365e6b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#38404f",
+  "#ff3838",
+  "#dc38d0",
+  "#f79538",
+  "#4b6c9b",
+  "#904da9",
+  "#3fcbd2",
+  "#3fcbd2",
+]
+
+brights = [
+  "#4d83cf",
+  "#ff3333",
+  "#db33cf",
+  "#ff7899",
+  "#38ff38",
+  "#8d49a7",
+  "#3bcad1",
+  "#3bcad1",
+]

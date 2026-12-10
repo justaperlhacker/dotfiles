@@ -1,0 +1,41 @@
+# Color scheme: Gogh Phd
+# Generated from Gogh's 'Phd.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Phd.yml
+
+[metadata]
+name = "Gogh Phd"
+author = "Hennig Hasemann (http://leetless.de/vim.html)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#061229"
+foreground = "#b8bbc2"
+
+cursor_bg = "#b8bbc2"
+cursor_fg = "#061229"
+cursor_border = "#b8bbc2"
+
+selection_bg = "#313b4e"
+selection_fg = "#b8bbc2"
+
+ansi = [
+  "#061229",
+  "#d07346",
+  "#99bf52",
+  "#fbd461",
+  "#5299bf",
+  "#9989cc",
+  "#72b9bf",
+  "#b8bbc2",
+]
+
+brights = [
+  "#717885",
+  "#d07346",
+  "#99bf52",
+  "#fbd461",
+  "#5299bf",
+  "#9989cc",
+  "#72b9bf",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Wavelength
+# Generated from Gogh's 'SeedFlip Wavelength.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Wavelength.yml
+
+[metadata]
+name = "Gogh SeedFlip Wavelength"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d1117"
+foreground = "#e6edf3"
+
+cursor_bg = "#238636"
+cursor_fg = "#ffffff"
+cursor_border = "#238636"
+
+selection_bg = "#41464c"
+selection_fg = "#e6edf3"
+
+ansi = [
+  "#090c10",
+  "#d55d5d",
+  "#5dd585",
+  "#d5c15d",
+  "#5d8fd5",
+  "#d55dd5",
+  "#5dd5d5",
+  "#f7f9fb",
+]
+
+brights = [
+  "#364255",
+  "#e59a9a",
+  "#9ae5b3",
+  "#e5d89a",
+  "#9ab9e5",
+  "#e59ae5",
+  "#9ae5e5",
+  "#ffffff",
+]

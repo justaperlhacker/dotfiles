@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dogxi Misty
+# Generated from Gogh's 'Dogxi Misty.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dogxi%20Misty.yml
+
+[metadata]
+name = "Gogh Dogxi Misty"
+author = "Dogxi (https://github.com/dogxii)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282a35"
+foreground = "#eff0eb"
+
+cursor_bg = "#eaeaea"
+cursor_fg = "#282a35"
+cursor_border = "#eaeaea"
+
+selection_bg = "#585a61"
+selection_fg = "#eff0eb"
+
+ansi = [
+  "#000000",
+  "#ec675e",
+  "#a6e173",
+  "#e6bf7b",
+  "#aceafb",
+  "#ed73be",
+  "#82dbeb",
+  "#f1f1f0",
+]
+
+brights = [
+  "#686868",
+  "#ec675e",
+  "#a6e173",
+  "#e8c88a",
+  "#aceafb",
+  "#ed73be",
+  "#9cdeee",
+  "#f1f1f0",
+]

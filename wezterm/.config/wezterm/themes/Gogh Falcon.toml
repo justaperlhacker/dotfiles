@@ -1,0 +1,41 @@
+# Color scheme: Gogh Falcon
+# Generated from Gogh's 'Falcon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Falcon.yml
+
+[metadata]
+name = "Gogh Falcon"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#020221"
+foreground = "#b4b4b9"
+
+cursor_bg = "#b4b4b9"
+cursor_fg = "#020221"
+cursor_border = "#b4b4b9"
+
+selection_bg = "#2d2d45"
+selection_fg = "#b4b4b9"
+
+ansi = [
+  "#000004",
+  "#ff3600",
+  "#718e3f",
+  "#ffc552",
+  "#635196",
+  "#ff761a",
+  "#34bfa4",
+  "#b4b4b9",
+]
+
+brights = [
+  "#020221",
+  "#ff8e78",
+  "#b1bf75",
+  "#ffd392",
+  "#99a4bc",
+  "#ffb07b",
+  "#8bccbf",
+  "#f8f8ff",
+]

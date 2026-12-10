@@ -1,0 +1,41 @@
+# Color scheme: Gogh Catppuccin Frappe
+# Generated from Gogh's 'Catppuccin Frappe.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Catppuccin%20Frappe.yml
+
+[metadata]
+name = "Gogh Catppuccin Frappe"
+author = "Catppuccin (https://github.com/catppuccin)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#303446"
+foreground = "#c6d0f5"
+
+cursor_bg = "#f2d5cf"
+cursor_fg = "#303446"
+cursor_border = "#f2d5cf"
+
+selection_bg = "#545970"
+selection_fg = "#c6d0f5"
+
+ansi = [
+  "#51576d",
+  "#e78284",
+  "#a6d189",
+  "#e5c890",
+  "#8caaee",
+  "#f4b8e4",
+  "#81c8be",
+  "#a5adce",
+]
+
+brights = [
+  "#626880",
+  "#e67172",
+  "#8ec772",
+  "#d9ba73",
+  "#7b9ef0",
+  "#f2a4db",
+  "#5abfb5",
+  "#b5bfe2",
+]

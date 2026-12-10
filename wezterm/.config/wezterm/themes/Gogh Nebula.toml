@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nebula
+# Generated from Gogh's 'Nebula.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nebula.yml
+
+[metadata]
+name = "Gogh Nebula"
+author = "Gabriel Fontes (https://github.com/Misterio77)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#23262e"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#23262e"
+cursor_border = "#ffffff"
+
+selection_bg = "#585a60"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#2e3436",
+  "#ff007a",
+  "#84ff39",
+  "#f3d56e",
+  "#7cb7ff",
+  "#c74ded",
+  "#00e8c6",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#ff007a",
+  "#84ff39",
+  "#f3d56e",
+  "#7cb7ff",
+  "#c74ded",
+  "#00e8c6",
+  "#eeeeec",
+]

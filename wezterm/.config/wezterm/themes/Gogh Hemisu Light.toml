@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hemisu Light
+# Generated from Gogh's 'Hemisu Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hemisu%20Light.yml
+
+[metadata]
+name = "Gogh Hemisu Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#efefef"
+foreground = "#444444"
+
+cursor_bg = "#ff0054"
+cursor_fg = "#000000"
+cursor_border = "#ff0054"
+
+selection_bg = "#d7d7d7"
+selection_fg = "#444444"
+
+ansi = [
+  "#777777",
+  "#ff0055",
+  "#739100",
+  "#503d15",
+  "#538091",
+  "#5b345e",
+  "#538091",
+  "#999999",
+]
+
+brights = [
+  "#999999",
+  "#d65e76",
+  "#9cc700",
+  "#947555",
+  "#9db3cd",
+  "#a184a4",
+  "#85b2aa",
+  "#bababa",
+]

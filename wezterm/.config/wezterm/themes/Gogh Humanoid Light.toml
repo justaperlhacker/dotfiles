@@ -1,0 +1,41 @@
+# Color scheme: Gogh Humanoid Light
+# Generated from Gogh's 'Humanoid Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Humanoid%20Light.yml
+
+[metadata]
+name = "Gogh Humanoid Light"
+author = "Thomas (tasmo) Friese"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f8f2"
+foreground = "#232629"
+
+cursor_bg = "#232629"
+cursor_fg = "#f8f8f2"
+cursor_border = "#232629"
+
+selection_bg = "#dadbd6"
+selection_fg = "#232629"
+
+ansi = [
+  "#f8f8f2",
+  "#b0151a",
+  "#388e3c",
+  "#ffb627",
+  "#0082c9",
+  "#700f98",
+  "#008e8e",
+  "#232629",
+]
+
+brights = [
+  "#c0c0bd",
+  "#b0151a",
+  "#388e3c",
+  "#ffb627",
+  "#0082c9",
+  "#700f98",
+  "#008e8e",
+  "#070708",
+]

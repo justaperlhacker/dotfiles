@@ -1,0 +1,41 @@
+# Color scheme: Gogh Breadog
+# Generated from Gogh's 'Breadog.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Breadog.yml
+
+[metadata]
+name = "Gogh Breadog"
+author = "Ruby Klover (https://gitlab.com/warningnonpotablewater/breadog)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f1ebe6"
+foreground = "#362c24"
+
+cursor_bg = "#362c24"
+cursor_fg = "#f1ebe6"
+cursor_border = "#362c24"
+
+selection_bg = "#d7d0cb"
+selection_fg = "#362c24"
+
+ansi = [
+  "#362c24",
+  "#b10b00",
+  "#007232",
+  "#8b4c00",
+  "#005cb4",
+  "#9b0097",
+  "#006a78",
+  "#baa99d",
+]
+
+brights = [
+  "#514337",
+  "#de1100",
+  "#008f40",
+  "#ae6000",
+  "#0074e1",
+  "#c300bd",
+  "#008697",
+  "#eae1da",
+]

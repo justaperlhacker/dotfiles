@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base4Tone Classic D
+# Generated from Gogh's 'Base4Tone Classic D.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base4Tone%20Classic%20D.yml
+
+[metadata]
+name = "Gogh Base4Tone Classic D"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#21211c"
+foreground = "#a2a090"
+
+cursor_bg = "#85776f"
+cursor_fg = "#0d0c07"
+cursor_border = "#85776f"
+
+selection_bg = "#403f38"
+selection_fg = "#eeede8"
+
+ansi = [
+  "#21211c",
+  "#049582",
+  "#da6b2b",
+  "#ee9968",
+  "#cfb617",
+  "#82c115",
+  "#e6854d",
+  "#eeede8",
+]
+
+brights = [
+  "#0d0c07",
+  "#1cc4ae",
+  "#f0a57a",
+  "#f5c1a3",
+  "#f6edb1",
+  "#95dc18",
+  "#f2e58c",
+  "#f9f8f6",
+]

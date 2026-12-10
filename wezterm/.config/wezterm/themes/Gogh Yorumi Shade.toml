@@ -1,0 +1,41 @@
+# Color scheme: Gogh Yorumi Shade
+# Generated from Gogh's 'Yorumi Shade.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Yorumi%20Shade.yml
+
+[metadata]
+name = "Gogh Yorumi Shade"
+author = "yorumicolors"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f101b"
+foreground = "#bdbfcb"
+
+cursor_bg = "#bdbfcb"
+cursor_fg = "#0f101b"
+cursor_border = "#bdbfcb"
+
+selection_bg = "#393a45"
+selection_fg = "#bdbfcb"
+
+ansi = [
+  "#0f1015",
+  "#913b3b",
+  "#697f4d",
+  "#9d672f",
+  "#42608a",
+  "#8d3f5a",
+  "#478584",
+  "#878996",
+]
+
+brights = [
+  "#343742",
+  "#c65e53",
+  "#8cb167",
+  "#c39d55",
+  "#597bc0",
+  "#bb5d7d",
+  "#67bbb9",
+  "#bdbfcb",
+]

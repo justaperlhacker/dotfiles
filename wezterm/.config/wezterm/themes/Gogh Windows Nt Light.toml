@@ -1,0 +1,41 @@
+# Color scheme: Gogh Windows Nt Light
+# Generated from Gogh's 'Windows Nt Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Windows%20Nt%20Light.yml
+
+[metadata]
+name = "Gogh Windows Nt Light"
+author = "Fergus Collins (https://github.com/ferguscollins)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#808080"
+
+cursor_bg = "#808080"
+cursor_fg = "#000000"
+cursor_border = "#808080"
+
+selection_bg = "#ededed"
+selection_fg = "#000000"
+
+ansi = [
+  "#ffffff",
+  "#800000",
+  "#008000",
+  "#808000",
+  "#000080",
+  "#800080",
+  "#008080",
+  "#808080",
+]
+
+brights = [
+  "#c0c0c0",
+  "#800000",
+  "#008000",
+  "#808000",
+  "#000080",
+  "#800080",
+  "#008080",
+  "#000000",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pelton - Ahmi in Egypt
+# Generated from Gogh's 'Pelton - Ahmi in Egypt.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pelton%20-%20Ahmi%20in%20Egypt.yml
+
+[metadata]
+name = "Gogh Pelton - Ahmi in Egypt"
+author = "Gallery Zero (https://bigcactuslabs.github.io/gallery-zero/#pelton-ahmi-in-egypt)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#12163b"
+foreground = "#eec865"
+
+cursor_bg = "#eec865"
+cursor_fg = "#12163b"
+cursor_border = "#eec865"
+
+selection_bg = "#474145"
+selection_fg = "#eec865"
+
+ansi = [
+  "#1d1f48",
+  "#f44f5d",
+  "#37b085",
+  "#e9a129",
+  "#578ef8",
+  "#c372db",
+  "#2bb3b7",
+  "#e2d6c2",
+]
+
+brights = [
+  "#434784",
+  "#fa8d87",
+  "#6bd2a8",
+  "#fccc72",
+  "#8bb5fa",
+  "#dd92f4",
+  "#74d3d8",
+  "#f6f1e7",
+]

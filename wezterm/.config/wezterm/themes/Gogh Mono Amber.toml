@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mono Amber
+# Generated from Gogh's 'Mono Amber.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mono%20Amber.yml
+
+[metadata]
+name = "Gogh Mono Amber"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2b1900"
+foreground = "#ff9400"
+
+cursor_bg = "#ff9400"
+cursor_fg = "#2b1900"
+cursor_border = "#ff9400"
+
+selection_bg = "#5e3700"
+selection_fg = "#ff9400"
+
+ansi = [
+  "#402500",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+]
+
+brights = [
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+  "#ff9400",
+]

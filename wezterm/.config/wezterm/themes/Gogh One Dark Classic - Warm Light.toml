@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Dark Classic - Warm Light
+# Generated from Gogh's 'One Dark Classic - Warm Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Dark%20Classic%20-%20Warm%20Light.yml
+
+[metadata]
+name = "Gogh One Dark Classic - Warm Light"
+author = "navarasu (https://github.com/navarasu/onedark.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fffaed"
+foreground = "#3f3934"
+
+cursor_bg = "#3f3934"
+cursor_fg = "#fffaed"
+cursor_border = "#3f3934"
+
+selection_bg = "#e4dfd3"
+selection_fg = "#3f3934"
+
+ansi = [
+  "#e2dccf",
+  "#db6052",
+  "#599f58",
+  "#946a21",
+  "#497be5",
+  "#a0359d",
+  "#2883b4",
+  "#86827f",
+]
+
+brights = [
+  "#a5a09d",
+  "#db6052",
+  "#599f58",
+  "#946a21",
+  "#497be5",
+  "#a0359d",
+  "#2883b4",
+  "#3f3934",
+]

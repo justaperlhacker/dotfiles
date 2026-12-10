@@ -1,0 +1,41 @@
+# Color scheme: Gogh Fairy Floss Dark
+# Generated from Gogh's 'Fairy Floss Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Fairy%20Floss%20Dark.yml
+
+[metadata]
+name = "Gogh Fairy Floss Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#42395d"
+foreground = "#c2ffdf"
+
+cursor_bg = "#ffb8d1"
+cursor_fg = "#42395d"
+cursor_border = "#ffb8d1"
+
+selection_bg = "#61697c"
+selection_fg = "#c2ffdf"
+
+ansi = [
+  "#42395d",
+  "#a8757b",
+  "#ff857f",
+  "#e6c000",
+  "#ae81ff",
+  "#716799",
+  "#c2ffdf",
+  "#f8f8f2",
+]
+
+brights = [
+  "#75507b",
+  "#ffb8d1",
+  "#f1568e",
+  "#d5a425",
+  "#c5a3ff",
+  "#8077a8",
+  "#c2ffff",
+  "#f8f8f0",
+]

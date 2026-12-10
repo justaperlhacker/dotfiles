@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Pro Light Sun
+# Generated from Gogh's 'Monokai Pro Light Sun.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Pro%20Light%20Sun.yml
+
+[metadata]
+name = "Gogh Monokai Pro Light Sun"
+author = "Monokai (https://monokai.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8efe7"
+foreground = "#2c232e"
+
+cursor_bg = "#72696d"
+cursor_fg = "#f8efe7"
+cursor_border = "#72696d"
+
+selection_bg = "#dbd2cd"
+selection_fg = "#2c232e"
+
+ansi = [
+  "#f8efe7",
+  "#ce4770",
+  "#218871",
+  "#b16803",
+  "#d4572b",
+  "#6851a2",
+  "#2473b6",
+  "#2c232e",
+]
+
+brights = [
+  "#a59c9c",
+  "#ce4770",
+  "#218871",
+  "#b16803",
+  "#d4572b",
+  "#6851a2",
+  "#2473b6",
+  "#2c232e",
+]

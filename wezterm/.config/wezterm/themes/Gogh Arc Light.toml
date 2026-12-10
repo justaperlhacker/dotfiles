@@ -1,0 +1,41 @@
+# Color scheme: Gogh Arc Light
+# Generated from Gogh's 'Arc Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Arc%20Light.yml
+
+[metadata]
+name = "Gogh Arc Light"
+author = "https://hesamrad.com"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e8ecf2"
+foreground = "#333333"
+
+cursor_bg = "#00ff00"
+cursor_fg = "#0d1117"
+cursor_border = "#00ff00"
+
+selection_bg = "#cfd2d7"
+selection_fg = "#333333"
+
+ansi = [
+  "#0d1117",
+  "#c32424",
+  "#24c391",
+  "#c3a924",
+  "#2455c3",
+  "#c224c3",
+  "#24bac3",
+  "#e8ecf2",
+]
+
+brights = [
+  "#3b4d68",
+  "#be2323",
+  "#23be8d",
+  "#bea423",
+  "#2351be",
+  "#be23be",
+  "#23b6be",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Catppuccin Latte
+# Generated from Gogh's 'Catppuccin Latte.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Catppuccin%20Latte.yml
+
+[metadata]
+name = "Gogh Catppuccin Latte"
+author = "Catppuccin (https://github.com/catppuccin)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#eff1f5"
+foreground = "#4c4f69"
+
+cursor_bg = "#dc8a78"
+cursor_fg = "#000000"
+cursor_border = "#dc8a78"
+
+selection_bg = "#d8dae1"
+selection_fg = "#4c4f69"
+
+ansi = [
+  "#5c5f77",
+  "#d20f39",
+  "#40a02b",
+  "#df8e1d",
+  "#1e66f5",
+  "#ea76cb",
+  "#179299",
+  "#acb0be",
+]
+
+brights = [
+  "#6c6f85",
+  "#de293e",
+  "#49af3d",
+  "#eea02d",
+  "#456eff",
+  "#fe85d8",
+  "#2d9fa8",
+  "#bcc0cc",
+]

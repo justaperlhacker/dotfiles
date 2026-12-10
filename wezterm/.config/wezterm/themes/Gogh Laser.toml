@@ -1,0 +1,41 @@
+# Color scheme: Gogh Laser
+# Generated from Gogh's 'Laser.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Laser.yml
+
+[metadata]
+name = "Gogh Laser"
+author = "ReagentX (https://github.com/ReagentX)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#030d18"
+foreground = "#f106e3"
+
+cursor_bg = "#00ff9c"
+cursor_fg = "#030d18"
+cursor_border = "#00ff9c"
+
+selection_bg = "#3c0b49"
+selection_fg = "#f1f1f1"
+
+ansi = [
+  "#626262",
+  "#ff8373",
+  "#b4fb73",
+  "#09b4bd",
+  "#fed300",
+  "#ff90fe",
+  "#d1d1fe",
+  "#f1f1f1",
+]
+
+brights = [
+  "#8f8f8f",
+  "#ffc4be",
+  "#d6fcba",
+  "#fffed5",
+  "#f92883",
+  "#ffb2fe",
+  "#e6e7fe",
+  "#ffffff",
+]

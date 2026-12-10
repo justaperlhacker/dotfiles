@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mocha
+# Generated from Gogh's 'Mocha.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mocha.yml
+
+[metadata]
+name = "Gogh Mocha"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3b3228"
+foreground = "#d0c8c6"
+
+cursor_bg = "#d0c8c6"
+cursor_fg = "#3b3228"
+cursor_border = "#d0c8c6"
+
+selection_bg = "#5f564e"
+selection_fg = "#f5eeeb"
+
+ansi = [
+  "#3b3228",
+  "#cb6077",
+  "#beb55b",
+  "#f4bc87",
+  "#8ab3b5",
+  "#a89bb9",
+  "#7bbda4",
+  "#d0c8c6",
+]
+
+brights = [
+  "#7e705a",
+  "#cb6077",
+  "#beb55b",
+  "#f4bc87",
+  "#8ab3b5",
+  "#a89bb9",
+  "#7bbda4",
+  "#f5eeeb",
+]

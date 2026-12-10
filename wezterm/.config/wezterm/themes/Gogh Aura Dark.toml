@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aura Dark
+# Generated from Gogh's 'Aura Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aura%20Dark.yml
+
+[metadata]
+name = "Gogh Aura Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#15141b"
+foreground = "#cdccce"
+
+cursor_bg = "#a277ff"
+cursor_fg = "#15141b"
+cursor_border = "#a277ff"
+
+selection_bg = "#414046"
+selection_fg = "#cdccce"
+
+ansi = [
+  "#15141b",
+  "#ff6767",
+  "#61ffca",
+  "#ffca85",
+  "#a277ff",
+  "#61ffca",
+  "#a277ff",
+  "#cdccce",
+]
+
+brights = [
+  "#464646",
+  "#ffca85",
+  "#a277ff",
+  "#ffca85",
+  "#a277ff",
+  "#61ffca",
+  "#61ffca",
+  "#edecee",
+]

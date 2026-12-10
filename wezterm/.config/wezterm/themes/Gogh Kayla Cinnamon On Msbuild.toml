@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kayla Cinnamon On Msbuild
+# Generated from Gogh's 'Kayla Cinnamon On Msbuild.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kayla%20Cinnamon%20On%20Msbuild.yml
+
+[metadata]
+name = "Gogh Kayla Cinnamon On Msbuild"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#492d7c"
+foreground = "#f1f1f1"
+
+cursor_bg = "#f1f1f1"
+cursor_fg = "#492d7c"
+cursor_border = "#f1f1f1"
+
+selection_bg = "#715c98"
+selection_fg = "#f1f1f1"
+
+ansi = [
+  "#0c0c0c",
+  "#c50f1f",
+  "#13a10e",
+  "#c19c00",
+  "#0037da",
+  "#881798",
+  "#3a96dd",
+  "#812727",
+]
+
+brights = [
+  "#b1b1b1",
+  "#e74856",
+  "#16c60c",
+  "#f9f1a5",
+  "#3b78ff",
+  "#b4009e",
+  "#61d6d6",
+  "#f2f2f2",
+]

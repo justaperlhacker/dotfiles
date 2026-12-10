@@ -1,0 +1,41 @@
+# Color scheme: Gogh Osaka Jade
+# Generated from Gogh's 'Osaka Jade.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Osaka%20Jade.yml
+
+[metadata]
+name = "Gogh Osaka Jade"
+author = "Charles Kellogg"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111c18"
+foreground = "#c1c497"
+
+cursor_bg = "#c1c497"
+cursor_fg = "#111c18"
+cursor_border = "#c1c497"
+
+selection_bg = "#3b4436"
+selection_fg = "#c1c497"
+
+ansi = [
+  "#23372b",
+  "#ff5345",
+  "#549e6a",
+  "#459451",
+  "#509475",
+  "#d2689c",
+  "#2dd5b7",
+  "#f6f5dd",
+]
+
+brights = [
+  "#53685b",
+  "#db9f9c",
+  "#143614",
+  "#e5c736",
+  "#acd4cf",
+  "#75bbb3",
+  "#8cd3cb",
+  "#9eebb3",
+]

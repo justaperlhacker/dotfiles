@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyo Night Terminal Light
+# Generated from Gogh's 'Tokyo Night Terminal Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyo%20Night%20Terminal%20Light.yml
+
+[metadata]
+name = "Gogh Tokyo Night Terminal Light"
+author = "Michaël Ball"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#d5d6db"
+foreground = "#4c505e"
+
+cursor_bg = "#4c505e"
+cursor_fg = "#d5d6db"
+cursor_border = "#4c505e"
+
+selection_bg = "#c2c3ca"
+selection_fg = "#4c505e"
+
+ansi = [
+  "#d5d6db",
+  "#8c4351",
+  "#33635c",
+  "#8f5e15",
+  "#34548a",
+  "#5a4a78",
+  "#0f4b6e",
+  "#4c505e",
+]
+
+brights = [
+  "#9699a3",
+  "#8c4351",
+  "#33635c",
+  "#8f5e15",
+  "#34548a",
+  "#5a4a78",
+  "#0f4b6e",
+  "#1a1b26",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Stranger Theme Upside Down
+# Generated from Gogh's 'Stranger Theme Upside Down.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Stranger%20Theme%20Upside%20Down.yml
+
+[metadata]
+name = "Gogh Stranger Theme Upside Down"
+author = "Stranger Theme (https://strangertheme.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d1117"
+foreground = "#f8f8f2"
+
+cursor_bg = "#f8f8f2"
+cursor_fg = "#0d1117"
+cursor_border = "#f8f8f2"
+
+selection_bg = "#45484c"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#35393f",
+  "#e06c75",
+  "#98c379",
+  "#e5c07b",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#f8f8f2",
+]
+
+brights = [
+  "#7a8495",
+  "#fe8a93",
+  "#b6e197",
+  "#ffde99",
+  "#7fcdff",
+  "#e496fb",
+  "#74d4e0",
+  "#ffffff",
+]

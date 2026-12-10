@@ -1,0 +1,41 @@
+# Color scheme: Gogh Yorumi Kraken
+# Generated from Gogh's 'Yorumi Kraken.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Yorumi%20Kraken.yml
+
+[metadata]
+name = "Gogh Yorumi Kraken"
+author = "yorumicolors"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e0d17"
+foreground = "#c0bce6"
+
+cursor_bg = "#c0bce6"
+cursor_fg = "#0e0d17"
+cursor_border = "#c0bce6"
+
+selection_bg = "#393749"
+selection_fg = "#c0bce6"
+
+ansi = [
+  "#0e121f",
+  "#913b3b",
+  "#697f4d",
+  "#9d672f",
+  "#42608a",
+  "#614686",
+  "#478584",
+  "#a7a9b5",
+]
+
+brights = [
+  "#343742",
+  "#f47571",
+  "#a9d07c",
+  "#e1c084",
+  "#798ddc",
+  "#ad8fd6",
+  "#85e0cb",
+  "#c0bce6",
+]

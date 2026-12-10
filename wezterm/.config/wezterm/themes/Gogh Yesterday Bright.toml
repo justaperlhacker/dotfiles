@@ -1,0 +1,41 @@
+# Color scheme: Gogh Yesterday Bright
+# Generated from Gogh's 'Yesterday Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Yesterday%20Bright.yml
+
+[metadata]
+name = "Gogh Yesterday Bright"
+author = "FroZnShiva (https://github.com/FroZnShiva)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#343d46"
+foreground = "#dfe1e8"
+
+cursor_bg = "#dfe1e8"
+cursor_fg = "#343d46"
+cursor_border = "#dfe1e8"
+
+selection_bg = "#5d646d"
+selection_fg = "#dfe1e8"
+
+ansi = [
+  "#343d46",
+  "#d54e53",
+  "#b9ca4a",
+  "#e7c547",
+  "#7aa6da",
+  "#c397d8",
+  "#70c0b1",
+  "#dfe1e8",
+]
+
+brights = [
+  "#a7adba",
+  "#d54e53",
+  "#b9ca4a",
+  "#e7c547",
+  "#7aa6da",
+  "#c397d8",
+  "#70c0b1",
+  "#ffffff",
+]

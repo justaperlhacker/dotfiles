@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cyan Night
+# Generated from Gogh's 'Cyan Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cyan%20Night.yml
+
+[metadata]
+name = "Gogh Cyan Night"
+author = "Alex Bachlej (https://alexbachlej.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#031b22"
+foreground = "#d5fbff"
+
+cursor_bg = "#22d3ee"
+cursor_fg = "#031b22"
+cursor_border = "#22d3ee"
+
+selection_bg = "#355157"
+selection_fg = "#d5fbff"
+
+ansi = [
+  "#06191f",
+  "#ff5f7a",
+  "#5af2d5",
+  "#ffd166",
+  "#38bdf8",
+  "#b794f4",
+  "#22d3ee",
+  "#d5fbff",
+]
+
+brights = [
+  "#27525c",
+  "#ff7a90",
+  "#7dffe5",
+  "#ffe08a",
+  "#67d8ff",
+  "#c4a7ff",
+  "#67e8f9",
+  "#f2feff",
+]

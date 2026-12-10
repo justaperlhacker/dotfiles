@@ -1,0 +1,41 @@
+# Color scheme: Gogh IBM 5153 CGA
+# Generated from Gogh's 'IBM 5153 CGA.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/IBM%205153%20CGA.yml
+
+[metadata]
+name = "Gogh IBM 5153 CGA"
+author = "Jesse Miller (https://jmiller.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141414"
+foreground = "#cecece"
+
+cursor_bg = "#cecece"
+cursor_fg = "#141414"
+cursor_border = "#cecece"
+
+selection_bg = "#414141"
+selection_fg = "#cecece"
+
+ansi = [
+  "#141414",
+  "#d03333",
+  "#1bd01b",
+  "#d08c1b",
+  "#1b1bd0",
+  "#d01bd0",
+  "#1bd0d0",
+  "#cecece",
+]
+
+brights = [
+  "#4e4e4e",
+  "#dc4e4e",
+  "#4edc4e",
+  "#f3f34e",
+  "#4e4edc",
+  "#f34ef3",
+  "#4ef3f3",
+  "#ffffff",
+]

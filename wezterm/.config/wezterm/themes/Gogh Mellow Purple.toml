@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mellow Purple
+# Generated from Gogh's 'Mellow Purple.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mellow%20Purple.yml
+
+[metadata]
+name = "Gogh Mellow Purple"
+author = "gidsi"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e0528"
+foreground = "#ffeeff"
+
+cursor_bg = "#ffeeff"
+cursor_fg = "#1e0528"
+cursor_border = "#ffeeff"
+
+selection_bg = "#543d5c"
+selection_fg = "#ffeeff"
+
+ansi = [
+  "#1e0528",
+  "#00d9e9",
+  "#05cb0d",
+  "#955ae7",
+  "#550068",
+  "#8991bb",
+  "#b900b1",
+  "#ffeeff",
+]
+
+brights = [
+  "#320f55",
+  "#00d9e9",
+  "#05cb0d",
+  "#955ae7",
+  "#550068",
+  "#8991bb",
+  "#b900b1",
+  "#f8c0ff",
+]

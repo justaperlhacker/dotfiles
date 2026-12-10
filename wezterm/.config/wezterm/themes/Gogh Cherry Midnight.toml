@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cherry Midnight
+# Generated from Gogh's 'Cherry Midnight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cherry%20Midnight.yml
+
+[metadata]
+name = "Gogh Cherry Midnight"
+author = "nullxception"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101017"
+foreground = "#bdc3df"
+
+cursor_bg = "#bdc3df"
+cursor_fg = "#101017"
+cursor_border = "#bdc3df"
+
+selection_bg = "#3a3b47"
+selection_fg = "#bdc3df"
+
+ansi = [
+  "#33333f",
+  "#ff568e",
+  "#64de83",
+  "#efff73",
+  "#73a9ff",
+  "#946ff7",
+  "#62c6da",
+  "#dedeff",
+]
+
+brights = [
+  "#43435a",
+  "#ff69a2",
+  "#73de8a",
+  "#f3ff85",
+  "#85b6ff",
+  "#a481f7",
+  "#71c2d9",
+  "#ebebff",
+]

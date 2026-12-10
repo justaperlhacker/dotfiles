@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hardhacker
+# Generated from Gogh's 'Hardhacker.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hardhacker.yml
+
+[metadata]
+name = "Gogh Hardhacker"
+author = "fe2-Nyxar, based on the (https://github.com/hardhackerlabs)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#211e2a"
+foreground = "#e4dee9"
+
+cursor_bg = "#e4dee9"
+cursor_fg = "#211e2a"
+cursor_border = "#e4dee9"
+
+selection_bg = "#504c58"
+selection_fg = "#e4dee9"
+
+ansi = [
+  "#211e2a",
+  "#e965a5",
+  "#b1f2a7",
+  "#ebde76",
+  "#95a6f4",
+  "#ff79c6",
+  "#b3f4f3",
+  "#e4dee9",
+]
+
+brights = [
+  "#6e6780",
+  "#e965a5",
+  "#b1f2a7",
+  "#ebde76",
+  "#95a6f4",
+  "#ff79c6",
+  "#b3f4f3",
+  "#ffffff",
+]

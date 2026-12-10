@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hot Dog Stand (Mustard)
+# Generated from Gogh's 'Hot Dog Stand (Mustard).yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hot%20Dog%20Stand%20%28Mustard%29.yml
+
+[metadata]
+name = "Gogh Hot Dog Stand (Mustard)"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffff54"
+foreground = "#000000"
+
+cursor_bg = "#ea3323"
+cursor_fg = "#000000"
+cursor_border = "#ea3323"
+
+selection_bg = "#dbdb48"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#ea3323",
+  "#ea3323",
+  "#ea3323",
+  "#000000",
+  "#ea3323",
+  "#000000",
+  "#b9b9b9",
+]
+
+brights = [
+  "#000000",
+  "#ea3323",
+  "#ea3323",
+  "#ea3323",
+  "#000000",
+  "#ea3323",
+  "#000000",
+  "#c6c6c6",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sierra
+# Generated from Gogh's 'Sierra.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sierra.yml
+
+[metadata]
+name = "Gogh Sierra"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1a14"
+foreground = "#cacbb9"
+
+cursor_bg = "#cacbb9"
+cursor_fg = "#1c1a14"
+cursor_border = "#cacbb9"
+
+selection_bg = "#46443c"
+selection_fg = "#cacbb9"
+
+ansi = [
+  "#0e0e04",
+  "#515a45",
+  "#68694f",
+  "#7f7f60",
+  "#989876",
+  "#897c5b",
+  "#a18e60",
+  "#bb7774",
+]
+
+brights = [
+  "#a85e5d",
+  "#475a2e",
+  "#676938",
+  "#7f7f41",
+  "#98984e",
+  "#897645",
+  "#a17140",
+  "#c9cbac",
+]

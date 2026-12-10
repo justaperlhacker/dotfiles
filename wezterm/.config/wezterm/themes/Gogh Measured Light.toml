@@ -1,0 +1,41 @@
+# Color scheme: Gogh Measured Light
+# Generated from Gogh's 'Measured Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Measured%20Light.yml
+
+[metadata]
+name = "Gogh Measured Light"
+author = "Measured (https://measured.co)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fdf9f5"
+foreground = "#292929"
+
+cursor_bg = "#292929"
+cursor_fg = "#fdf9f5"
+cursor_border = "#292929"
+
+selection_bg = "#dfdcd8"
+selection_fg = "#292929"
+
+ansi = [
+  "#fdf9f5",
+  "#ac1f35",
+  "#0c680c",
+  "#645a00",
+  "#0158ad",
+  "#6645c2",
+  "#01716f",
+  "#292929",
+]
+
+brights = [
+  "#5a5a5a",
+  "#ac1f35",
+  "#0c680c",
+  "#645a00",
+  "#0158ad",
+  "#6645c2",
+  "#01716f",
+  "#000000",
+]

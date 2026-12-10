@@ -1,0 +1,41 @@
+# Color scheme: Gogh Later This Evening
+# Generated from Gogh's 'Later This Evening.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Later%20This%20Evening.yml
+
+[metadata]
+name = "Gogh Later This Evening"
+author = "vilhalmer (https://github.com/vilhalmer/System/tree/master/terminal-themes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#959595"
+
+cursor_bg = "#424242"
+cursor_fg = "#c1c2c2"
+cursor_border = "#424242"
+
+selection_bg = "#3e3e3e"
+selection_fg = "#c1c2c2"
+
+ansi = [
+  "#2b2b2b",
+  "#d45a60",
+  "#afba67",
+  "#e5d289",
+  "#a0bad6",
+  "#c092d6",
+  "#91bfb7",
+  "#3c3d3d",
+]
+
+brights = [
+  "#454747",
+  "#d3232f",
+  "#aabb39",
+  "#e5be39",
+  "#6699d6",
+  "#ab53d6",
+  "#5fc0ae",
+  "#c1c2c2",
+]

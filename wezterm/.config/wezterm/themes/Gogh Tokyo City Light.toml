@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyo City Light
+# Generated from Gogh's 'Tokyo City Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyo%20City%20Light.yml
+
+[metadata]
+name = "Gogh Tokyo City Light"
+author = "Michaël Ball"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbfbfd"
+foreground = "#343b59"
+
+cursor_bg = "#343b59"
+cursor_fg = "#fbfbfd"
+cursor_border = "#343b59"
+
+selection_bg = "#dfe0e6"
+selection_fg = "#343b59"
+
+ansi = [
+  "#fbfbfd",
+  "#8c4351",
+  "#485e30",
+  "#4c505e",
+  "#34548a",
+  "#5a4a78",
+  "#4c505e",
+  "#343b59",
+]
+
+brights = [
+  "#9699a3",
+  "#8c4351",
+  "#485e30",
+  "#4c505e",
+  "#34548a",
+  "#5a4a78",
+  "#4c505e",
+  "#171d23",
+]

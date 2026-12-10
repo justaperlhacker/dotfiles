@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tango Adapted
+# Generated from Gogh's 'Tango Adapted.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tango%20Adapted.yml
+
+[metadata]
+name = "Gogh Tango Adapted"
+author = "crowsonkb (https://github.com/crowsonkb)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#ffffff"
+cursor_border = "#000000"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#ff0000",
+  "#59d600",
+  "#f0cb00",
+  "#00a2ff",
+  "#c17ecc",
+  "#00d0d6",
+  "#e6ebe1",
+]
+
+brights = [
+  "#8f928b",
+  "#ff0013",
+  "#93ff00",
+  "#fff121",
+  "#88c9ff",
+  "#e9a7e1",
+  "#00feff",
+  "#f6f6f4",
+]

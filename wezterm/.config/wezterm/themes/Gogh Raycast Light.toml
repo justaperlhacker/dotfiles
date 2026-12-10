@@ -1,0 +1,41 @@
+# Color scheme: Gogh Raycast Light
+# Generated from Gogh's 'Raycast Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Raycast%20Light.yml
+
+[metadata]
+name = "Gogh Raycast Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#ffffff"
+cursor_border = "#000000"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#b12424",
+  "#006b4f",
+  "#f8a300",
+  "#138af2",
+  "#9a1b6e",
+  "#3eb8bf",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#b12424",
+  "#006b4f",
+  "#f8a300",
+  "#138af2",
+  "#9a1b6e",
+  "#3eb8bf",
+  "#ffffff",
+]

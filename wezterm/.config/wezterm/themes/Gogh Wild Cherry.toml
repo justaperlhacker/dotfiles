@@ -1,0 +1,41 @@
+# Color scheme: Gogh Wild Cherry
+# Generated from Gogh's 'Wild Cherry.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Wild%20Cherry.yml
+
+[metadata]
+name = "Gogh Wild Cherry"
+author = "mashaal (https://github.com/mashaal/wild-cherry)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1726"
+foreground = "#dafaff"
+
+cursor_bg = "#dd00ff"
+cursor_fg = "#1f1726"
+cursor_border = "#dd00ff"
+
+selection_bg = "#4c4d5a"
+selection_fg = "#dafaff"
+
+ansi = [
+  "#000507",
+  "#d94085",
+  "#2ab250",
+  "#ffd16f",
+  "#883cdc",
+  "#ececec",
+  "#c1b8b7",
+  "#fff8de",
+]
+
+brights = [
+  "#009cc9",
+  "#da6bac",
+  "#f4dca5",
+  "#eac066",
+  "#308cba",
+  "#ae636b",
+  "#ff919d",
+  "#e4838d",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Apple System Colors Light
+# Generated from Gogh's 'Apple System Colors Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Apple%20System%20Colors%20Light.yml
+
+[metadata]
+name = "Gogh Apple System Colors Light"
+author = "Aaron-212 (https://github.com/Aaron-212)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#feffff"
+foreground = "#000000"
+
+cursor_bg = "#98989d"
+cursor_fg = "#1a1a1a"
+cursor_border = "#98989d"
+
+selection_bg = "#dadbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#1a1a1a",
+  "#bc4437",
+  "#51a148",
+  "#c7ad3a",
+  "#2e68c5",
+  "#8c4bb8",
+  "#5e9cbe",
+  "#98989d",
+]
+
+brights = [
+  "#464646",
+  "#eb5545",
+  "#6bd45f",
+  "#f8d84a",
+  "#3b82f7",
+  "#b260ea",
+  "#8dd3fb",
+  "#ffffff",
+]

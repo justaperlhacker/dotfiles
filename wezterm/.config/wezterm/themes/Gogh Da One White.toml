@@ -1,0 +1,41 @@
+# Color scheme: Gogh Da One White
+# Generated from Gogh's 'Da One White.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Da%20One%20White.yml
+
+[metadata]
+name = "Gogh Da One White"
+author = "NNB (https://github.com/NNBnh)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#181818"
+
+cursor_bg = "#181818"
+cursor_fg = "#ffffff"
+cursor_border = "#181818"
+
+selection_bg = "#dfdfdf"
+selection_fg = "#181818"
+
+ansi = [
+  "#ffffff",
+  "#de5d6e",
+  "#76a85d",
+  "#b3684f",
+  "#5890f8",
+  "#c173d1",
+  "#64b5a7",
+  "#181818",
+]
+
+brights = [
+  "#585858",
+  "#de5d6e",
+  "#76a85d",
+  "#b3684f",
+  "#5890f8",
+  "#c173d1",
+  "#64b5a7",
+  "#000000",
+]

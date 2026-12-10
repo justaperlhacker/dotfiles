@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kaolin Light
+# Generated from Gogh's 'Kaolin Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kaolin%20Light.yml
+
+[metadata]
+name = "Gogh Kaolin Light"
+author = "Ogden Webb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#edeeeb"
+foreground = "#353b3c"
+
+cursor_bg = "#353b3c"
+cursor_fg = "#edeeeb"
+cursor_border = "#353b3c"
+
+selection_bg = "#d3d5d2"
+selection_fg = "#353b3c"
+
+ansi = [
+  "#353b3c",
+  "#e84c58",
+  "#13665f",
+  "#e36b3f",
+  "#3b84cc",
+  "#a9779c",
+  "#6facb3",
+  "#c8ccc3",
+]
+
+brights = [
+  "#4b5254",
+  "#e84c58",
+  "#317a56",
+  "#c5882c",
+  "#4c7a90",
+  "#6d46e3",
+  "#008b8b",
+  "#4b5254",
+]

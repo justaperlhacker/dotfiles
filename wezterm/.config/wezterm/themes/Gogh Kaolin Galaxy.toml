@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kaolin Galaxy
+# Generated from Gogh's 'Kaolin Galaxy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kaolin%20Galaxy.yml
+
+[metadata]
+name = "Gogh Kaolin Galaxy"
+author = "Ogden Webb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212026"
+foreground = "#e6e6e8"
+
+cursor_bg = "#e6e6e8"
+cursor_fg = "#212026"
+cursor_border = "#e6e6e8"
+
+selection_bg = "#505055"
+selection_fg = "#e6e6e8"
+
+ansi = [
+  "#212026",
+  "#ef6787",
+  "#49bdb0",
+  "#eed891",
+  "#41b0f3",
+  "#cea2ca",
+  "#6bd9db",
+  "#e6e6e8",
+]
+
+brights = [
+  "#615b75",
+  "#d6224d",
+  "#6dd797",
+  "#f5c791",
+  "#2a57cc",
+  "#9d81ba",
+  "#0bc9cf",
+  "#f2f2f2",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Agave
+# Generated from Gogh's 'Agave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Agave.yml
+
+[metadata]
+name = "Gogh Agave"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141917"
+foreground = "#d8e3da"
+
+cursor_bg = "#eaf5d6"
+cursor_fg = "#141917"
+cursor_border = "#eaf5d6"
+
+selection_bg = "#434946"
+selection_fg = "#d8e3da"
+
+ansi = [
+  "#222826",
+  "#a35d4e",
+  "#6e9e75",
+  "#c8a962",
+  "#5f8e97",
+  "#89739a",
+  "#6ea7a3",
+  "#c8d5cc",
+]
+
+brights = [
+  "#5a6661",
+  "#c97867",
+  "#96c79c",
+  "#e6cf8a",
+  "#8fbbc3",
+  "#b49ac8",
+  "#9ed4cf",
+  "#f6fbf5",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terracotta
+# Generated from Gogh's 'Terracotta.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terracotta.yml
+
+[metadata]
+name = "Gogh Terracotta"
+author = "Alexander Rossell Hayes (https://github.com/rossellhayes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#efeae8"
+foreground = "#473731"
+
+cursor_bg = "#473731"
+cursor_fg = "#efeae8"
+cursor_border = "#473731"
+
+selection_bg = "#d7d1ce"
+selection_fg = "#473731"
+
+ansi = [
+  "#efeae8",
+  "#a75045",
+  "#7a894a",
+  "#ce943e",
+  "#625574",
+  "#8d5968",
+  "#847f9e",
+  "#473731",
+]
+
+brights = [
+  "#c0aca4",
+  "#a75045",
+  "#7a894a",
+  "#ce943e",
+  "#625574",
+  "#8d5968",
+  "#847f9e",
+  "#241c19",
+]

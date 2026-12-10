@@ -1,0 +1,41 @@
+# Color scheme: Gogh Elegant
+# Generated from Gogh's 'Elegant.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Elegant.yml
+
+[metadata]
+name = "Gogh Elegant"
+author = "lukgri (https://github.com/lukgri)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292b31"
+foreground = "#cfd2d6"
+
+cursor_bg = "#55bbf9"
+cursor_fg = "#292b31"
+cursor_border = "#55bbf9"
+
+selection_bg = "#515359"
+selection_fg = "#cfd2d6"
+
+ansi = [
+  "#0c1221",
+  "#ea335b",
+  "#95ca9a",
+  "#f7cd94",
+  "#93aadd",
+  "#bf94e5",
+  "#8ccaec",
+  "#ffffff",
+]
+
+brights = [
+  "#575656",
+  "#ea335b",
+  "#95ca9a",
+  "#f7cd94",
+  "#93aadd",
+  "#bf94e5",
+  "#5faae9",
+  "#ffffff",
+]

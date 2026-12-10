@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyo Night Terminal Storm
+# Generated from Gogh's 'Tokyo Night Terminal Storm.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyo%20Night%20Terminal%20Storm.yml
+
+[metadata]
+name = "Gogh Tokyo Night Terminal Storm"
+author = "Michaël Ball"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#24283b"
+foreground = "#787c99"
+
+cursor_bg = "#787c99"
+cursor_fg = "#000000"
+cursor_border = "#787c99"
+
+selection_bg = "#383c52"
+selection_fg = "#d5d6db"
+
+ansi = [
+  "#24283b",
+  "#f7768e",
+  "#41a6b5",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#787c99",
+]
+
+brights = [
+  "#444b6a",
+  "#f7768e",
+  "#41a6b5",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#d5d6db",
+]

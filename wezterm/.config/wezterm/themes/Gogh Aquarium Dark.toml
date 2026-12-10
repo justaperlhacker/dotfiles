@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aquarium Dark
+# Generated from Gogh's 'Aquarium Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aquarium%20Dark.yml
+
+[metadata]
+name = "Gogh Aquarium Dark"
+author = "Detective Pikachu"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#20202a"
+foreground = "#c6d0e9"
+
+cursor_bg = "#c6d0e9"
+cursor_fg = "#20202a"
+cursor_border = "#c6d0e9"
+
+selection_bg = "#484a58"
+selection_fg = "#c6d0e9"
+
+ansi = [
+  "#3b3b4d",
+  "#ebb9b9",
+  "#caf6bb",
+  "#e6dfb8",
+  "#cddbf9",
+  "#f6bbe7",
+  "#b8dceb",
+  "#c8cedc",
+]
+
+brights = [
+  "#1b1b23",
+  "#d95e59",
+  "#8fc587",
+  "#ffcf85",
+  "#4a83c3",
+  "#bf83b5",
+  "#4eb3cd",
+  "#abb2c2",
+]

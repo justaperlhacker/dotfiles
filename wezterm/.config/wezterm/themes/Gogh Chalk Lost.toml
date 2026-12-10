@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chalk Lost
+# Generated from Gogh's 'Chalk Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chalk%20Lost.yml
+
+[metadata]
+name = "Gogh Chalk Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d2d2d"
+foreground = "#d4d4d4"
+
+cursor_bg = "#d4d4d4"
+cursor_fg = "#2d2d2d"
+cursor_border = "#d4d4d4"
+
+selection_bg = "#555555"
+selection_fg = "#d4d4d4"
+
+ansi = [
+  "#646464",
+  "#f58e8e",
+  "#a9d3ab",
+  "#fed37e",
+  "#7aabd4",
+  "#d6add5",
+  "#79d4d5",
+  "#d4d4d4",
+]
+
+brights = [
+  "#646464",
+  "#f58e8e",
+  "#a9d3ab",
+  "#fed37e",
+  "#7aabd4",
+  "#d6add5",
+  "#79d4d5",
+  "#d4d4d4",
+]

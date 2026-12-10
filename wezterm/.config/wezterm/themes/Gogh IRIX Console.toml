@@ -1,0 +1,41 @@
+# Color scheme: Gogh IRIX Console
+# Generated from Gogh's 'IRIX Console.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/IRIX%20Console.yml
+
+[metadata]
+name = "Gogh IRIX Console"
+author = "Skeeve (https://github.com/Skeeve)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0c0c"
+foreground = "#f2f2f2"
+
+cursor_bg = "#c7c7c7"
+cursor_fg = "#0c0c0c"
+cursor_border = "#c7c7c7"
+
+selection_bg = "#434343"
+selection_fg = "#f2f2f2"
+
+ansi = [
+  "#1a1919",
+  "#d42426",
+  "#37a327",
+  "#c29d28",
+  "#0739e2",
+  "#911f9c",
+  "#4497df",
+  "#cccccc",
+]
+
+brights = [
+  "#767676",
+  "#f34f59",
+  "#45c731",
+  "#f9f2a7",
+  "#4079ff",
+  "#c31ba2",
+  "#6ed7d7",
+  "#f2f2f2",
+]

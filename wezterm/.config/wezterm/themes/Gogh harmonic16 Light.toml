@@ -1,0 +1,41 @@
+# Color scheme: Gogh harmonic16 Light
+# Generated from Gogh's 'harmonic16 Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/harmonic16%20Light.yml
+
+[metadata]
+name = "Gogh harmonic16 Light"
+author = "Jannik Siebert (https://github.com/janniks)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f7f9fb"
+foreground = "#405c79"
+
+cursor_bg = "#405c79"
+cursor_fg = "#f7f9fb"
+cursor_border = "#405c79"
+
+selection_bg = "#dde3e9"
+selection_fg = "#405c79"
+
+ansi = [
+  "#f7f9fb",
+  "#bf8b56",
+  "#56bf8b",
+  "#8bbf56",
+  "#8b56bf",
+  "#bf568b",
+  "#568bbf",
+  "#405c79",
+]
+
+brights = [
+  "#aabcce",
+  "#bf8b56",
+  "#56bf8b",
+  "#8bbf56",
+  "#8b56bf",
+  "#bf568b",
+  "#568bbf",
+  "#0b1c2c",
+]

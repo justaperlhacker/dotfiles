@@ -1,0 +1,41 @@
+# Color scheme: Gogh Jubi
+# Generated from Gogh's 'Jubi.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Jubi.yml
+
+[metadata]
+name = "Gogh Jubi"
+author = "Julia Tretel (https://github.com/jutretel)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262b33"
+foreground = "#c3d3de"
+
+cursor_bg = "#c3d3de"
+cursor_fg = "#262b33"
+cursor_border = "#c3d3de"
+
+selection_bg = "#4c535c"
+selection_fg = "#c3d3de"
+
+ansi = [
+  "#3b3750",
+  "#cf7b98",
+  "#90a94b",
+  "#6ebfc0",
+  "#576ea6",
+  "#bc4f68",
+  "#75a7d2",
+  "#c3d3de",
+]
+
+brights = [
+  "#a874ce",
+  "#de90ab",
+  "#bcdd61",
+  "#87e9ea",
+  "#8c9fcd",
+  "#e16c87",
+  "#b7c9ef",
+  "#d5e5f1",
+]

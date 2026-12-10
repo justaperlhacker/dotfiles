@@ -1,0 +1,41 @@
+# Color scheme: Gogh Outrun Electric
+# Generated from Gogh's 'Outrun Electric.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Outrun%20Electric.yml
+
+[metadata]
+name = "Gogh Outrun Electric"
+author = "samrap (https://github.com/samrap/outrun-theme-vscode)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0a20"
+foreground = "#f2f3f7"
+
+cursor_bg = "#ff2afc"
+cursor_fg = "#0c0a20"
+cursor_border = "#ff2afc"
+
+selection_bg = "#434254"
+selection_fg = "#f2f3f7"
+
+ansi = [
+  "#131033",
+  "#e61f44",
+  "#a7da1e",
+  "#ffd400",
+  "#1ea8fc",
+  "#ff2afc",
+  "#42c6ff",
+  "#f2f3f7",
+]
+
+brights = [
+  "#546a90",
+  "#ef6d85",
+  "#c6e76d",
+  "#ffe359",
+  "#6dc6fd",
+  "#df85ff",
+  "#84daff",
+  "#ffffff",
+]

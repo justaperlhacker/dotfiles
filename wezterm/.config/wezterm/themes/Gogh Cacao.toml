@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cacao
+# Generated from Gogh's 'Cacao.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cacao.yml
+
+[metadata]
+name = "Gogh Cacao"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#160f0c"
+foreground = "#e8d6c4"
+
+cursor_bg = "#e8d6c4"
+cursor_fg = "#160f0c"
+cursor_border = "#e8d6c4"
+
+selection_bg = "#483f38"
+selection_fg = "#e8d6c4"
+
+ansi = [
+  "#160f0c",
+  "#e0705c",
+  "#9ac97a",
+  "#e8a84a",
+  "#a89ad0",
+  "#ce8ab0",
+  "#74c8b0",
+  "#e8d6c4",
+]
+
+brights = [
+  "#766052",
+  "#e0705c",
+  "#9ac97a",
+  "#e8a84a",
+  "#a89ad0",
+  "#ce8ab0",
+  "#74c8b0",
+  "#f4e6d6",
+]

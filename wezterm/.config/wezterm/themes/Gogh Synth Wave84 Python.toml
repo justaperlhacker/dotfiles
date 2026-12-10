@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synth Wave84 Python
+# Generated from Gogh's 'Synth Wave84 Python.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synth%20Wave84%20Python.yml
+
+[metadata]
+name = "Gogh Synth Wave84 Python"
+author = "Dio Lin (Dionysus326)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#100a24"
+foreground = "#ffade8"
+
+cursor_bg = "#ffade8"
+cursor_fg = "#100a24"
+cursor_border = "#ffade8"
+
+selection_bg = "#493153"
+selection_fg = "#ffade8"
+
+ansi = [
+  "#2a2139",
+  "#ff2331",
+  "#37f39e",
+  "#ffd83d",
+  "#03edf9",
+  "#b30065",
+  "#03edf9",
+  "#dddddd",
+]
+
+brights = [
+  "#444251",
+  "#fe4450",
+  "#72f1b8",
+  "#fede5d",
+  "#03edf9",
+  "#d40078",
+  "#03edf9",
+  "#ffffff",
+]

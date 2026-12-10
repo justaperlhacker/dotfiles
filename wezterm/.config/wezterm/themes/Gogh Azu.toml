@@ -1,0 +1,41 @@
+# Color scheme: Gogh Azu
+# Generated from Gogh's 'Azu.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Azu.yml
+
+[metadata]
+name = "Gogh Azu"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#09111a"
+foreground = "#d9e6f2"
+
+cursor_bg = "#d9e6f2"
+cursor_fg = "#09111a"
+cursor_border = "#d9e6f2"
+
+selection_bg = "#3b444e"
+selection_fg = "#d9e6f2"
+
+ansi = [
+  "#000000",
+  "#ac6d74",
+  "#74ac6d",
+  "#aca46d",
+  "#6d74ac",
+  "#a46dac",
+  "#6daca4",
+  "#e6e6e6",
+]
+
+brights = [
+  "#262626",
+  "#d6b8bc",
+  "#bcd6b8",
+  "#d6d3b8",
+  "#b8bcd6",
+  "#d3b8d6",
+  "#b8d6d3",
+  "#ffffff",
+]

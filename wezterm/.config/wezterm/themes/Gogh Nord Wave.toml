@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nord Wave
+# Generated from Gogh's 'Nord Wave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nord%20Wave.yml
+
+[metadata]
+name = "Gogh Nord Wave"
+author = "Antonio Camargo (https://github.com/apcamargo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#d8dee9"
+
+cursor_bg = "#ebcb8b"
+cursor_fg = "#212121"
+cursor_border = "#ebcb8b"
+
+selection_bg = "#4d4e51"
+selection_fg = "#d8dee9"
+
+ansi = [
+  "#3b4252",
+  "#bf616a",
+  "#a3be8c",
+  "#ebcb8b",
+  "#81a1c1",
+  "#b48ead",
+  "#88c0d0",
+  "#e5e9f0",
+]
+
+brights = [
+  "#4c566a",
+  "#bf616a",
+  "#a3be8c",
+  "#ebcb8b",
+  "#81a1c1",
+  "#b48ead",
+  "#8fbcbb",
+  "#eceff4",
+]

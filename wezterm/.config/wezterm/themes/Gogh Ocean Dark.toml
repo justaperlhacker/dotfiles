@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ocean Dark
+# Generated from Gogh's 'Ocean Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ocean%20Dark.yml
+
+[metadata]
+name = "Gogh Ocean Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1f27"
+foreground = "#979cac"
+
+cursor_bg = "#979cac"
+cursor_fg = "#1c1f27"
+cursor_border = "#979cac"
+
+selection_bg = "#3a3d47"
+selection_fg = "#eeedee"
+
+ansi = [
+  "#4f4f4f",
+  "#af4b57",
+  "#afd383",
+  "#e5c079",
+  "#7d90a4",
+  "#a4799d",
+  "#85a6a5",
+  "#eeedee",
+]
+
+brights = [
+  "#7b7b7b",
+  "#af4b57",
+  "#ceffab",
+  "#fffecc",
+  "#b5dcfe",
+  "#fb9bfe",
+  "#dfdffd",
+  "#fefffe",
+]

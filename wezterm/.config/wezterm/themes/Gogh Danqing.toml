@@ -1,0 +1,41 @@
+# Color scheme: Gogh Danqing
+# Generated from Gogh's 'Danqing.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Danqing.yml
+
+[metadata]
+name = "Gogh Danqing"
+author = "Wenhan Zhu (Cosmos) (zhuwenhan950913@gmail.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d302f"
+foreground = "#e0f0ef"
+
+cursor_bg = "#e0f0ef"
+cursor_fg = "#2d302f"
+cursor_border = "#e0f0ef"
+
+selection_bg = "#585e5d"
+selection_fg = "#e0f0ef"
+
+ansi = [
+  "#2d302f",
+  "#f9906f",
+  "#8ab361",
+  "#f0c239",
+  "#b0a4e3",
+  "#cca4e3",
+  "#30dff3",
+  "#e0f0ef",
+]
+
+brights = [
+  "#9da8a3",
+  "#f9906f",
+  "#8ab361",
+  "#f0c239",
+  "#b0a4e3",
+  "#cca4e3",
+  "#30dff3",
+  "#fcfefd",
+]

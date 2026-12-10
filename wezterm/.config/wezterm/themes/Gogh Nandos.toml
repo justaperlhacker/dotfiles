@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nandos
+# Generated from Gogh's 'Nandos.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nandos.yml
+
+[metadata]
+name = "Gogh Nandos"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e8841d"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#0c0c0c"
+cursor_border = "#ffffff"
+
+selection_bg = "#eb953d"
+selection_fg = "#0c0c0c"
+
+ansi = [
+  "#0c0c0c",
+  "#c50f1f",
+  "#13a10e",
+  "#c19c00",
+  "#0037da",
+  "#881798",
+  "#ffff00",
+  "#ffff00",
+]
+
+brights = [
+  "#ffff00",
+  "#ff0000",
+  "#16c60c",
+  "#ffff00",
+  "#3b78ff",
+  "#b4009e",
+  "#61d6d6",
+  "#f2f2f2",
+]

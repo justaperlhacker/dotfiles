@@ -1,0 +1,41 @@
+# Color scheme: Gogh harmonic16 Dark
+# Generated from Gogh's 'harmonic16 Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/harmonic16%20Dark.yml
+
+[metadata]
+name = "Gogh harmonic16 Dark"
+author = "Jannik Siebert (https://github.com/janniks)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b1c2c"
+foreground = "#cbd6e2"
+
+cursor_bg = "#cbd6e2"
+cursor_fg = "#0b1c2c"
+cursor_border = "#cbd6e2"
+
+selection_bg = "#394958"
+selection_fg = "#cbd6e2"
+
+ansi = [
+  "#0b1c2c",
+  "#bf8b56",
+  "#56bf8b",
+  "#8bbf56",
+  "#8b56bf",
+  "#bf568b",
+  "#568bbf",
+  "#cbd6e2",
+]
+
+brights = [
+  "#627e99",
+  "#bf8b56",
+  "#56bf8b",
+  "#8bbf56",
+  "#8b56bf",
+  "#bf568b",
+  "#568bbf",
+  "#f7f9fb",
+]

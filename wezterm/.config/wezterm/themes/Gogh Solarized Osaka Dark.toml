@@ -1,0 +1,41 @@
+# Color scheme: Gogh Solarized Osaka Dark
+# Generated from Gogh's 'Solarized Osaka Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Solarized%20Osaka%20Dark.yml
+
+[metadata]
+name = "Gogh Solarized Osaka Dark"
+author = "Folke Lemaitre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#001419"
+foreground = "#839395"
+
+cursor_bg = "#839395"
+cursor_fg = "#001419"
+cursor_border = "#839395"
+
+selection_bg = "#1f3237"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#001014",
+  "#db302d",
+  "#849900",
+  "#b28500",
+  "#268bd3",
+  "#d23681",
+  "#29a298",
+  "#839395",
+]
+
+brights = [
+  "#576d74",
+  "#db302d",
+  "#849900",
+  "#b28500",
+  "#268bd3",
+  "#d23681",
+  "#29a298",
+  "#839395",
+]

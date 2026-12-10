@@ -1,0 +1,41 @@
+# Color scheme: Gogh Konsolas
+# Generated from Gogh's 'Konsolas.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Konsolas.yml
+
+[metadata]
+name = "Gogh Konsolas"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#060606"
+foreground = "#c8c1c1"
+
+cursor_bg = "#c8c1c1"
+cursor_fg = "#060606"
+cursor_border = "#c8c1c1"
+
+selection_bg = "#353333"
+selection_fg = "#c8c1c1"
+
+ansi = [
+  "#000000",
+  "#aa1717",
+  "#18b218",
+  "#ebae1f",
+  "#2323a5",
+  "#ad1edc",
+  "#42b0c8",
+  "#c8c1c1",
+]
+
+brights = [
+  "#7b716e",
+  "#ff4141",
+  "#5fff5f",
+  "#ffff55",
+  "#4b4bff",
+  "#ff54ff",
+  "#69ffff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Seoul256 Light
+# Generated from Gogh's 'Seoul256 Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Seoul256%20Light.yml
+
+[metadata]
+name = "Gogh Seoul256 Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#dadada"
+foreground = "#4e4e4e"
+
+cursor_bg = "#4e4e4e"
+cursor_fg = "#dadada"
+cursor_border = "#4e4e4e"
+
+selection_bg = "#c6c6c6"
+selection_fg = "#4e4e4e"
+
+ansi = [
+  "#4e4e4e",
+  "#af5f5f",
+  "#5f885f",
+  "#af8760",
+  "#5f87ae",
+  "#875f87",
+  "#5f8787",
+  "#e4e4e4",
+]
+
+brights = [
+  "#3a3a3a",
+  "#870100",
+  "#005f00",
+  "#d8865f",
+  "#0087af",
+  "#87025f",
+  "#008787",
+  "#eeeeee",
+]

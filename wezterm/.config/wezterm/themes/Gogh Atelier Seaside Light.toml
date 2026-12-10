@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Seaside Light
+# Generated from Gogh's 'Atelier Seaside Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Seaside%20Light.yml
+
+[metadata]
+name = "Gogh Atelier Seaside Light"
+author = "Bram de Haan (http://atelierbramdehaan.nl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f4fbf4"
+foreground = "#5e6e5e"
+
+cursor_bg = "#5e6e5e"
+cursor_fg = "#f4fbf4"
+cursor_border = "#5e6e5e"
+
+selection_bg = "#dfe7df"
+selection_fg = "#131513"
+
+ansi = [
+  "#f4fbf4",
+  "#e6193c",
+  "#29a329",
+  "#98981b",
+  "#3d62f5",
+  "#ad2bee",
+  "#1999b3",
+  "#5e6e5e",
+]
+
+brights = [
+  "#809980",
+  "#e6193c",
+  "#29a329",
+  "#98981b",
+  "#3d62f5",
+  "#ad2bee",
+  "#1999b3",
+  "#131513",
+]

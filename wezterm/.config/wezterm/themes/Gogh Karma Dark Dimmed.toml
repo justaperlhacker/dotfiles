@@ -1,0 +1,41 @@
+# Color scheme: Gogh Karma Dark Dimmed
+# Generated from Gogh's 'Karma Dark Dimmed.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Karma%20Dark%20Dimmed.yml
+
+[metadata]
+name = "Gogh Karma Dark Dimmed"
+author = "Sreetam Das (https://github.com/sreetamdas)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#14181f"
+foreground = "#e2def0"
+
+cursor_bg = "#ebd870"
+cursor_fg = "#14181f"
+cursor_border = "#ebd870"
+
+selection_bg = "#454851"
+selection_fg = "#e2def0"
+
+ansi = [
+  "#14181f",
+  "#e87691",
+  "#82c891",
+  "#ebd870",
+  "#6cc4d2",
+  "#a892d4",
+  "#6cc4d2",
+  "#a8a4ae",
+]
+
+brights = [
+  "#5c5a5f",
+  "#e8869c",
+  "#98cea4",
+  "#ebd870",
+  "#80c8d2",
+  "#b6a4d6",
+  "#80c8d2",
+  "#e2def0",
+]

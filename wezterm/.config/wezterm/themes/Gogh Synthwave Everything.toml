@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synthwave Everything
+# Generated from Gogh's 'Synthwave Everything.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synthwave%20Everything.yml
+
+[metadata]
+name = "Gogh Synthwave Everything"
+author = "smithbm2316 (https://github.com/smithbm2316)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a2139"
+foreground = "#f0eff1"
+
+cursor_bg = "#72f1b8"
+cursor_fg = "#2a2139"
+cursor_border = "#72f1b8"
+
+selection_bg = "#5a5265"
+selection_fg = "#f0eff1"
+
+ansi = [
+  "#fefefe",
+  "#f97e72",
+  "#72f1b8",
+  "#fede5d",
+  "#6d77b3",
+  "#c792ea",
+  "#f772e0",
+  "#fefefe",
+]
+
+brights = [
+  "#fefefe",
+  "#f88414",
+  "#72f1b8",
+  "#fff951",
+  "#36f9f6",
+  "#e1acff",
+  "#f92aad",
+  "#fefefe",
+]

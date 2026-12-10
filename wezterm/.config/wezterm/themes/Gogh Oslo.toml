@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oslo
+# Generated from Gogh's 'Oslo.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oslo.yml
+
+[metadata]
+name = "Gogh Oslo"
+author = "xscriptor (https://github.com/xscriptor)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3f4451"
+foreground = "#abb2bf"
+
+cursor_bg = "#abb2bf"
+cursor_fg = "#3f4451"
+cursor_border = "#abb2bf"
+
+selection_bg = "#595e6b"
+selection_fg = "#e6e6e6"
+
+ansi = [
+  "#3f4451",
+  "#e05561",
+  "#8cc265",
+  "#d18f52",
+  "#4aa5f0",
+  "#c162de",
+  "#42b3c2",
+  "#e6e6e6",
+]
+
+brights = [
+  "#4f5666",
+  "#ff616e",
+  "#a5e075",
+  "#f0a45d",
+  "#4dc4ff",
+  "#de73ff",
+  "#4cd1e0",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Fruit Soda
+# Generated from Gogh's 'Fruit Soda.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Fruit%20Soda.yml
+
+[metadata]
+name = "Gogh Fruit Soda"
+author = "jozip"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f1ecf1"
+foreground = "#515151"
+
+cursor_bg = "#515151"
+cursor_fg = "#f1ecf1"
+cursor_border = "#515151"
+
+selection_bg = "#dbd6db"
+selection_fg = "#515151"
+
+ansi = [
+  "#f1ecf1",
+  "#fe3e31",
+  "#47f74c",
+  "#f7e203",
+  "#2931df",
+  "#611fce",
+  "#0f9cfd",
+  "#515151",
+]
+
+brights = [
+  "#b5b4b6",
+  "#fe3e31",
+  "#47f74c",
+  "#f7e203",
+  "#2931df",
+  "#611fce",
+  "#0f9cfd",
+  "#2d2c2c",
+]

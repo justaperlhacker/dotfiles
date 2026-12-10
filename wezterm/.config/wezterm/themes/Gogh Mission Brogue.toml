@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mission Brogue
+# Generated from Gogh's 'Mission Brogue.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mission%20Brogue.yml
+
+[metadata]
+name = "Gogh Mission Brogue"
+author = "Thomas Leon Highbaugh"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#283139"
+foreground = "#93a5b4"
+
+cursor_bg = "#93a5b4"
+cursor_fg = "#283139"
+cursor_border = "#93a5b4"
+
+selection_bg = "#424d57"
+selection_fg = "#e7ebee"
+
+ansi = [
+  "#283139",
+  "#efa9a9",
+  "#8cd4b0",
+  "#e0b88a",
+  "#a2c5fd",
+  "#ccb7db",
+  "#93dfec",
+  "#93a5b4",
+]
+
+brights = [
+  "#60778a",
+  "#f6bfbf",
+  "#b5e090",
+  "#fff0b2",
+  "#c3d9fd",
+  "#e3c3e6",
+  "#b2f0fd",
+  "#e7ebee",
+]

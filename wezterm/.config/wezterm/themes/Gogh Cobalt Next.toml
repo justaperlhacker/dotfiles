@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cobalt Next
+# Generated from Gogh's 'Cobalt Next.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cobalt%20Next.yml
+
+[metadata]
+name = "Gogh Cobalt Next"
+author = "davidleininger (https://github.com/davidleininger/cobaltnext-vscode)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b2b34"
+foreground = "#d8dee9"
+
+cursor_bg = "#fac863"
+cursor_fg = "#1b2b34"
+cursor_border = "#fac863"
+
+selection_bg = "#48565f"
+selection_fg = "#d8dee9"
+
+ansi = [
+  "#000000",
+  "#ed5f7d",
+  "#99c794",
+  "#fac863",
+  "#5a9bcf",
+  "#c5a5c5",
+  "#5fb3b3",
+  "#d8dee9",
+]
+
+brights = [
+  "#65737e",
+  "#d6838c",
+  "#c1dcbe",
+  "#ffde9b",
+  "#8abee7",
+  "#edcded",
+  "#9be2e2",
+  "#ffffff",
+]

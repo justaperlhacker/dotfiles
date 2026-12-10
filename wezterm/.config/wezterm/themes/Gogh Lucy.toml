@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lucy
+# Generated from Gogh's 'Lucy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lucy.yml
+
+[metadata]
+name = "Gogh Lucy"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1b23"
+foreground = "#96979b"
+
+cursor_bg = "#96979b"
+cursor_fg = "#1a1b23"
+cursor_border = "#96979b"
+
+selection_bg = "#383940"
+selection_fg = "#d3d7cf"
+
+ansi = [
+  "#2e3436",
+  "#fb7da7",
+  "#76c5a4",
+  "#e8d56d",
+  "#3465a4",
+  "#af98e6",
+  "#56c9db",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#fb7da7",
+  "#76c5a4",
+  "#e8d56d",
+  "#729fcf",
+  "#af98e6",
+  "#56c9db",
+  "#eeeeec",
+]

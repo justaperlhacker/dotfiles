@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chalkboard
+# Generated from Gogh's 'Chalkboard.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chalkboard.yml
+
+[metadata]
+name = "Gogh Chalkboard"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#29262f"
+foreground = "#d9e6f2"
+
+cursor_bg = "#d9e6f2"
+cursor_fg = "#29262f"
+cursor_border = "#d9e6f2"
+
+selection_bg = "#53545e"
+selection_fg = "#d9e6f2"
+
+ansi = [
+  "#000000",
+  "#c37372",
+  "#72c373",
+  "#c2c372",
+  "#7372c3",
+  "#c372c2",
+  "#72c2c3",
+  "#d9d9d9",
+]
+
+brights = [
+  "#323232",
+  "#dbaaaa",
+  "#aadbaa",
+  "#dadbaa",
+  "#aaaadb",
+  "#dbaada",
+  "#aadadb",
+  "#ffffff",
+]

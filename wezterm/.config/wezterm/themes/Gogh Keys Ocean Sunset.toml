@@ -1,0 +1,41 @@
+# Color scheme: Gogh Keys Ocean Sunset
+# Generated from Gogh's 'Keys Ocean Sunset.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Keys%20Ocean%20Sunset.yml
+
+[metadata]
+name = "Gogh Keys Ocean Sunset"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a1018"
+foreground = "#b8c8dc"
+
+cursor_bg = "#fc9077"
+cursor_fg = "#0a1018"
+cursor_border = "#fc9077"
+
+selection_bg = "#343c47"
+selection_fg = "#b8c8dc"
+
+ansi = [
+  "#101927",
+  "#e85a52",
+  "#4a9a72",
+  "#e89a2e",
+  "#5288b8",
+  "#bc5090",
+  "#5ec8c8",
+  "#a5b5d5",
+]
+
+brights = [
+  "#344658",
+  "#fc9077",
+  "#62c48e",
+  "#ffcb9a",
+  "#5a8fd4",
+  "#fdbfde",
+  "#7ed4e0",
+  "#fff5be",
+]

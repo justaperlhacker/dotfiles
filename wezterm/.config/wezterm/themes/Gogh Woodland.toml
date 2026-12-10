@@ -1,0 +1,41 @@
+# Color scheme: Gogh Woodland
+# Generated from Gogh's 'Woodland.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Woodland.yml
+
+[metadata]
+name = "Gogh Woodland"
+author = "Jay Cornwall (https://jcornwall.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#231e18"
+foreground = "#cabcb1"
+
+cursor_bg = "#cabcb1"
+cursor_fg = "#231e18"
+cursor_border = "#cabcb1"
+
+selection_bg = "#4b443d"
+selection_fg = "#cabcb1"
+
+ansi = [
+  "#231e18",
+  "#d35c5c",
+  "#b7ba53",
+  "#e0ac16",
+  "#88a4d3",
+  "#bb90e2",
+  "#6eb958",
+  "#cabcb1",
+]
+
+brights = [
+  "#9d8b70",
+  "#d35c5c",
+  "#b7ba53",
+  "#e0ac16",
+  "#88a4d3",
+  "#bb90e2",
+  "#6eb958",
+  "#e4d4c8",
+]

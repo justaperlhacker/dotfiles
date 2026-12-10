@@ -1,0 +1,41 @@
+# Color scheme: Gogh Claude Dark
+# Generated from Gogh's 'Claude Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Claude%20Dark.yml
+
+[metadata]
+name = "Gogh Claude Dark"
+author = "techfitmaster (https://github.com/techfitmaster/ghostty-claude-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262624"
+foreground = "#e5e4e1"
+
+cursor_bg = "#d97757"
+cursor_fg = "#262624"
+cursor_border = "#d97757"
+
+selection_bg = "#545451"
+selection_fg = "#e5e4e1"
+
+ansi = [
+  "#888681",
+  "#d47563",
+  "#9aca86",
+  "#e8c96b",
+  "#6a9bcc",
+  "#9b87f5",
+  "#3cbe8c",
+  "#e2e1da",
+]
+
+brights = [
+  "#a6a59b",
+  "#f4a9a9",
+  "#a8d166",
+  "#fab319",
+  "#9fc5f4",
+  "#f3aac5",
+  "#79d7b3",
+  "#efeeeb",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Desert
+# Generated from Gogh's 'Base2Tone Desert.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Desert.yml
+
+[metadata]
+name = "Gogh Base2Tone Desert"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292724"
+foreground = "#ada594"
+
+cursor_bg = "#bc672f"
+cursor_fg = "#000000"
+cursor_border = "#bc672f"
+
+selection_bg = "#49453f"
+selection_fg = "#f2ead9"
+
+ansi = [
+  "#292724",
+  "#816f4b",
+  "#ec9255",
+  "#ffb380",
+  "#957e50",
+  "#ec9255",
+  "#ac8e53",
+  "#ada594",
+]
+
+brights = [
+  "#7e7767",
+  "#f29d63",
+  "#3d3a34",
+  "#615c51",
+  "#908774",
+  "#ddcba6",
+  "#e58748",
+  "#f2ead9",
+]

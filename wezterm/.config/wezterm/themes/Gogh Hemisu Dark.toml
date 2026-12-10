@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hemisu Dark
+# Generated from Gogh's 'Hemisu Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hemisu%20Dark.yml
+
+[metadata]
+name = "Gogh Hemisu Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#baffaa"
+cursor_fg = "#000000"
+cursor_border = "#baffaa"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#444444",
+  "#ff0054",
+  "#b1d630",
+  "#9d895e",
+  "#67bee3",
+  "#b576bc",
+  "#569a9f",
+  "#ededed",
+]
+
+brights = [
+  "#777777",
+  "#d65e75",
+  "#baffaa",
+  "#ece1c8",
+  "#9fd3e5",
+  "#deb3df",
+  "#b6e0e5",
+  "#ffffff",
+]

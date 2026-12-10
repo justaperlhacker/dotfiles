@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sonokai
+# Generated from Gogh's 'Sonokai.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sonokai.yml
+
+[metadata]
+name = "Gogh Sonokai"
+author = "sainnhe (https://github.com/sainnhe/sonokai)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c2e34"
+foreground = "#e2e2e3"
+
+cursor_bg = "#e2e2e3"
+cursor_fg = "#2c2e34"
+cursor_border = "#e2e2e3"
+
+selection_bg = "#58595e"
+selection_fg = "#e2e2e3"
+
+ansi = [
+  "#181819",
+  "#fc5d7c",
+  "#9ed072",
+  "#e7c664",
+  "#76cce0",
+  "#b39df3",
+  "#f39660",
+  "#e2e2e3",
+]
+
+brights = [
+  "#7f8490",
+  "#fc5d7c",
+  "#9ed072",
+  "#e7c664",
+  "#76cce0",
+  "#b39df3",
+  "#f39660",
+  "#e2e2e3",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Helios
+# Generated from Gogh's 'Helios.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Helios.yml
+
+[metadata]
+name = "Gogh Helios"
+author = "Alex Meyer (https://github.com/reyemxela)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d2021"
+foreground = "#d5d5d5"
+
+cursor_bg = "#d5d5d5"
+cursor_fg = "#1d2021"
+cursor_border = "#d5d5d5"
+
+selection_bg = "#494b4c"
+selection_fg = "#d5d5d5"
+
+ansi = [
+  "#1d2021",
+  "#d72638",
+  "#88b92d",
+  "#f19d1a",
+  "#1e8bac",
+  "#be4264",
+  "#1ba595",
+  "#d5d5d5",
+]
+
+brights = [
+  "#6f7579",
+  "#d72638",
+  "#88b92d",
+  "#f19d1a",
+  "#1e8bac",
+  "#be4264",
+  "#1ba595",
+  "#e5e5e5",
+]

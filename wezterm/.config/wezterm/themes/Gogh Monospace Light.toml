@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monospace Light
+# Generated from Gogh's 'Monospace Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monospace%20Light.yml
+
+[metadata]
+name = "Gogh Monospace Light"
+author = "conventoangelo (https://github.com/conventoangelo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f4f7fd"
+foreground = "#475365"
+
+cursor_bg = "#6f4cde"
+cursor_fg = "#f4f7fd"
+cursor_border = "#6f4cde"
+
+selection_bg = "#dce0e8"
+selection_fg = "#475365"
+
+ansi = [
+  "#333e4f",
+  "#d03941",
+  "#007b49",
+  "#a65921",
+  "#3c60dd",
+  "#6f4cde",
+  "#0075a2",
+  "#5d6a7d",
+]
+
+brights = [
+  "#000000",
+  "#a52430",
+  "#00522f",
+  "#904b1a",
+  "#002487",
+  "#4d21bb",
+  "#00607e",
+  "#475365",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Blueforest
+# Generated from Gogh's 'Blueforest.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Blueforest.yml
+
+[metadata]
+name = "Gogh Blueforest"
+author = "alonsodomin (https://github.com/alonsodomin)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141f2e"
+foreground = "#ffcc33"
+
+cursor_bg = "#ffcc33"
+cursor_fg = "#141f2e"
+cursor_border = "#ffcc33"
+
+selection_bg = "#4c492f"
+selection_fg = "#ffcc33"
+
+ansi = [
+  "#141f2e",
+  "#fffab1",
+  "#80ff80",
+  "#91ccff",
+  "#a2cff5",
+  "#0099ff",
+  "#80ff80",
+  "#ffcc33",
+]
+
+brights = [
+  "#a0ffa0",
+  "#fffab1",
+  "#80ff80",
+  "#91ccff",
+  "#a2cff5",
+  "#0099ff",
+  "#80ff80",
+  "#375780",
+]

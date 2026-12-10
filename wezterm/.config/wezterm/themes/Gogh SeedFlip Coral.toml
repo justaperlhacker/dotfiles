@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Coral
+# Generated from Gogh's 'SeedFlip Coral.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Coral.yml
+
+[metadata]
+name = "Gogh SeedFlip Coral"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#1d1d1d"
+
+cursor_bg = "#f24e1e"
+cursor_fg = "#101010"
+cursor_border = "#f24e1e"
+
+selection_bg = "#dfdfdf"
+selection_fg = "#1d1d1d"
+
+ansi = [
+  "#d9d9d9",
+  "#bd0f0f",
+  "#0fbd49",
+  "#bda00f",
+  "#0f58bd",
+  "#bd0fbd",
+  "#0fbdbd",
+  "#101010",
+]
+
+brights = [
+  "#b3b3b3",
+  "#ee2b2b",
+  "#12d452",
+  "#e1c01e",
+  "#2b7cee",
+  "#ee2bee",
+  "#12d4d4",
+  "#1d1d1d",
+]

@@ -23,6 +23,17 @@ end)
 -------------------------------------------------------
 -- Fallback scheme; scheme.lua overrides this per OS dark/light mode.
 config.color_scheme = "tokyonight_night"
+
+-- Gogh themes imported by gogh-wezterm-themes live in themes/ (one TOML per
+-- theme). To load one, register it as a custom scheme and select it, e.g.:
+--
+--   local gogh = wezterm.color.load_scheme(
+--     wezterm.config_dir .. "/themes/Gogh Ayu Dark.toml"
+--   )
+--   config.color_schemes = { ["Gogh Ayu Dark"] = gogh }
+--   config.color_scheme = "Gogh Ayu Dark"
+--
+-- Not wired up here yet; scheme.apply() below still uses scheme.txt.
 config.window_background_opacity = 0.95
 config.window_decorations = 'TITLE|RESIZE'
 config.window_padding = {

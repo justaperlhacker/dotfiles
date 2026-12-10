@@ -1,0 +1,41 @@
+# Color scheme: Gogh Matte Black
+# Generated from Gogh's 'Matte Black.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Matte%20Black.yml
+
+[metadata]
+name = "Gogh Matte Black"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#bebebe"
+
+cursor_bg = "#eaeaea"
+cursor_fg = "#121212"
+cursor_border = "#eaeaea"
+
+selection_bg = "#3b3b3b"
+selection_fg = "#bebebe"
+
+ansi = [
+  "#333333",
+  "#d35f5f",
+  "#ffc107",
+  "#b91c1c",
+  "#e68e0d",
+  "#d35f5f",
+  "#bebebe",
+  "#bebebe",
+]
+
+brights = [
+  "#8a8a8d",
+  "#891c1c",
+  "#ffc107",
+  "#b90a0a",
+  "#f59e0b",
+  "#b91c1c",
+  "#eaeaea",
+  "#ffffff",
+]

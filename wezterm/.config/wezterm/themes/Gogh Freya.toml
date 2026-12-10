@@ -1,0 +1,41 @@
+# Color scheme: Gogh Freya
+# Generated from Gogh's 'Freya.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Freya.yml
+
+[metadata]
+name = "Gogh Freya"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#252e32"
+foreground = "#94a3a5"
+
+cursor_bg = "#839496"
+cursor_fg = "#000000"
+cursor_border = "#839496"
+
+selection_bg = "#404a4e"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#073642",
+  "#dc322f",
+  "#859900",
+  "#b58900",
+  "#268bd2",
+  "#ec0048",
+  "#2aa198",
+  "#94a3a5",
+]
+
+brights = [
+  "#586e75",
+  "#cb4b16",
+  "#859900",
+  "#b58900",
+  "#268bd2",
+  "#d33682",
+  "#2aa198",
+  "#6c71c4",
+]

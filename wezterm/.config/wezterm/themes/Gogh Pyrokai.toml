@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pyrokai
+# Generated from Gogh's 'Pyrokai.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pyrokai.yml
+
+[metadata]
+name = "Gogh Pyrokai"
+author = "Patrick Serrano (https://patrickserrano.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151312"
+foreground = "#faf6f5"
+
+cursor_bg = "#ea7332"
+cursor_fg = "#151312"
+cursor_border = "#ea7332"
+
+selection_bg = "#4c4948"
+selection_fg = "#faf6f5"
+
+ansi = [
+  "#242120",
+  "#ec6785",
+  "#75ad2f",
+  "#bb9500",
+  "#2aa0f9",
+  "#e76899",
+  "#00aebd",
+  "#b4afad",
+]
+
+brights = [
+  "#807c7a",
+  "#fa8099",
+  "#8bbf53",
+  "#d0a70e",
+  "#5bb3ff",
+  "#f681ac",
+  "#00c3d3",
+  "#faf6f5",
+]

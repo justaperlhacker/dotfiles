@@ -1,0 +1,41 @@
+# Color scheme: Gogh Coffee Theme
+# Generated from Gogh's 'Coffee Theme.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Coffee%20Theme.yml
+
+[metadata]
+name = "Gogh Coffee Theme"
+author = "cbitterfield (https://github.com/cbitterfield)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f5deb3"
+foreground = "#000000"
+
+cursor_bg = "#c7c7c7"
+cursor_fg = "#000000"
+cursor_border = "#c7c7c7"
+
+selection_bg = "#d3bf9a"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#c91b00",
+  "#00c200",
+  "#c7c400",
+  "#0225c7",
+  "#ca30c7",
+  "#00c5c7",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#ff6e67",
+  "#5ffa68",
+  "#fffc67",
+  "#6871ff",
+  "#ff77ff",
+  "#60fdff",
+  "#ffffff",
+]

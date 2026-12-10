@@ -1,0 +1,41 @@
+# Color scheme: Gogh Farmhouse Light
+# Generated from Gogh's 'Farmhouse Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Farmhouse%20Light.yml
+
+[metadata]
+name = "Gogh Farmhouse Light"
+author = "mattly (https://github.com/mattly)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e8e4e1"
+foreground = "#1d2027"
+
+cursor_bg = "#006efe"
+cursor_fg = "#000000"
+cursor_border = "#006efe"
+
+selection_bg = "#ccc9c7"
+selection_fg = "#1d2027"
+
+ansi = [
+  "#1d2027",
+  "#8d0003",
+  "#3a7d00",
+  "#a95600",
+  "#092ccd",
+  "#820046",
+  "#229256",
+  "#e8e4e1",
+]
+
+brights = [
+  "#394047",
+  "#eb0009",
+  "#7ac100",
+  "#ea9a00",
+  "#006efe",
+  "#bf3b7f",
+  "#19e062",
+  "#f4eef0",
+]

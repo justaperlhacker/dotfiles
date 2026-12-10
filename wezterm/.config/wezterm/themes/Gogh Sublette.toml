@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sublette
+# Generated from Gogh's 'Sublette.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sublette.yml
+
+[metadata]
+name = "Gogh Sublette"
+author = "sublee (https://github.com/sublee)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202535"
+foreground = "#ccced0"
+
+cursor_bg = "#ccced0"
+cursor_fg = "#202535"
+cursor_border = "#ccced0"
+
+selection_bg = "#494e5a"
+selection_fg = "#ccced0"
+
+ansi = [
+  "#253045",
+  "#ee5577",
+  "#55ee77",
+  "#ffdd88",
+  "#5588ff",
+  "#ff77cc",
+  "#44eeee",
+  "#f5f5da",
+]
+
+brights = [
+  "#405570",
+  "#ee6655",
+  "#99ee77",
+  "#ffff77",
+  "#77bbff",
+  "#aa88ff",
+  "#55ffbb",
+  "#ffffee",
+]

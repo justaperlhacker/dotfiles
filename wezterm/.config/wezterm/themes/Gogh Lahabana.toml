@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lahabana
+# Generated from Gogh's 'Lahabana.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lahabana.yml
+
+[metadata]
+name = "Gogh Lahabana"
+author = "xscriptor (https://github.com/xscriptor)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#19191a"
+foreground = "#f7f1ff"
+
+cursor_bg = "#f7f1ff"
+cursor_fg = "#19191a"
+cursor_border = "#f7f1ff"
+
+selection_bg = "#4e4d51"
+selection_fg = "#f7f1ff"
+
+ansi = [
+  "#19191a",
+  "#fc618d",
+  "#7bd88f",
+  "#e5ff9d",
+  "#fd9353",
+  "#948ae3",
+  "#5ad4e6",
+  "#f7f1ff",
+]
+
+brights = [
+  "#19191a",
+  "#fc618d",
+  "#7bd88f",
+  "#e5ff9d",
+  "#fd9353",
+  "#948ae3",
+  "#5ad4e6",
+  "#f7f1ff",
+]

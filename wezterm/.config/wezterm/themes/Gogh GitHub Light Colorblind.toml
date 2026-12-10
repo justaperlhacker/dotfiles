@@ -1,0 +1,41 @@
+# Color scheme: Gogh GitHub Light Colorblind
+# Generated from Gogh's 'GitHub Light Colorblind.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/GitHub%20Light%20Colorblind.yml
+
+[metadata]
+name = "Gogh GitHub Light Colorblind"
+author = "Antonio Camargo (https://github.com/apcamargo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#24292f"
+
+cursor_bg = "#0969da"
+cursor_fg = "#ffffff"
+cursor_border = "#0969da"
+
+selection_bg = "#e0e1e2"
+selection_fg = "#24292f"
+
+ansi = [
+  "#24292f",
+  "#b35900",
+  "#0550ae",
+  "#4d2d00",
+  "#0969da",
+  "#8250df",
+  "#1b7c83",
+  "#6e7781",
+]
+
+brights = [
+  "#57606a",
+  "#8a4600",
+  "#0969da",
+  "#633c01",
+  "#218bff",
+  "#a475f9",
+  "#3192aa",
+  "#8c959f",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Grass
+# Generated from Gogh's 'Grass.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Grass.yml
+
+[metadata]
+name = "Gogh Grass"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#13773d"
+foreground = "#fff0a5"
+
+cursor_bg = "#8c2800"
+cursor_fg = "#bbbbbb"
+cursor_border = "#8c2800"
+
+selection_bg = "#4c9456"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#bb0000",
+  "#00bb00",
+  "#e7b000",
+  "#0000a3",
+  "#950062",
+  "#00bbbb",
+  "#bbbbbb",
+]
+
+brights = [
+  "#555555",
+  "#bb0000",
+  "#00bb00",
+  "#e7b000",
+  "#0000bb",
+  "#ff55ff",
+  "#55ffff",
+  "#ffffff",
+]

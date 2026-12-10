@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyo Night Enhanced
+# Generated from Gogh's 'Tokyo Night Enhanced.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyo%20Night%20Enhanced.yml
+
+[metadata]
+name = "Gogh Tokyo Night Enhanced"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#08080b"
+foreground = "#787c99"
+
+cursor_bg = "#787c99"
+cursor_fg = "#08080b"
+cursor_border = "#787c99"
+
+selection_bg = "#23242d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#363b54",
+  "#f7768e",
+  "#41a6b5",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#787c99",
+]
+
+brights = [
+  "#363b54",
+  "#f7768e",
+  "#41a6b5",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#787c99",
+]

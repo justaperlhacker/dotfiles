@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Dark Pro
+# Generated from Gogh's 'One Dark Pro.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Dark%20Pro.yml
+
+[metadata]
+name = "Gogh One Dark Pro"
+author = "VictorPL (https://github.com/VictorPLopes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282c34"
+foreground = "#abb2bf"
+
+cursor_bg = "#abb2bf"
+cursor_fg = "#282c34"
+cursor_border = "#abb2bf"
+
+selection_bg = "#474c55"
+selection_fg = "#d7dae0"
+
+ansi = [
+  "#3f4451",
+  "#e06c75",
+  "#98c379",
+  "#d19a66",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#d7dae0",
+]
+
+brights = [
+  "#4f5666",
+  "#be5046",
+  "#a5e075",
+  "#e5c07b",
+  "#4dc4ff",
+  "#de73ff",
+  "#4cd1e0",
+  "#e6e6e6",
+]

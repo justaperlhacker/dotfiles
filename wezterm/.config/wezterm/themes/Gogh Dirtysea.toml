@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dirtysea
+# Generated from Gogh's 'Dirtysea.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dirtysea.yml
+
+[metadata]
+name = "Gogh Dirtysea"
+author = "Kahlil (Kal) Hodgson"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e0e0e0"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#e0e0e0"
+cursor_border = "#000000"
+
+selection_bg = "#c1c1c1"
+selection_fg = "#000000"
+
+ansi = [
+  "#e0e0e0",
+  "#840000",
+  "#730073",
+  "#755b00",
+  "#007300",
+  "#000090",
+  "#755b00",
+  "#000000",
+]
+
+brights = [
+  "#707070",
+  "#840000",
+  "#730073",
+  "#755b00",
+  "#007300",
+  "#000090",
+  "#755b00",
+  "#c4d9c4",
+]

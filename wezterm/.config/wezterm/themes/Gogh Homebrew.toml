@@ -1,0 +1,41 @@
+# Color scheme: Gogh Homebrew
+# Generated from Gogh's 'Homebrew.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Homebrew.yml
+
+[metadata]
+name = "Gogh Homebrew"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#00ff00"
+
+cursor_bg = "#23ff18"
+cursor_fg = "#000000"
+cursor_border = "#23ff18"
+
+selection_bg = "#003d00"
+selection_fg = "#00ff00"
+
+ansi = [
+  "#000000",
+  "#990000",
+  "#00a600",
+  "#999900",
+  "#0000b2",
+  "#b200b2",
+  "#00a6b2",
+  "#bfbfbf",
+]
+
+brights = [
+  "#666666",
+  "#e50000",
+  "#00d900",
+  "#e5e500",
+  "#0000ff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]

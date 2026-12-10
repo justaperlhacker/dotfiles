@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tomorrow Night Burns
+# Generated from Gogh's 'Tomorrow Night Burns.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tomorrow%20Night%20Burns.yml
+
+[metadata]
+name = "Gogh Tomorrow Night Burns"
+author = "ashwinv11 (https://github.com/ashwinv11/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151515"
+foreground = "#a1b0b8"
+
+cursor_bg = "#ff443e"
+cursor_fg = "#151515"
+cursor_border = "#ff443e"
+
+selection_bg = "#373a3c"
+selection_fg = "#a1b0b8"
+
+ansi = [
+  "#252525",
+  "#832e31",
+  "#a63c40",
+  "#d3494e",
+  "#fc595f",
+  "#df9395",
+  "#ba8586",
+  "#f5f5f5",
+]
+
+brights = [
+  "#5d6f71",
+  "#832e31",
+  "#a63c40",
+  "#d2494e",
+  "#fc595f",
+  "#df9395",
+  "#ba8586",
+  "#f5f5f5",
+]

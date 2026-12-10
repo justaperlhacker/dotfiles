@@ -1,0 +1,41 @@
+# Color scheme: Gogh Primer Light
+# Generated from Gogh's 'Primer Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Primer%20Light.yml
+
+[metadata]
+name = "Gogh Primer Light"
+author = "Jimmy Lin"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafbfc"
+foreground = "#2f363d"
+
+cursor_bg = "#2f363d"
+cursor_fg = "#fafbfc"
+cursor_border = "#2f363d"
+
+selection_bg = "#dedfe1"
+selection_fg = "#2f363d"
+
+ansi = [
+  "#fafbfc",
+  "#d73a49",
+  "#28a745",
+  "#ffd33d",
+  "#0366d6",
+  "#ea4aaa",
+  "#79b8ff",
+  "#2f363d",
+]
+
+brights = [
+  "#959da5",
+  "#d73a49",
+  "#28a745",
+  "#ffd33d",
+  "#0366d6",
+  "#ea4aaa",
+  "#79b8ff",
+  "#1b1f23",
+]

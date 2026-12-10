@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sea Shells
+# Generated from Gogh's 'Sea Shells.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sea%20Shells.yml
+
+[metadata]
+name = "Gogh Sea Shells"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#09141b"
+foreground = "#deb88d"
+
+cursor_bg = "#fca02f"
+cursor_fg = "#09141b"
+cursor_border = "#fca02f"
+
+selection_bg = "#3c3b36"
+selection_fg = "#deb88d"
+
+ansi = [
+  "#17384c",
+  "#d15123",
+  "#027c9b",
+  "#fca02f",
+  "#1e4950",
+  "#68d4f1",
+  "#50a3b5",
+  "#deb88d",
+]
+
+brights = [
+  "#434b53",
+  "#d48678",
+  "#628d98",
+  "#fdd39f",
+  "#1bbcdd",
+  "#bbe3ee",
+  "#87acb4",
+  "#fee4ce",
+]

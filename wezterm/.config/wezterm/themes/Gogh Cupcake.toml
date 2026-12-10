@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cupcake
+# Generated from Gogh's 'Cupcake.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cupcake.yml
+
+[metadata]
+name = "Gogh Cupcake"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbf1f2"
+foreground = "#8b8198"
+
+cursor_bg = "#8b8198"
+cursor_fg = "#000000"
+cursor_border = "#8b8198"
+
+selection_bg = "#ebe1e5"
+selection_fg = "#585062"
+
+ansi = [
+  "#fbf1f2",
+  "#d57e85",
+  "#a3b367",
+  "#dcb16c",
+  "#7297b9",
+  "#bb99b4",
+  "#69a9a7",
+  "#8b8198",
+]
+
+brights = [
+  "#bfb9c6",
+  "#d57e85",
+  "#a3b367",
+  "#dcb16c",
+  "#7297b9",
+  "#bb99b4",
+  "#69a9a7",
+  "#585062",
+]

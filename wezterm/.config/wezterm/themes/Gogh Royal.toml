@@ -1,0 +1,41 @@
+# Color scheme: Gogh Royal
+# Generated from Gogh's 'Royal.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Royal.yml
+
+[metadata]
+name = "Gogh Royal"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#100815"
+foreground = "#514968"
+
+cursor_bg = "#524966"
+cursor_fg = "#ffffff"
+cursor_border = "#524966"
+
+selection_bg = "#201829"
+selection_fg = "#9e8cbd"
+
+ansi = [
+  "#241f2b",
+  "#91284c",
+  "#23801c",
+  "#b49d27",
+  "#6580b0",
+  "#674d96",
+  "#8aaabe",
+  "#524966",
+]
+
+brights = [
+  "#312d3d",
+  "#d5356c",
+  "#2cd946",
+  "#fde83b",
+  "#90baf9",
+  "#a479e3",
+  "#acd4eb",
+  "#9e8cbd",
+]

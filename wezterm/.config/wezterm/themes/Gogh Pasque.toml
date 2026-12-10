@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pasque
+# Generated from Gogh's 'Pasque.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pasque.yml
+
+[metadata]
+name = "Gogh Pasque"
+author = "Gabriel Fontes (https://github.com/Misterio77)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#271c3a"
+foreground = "#dedcdf"
+
+cursor_bg = "#dedcdf"
+cursor_fg = "#271c3a"
+cursor_border = "#dedcdf"
+
+selection_bg = "#534a62"
+selection_fg = "#dedcdf"
+
+ansi = [
+  "#271c3a",
+  "#a92258",
+  "#c6914b",
+  "#804ead",
+  "#8e7dc6",
+  "#953b9d",
+  "#7263aa",
+  "#dedcdf",
+]
+
+brights = [
+  "#5d5766",
+  "#a92258",
+  "#c6914b",
+  "#804ead",
+  "#8e7dc6",
+  "#953b9d",
+  "#7263aa",
+  "#bbaadd",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Solarflare
+# Generated from Gogh's 'Solarflare.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Solarflare.yml
+
+[metadata]
+name = "Gogh Solarflare"
+author = "Chuck Harmston (https://chuck.harmston.ch)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#18262f"
+foreground = "#a6afb8"
+
+cursor_bg = "#a6afb8"
+cursor_fg = "#18262f"
+cursor_border = "#a6afb8"
+
+selection_bg = "#3a4750"
+selection_fg = "#f5f7fa"
+
+ansi = [
+  "#18262f",
+  "#ef5253",
+  "#7cc844",
+  "#e4b51c",
+  "#33b5e1",
+  "#a363d5",
+  "#52cbb0",
+  "#a6afb8",
+]
+
+brights = [
+  "#667581",
+  "#ef5253",
+  "#7cc844",
+  "#e4b51c",
+  "#33b5e1",
+  "#a363d5",
+  "#52cbb0",
+  "#f5f7fa",
+]

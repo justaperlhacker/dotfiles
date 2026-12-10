@@ -1,0 +1,41 @@
+# Color scheme: Gogh Min Dark
+# Generated from Gogh's 'Min Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Min%20Dark.yml
+
+[metadata]
+name = "Gogh Min Dark"
+author = "pivattogui"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1f1f"
+foreground = "#f8f8f8"
+
+cursor_bg = "#f8f8f8"
+cursor_fg = "#1f1f1f"
+cursor_border = "#f8f8f8"
+
+selection_bg = "#535353"
+selection_fg = "#f8f8f8"
+
+ansi = [
+  "#1a1a1a",
+  "#f97583",
+  "#85e89d",
+  "#ffab70",
+  "#79b8ff",
+  "#f97583",
+  "#9db1c5",
+  "#bbbbbb",
+]
+
+brights = [
+  "#5c5c5c",
+  "#ff7a84",
+  "#85e89d",
+  "#ff9800",
+  "#b392f0",
+  "#ff7a84",
+  "#79b8ff",
+  "#f8f8f8",
+]

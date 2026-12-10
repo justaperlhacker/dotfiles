@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mesila One
+# Generated from Gogh's 'Mesila One.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mesila%20One.yml
+
+[metadata]
+name = "Gogh Mesila One"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1f23"
+foreground = "#ecf9e5"
+
+cursor_bg = "#79c6fa"
+cursor_fg = "#1c1f23"
+cursor_border = "#79c6fa"
+
+selection_bg = "#4e5352"
+selection_fg = "#ecf9e5"
+
+ansi = [
+  "#111418",
+  "#918680",
+  "#79c6fa",
+  "#e2b5ab",
+  "#d9c2fb",
+  "#7b70b5",
+  "#79c6fa",
+  "#ecf9e5",
+]
+
+brights = [
+  "#7b70b5",
+  "#918680",
+  "#79c6fa",
+  "#e2b5ab",
+  "#d9c2fb",
+  "#7b70b5",
+  "#79c6fa",
+  "#ecf9e5",
+]

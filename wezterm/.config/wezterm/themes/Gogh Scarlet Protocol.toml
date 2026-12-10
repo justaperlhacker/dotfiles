@@ -1,0 +1,41 @@
+# Color scheme: Gogh Scarlet Protocol
+# Generated from Gogh's 'Scarlet Protocol.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Scarlet%20Protocol.yml
+
+[metadata]
+name = "Gogh Scarlet Protocol"
+author = "ReagentX (https://github.com/ReagentX)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c153d"
+foreground = "#e41951"
+
+cursor_bg = "#76ff9f"
+cursor_fg = "#1c153d"
+cursor_border = "#76ff9f"
+
+selection_bg = "#4c1642"
+selection_fg = "#c7c7c7"
+
+ansi = [
+  "#101116",
+  "#ff0051",
+  "#00dc84",
+  "#faf945",
+  "#0271b6",
+  "#ca30c7",
+  "#00c5c7",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#ff6e67",
+  "#5ffa68",
+  "#fffc67",
+  "#6871ff",
+  "#bd35ec",
+  "#60fdff",
+  "#ffffff",
+]

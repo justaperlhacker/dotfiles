@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Dark
+# Generated from Gogh's 'One Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Dark.yml
+
+[metadata]
+name = "Gogh One Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e2127"
+foreground = "#5c6370"
+
+cursor_bg = "#5c6370"
+cursor_fg = "#fffefe"
+cursor_border = "#5c6370"
+
+selection_bg = "#2d3139"
+selection_fg = "#abb2bf"
+
+ansi = [
+  "#000000",
+  "#e06c75",
+  "#98c379",
+  "#d19a66",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#abb2bf",
+]
+
+brights = [
+  "#5c6370",
+  "#e06c75",
+  "#98c379",
+  "#d19a66",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#fffefe",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ashes Light
+# Generated from Gogh's 'Ashes Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ashes%20Light.yml
+
+[metadata]
+name = "Gogh Ashes Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f3f4f5"
+foreground = "#565e65"
+
+cursor_bg = "#565e65"
+cursor_fg = "#f3f4f5"
+cursor_border = "#565e65"
+
+selection_bg = "#dddfe1"
+selection_fg = "#565e65"
+
+ansi = [
+  "#1c2023",
+  "#c7ae95",
+  "#95c7ae",
+  "#aec795",
+  "#ae95c7",
+  "#c795ae",
+  "#95aec7",
+  "#c7ccd1",
+]
+
+brights = [
+  "#747c84",
+  "#c7ae95",
+  "#95c7ae",
+  "#aec795",
+  "#ae95c7",
+  "#c795ae",
+  "#95aec7",
+  "#f3f4f5",
+]

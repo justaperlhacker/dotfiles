@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cobalt Next Dark
+# Generated from Gogh's 'Cobalt Next Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cobalt%20Next%20Dark.yml
+
+[metadata]
+name = "Gogh Cobalt Next Dark"
+author = "davidleininger (https://github.com/davidleininger/cobaltnext-vscode)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f1c23"
+foreground = "#d8dee9"
+
+cursor_bg = "#fac863"
+cursor_fg = "#0f1c23"
+cursor_border = "#fac863"
+
+selection_bg = "#3f4b53"
+selection_fg = "#d8dee9"
+
+ansi = [
+  "#282f36",
+  "#e6576a",
+  "#99c794",
+  "#fac863",
+  "#5a9bcf",
+  "#c5a5c5",
+  "#5fb3b3",
+  "#d8dee9",
+]
+
+brights = [
+  "#65737e",
+  "#d6838c",
+  "#c1dcbe",
+  "#ffde9b",
+  "#8abee7",
+  "#edcded",
+  "#9be2e2",
+  "#ffffff",
+]

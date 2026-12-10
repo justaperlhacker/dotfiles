@@ -1,0 +1,41 @@
+# Color scheme: Gogh London Bonfire Night
+# Generated from Gogh's 'London Bonfire Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/London%20Bonfire%20Night.yml
+
+[metadata]
+name = "Gogh London Bonfire Night"
+author = "Scott Matthews (https://github.com/scottmatthews7)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e0c0e"
+foreground = "#e8e0c8"
+
+cursor_bg = "#e85aa8"
+cursor_fg = "#0e0c0e"
+cursor_border = "#e85aa8"
+
+selection_bg = "#423f3b"
+selection_fg = "#e8e0c8"
+
+ansi = [
+  "#1a1418",
+  "#d65a3a",
+  "#6a8a4a",
+  "#e8b048",
+  "#5a7ab8",
+  "#d76aa8",
+  "#88a8c8",
+  "#e8e0c8",
+]
+
+brights = [
+  "#44403c",
+  "#ec7654",
+  "#88a868",
+  "#f5c25c",
+  "#7a96d0",
+  "#ed85bc",
+  "#a0bcd6",
+  "#fdf6df",
+]

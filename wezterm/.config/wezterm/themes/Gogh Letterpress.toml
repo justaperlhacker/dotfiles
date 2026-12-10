@@ -1,0 +1,41 @@
+# Color scheme: Gogh Letterpress
+# Generated from Gogh's 'Letterpress.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Letterpress.yml
+
+[metadata]
+name = "Gogh Letterpress"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f3ecdf"
+foreground = "#3a352c"
+
+cursor_bg = "#2a5c8a"
+cursor_fg = "#f3ecdf"
+cursor_border = "#2a5c8a"
+
+selection_bg = "#d9d2c6"
+selection_fg = "#3a352c"
+
+ansi = [
+  "#3a352c",
+  "#b0202a",
+  "#506b24",
+  "#8a5e0a",
+  "#2a5c8a",
+  "#6e4b2e",
+  "#176b5f",
+  "#aeaba4",
+]
+
+brights = [
+  "#8e886f",
+  "#b0202a",
+  "#506b24",
+  "#8a4fa0",
+  "#2a5c8a",
+  "#176b5f",
+  "#176b5f",
+  "#3a352c",
+]

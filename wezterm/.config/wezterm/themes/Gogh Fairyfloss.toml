@@ -1,0 +1,41 @@
+# Color scheme: Gogh Fairyfloss
+# Generated from Gogh's 'Fairyfloss.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Fairyfloss.yml
+
+[metadata]
+name = "Gogh Fairyfloss"
+author = "rebecabordini (https://github.com/rebecabordini)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#5a5475"
+foreground = "#f8f8f2"
+
+cursor_bg = "#f8f8f0"
+cursor_fg = "#5a5475"
+cursor_border = "#f8f8f0"
+
+selection_bg = "#807b93"
+selection_fg = "#040303"
+
+ansi = [
+  "#040303",
+  "#f92672",
+  "#c2ffdf",
+  "#e6c000",
+  "#c2ffdf",
+  "#ffb8d1",
+  "#c5a3ff",
+  "#f8f8f0",
+]
+
+brights = [
+  "#6090cb",
+  "#ff857f",
+  "#c2ffdf",
+  "#ffea00",
+  "#c2ffdf",
+  "#ffb8d1",
+  "#c5a3ff",
+  "#f8f8f0",
+]

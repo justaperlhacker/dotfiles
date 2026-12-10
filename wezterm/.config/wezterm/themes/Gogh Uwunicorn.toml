@@ -1,0 +1,41 @@
+# Color scheme: Gogh Uwunicorn
+# Generated from Gogh's 'Uwunicorn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Uwunicorn.yml
+
+[metadata]
+name = "Gogh Uwunicorn"
+author = "Fernando Marques and Gabriel Fontes (https://github.com/RakkiUwU)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#241b26"
+foreground = "#eed5d9"
+
+cursor_bg = "#eed5d9"
+cursor_fg = "#241b26"
+cursor_border = "#eed5d9"
+
+selection_bg = "#544851"
+selection_fg = "#eed5d9"
+
+ansi = [
+  "#241b26",
+  "#877bb6",
+  "#c965bf",
+  "#a84a73",
+  "#6a9eb5",
+  "#78a38f",
+  "#9c5fce",
+  "#eed5d9",
+]
+
+brights = [
+  "#6c3cb2",
+  "#877bb6",
+  "#c965bf",
+  "#a84a73",
+  "#6a9eb5",
+  "#78a38f",
+  "#9c5fce",
+  "#e4ccd0",
+]

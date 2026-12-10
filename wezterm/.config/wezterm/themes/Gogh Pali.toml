@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pali
+# Generated from Gogh's 'Pali.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pali.yml
+
+[metadata]
+name = "Gogh Pali"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232e37"
+foreground = "#d9e6f2"
+
+cursor_bg = "#d9e6f2"
+cursor_fg = "#232e37"
+cursor_border = "#d9e6f2"
+
+selection_bg = "#4f5a64"
+selection_fg = "#d9e6f2"
+
+ansi = [
+  "#0a0a0a",
+  "#ab8f74",
+  "#74ab8f",
+  "#8fab74",
+  "#8f74ab",
+  "#ab748f",
+  "#748fab",
+  "#f2f2f2",
+]
+
+brights = [
+  "#5d5d5d",
+  "#ff1d62",
+  "#9cc3af",
+  "#ffd00a",
+  "#af9cc3",
+  "#ff1d62",
+  "#4bb8fd",
+  "#a020f0",
+]

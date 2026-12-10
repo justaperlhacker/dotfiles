@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oxocarbon Dark
+# Generated from Gogh's 'Oxocarbon Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oxocarbon%20Dark.yml
+
+[metadata]
+name = "Gogh Oxocarbon Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161616"
+foreground = "#ffffff"
+
+cursor_bg = "#6f6f6f"
+cursor_fg = "#ffffff"
+cursor_border = "#6f6f6f"
+
+selection_bg = "#4e4e4e"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#262626",
+  "#ee5396",
+  "#42be65",
+  "#ffe97b",
+  "#33b1ff",
+  "#ff7eb6",
+  "#3ddbd9",
+  "#dde1e6",
+]
+
+brights = [
+  "#393939",
+  "#ee5396",
+  "#42be65",
+  "#ffe97b",
+  "#33b1ff",
+  "#ff7eb6",
+  "#3ddbd9",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Swamp Dark
+# Generated from Gogh's 'Swamp Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Swamp%20Dark.yml
+
+[metadata]
+name = "Gogh Swamp Dark"
+author = "Masroof Maindak (https://github.com/masroof-maindak)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#242015"
+foreground = "#d2c3a4"
+
+cursor_bg = "#d2c3a4"
+cursor_fg = "#242015"
+cursor_border = "#d2c3a4"
+
+selection_bg = "#4e4737"
+selection_fg = "#d2c3a4"
+
+ansi = [
+  "#242015",
+  "#db930d",
+  "#7a7653",
+  "#a82d56",
+  "#c1666b",
+  "#91506c",
+  "#db930d",
+  "#d2c3a4",
+]
+
+brights = [
+  "#5f4e41",
+  "#db930d",
+  "#7a7653",
+  "#a82d56",
+  "#c1666b",
+  "#91506c",
+  "#db930d",
+  "#f1e9d0",
+]

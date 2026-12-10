@@ -1,0 +1,41 @@
+# Color scheme: Gogh Idea
+# Generated from Gogh's 'Idea.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Idea.yml
+
+[metadata]
+name = "Gogh Idea"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202020"
+foreground = "#adadad"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#202020"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#424242"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#adadad",
+  "#fc5256",
+  "#98b61c",
+  "#ccb444",
+  "#437ee7",
+  "#9d74b0",
+  "#248887",
+  "#181818",
+]
+
+brights = [
+  "#ffffff",
+  "#fc7072",
+  "#98b61c",
+  "#ffff0b",
+  "#6c9ced",
+  "#fc7eff",
+  "#248887",
+  "#181818",
+]

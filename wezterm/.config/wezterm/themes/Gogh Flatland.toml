@@ -1,0 +1,41 @@
+# Color scheme: Gogh Flatland
+# Generated from Gogh's 'Flatland.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Flatland.yml
+
+[metadata]
+name = "Gogh Flatland"
+author = "realchaseadams (http://www.snip2code.com/Snippet/148193/Flatland-color-scheme-for-iTerm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1f21"
+foreground = "#b8dbef"
+
+cursor_bg = "#708284"
+cursor_fg = "#000000"
+cursor_border = "#708284"
+
+selection_bg = "#424c52"
+selection_fg = "#b8dbef"
+
+ansi = [
+  "#1d1d19",
+  "#f18339",
+  "#9fd364",
+  "#f4ef6d",
+  "#5096be",
+  "#695abc",
+  "#d63865",
+  "#ffffff",
+]
+
+brights = [
+  "#1d1d19",
+  "#d22a24",
+  "#a7d42c",
+  "#ff8949",
+  "#61b9d0",
+  "#695abc",
+  "#d63865",
+  "#ffffff",
+]

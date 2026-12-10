@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Lavender
+# Generated from Gogh's 'Base2Tone Lavender.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Lavender.yml
+
+[metadata]
+name = "Gogh Base2Tone Lavender"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#201d2a"
+foreground = "#9992b0"
+
+cursor_bg = "#b042ff"
+cursor_fg = "#000000"
+cursor_border = "#b042ff"
+
+selection_bg = "#3d394a"
+selection_fg = "#efebff"
+
+ansi = [
+  "#201d2a",
+  "#9375f5",
+  "#d294ff",
+  "#ecd1ff",
+  "#a286fd",
+  "#d294ff",
+  "#b5a0fe",
+  "#9992b0",
+]
+
+brights = [
+  "#625a7c",
+  "#dba8ff",
+  "#2c2839",
+  "#4b455f",
+  "#6e658b",
+  "#dcd2fe",
+  "#ca80ff",
+  "#efebff",
+]

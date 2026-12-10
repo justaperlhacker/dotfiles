@@ -1,0 +1,41 @@
+# Color scheme: Gogh Alien Blood
+# Generated from Gogh's 'Alien Blood.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Alien%20Blood.yml
+
+[metadata]
+name = "Gogh Alien Blood"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f1610"
+foreground = "#637d75"
+
+cursor_bg = "#73fa91"
+cursor_fg = "#0f1610"
+cursor_border = "#73fa91"
+
+selection_bg = "#232f28"
+selection_fg = "#73fa91"
+
+ansi = [
+  "#112616",
+  "#7f2b27",
+  "#2f7e25",
+  "#717f24",
+  "#2f6a7f",
+  "#47587f",
+  "#327f77",
+  "#647d75",
+]
+
+brights = [
+  "#3c4812",
+  "#e08009",
+  "#18e000",
+  "#bde000",
+  "#00aae0",
+  "#0058e0",
+  "#00e0c4",
+  "#73fa91",
+]

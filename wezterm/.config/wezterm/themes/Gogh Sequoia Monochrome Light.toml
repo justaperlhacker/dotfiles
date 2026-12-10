@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sequoia Monochrome Light
+# Generated from Gogh's 'Sequoia Monochrome Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sequoia%20Monochrome%20Light.yml
+
+[metadata]
+name = "Gogh Sequoia Monochrome Light"
+author = "Michael Andreuzza (https://github.com/michael-andreuzza)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#edeef2"
+foreground = "#282930"
+
+cursor_bg = "#565760"
+cursor_fg = "#edeef2"
+cursor_border = "#565760"
+
+selection_bg = "#d1d2d7"
+selection_fg = "#282930"
+
+ansi = [
+  "#d4d5dc",
+  "#525666",
+  "#2e3038",
+  "#50535e",
+  "#5f6370",
+  "#25262d",
+  "#454752",
+  "#282930",
+]
+
+brights = [
+  "#42434e",
+  "#525666",
+  "#2e3038",
+  "#50535e",
+  "#5f6370",
+  "#25262d",
+  "#454752",
+  "#282930",
+]

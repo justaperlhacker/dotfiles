@@ -1,0 +1,41 @@
+# Color scheme: Gogh Patina Dark
+# Generated from Gogh's 'Patina Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Patina%20Dark.yml
+
+[metadata]
+name = "Gogh Patina Dark"
+author = "lmarkmann (https://github.com/lmarkmann)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#dbd7ca"
+
+cursor_bg = "#dbd7ca"
+cursor_fg = "#121212"
+cursor_border = "#dbd7ca"
+
+selection_bg = "#42413e"
+selection_fg = "#dbd7ca"
+
+ansi = [
+  "#2e2e2e",
+  "#cb7676",
+  "#4d9375",
+  "#e6cc77",
+  "#6db3c2",
+  "#c98a7d",
+  "#5da9a7",
+  "#dbd7ca",
+]
+
+brights = [
+  "#585858",
+  "#cb7676",
+  "#4d9375",
+  "#e6cc77",
+  "#6db3c2",
+  "#c98a7d",
+  "#5da9a7",
+  "#dbd7ca",
+]

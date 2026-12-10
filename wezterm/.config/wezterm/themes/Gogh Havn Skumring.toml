@@ -1,0 +1,41 @@
+# Color scheme: Gogh Havn Skumring
+# Generated from Gogh's 'Havn Skumring.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Havn%20Skumring.yml
+
+[metadata]
+name = "Gogh Havn Skumring"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121521"
+foreground = "#d7dbea"
+
+cursor_bg = "#40786f"
+cursor_fg = "#fdf6e3"
+cursor_border = "#40786f"
+
+selection_bg = "#414551"
+selection_fg = "#d7dbea"
+
+ansi = [
+  "#262c45",
+  "#d96048",
+  "#7cab7f",
+  "#eeb64e",
+  "#5d6bef",
+  "#7a729a",
+  "#ca8cbe",
+  "#dde0ed",
+]
+
+brights = [
+  "#212840",
+  "#c47768",
+  "#8f9d90",
+  "#e4c693",
+  "#5d85c6",
+  "#967de7",
+  "#c57eb3",
+  "#fdf6e3",
+]

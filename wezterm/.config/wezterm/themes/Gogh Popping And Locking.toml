@@ -1,0 +1,41 @@
+# Color scheme: Gogh Popping And Locking
+# Generated from Gogh's 'Popping And Locking.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Popping%20And%20Locking.yml
+
+[metadata]
+name = "Gogh Popping And Locking"
+author = "Hedinn Eiriksson (https://github.com/hedinne)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181921"
+foreground = "#ebdbb2"
+
+cursor_bg = "#c7c7c7"
+cursor_fg = "#181921"
+cursor_border = "#c7c7c7"
+
+selection_bg = "#4b4844"
+selection_fg = "#ebdbb2"
+
+ansi = [
+  "#1d2021",
+  "#cc241d",
+  "#98971a",
+  "#d79921",
+  "#458588",
+  "#b16286",
+  "#689d6a",
+  "#a89984",
+]
+
+brights = [
+  "#928374",
+  "#f42c3e",
+  "#b8bb26",
+  "#fabd2f",
+  "#99c6ca",
+  "#d3869b",
+  "#7ec16e",
+  "#ebdbb2",
+]

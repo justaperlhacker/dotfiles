@@ -1,0 +1,41 @@
+# Color scheme: Gogh Linux Vt
+# Generated from Gogh's 'Linux Vt.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Linux%20Vt.yml
+
+[metadata]
+name = "Gogh Linux Vt"
+author = "j-c-m (https://github.com/j-c-m/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#aaaaaa"
+
+cursor_bg = "#aaaaaa"
+cursor_fg = "#000000"
+cursor_border = "#aaaaaa"
+
+selection_bg = "#292929"
+selection_fg = "#aaaaaa"
+
+ansi = [
+  "#000000",
+  "#aa0000",
+  "#00aa00",
+  "#ffff55",
+  "#5555ff",
+  "#ff55ff",
+  "#00aaaa",
+  "#aaaaaa",
+]
+
+brights = [
+  "#555555",
+  "#aa0000",
+  "#00aa00",
+  "#ffff55",
+  "#5555ff",
+  "#ff55ff",
+  "#00aaaa",
+  "#ffffff",
+]

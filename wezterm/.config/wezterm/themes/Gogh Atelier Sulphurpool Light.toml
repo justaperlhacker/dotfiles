@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Sulphurpool Light
+# Generated from Gogh's 'Atelier Sulphurpool Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Sulphurpool%20Light.yml
+
+[metadata]
+name = "Gogh Atelier Sulphurpool Light"
+author = "Bram de Haan (http://atelierbramdehaan.nl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f5f7ff"
+foreground = "#5e6687"
+
+cursor_bg = "#5e6687"
+cursor_fg = "#f5f7ff"
+cursor_border = "#5e6687"
+
+selection_bg = "#e0e3ee"
+selection_fg = "#202746"
+
+ansi = [
+  "#f5f7ff",
+  "#c94922",
+  "#ac9739",
+  "#c08b30",
+  "#3d8fd1",
+  "#6679cc",
+  "#22a2c9",
+  "#5e6687",
+]
+
+brights = [
+  "#898ea4",
+  "#c94922",
+  "#ac9739",
+  "#c08b30",
+  "#3d8fd1",
+  "#6679cc",
+  "#22a2c9",
+  "#202746",
+]

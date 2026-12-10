@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neowave
+# Generated from Gogh's 'Neowave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neowave.yml
+
+[metadata]
+name = "Gogh Neowave"
+author = "Everett Howard (neveretth)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161021"
+foreground = "#00ffff"
+
+cursor_bg = "#00ffff"
+cursor_fg = "#161021"
+cursor_border = "#00ffff"
+
+selection_bg = "#114956"
+selection_fg = "#00ffff"
+
+ansi = [
+  "#123e7c",
+  "#ff0000",
+  "#df00df",
+  "#ff7f00",
+  "#00ff00",
+  "#c11cd1",
+  "#0afdf6",
+  "#d7d7d5",
+]
+
+brights = [
+  "#1c61c2",
+  "#ff0000",
+  "#df00df",
+  "#ff7f00",
+  "#00ff00",
+  "#711c91",
+  "#0afdf6",
+  "#d7d7d5",
+]

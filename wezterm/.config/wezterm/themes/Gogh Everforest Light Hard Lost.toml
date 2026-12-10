@@ -1,0 +1,41 @@
+# Color scheme: Gogh Everforest Light Hard Lost
+# Generated from Gogh's 'Everforest Light Hard Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Everforest%20Light%20Hard%20Lost.yml
+
+[metadata]
+name = "Gogh Everforest Light Hard Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fffbef"
+foreground = "#5c6a72"
+
+cursor_bg = "#5c6a72"
+cursor_fg = "#fffbef"
+cursor_border = "#5c6a72"
+
+selection_bg = "#e8e7de"
+selection_fg = "#2e383c"
+
+ansi = [
+  "#5c6a72",
+  "#f85552",
+  "#8da101",
+  "#dfa000",
+  "#3a94c5",
+  "#df69ba",
+  "#35a77c",
+  "#dfddc8",
+]
+
+brights = [
+  "#2e383c",
+  "#e67e80",
+  "#a7c080",
+  "#dbbc7f",
+  "#7fbbb3",
+  "#d699b6",
+  "#83c092",
+  "#d3c6aa",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Rift
+# Generated from Gogh's 'Tempus Rift.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Rift.yml
+
+[metadata]
+name = "Gogh Tempus Rift"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#162c22"
+foreground = "#bbbcbc"
+
+cursor_bg = "#bbbcbc"
+cursor_fg = "#162c22"
+cursor_border = "#bbbcbc"
+
+selection_bg = "#3e4f47"
+selection_fg = "#bbbcbc"
+
+ansi = [
+  "#162c22",
+  "#c19904",
+  "#34b534",
+  "#7fad00",
+  "#30aeb0",
+  "#c8954c",
+  "#5fad8f",
+  "#ab9aa9",
+]
+
+brights = [
+  "#283431",
+  "#d2a634",
+  "#6ac134",
+  "#82bd00",
+  "#56bdad",
+  "#cca0ba",
+  "#10c480",
+  "#bbbcbc",
+]

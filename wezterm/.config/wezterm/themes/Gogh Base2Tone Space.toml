@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Space
+# Generated from Gogh's 'Base2Tone Space.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Space.yml
+
+[metadata]
+name = "Gogh Base2Tone Space"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#24242e"
+foreground = "#a1a1b5"
+
+cursor_bg = "#b25424"
+cursor_fg = "#ffffff"
+cursor_border = "#b25424"
+
+selection_bg = "#42424e"
+selection_fg = "#ebebff"
+
+ansi = [
+  "#24242e",
+  "#7676f4",
+  "#ec7336",
+  "#fe8c52",
+  "#767693",
+  "#ec7336",
+  "#8a8aad",
+  "#a1a1b5",
+]
+
+brights = [
+  "#5b5b76",
+  "#f37b3f",
+  "#333342",
+  "#515167",
+  "#737391",
+  "#cecee3",
+  "#e66e33",
+  "#ebebff",
+]

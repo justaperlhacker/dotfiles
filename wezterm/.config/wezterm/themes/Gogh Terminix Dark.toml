@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terminix Dark
+# Generated from Gogh's 'Terminix Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terminix%20Dark.yml
+
+[metadata]
+name = "Gogh Terminix Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#091116"
+foreground = "#868a8c"
+
+cursor_bg = "#868a8c"
+cursor_fg = "#091116"
+cursor_border = "#868a8c"
+
+selection_bg = "#272e32"
+selection_fg = "#c5c8c6"
+
+ansi = [
+  "#282a2e",
+  "#a54242",
+  "#a1b56c",
+  "#de935f",
+  "#225555",
+  "#85678f",
+  "#5e8d87",
+  "#777777",
+]
+
+brights = [
+  "#373b41",
+  "#c63535",
+  "#608360",
+  "#fa805a",
+  "#449da1",
+  "#ba8baf",
+  "#86c1b9",
+  "#c5c8c6",
+]

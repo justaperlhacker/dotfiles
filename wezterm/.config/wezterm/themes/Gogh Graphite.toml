@@ -1,0 +1,41 @@
+# Color scheme: Gogh Graphite
+# Generated from Gogh's 'Graphite.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Graphite.yml
+
+[metadata]
+name = "Gogh Graphite"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1e22"
+foreground = "#d2d6dc"
+
+cursor_bg = "#c4cedb"
+cursor_fg = "#1c1e22"
+cursor_border = "#c4cedb"
+
+selection_bg = "#484a4f"
+selection_fg = "#d2d6dc"
+
+ansi = [
+  "#15171a",
+  "#e58888",
+  "#a7c59f",
+  "#cec59d",
+  "#8db4d0",
+  "#baabcb",
+  "#a8c6d4",
+  "#b4b9c0",
+]
+
+brights = [
+  "#7e8590",
+  "#f19f9f",
+  "#b9d5b1",
+  "#cfba97",
+  "#a5c6de",
+  "#ccbedd",
+  "#bcd6e2",
+  "#eceff3",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Unikitty Reversible
+# Generated from Gogh's 'Unikitty Reversible.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Unikitty%20Reversible.yml
+
+[metadata]
+name = "Gogh Unikitty Reversible"
+author = "Josh W Lewis (@joshwlewis)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2e2a31"
+foreground = "#c3c2c4"
+
+cursor_bg = "#c3c2c4"
+cursor_fg = "#2e2a31"
+cursor_border = "#c3c2c4"
+
+selection_bg = "#524e54"
+selection_fg = "#c3c2c4"
+
+ansi = [
+  "#2e2a31",
+  "#d8137f",
+  "#17ad98",
+  "#dc8a0e",
+  "#7864fa",
+  "#b33ce8",
+  "#149bda",
+  "#c3c2c4",
+]
+
+brights = [
+  "#878589",
+  "#d8137f",
+  "#17ad98",
+  "#dc8a0e",
+  "#7864fa",
+  "#b33ce8",
+  "#149bda",
+  "#ffffff",
+]

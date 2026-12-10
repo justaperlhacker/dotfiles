@@ -1,0 +1,41 @@
+# Color scheme: Gogh Black Metal
+# Generated from Gogh's 'Black Metal.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Black%20Metal.yml
+
+[metadata]
+name = "Gogh Black Metal"
+author = "nooneknows (https://github.com/nooneknowspeter)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#c1c1c1"
+
+cursor_bg = "#c1c1c1"
+cursor_fg = "#000000"
+cursor_border = "#c1c1c1"
+
+selection_bg = "#2e2e2e"
+selection_fg = "#c1c1c1"
+
+ansi = [
+  "#000000",
+  "#486e6f",
+  "#dd9999",
+  "#a06666",
+  "#888888",
+  "#999999",
+  "#aaaaaa",
+  "#c1c1c1",
+]
+
+brights = [
+  "#404040",
+  "#486e6f",
+  "#dd9999",
+  "#a06666",
+  "#888888",
+  "#999999",
+  "#aaaaaa",
+  "#c1c1c1",
+]

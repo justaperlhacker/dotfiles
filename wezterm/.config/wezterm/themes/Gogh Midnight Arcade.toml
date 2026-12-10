@@ -1,0 +1,41 @@
+# Color scheme: Gogh Midnight Arcade
+# Generated from Gogh's 'Midnight Arcade.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Midnight%20Arcade.yml
+
+[metadata]
+name = "Gogh Midnight Arcade"
+author = "theebest.com (https://www.theebest.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b1220"
+foreground = "#f8fafc"
+
+cursor_bg = "#f8fafc"
+cursor_fg = "#0b1220"
+cursor_border = "#f8fafc"
+
+selection_bg = "#444a55"
+selection_fg = "#f8fafc"
+
+ansi = [
+  "#3f4550",
+  "#fb7185",
+  "#22c55e",
+  "#fbbf24",
+  "#60a5fa",
+  "#e879f9",
+  "#22d3ee",
+  "#b6c2d5",
+]
+
+brights = [
+  "#3d4452",
+  "#fc8d9d",
+  "#4ed17e",
+  "#fccb4b",
+  "#80b7fb",
+  "#ed94fa",
+  "#4edcf1",
+  "#f8fafc",
+]

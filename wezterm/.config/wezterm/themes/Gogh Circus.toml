@@ -1,0 +1,41 @@
+# Color scheme: Gogh Circus
+# Generated from Gogh's 'Circus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Circus.yml
+
+[metadata]
+name = "Gogh Circus"
+author = "Stephan Boyer and Esther Wang (https://github.com/stepchowfun)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#191919"
+foreground = "#a7a7a7"
+
+cursor_bg = "#a7a7a7"
+cursor_fg = "#191919"
+cursor_border = "#a7a7a7"
+
+selection_bg = "#3b3b3b"
+selection_fg = "#a7a7a7"
+
+ansi = [
+  "#191919",
+  "#dc657d",
+  "#84b97c",
+  "#c3ba63",
+  "#639ee4",
+  "#b888e2",
+  "#4bb1a7",
+  "#a7a7a7",
+]
+
+brights = [
+  "#5f5a60",
+  "#dc657d",
+  "#84b97c",
+  "#c3ba63",
+  "#639ee4",
+  "#b888e2",
+  "#4bb1a7",
+  "#ffffff",
+]

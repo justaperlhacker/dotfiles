@@ -1,0 +1,41 @@
+# Color scheme: Gogh Acid Lime
+# Generated from Gogh's 'Acid Lime.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Acid%20Lime.yml
+
+[metadata]
+name = "Gogh Acid Lime"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#080c05"
+foreground = "#d4efbc"
+
+cursor_bg = "#c2ff33"
+cursor_fg = "#080c05"
+cursor_border = "#c2ff33"
+
+selection_bg = "#394231"
+selection_fg = "#d4efbc"
+
+ansi = [
+  "#131d0c",
+  "#ff3344",
+  "#97e63c",
+  "#eeff5c",
+  "#4deca0",
+  "#a6ff6b",
+  "#50ffb4",
+  "#bfe0a4",
+]
+
+brights = [
+  "#4a6b36",
+  "#ff3344",
+  "#97e63c",
+  "#dbff45",
+  "#4deca0",
+  "#a6ff6b",
+  "#50ffb4",
+  "#d4efbc",
+]

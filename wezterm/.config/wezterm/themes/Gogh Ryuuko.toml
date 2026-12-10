@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ryuuko
+# Generated from Gogh's 'Ryuuko.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ryuuko.yml
+
+[metadata]
+name = "Gogh Ryuuko"
+author = "dylanaraps (https://github.com/dylanaraps)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c3941"
+foreground = "#ececec"
+
+cursor_bg = "#ececec"
+cursor_fg = "#2c3941"
+cursor_border = "#ececec"
+
+selection_bg = "#5a646a"
+selection_fg = "#ececec"
+
+ansi = [
+  "#2c3941",
+  "#865f5b",
+  "#66907d",
+  "#b1a990",
+  "#6a8e95",
+  "#b18a73",
+  "#88b2ac",
+  "#ececec",
+]
+
+brights = [
+  "#5d7079",
+  "#865f5b",
+  "#66907d",
+  "#b1a990",
+  "#6a8e95",
+  "#b18a73",
+  "#88b2ac",
+  "#ececec",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Primer Dark
+# Generated from Gogh's 'Primer Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Primer%20Dark.yml
+
+[metadata]
+name = "Gogh Primer Dark"
+author = "Jimmy Lin"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#010409"
+foreground = "#b1bac4"
+
+cursor_bg = "#b1bac4"
+cursor_fg = "#010409"
+cursor_border = "#b1bac4"
+
+selection_bg = "#2b3036"
+selection_fg = "#b1bac4"
+
+ansi = [
+  "#010409",
+  "#ff7b72",
+  "#3fb950",
+  "#d29922",
+  "#58a6ff",
+  "#f778ba",
+  "#a5d6ff",
+  "#b1bac4",
+]
+
+brights = [
+  "#484f58",
+  "#ff7b72",
+  "#3fb950",
+  "#d29922",
+  "#58a6ff",
+  "#f778ba",
+  "#a5d6ff",
+  "#f0f6fc",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oxide
+# Generated from Gogh's 'Oxide.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oxide.yml
+
+[metadata]
+name = "Gogh Oxide"
+author = "jakmaz (https://github.com/jakmaz)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161616"
+foreground = "#cecece"
+
+cursor_bg = "#cecece"
+cursor_fg = "#161616"
+cursor_border = "#cecece"
+
+selection_bg = "#424242"
+selection_fg = "#cecece"
+
+ansi = [
+  "#262626",
+  "#ed756e",
+  "#5bb661",
+  "#c39900",
+  "#3ba6f5",
+  "#968ff7",
+  "#00baaa",
+  "#cecece",
+]
+
+brights = [
+  "#8f8f8f",
+  "#ff9890",
+  "#7bd77f",
+  "#e3b831",
+  "#6fc6ff",
+  "#b5b2ff",
+  "#00dcca",
+  "#dedede",
+]

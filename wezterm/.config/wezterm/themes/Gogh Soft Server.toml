@@ -1,0 +1,41 @@
+# Color scheme: Gogh Soft Server
+# Generated from Gogh's 'Soft Server.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Soft%20Server.yml
+
+[metadata]
+name = "Gogh Soft Server"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#242626"
+foreground = "#99a3a2"
+
+cursor_bg = "#d2e0de"
+cursor_fg = "#242626"
+cursor_border = "#d2e0de"
+
+selection_bg = "#404444"
+selection_fg = "#d2e0de"
+
+ansi = [
+  "#000000",
+  "#a2686a",
+  "#9aa56a",
+  "#a3906a",
+  "#6b8fa3",
+  "#6a71a3",
+  "#6ba58f",
+  "#99a3a2",
+]
+
+brights = [
+  "#666c6c",
+  "#dd5c60",
+  "#bfdf55",
+  "#deb360",
+  "#62b1df",
+  "#606edf",
+  "#64e39c",
+  "#d2e0de",
+]

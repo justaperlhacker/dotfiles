@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Half Dark
+# Generated from Gogh's 'One Half Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Half%20Dark.yml
+
+[metadata]
+name = "Gogh One Half Dark"
+author = "sonph (https://github.com/sonph)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282c34"
+foreground = "#dcdfe4"
+
+cursor_bg = "#a3b3cc"
+cursor_fg = "#282c34"
+cursor_border = "#a3b3cc"
+
+selection_bg = "#53575e"
+selection_fg = "#dcdfe4"
+
+ansi = [
+  "#282c34",
+  "#e06c75",
+  "#98c379",
+  "#e5c07b",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#dcdfe4",
+]
+
+brights = [
+  "#5d677a",
+  "#e06c75",
+  "#98c379",
+  "#e5c07b",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#dcdfe4",
+]

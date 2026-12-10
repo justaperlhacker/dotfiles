@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dark Pride
+# Generated from Gogh's 'Dark Pride.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dark%20Pride.yml
+
+[metadata]
+name = "Gogh Dark Pride"
+author = "apathyrecharge"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d0d1b"
+foreground = "#ccccce"
+
+cursor_bg = "#ccccce"
+cursor_fg = "#0d0d1b"
+cursor_border = "#ccccce"
+
+selection_bg = "#3b3b46"
+selection_fg = "#ccccce"
+
+ansi = [
+  "#282828",
+  "#ca1444",
+  "#789aba",
+  "#b3879f",
+  "#94469b",
+  "#cb6fa1",
+  "#fb6e93",
+  "#cf98c1",
+]
+
+brights = [
+  "#98218e",
+  "#cb515d",
+  "#5a87b1",
+  "#9c61ab",
+  "#9a77b1",
+  "#f2a297",
+  "#f4436f",
+  "#ebdbb2",
+]

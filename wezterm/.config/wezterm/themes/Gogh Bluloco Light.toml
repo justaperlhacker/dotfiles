@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bluloco Light
+# Generated from Gogh's 'Bluloco Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bluloco%20Light.yml
+
+[metadata]
+name = "Gogh Bluloco Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f9f9f9"
+foreground = "#373a41"
+
+cursor_bg = "#f32759"
+cursor_fg = "#000000"
+cursor_border = "#f32759"
+
+selection_bg = "#dededf"
+selection_fg = "#373a41"
+
+ansi = [
+  "#373a41",
+  "#d52753",
+  "#23974a",
+  "#df631c",
+  "#275fe4",
+  "#823ff1",
+  "#27618d",
+  "#babbc2",
+]
+
+brights = [
+  "#676a77",
+  "#ff6480",
+  "#3cbc66",
+  "#c5a332",
+  "#0099e1",
+  "#ce33c0",
+  "#6d93bb",
+  "#d3d3d3",
+]

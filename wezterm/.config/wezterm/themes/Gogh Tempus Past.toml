@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Past
+# Generated from Gogh's 'Tempus Past.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Past.yml
+
+[metadata]
+name = "Gogh Tempus Past"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f3f2f4"
+foreground = "#53545b"
+
+cursor_bg = "#53545b"
+cursor_fg = "#f3f2f4"
+cursor_border = "#53545b"
+
+selection_bg = "#dddcdf"
+selection_fg = "#53545b"
+
+ansi = [
+  "#53545b",
+  "#c00c50",
+  "#0a7040",
+  "#a6403a",
+  "#1763aa",
+  "#b02874",
+  "#096a83",
+  "#eae2de",
+]
+
+brights = [
+  "#80565d",
+  "#bd3133",
+  "#337243",
+  "#8d554a",
+  "#5559bb",
+  "#b022a7",
+  "#07707a",
+  "#f3f2f4",
+]

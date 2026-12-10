@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Dawn
+# Generated from Gogh's 'Tempus Dawn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Dawn.yml
+
+[metadata]
+name = "Gogh Tempus Dawn"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#eff0f2"
+foreground = "#4a4b4e"
+
+cursor_bg = "#4a4b4e"
+cursor_fg = "#eff0f2"
+cursor_border = "#4a4b4e"
+
+selection_bg = "#d8d9db"
+selection_fg = "#4a4b4e"
+
+ansi = [
+  "#4a4b4e",
+  "#a32a3a",
+  "#206620",
+  "#745300",
+  "#4b529a",
+  "#8d377e",
+  "#086784",
+  "#dee2e0",
+]
+
+brights = [
+  "#676364",
+  "#a64822",
+  "#187408",
+  "#8b590a",
+  "#5c59b2",
+  "#8e45a8",
+  "#3f649c",
+  "#eff0f2",
+]

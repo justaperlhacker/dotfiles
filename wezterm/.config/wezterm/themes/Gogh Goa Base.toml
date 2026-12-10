@@ -1,0 +1,41 @@
+# Color scheme: Gogh Goa Base
+# Generated from Gogh's 'Goa Base.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Goa%20Base.yml
+
+[metadata]
+name = "Gogh Goa Base"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2f0033"
+foreground = "#f6ed00"
+
+cursor_bg = "#f6ed00"
+cursor_fg = "#2f0033"
+cursor_border = "#f6ed00"
+
+selection_bg = "#5f3927"
+selection_fg = "#f6ed00"
+
+ansi = [
+  "#880041",
+  "#f78000",
+  "#249000",
+  "#f40000",
+  "#000482",
+  "#f43bff",
+  "#3affff",
+  "#000000",
+]
+
+brights = [
+  "#411a6d",
+  "#f800e1",
+  "#5743ff",
+  "#ea00d7",
+  "#b90003",
+  "#9a5952",
+  "#c8f9f3",
+  "#f5f4fb",
+]

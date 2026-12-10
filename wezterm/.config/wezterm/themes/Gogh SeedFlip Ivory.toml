@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Ivory
+# Generated from Gogh's 'SeedFlip Ivory.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Ivory.yml
+
+[metadata]
+name = "Gogh SeedFlip Ivory"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#0a2540"
+
+cursor_bg = "#635bff"
+cursor_fg = "#ffffff"
+cursor_border = "#635bff"
+
+selection_bg = "#dde0e4"
+selection_fg = "#0a2540"
+
+ansi = [
+  "#d9d9d9",
+  "#bd0f0f",
+  "#0fbd49",
+  "#bda00f",
+  "#0f58bd",
+  "#bd0fbd",
+  "#0fbdbd",
+  "#07182a",
+]
+
+brights = [
+  "#b3b3b3",
+  "#ee2b2b",
+  "#12d452",
+  "#e1c01e",
+  "#2b7cee",
+  "#ee2bee",
+  "#12d4d4",
+  "#0a2540",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chameleon
+# Generated from Gogh's 'Chameleon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chameleon.yml
+
+[metadata]
+name = "Gogh Chameleon"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c2c2c"
+foreground = "#dedede"
+
+cursor_bg = "#dedede"
+cursor_fg = "#2c2c2c"
+cursor_border = "#dedede"
+
+selection_bg = "#575757"
+selection_fg = "#dedede"
+
+ansi = [
+  "#2c2c2c",
+  "#cc231c",
+  "#689d69",
+  "#d79922",
+  "#366b71",
+  "#4e5165",
+  "#458587",
+  "#c8bb97",
+]
+
+brights = [
+  "#777777",
+  "#cc231c",
+  "#689d69",
+  "#d79922",
+  "#366b71",
+  "#4e5165",
+  "#458587",
+  "#c8bb97",
+]

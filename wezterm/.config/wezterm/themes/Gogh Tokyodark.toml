@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyodark
+# Generated from Gogh's 'Tokyodark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyodark.yml
+
+[metadata]
+name = "Gogh Tokyodark"
+author = "Jamy Golden, Based on Tokyodark.nvim (https://github.com/JamyGolden)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#11121d"
+foreground = "#a0a8cd"
+
+cursor_bg = "#a0a8cd"
+cursor_fg = "#11121d"
+cursor_border = "#a0a8cd"
+
+selection_bg = "#333647"
+selection_fg = "#a0a8cd"
+
+ansi = [
+  "#11121d",
+  "#ee6d85",
+  "#95c561",
+  "#d7a65f",
+  "#7199ee",
+  "#a485dd",
+  "#9fbbf3",
+  "#a0a8cd",
+]
+
+brights = [
+  "#353945",
+  "#ee6d85",
+  "#95c561",
+  "#d7a65f",
+  "#7199ee",
+  "#a485dd",
+  "#9fbbf3",
+  "#bcc2dc",
+]

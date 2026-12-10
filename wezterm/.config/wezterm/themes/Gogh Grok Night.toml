@@ -1,0 +1,41 @@
+# Color scheme: Gogh Grok Night
+# Generated from Gogh's 'Grok Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Grok%20Night.yml
+
+[metadata]
+name = "Gogh Grok Night"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141414"
+foreground = "#e1e1e1"
+
+cursor_bg = "#e0af68"
+cursor_fg = "#141414"
+cursor_border = "#e0af68"
+
+selection_bg = "#454545"
+selection_fg = "#e1e1e1"
+
+ansi = [
+  "#0a0a0a",
+  "#f7768e",
+  "#9ece6a",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#c8c8c8",
+]
+
+brights = [
+  "#6c6c6c",
+  "#f7768e",
+  "#9ece6a",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#e1e1e1",
+]

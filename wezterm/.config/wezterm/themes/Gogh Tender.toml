@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tender
+# Generated from Gogh's 'Tender.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tender.yml
+
+[metadata]
+name = "Gogh Tender"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282828"
+foreground = "#eeeeee"
+
+cursor_bg = "#eeeeee"
+cursor_fg = "#282828"
+cursor_border = "#eeeeee"
+
+selection_bg = "#585858"
+selection_fg = "#eeeeee"
+
+ansi = [
+  "#1d1d1d",
+  "#c5152f",
+  "#c9d05c",
+  "#ffc24b",
+  "#b3deef",
+  "#d3b987",
+  "#73cef4",
+  "#eeeeee",
+]
+
+brights = [
+  "#323232",
+  "#f43753",
+  "#d9e066",
+  "#facc72",
+  "#c0eafb",
+  "#efd093",
+  "#a1d6ec",
+  "#ffffff",
+]

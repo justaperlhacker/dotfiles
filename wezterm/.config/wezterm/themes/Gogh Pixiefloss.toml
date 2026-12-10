@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pixiefloss
+# Generated from Gogh's 'Pixiefloss.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pixiefloss.yml
+
+[metadata]
+name = "Gogh Pixiefloss"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#241f33"
+foreground = "#d1cae8"
+
+cursor_bg = "#d1cae8"
+cursor_fg = "#241f33"
+cursor_border = "#d1cae8"
+
+selection_bg = "#4e485e"
+selection_fg = "#d1cae8"
+
+ansi = [
+  "#2f2942",
+  "#ff857f",
+  "#48b685",
+  "#e6c000",
+  "#ae81ff",
+  "#ef6155",
+  "#c2ffdf",
+  "#f8f8f2",
+]
+
+brights = [
+  "#75507b",
+  "#f1568e",
+  "#5adba2",
+  "#d5a425",
+  "#c5a3ff",
+  "#ef6155",
+  "#c2ffff",
+  "#f8f8f0",
+]

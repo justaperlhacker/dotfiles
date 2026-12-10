@@ -1,0 +1,41 @@
+# Color scheme: Gogh Unikitty
+# Generated from Gogh's 'Unikitty.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Unikitty.yml
+
+[metadata]
+name = "Gogh Unikitty"
+author = "jakebathman (https://github.com/jakebathman)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ff8cd9"
+foreground = "#0b0b0b"
+
+cursor_bg = "#bafc8b"
+cursor_fg = "#0c0c0c"
+cursor_border = "#bafc8b"
+
+selection_bg = "#dd7abc"
+selection_fg = "#0b0b0b"
+
+ansi = [
+  "#0c0c0c",
+  "#a80f20",
+  "#bafc8b",
+  "#eedf4b",
+  "#145fcd",
+  "#ff36a2",
+  "#6bd1bc",
+  "#e2d7e1",
+]
+
+brights = [
+  "#434343",
+  "#d91329",
+  "#d3ffaf",
+  "#ffef50",
+  "#0075ea",
+  "#fdd5e5",
+  "#79ecd5",
+  "#fff3fe",
+]

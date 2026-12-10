@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chalkby
+# Generated from Gogh's 'Chalkby.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chalkby.yml
+
+[metadata]
+name = "Gogh Chalkby"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f2d2d"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#1f2d2d"
+cursor_border = "#ffffff"
+
+selection_bg = "#555f5f"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#2e3436",
+  "#ffb0b0",
+  "#c8ff9b",
+  "#fffca4",
+  "#6f9ceb",
+  "#9395d3",
+  "#bdeaff",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#ffb0b0",
+  "#c8ff9b",
+  "#fffca4",
+  "#6f9ceb",
+  "#9395d3",
+  "#bdeaff",
+  "#eeeeec",
+]

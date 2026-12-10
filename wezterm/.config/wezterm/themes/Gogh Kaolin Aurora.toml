@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kaolin Aurora
+# Generated from Gogh's 'Kaolin Aurora.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kaolin%20Aurora.yml
+
+[metadata]
+name = "Gogh Kaolin Aurora"
+author = "Ogden Webb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#14191e"
+foreground = "#e6e6e8"
+
+cursor_bg = "#e6e6e8"
+cursor_fg = "#14191e"
+cursor_border = "#e6e6e8"
+
+selection_bg = "#464a4e"
+selection_fg = "#e6e6e8"
+
+ansi = [
+  "#14191e",
+  "#e55c7a",
+  "#31e183",
+  "#f5c791",
+  "#4ca6e8",
+  "#9d81ba",
+  "#49bdb0",
+  "#e6e6e8",
+]
+
+brights = [
+  "#454459",
+  "#cd5c60",
+  "#7cf083",
+  "#dbac66",
+  "#91b9c7",
+  "#6e6884",
+  "#0d9c94",
+  "#f2f2f2",
+]

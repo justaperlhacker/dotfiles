@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gogh
+# Generated from Gogh's 'Gogh.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gogh.yml
+
+[metadata]
+name = "Gogh Gogh"
+author = "Gogh (https://github.com/Gogh-Co/Gogh)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d1926"
+foreground = "#ecf0f1"
+
+cursor_bg = "#ecf0f1"
+cursor_fg = "#0d1926"
+cursor_border = "#ecf0f1"
+
+selection_bg = "#434d57"
+selection_fg = "#ecf0f1"
+
+ansi = [
+  "#243342",
+  "#c54133",
+  "#27ae60",
+  "#edb20a",
+  "#2479d0",
+  "#7d3ea0",
+  "#1d8579",
+  "#c9cccd",
+]
+
+brights = [
+  "#34495e",
+  "#e74c3c",
+  "#2ecc71",
+  "#f1c40f",
+  "#3498db",
+  "#9b59b6",
+  "#2aa198",
+  "#ecf0f1",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh SilkCircuit Vibrant
+# Generated from Gogh's 'SilkCircuit Vibrant.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SilkCircuit%20Vibrant.yml
+
+[metadata]
+name = "Gogh SilkCircuit Vibrant"
+author = "Stefanie Jane (https://github.com/hyperb1iss/silkcircuit)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f0c1a"
+foreground = "#f8f8f2"
+
+cursor_bg = "#00ffcc"
+cursor_fg = "#0f0c1a"
+cursor_border = "#00ffcc"
+
+selection_bg = "#47454e"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#0f0c1a",
+  "#ff3366",
+  "#00ff66",
+  "#ffcc00",
+  "#6699ff",
+  "#ff00cc",
+  "#00ffcc",
+  "#f8f8f2",
+]
+
+brights = [
+  "#728989",
+  "#ff6677",
+  "#66ff99",
+  "#ffff66",
+  "#88aaff",
+  "#ff66ff",
+  "#00ffff",
+  "#ffffff",
+]

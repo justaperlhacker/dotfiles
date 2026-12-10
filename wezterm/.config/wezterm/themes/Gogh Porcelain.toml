@@ -1,0 +1,41 @@
+# Color scheme: Gogh Porcelain
+# Generated from Gogh's 'Porcelain.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Porcelain.yml
+
+[metadata]
+name = "Gogh Porcelain"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbfbfd"
+foreground = "#2a2e37"
+
+cursor_bg = "#0054d1"
+cursor_fg = "#fbfbfd"
+cursor_border = "#0054d1"
+
+selection_bg = "#dedee1"
+selection_fg = "#2a2e37"
+
+ansi = [
+  "#2a2e37",
+  "#c60018",
+  "#157424",
+  "#855700",
+  "#004cc8",
+  "#761bc3",
+  "#006873",
+  "#5a6170",
+]
+
+brights = [
+  "#828896",
+  "#d60027",
+  "#1b842d",
+  "#af2700",
+  "#005bdb",
+  "#862ad2",
+  "#007f8f",
+  "#1b1e25",
+]

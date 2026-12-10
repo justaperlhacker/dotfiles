@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nanosecond
+# Generated from Gogh's 'Nanosecond.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nanosecond.yml
+
+[metadata]
+name = "Gogh Nanosecond"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#112233"
+foreground = "#fafafa"
+
+cursor_bg = "#fafafa"
+cursor_fg = "#112233"
+cursor_border = "#fafafa"
+
+selection_bg = "#495663"
+selection_fg = "#fafafa"
+
+ansi = [
+  "#000000",
+  "#ff0000",
+  "#00aa00",
+  "#ffaa00",
+  "#00aaff",
+  "#ff00ff",
+  "#00aaaa",
+  "#aaaaaa",
+]
+
+brights = [
+  "#555555",
+  "#ff5555",
+  "#80ff80",
+  "#ffff80",
+  "#aaccff",
+  "#ffaaff",
+  "#80ffff",
+  "#ffffff",
+]

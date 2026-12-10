@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mirage
+# Generated from Gogh's 'Mirage.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mirage.yml
+
+[metadata]
+name = "Gogh Mirage"
+author = "Tristan Remy (https://github.com/tristanremy/mirage)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b2738"
+foreground = "#a6b2c0"
+
+cursor_bg = "#ddb3ff"
+cursor_fg = "#1b2738"
+cursor_border = "#ddb3ff"
+
+selection_bg = "#3c4859"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#011627",
+  "#ff9999",
+  "#85cc95",
+  "#ffd700",
+  "#7fb5ff",
+  "#ddb3ff",
+  "#21c7a8",
+  "#ffffff",
+]
+
+brights = [
+  "#575656",
+  "#ff9999",
+  "#85cc95",
+  "#ffd700",
+  "#7fb5ff",
+  "#ddb3ff",
+  "#85cc95",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh JetBrains Islands Dark
+# Generated from Gogh's 'JetBrains Islands Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/JetBrains%20Islands%20Dark.yml
+
+[metadata]
+name = "Gogh JetBrains Islands Dark"
+author = "ch1re (https://github.com/bbeny123)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#191a1c"
+foreground = "#bcbec4"
+
+cursor_bg = "#ced0d6"
+cursor_fg = "#191a1c"
+cursor_border = "#ced0d6"
+
+selection_bg = "#404144"
+selection_fg = "#bcbec4"
+
+ansi = [
+  "#191a1c",
+  "#f75464",
+  "#6aab73",
+  "#cf8e6d",
+  "#56a8f5",
+  "#c77dbb",
+  "#2aacb8",
+  "#bcbec4",
+]
+
+brights = [
+  "#7a7e85",
+  "#f57e84",
+  "#6db083",
+  "#f0ac81",
+  "#548af7",
+  "#b189f5",
+  "#16baac",
+  "#ffffff",
+]

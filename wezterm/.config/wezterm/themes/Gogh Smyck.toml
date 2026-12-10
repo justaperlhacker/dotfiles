@@ -1,0 +1,41 @@
+# Color scheme: Gogh Smyck
+# Generated from Gogh's 'Smyck.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Smyck.yml
+
+[metadata]
+name = "Gogh Smyck"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1b1b"
+foreground = "#f7f7f7"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#1b1b1b"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#505050"
+selection_fg = "#f7f7f7"
+
+ansi = [
+  "#000000",
+  "#b84131",
+  "#7da900",
+  "#c4a500",
+  "#62a3c4",
+  "#ba8acc",
+  "#207383",
+  "#a1a1a1",
+]
+
+brights = [
+  "#7a7a7a",
+  "#d6837c",
+  "#c4f137",
+  "#fee14d",
+  "#8dcff0",
+  "#f79aff",
+  "#6ad9cf",
+  "#f7f7f7",
+]

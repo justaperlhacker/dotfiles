@@ -1,0 +1,41 @@
+# Color scheme: Gogh Breeze
+# Generated from Gogh's 'Breeze.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Breeze.yml
+
+[metadata]
+name = "Gogh Breeze"
+author = "KDE (https://kde.org)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#31363b"
+foreground = "#eff0f1"
+
+cursor_bg = "#eff0f1"
+cursor_fg = "#31363b"
+cursor_border = "#eff0f1"
+
+selection_bg = "#5f6367"
+selection_fg = "#eff0f1"
+
+ansi = [
+  "#31363b",
+  "#ed1515",
+  "#11d116",
+  "#f67400",
+  "#1d99f3",
+  "#9b59b6",
+  "#1abc9c",
+  "#eff0f1",
+]
+
+brights = [
+  "#7f8c8d",
+  "#c0392b",
+  "#1cdc9a",
+  "#fdbc4b",
+  "#3daee9",
+  "#8e44ad",
+  "#16a085",
+  "#fcfcfc",
+]

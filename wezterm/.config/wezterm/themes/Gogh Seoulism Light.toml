@@ -1,0 +1,41 @@
+# Color scheme: Gogh Seoulism Light
+# Generated from Gogh's 'Seoulism Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Seoulism%20Light.yml
+
+[metadata]
+name = "Gogh Seoulism Light"
+author = "Lee Yunjin (https://oborona.zip)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafaf7"
+foreground = "#101114"
+
+cursor_bg = "#808080"
+cursor_fg = "#101114"
+cursor_border = "#808080"
+
+selection_bg = "#d9d9d7"
+selection_fg = "#101114"
+
+ansi = [
+  "#101114",
+  "#c83024",
+  "#108c76",
+  "#c46e0a",
+  "#244cc8",
+  "#8040d2",
+  "#1880b4",
+  "#c8c8c4",
+]
+
+brights = [
+  "#5a5c64",
+  "#e24e42",
+  "#1ea68c",
+  "#de8a1e",
+  "#466ce2",
+  "#9e62e4",
+  "#3298cc",
+  "#ecece9",
+]

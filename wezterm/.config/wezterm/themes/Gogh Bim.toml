@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bim
+# Generated from Gogh's 'Bim.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bim.yml
+
+[metadata]
+name = "Gogh Bim"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#012849"
+foreground = "#a9bed8"
+
+cursor_bg = "#a9bed8"
+cursor_fg = "#012849"
+cursor_border = "#a9bed8"
+
+selection_bg = "#294c6b"
+selection_fg = "#a9bed8"
+
+ansi = [
+  "#2c2423",
+  "#f557a0",
+  "#a9ee55",
+  "#f5a255",
+  "#5ea2ec",
+  "#a957ec",
+  "#5eeea0",
+  "#918988",
+]
+
+brights = [
+  "#918988",
+  "#f579b2",
+  "#bbee78",
+  "#f5b378",
+  "#81b3ec",
+  "#bb79ec",
+  "#81eeb2",
+  "#f5eeec",
+]

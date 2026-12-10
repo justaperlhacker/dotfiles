@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aubade
+# Generated from Gogh's 'Aubade.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aubade.yml
+
+[metadata]
+name = "Gogh Aubade"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbf6fb"
+foreground = "#3a3340"
+
+cursor_bg = "#ae3f84"
+cursor_fg = "#fbf6fb"
+cursor_border = "#ae3f84"
+
+selection_bg = "#e0dbe1"
+selection_fg = "#3a3340"
+
+ansi = [
+  "#33293f",
+  "#c0303a",
+  "#2e7d6e",
+  "#8c610c",
+  "#4a3cc0",
+  "#8a4bc0",
+  "#ae3f84",
+  "#b2b2b2",
+]
+
+brights = [
+  "#9a8fa8",
+  "#c0303a",
+  "#2e7d6e",
+  "#ae3f84",
+  "#4a3cc0",
+  "#d8b670",
+  "#ae3f84",
+  "#3a3340",
+]

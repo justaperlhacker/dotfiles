@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ultra Dark
+# Generated from Gogh's 'Ultra Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ultra%20Dark.yml
+
+[metadata]
+name = "Gogh Ultra Dark"
+author = "Kasper (https://github.com/Kasper-Liu)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#fefefe"
+cursor_fg = "#000000"
+cursor_border = "#fefefe"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#f07178",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#cccccc",
+]
+
+brights = [
+  "#333333",
+  "#f6a9ae",
+  "#dbf1ba",
+  "#ffdfa6",
+  "#b4ccff",
+  "#ddbdf2",
+  "#b8eaff",
+  "#ffffff",
+]

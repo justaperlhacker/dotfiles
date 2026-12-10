@@ -1,0 +1,41 @@
+# Color scheme: Gogh novmbr
+# Generated from Gogh's 'novmbr.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/novmbr.yml
+
+[metadata]
+name = "Gogh novmbr"
+author = "dkeg (https://github.com/dkeg/crayolo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#231d1a"
+foreground = "#c4b9ad"
+
+cursor_bg = "#c4b9ad"
+cursor_fg = "#231d1a"
+cursor_border = "#c4b9ad"
+
+selection_bg = "#4a423d"
+selection_fg = "#c4b9ad"
+
+ansi = [
+  "#282a2e",
+  "#97673d",
+  "#a0ac68",
+  "#c6a869",
+  "#457b7b",
+  "#ae8b72",
+  "#5e867f",
+  "#c4b9ad",
+]
+
+brights = [
+  "#4e423b",
+  "#97673d",
+  "#a0ac68",
+  "#c6a869",
+  "#457b7b",
+  "#ae8b72",
+  "#5e867f",
+  "#c4b9ad",
+]

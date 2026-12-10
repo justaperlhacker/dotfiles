@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Fugit
+# Generated from Gogh's 'Tempus Fugit.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Fugit.yml
+
+[metadata]
+name = "Gogh Tempus Fugit"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fff5f3"
+foreground = "#4d595f"
+
+cursor_bg = "#4d595f"
+cursor_fg = "#fff5f3"
+cursor_border = "#4d595f"
+
+selection_bg = "#e6dfde"
+selection_fg = "#4d595f"
+
+ansi = [
+  "#4d595f",
+  "#c61a14",
+  "#357200",
+  "#825e00",
+  "#1666b0",
+  "#a83884",
+  "#007072",
+  "#efe6e4",
+]
+
+brights = [
+  "#796271",
+  "#b93f1a",
+  "#437520",
+  "#985900",
+  "#485adf",
+  "#a234c0",
+  "#00756a",
+  "#fff5f3",
+]

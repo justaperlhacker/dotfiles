@@ -1,0 +1,41 @@
+# Color scheme: Gogh Apprentice
+# Generated from Gogh's 'Apprentice.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Apprentice.yml
+
+[metadata]
+name = "Gogh Apprentice"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262626"
+foreground = "#bcbcbc"
+
+cursor_bg = "#bcbcbc"
+cursor_fg = "#262626"
+cursor_border = "#bcbcbc"
+
+selection_bg = "#4a4a4a"
+selection_fg = "#bcbcbc"
+
+ansi = [
+  "#1c1c1c",
+  "#af5f5f",
+  "#5f875f",
+  "#87875f",
+  "#5f87af",
+  "#5f5f87",
+  "#5f8787",
+  "#6c6c6c",
+]
+
+brights = [
+  "#444444",
+  "#ff8700",
+  "#87af87",
+  "#ffffaf",
+  "#8fafd7",
+  "#8787af",
+  "#5fafaf",
+  "#ffffff",
+]

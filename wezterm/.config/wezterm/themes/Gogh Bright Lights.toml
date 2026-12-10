@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bright Lights
+# Generated from Gogh's 'Bright Lights.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bright%20Lights.yml
+
+[metadata]
+name = "Gogh Bright Lights"
+author = "tw15egan (https://github.com/tw15egan)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#191919"
+foreground = "#b3c9d7"
+
+cursor_bg = "#f34b00"
+cursor_fg = "#191919"
+cursor_border = "#f34b00"
+
+selection_bg = "#3e4347"
+selection_fg = "#b3c9d7"
+
+ansi = [
+  "#191919",
+  "#ff355b",
+  "#b7e876",
+  "#ffc251",
+  "#76d4ff",
+  "#ba76e7",
+  "#6cbfb5",
+  "#c2c8d7",
+]
+
+brights = [
+  "#191919",
+  "#ff355b",
+  "#b7e876",
+  "#ffc251",
+  "#76d5ff",
+  "#ba76e7",
+  "#6cbfb5",
+  "#c2c8d7",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Classic
+# Generated from Gogh's 'Tempus Classic.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Classic.yml
+
+[metadata]
+name = "Gogh Tempus Classic"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232323"
+foreground = "#aeadaf"
+
+cursor_bg = "#aeadaf"
+cursor_fg = "#232323"
+cursor_border = "#aeadaf"
+
+selection_bg = "#444445"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#232323",
+  "#d4823d",
+  "#8c9e3d",
+  "#b1942b",
+  "#6e9cb0",
+  "#b58d88",
+  "#6da280",
+  "#949d9f",
+]
+
+brights = [
+  "#312e30",
+  "#d0913d",
+  "#96a42d",
+  "#a8a030",
+  "#8e9cc0",
+  "#d58888",
+  "#7aa880",
+  "#aeadaf",
+]

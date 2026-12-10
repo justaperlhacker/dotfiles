@@ -1,0 +1,41 @@
+# Color scheme: Gogh Midnight Haze
+# Generated from Gogh's 'Midnight Haze.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Midnight%20Haze.yml
+
+[metadata]
+name = "Gogh Midnight Haze"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0c16"
+foreground = "#d8dee9"
+
+cursor_bg = "#d8dee9"
+cursor_fg = "#0c0c16"
+cursor_border = "#d8dee9"
+
+selection_bg = "#3d3e49"
+selection_fg = "#d8dee9"
+
+ansi = [
+  "#2c2c3d",
+  "#ff6e6e",
+  "#9ec875",
+  "#ffa759",
+  "#70a7d4",
+  "#d291e0",
+  "#96e0e0",
+  "#d8dee9",
+]
+
+brights = [
+  "#414166",
+  "#ff8d8d",
+  "#b3d987",
+  "#ffc57f",
+  "#9bb3d3",
+  "#ffa1ff",
+  "#9cd8d8",
+  "#ffffff",
+]

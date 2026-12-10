@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tomorrow Night Bright
+# Generated from Gogh's 'Tomorrow Night Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tomorrow%20Night%20Bright.yml
+
+[metadata]
+name = "Gogh Tomorrow Night Bright"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#eaeaea"
+
+cursor_bg = "#eaeaea"
+cursor_fg = "#000000"
+cursor_border = "#eaeaea"
+
+selection_bg = "#383838"
+selection_fg = "#eaeaea"
+
+ansi = [
+  "#000000",
+  "#d54e53",
+  "#b9ca4a",
+  "#e7c547",
+  "#7aa6da",
+  "#c397d8",
+  "#70c0b1",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#d54e53",
+  "#b9ca4a",
+  "#e7c547",
+  "#7aa6da",
+  "#c397d8",
+  "#70c0b1",
+  "#ffffff",
+]

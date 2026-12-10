@@ -1,0 +1,41 @@
+# Color scheme: Gogh Decaf
+# Generated from Gogh's 'Decaf.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Decaf.yml
+
+[metadata]
+name = "Gogh Decaf"
+author = "Alex Mirrington (https://github.com/alexmirrington)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d2d2d"
+foreground = "#cccccc"
+
+cursor_bg = "#cccccc"
+cursor_fg = "#2d2d2d"
+cursor_border = "#cccccc"
+
+selection_bg = "#535353"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#2d2d2d",
+  "#ff7f7b",
+  "#beda78",
+  "#ffd67c",
+  "#90bee1",
+  "#efb3f7",
+  "#bed6ff",
+  "#cccccc",
+]
+
+brights = [
+  "#777777",
+  "#ff7f7b",
+  "#beda78",
+  "#ffd67c",
+  "#90bee1",
+  "#efb3f7",
+  "#bed6ff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nighty
+# Generated from Gogh's 'Nighty.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nighty.yml
+
+[metadata]
+name = "Gogh Nighty"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2f2f2f"
+foreground = "#dfdfdf"
+
+cursor_bg = "#dfdfdf"
+cursor_fg = "#2f2f2f"
+cursor_border = "#dfdfdf"
+
+selection_bg = "#595959"
+selection_fg = "#dfdfdf"
+
+ansi = [
+  "#373d48",
+  "#9b3e46",
+  "#095b32",
+  "#808020",
+  "#1d3e6f",
+  "#823065",
+  "#3a7458",
+  "#828282",
+]
+
+brights = [
+  "#5c6370",
+  "#d0555f",
+  "#119955",
+  "#dfe048",
+  "#4674b8",
+  "#ed86c9",
+  "#70d2a4",
+  "#dfdfdf",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Galaxy
+# Generated from Gogh's 'Galaxy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Galaxy.yml
+
+[metadata]
+name = "Gogh Galaxy"
+author = "jglovier (https://github.com/jglovier/galaxy-theme-iterm)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d2837"
+foreground = "#ffffff"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#1d2837"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#535c67"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#f9555f",
+  "#21b089",
+  "#fef02a",
+  "#589df6",
+  "#944d95",
+  "#1f9ee7",
+  "#bbbbbb",
+]
+
+brights = [
+  "#555555",
+  "#fa8c8f",
+  "#35bb9a",
+  "#ffff55",
+  "#589df6",
+  "#e75699",
+  "#3979bc",
+  "#ffffff",
+]

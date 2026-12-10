@@ -1,0 +1,41 @@
+# Color scheme: Gogh SilkCircuit Neon
+# Generated from Gogh's 'SilkCircuit Neon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SilkCircuit%20Neon.yml
+
+[metadata]
+name = "Gogh SilkCircuit Neon"
+author = "Stefanie Jane (https://github.com/hyperb1iss/silkcircuit)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#12101a"
+foreground = "#f8f8f2"
+
+cursor_bg = "#80ffea"
+cursor_fg = "#12101a"
+cursor_border = "#80ffea"
+
+selection_bg = "#49484e"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#12101a",
+  "#ff6363",
+  "#50fa7b",
+  "#f1fa8c",
+  "#82aaff",
+  "#ff00ff",
+  "#80ffea",
+  "#f8f8f2",
+]
+
+brights = [
+  "#768d8d",
+  "#ff8787",
+  "#86fba8",
+  "#ffffa5",
+  "#82b1ff",
+  "#ff69ff",
+  "#5fffff",
+  "#ffffff",
+]

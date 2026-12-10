@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ultra Violent
+# Generated from Gogh's 'Ultra Violent.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ultra%20Violent.yml
+
+[metadata]
+name = "Gogh Ultra Violent"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#242728"
+foreground = "#c1c1c1"
+
+cursor_bg = "#c1c1c1"
+cursor_fg = "#242728"
+cursor_border = "#c1c1c1"
+
+selection_bg = "#4a4c4d"
+selection_fg = "#c1c1c1"
+
+ansi = [
+  "#242728",
+  "#ff0090",
+  "#b6ff00",
+  "#fff727",
+  "#47e0fb",
+  "#d731ff",
+  "#0effbb",
+  "#e1e1e1",
+]
+
+brights = [
+  "#636667",
+  "#fb58b4",
+  "#deff8c",
+  "#ebe087",
+  "#7fecff",
+  "#e681ff",
+  "#69fcd3",
+  "#f9f9f5",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cyan Day
+# Generated from Gogh's 'Cyan Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cyan%20Day.yml
+
+[metadata]
+name = "Gogh Cyan Day"
+author = "Alex Bachlej (https://alexbachlej.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e8fbff"
+foreground = "#12343b"
+
+cursor_bg = "#008ca8"
+cursor_fg = "#000000"
+cursor_border = "#008ca8"
+
+selection_bg = "#cadfe4"
+selection_fg = "#12343b"
+
+ansi = [
+  "#12343b",
+  "#b3345c",
+  "#147c72",
+  "#9b6a00",
+  "#006d8f",
+  "#6f4aa8",
+  "#008ca8",
+  "#e8fbff",
+]
+
+brights = [
+  "#5b7e86",
+  "#d64b73",
+  "#1b9a8e",
+  "#c98300",
+  "#0088b8",
+  "#8964c8",
+  "#00afcf",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Claude Light
+# Generated from Gogh's 'Claude Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Claude%20Light.yml
+
+[metadata]
+name = "Gogh Claude Light"
+author = "techfitmaster (https://github.com/techfitmaster/ghostty-claude-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#faf9f5"
+foreground = "#141413"
+
+cursor_bg = "#d97757"
+cursor_fg = "#0a0a0a"
+cursor_border = "#d97757"
+
+selection_bg = "#dad9d5"
+selection_fg = "#141413"
+
+ansi = [
+  "#0a0a0a",
+  "#a84b3a",
+  "#2e7c4c",
+  "#8a6220",
+  "#184e95",
+  "#882b4d",
+  "#066049",
+  "#b6b5aa",
+]
+
+brights = [
+  "#51504d",
+  "#e34a4a",
+  "#639900",
+  "#b87700",
+  "#3886e5",
+  "#d55382",
+  "#199f70",
+  "#e2e1da",
+]

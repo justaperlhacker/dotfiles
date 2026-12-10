@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pale Night Hc
+# Generated from Gogh's 'Pale Night Hc.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pale%20Night%20Hc.yml
+
+[metadata]
+name = "Gogh Pale Night Hc"
+author = "Mattia Astorino (https://github.com/equinusocio)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3e4251"
+foreground = "#cccccc"
+
+cursor_bg = "#ffcb6b"
+cursor_fg = "#3e4251"
+cursor_border = "#ffcb6b"
+
+selection_bg = "#60636f"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#f07178",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#ffffff",
+]
+
+brights = [
+  "#666666",
+  "#f6a9ae",
+  "#dbf1ba",
+  "#ffdfa6",
+  "#b4ccff",
+  "#ddbdf2",
+  "#b8eaff",
+  "#999999",
+]

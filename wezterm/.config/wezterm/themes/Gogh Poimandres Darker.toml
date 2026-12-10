@@ -1,0 +1,41 @@
+# Color scheme: Gogh Poimandres Darker
+# Generated from Gogh's 'Poimandres Darker.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Poimandres%20Darker.yml
+
+[metadata]
+name = "Gogh Poimandres Darker"
+author = "drcmda (https://github.com/drcmda/poimandres-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#16161e"
+foreground = "#a6accd"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#16161e"
+cursor_border = "#ffffff"
+
+selection_bg = "#393a48"
+selection_fg = "#a6accd"
+
+ansi = [
+  "#16161e",
+  "#d0679d",
+  "#5de4c7",
+  "#fffac2",
+  "#89ddff",
+  "#fcc5e9",
+  "#add7ff",
+  "#ffffff",
+]
+
+brights = [
+  "#a6accd",
+  "#d0679d",
+  "#5de4c7",
+  "#fffac2",
+  "#add7ff",
+  "#fae4fc",
+  "#89ddff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Horizon Bright
+# Generated from Gogh's 'Horizon Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Horizon%20Bright.yml
+
+[metadata]
+name = "Gogh Horizon Bright"
+author = "Antonio Camargo (https://github.com/apcamargo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbf0ee"
+foreground = "#16161c"
+
+cursor_bg = "#f2d0c5"
+cursor_fg = "#16161c"
+cursor_border = "#f2d0c5"
+
+selection_bg = "#dbd1d1"
+selection_fg = "#16161c"
+
+ansi = [
+  "#16161c",
+  "#e95678",
+  "#29d398",
+  "#fab795",
+  "#26bbd9",
+  "#ee64ae",
+  "#59e3e3",
+  "#fdf0ed",
+]
+
+brights = [
+  "#1a1c23",
+  "#ec6a88",
+  "#3fdaa4",
+  "#fbc3a7",
+  "#3fc6de",
+  "#f075b7",
+  "#6be6e6",
+  "#fff3f0",
+]

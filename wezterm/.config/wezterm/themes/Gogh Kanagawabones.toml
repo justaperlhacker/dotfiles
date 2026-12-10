@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kanagawabones
+# Generated from Gogh's 'Kanagawabones.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kanagawabones.yml
+
+[metadata]
+name = "Gogh Kanagawabones"
+author = "rebelot (https://github.com/rebelot)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1f28"
+foreground = "#ddd8bb"
+
+cursor_bg = "#e6e0c2"
+cursor_fg = "#1f1f28"
+cursor_border = "#e6e0c2"
+
+selection_bg = "#4d4b4b"
+selection_fg = "#ddd8bb"
+
+ansi = [
+  "#1f1f28",
+  "#e46a78",
+  "#98bc6d",
+  "#e5c283",
+  "#7eb3c9",
+  "#957fb8",
+  "#7eb3c9",
+  "#ddd8bb",
+]
+
+brights = [
+  "#3c3c51",
+  "#ec818c",
+  "#9ec967",
+  "#f1c982",
+  "#7bc2df",
+  "#a98fd2",
+  "#7bc2df",
+  "#a8a48d",
+]

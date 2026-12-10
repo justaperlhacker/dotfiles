@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tango Half Adapted
+# Generated from Gogh's 'Tango Half Adapted.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tango%20Half%20Adapted.yml
+
+[metadata]
+name = "Gogh Tango Half Adapted"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#ffffff"
+cursor_border = "#000000"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#ff0000",
+  "#4cc300",
+  "#e2c000",
+  "#008ef6",
+  "#a96cb3",
+  "#00bdc3",
+  "#e0e5db",
+]
+
+brights = [
+  "#797d76",
+  "#ff0013",
+  "#8af600",
+  "#ffec00",
+  "#76bfff",
+  "#d898d1",
+  "#00f6fa",
+  "#f4f4f2",
+]

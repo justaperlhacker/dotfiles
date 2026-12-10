@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ganbaru Matcha
+# Generated from Gogh's 'Ganbaru Matcha.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ganbaru%20Matcha.yml
+
+[metadata]
+name = "Gogh Ganbaru Matcha"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#17181d"
+foreground = "#e1e5ec"
+
+cursor_bg = "#e1e5ec"
+cursor_fg = "#17181d"
+cursor_border = "#e1e5ec"
+
+selection_bg = "#47494f"
+selection_fg = "#e1e5ec"
+
+ansi = [
+  "#17181d",
+  "#e86081",
+  "#75c186",
+  "#ffaf5d",
+  "#95bff0",
+  "#b5a7ef",
+  "#54cec4",
+  "#7b8e95",
+]
+
+brights = [
+  "#475254",
+  "#ff6d7e",
+  "#b1c771",
+  "#e5de8c",
+  "#a7d9f1",
+  "#f3ace2",
+  "#a9d9bd",
+  "#859298",
+]

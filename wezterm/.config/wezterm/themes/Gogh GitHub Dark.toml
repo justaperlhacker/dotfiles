@@ -1,0 +1,41 @@
+# Color scheme: Gogh GitHub Dark
+# Generated from Gogh's 'GitHub Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/GitHub%20Dark.yml
+
+[metadata]
+name = "Gogh GitHub Dark"
+author = "Al Duncanson (https://github.com/alDuncanson)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101216"
+foreground = "#8b949e"
+
+cursor_bg = "#c9d1d9"
+cursor_fg = "#101216"
+cursor_border = "#c9d1d9"
+
+selection_bg = "#2e3137"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#f78166",
+  "#56d364",
+  "#e3b341",
+  "#6ca4f8",
+  "#db61a2",
+  "#2b7489",
+  "#ffffff",
+]
+
+brights = [
+  "#4d4d4d",
+  "#f78166",
+  "#56d364",
+  "#e3b341",
+  "#6ca4f8",
+  "#db61a2",
+  "#2b7489",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Adwaita Light
+# Generated from Gogh's 'Adwaita Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Adwaita%20Light.yml
+
+[metadata]
+name = "Gogh Adwaita Light"
+author = "Emil Löfquist (https://github.com/ewal)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fcfcfc"
+foreground = "#504e55"
+
+cursor_bg = "#504e55"
+cursor_fg = "#fcfcfc"
+cursor_border = "#504e55"
+
+selection_bg = "#e4e4e5"
+selection_fg = "#504e55"
+
+ansi = [
+  "#fcfcfc",
+  "#ed333b",
+  "#57e389",
+  "#ff7800",
+  "#62a0ea",
+  "#9141ac",
+  "#5bc8af",
+  "#deddda",
+]
+
+brights = [
+  "#9a9996",
+  "#f66151",
+  "#8ff0a4",
+  "#ffa348",
+  "#99c1f1",
+  "#dc8add",
+  "#93ddc2",
+  "#f6f5f4",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hot Dog Stand
+# Generated from Gogh's 'Hot Dog Stand.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hot%20Dog%20Stand.yml
+
+[metadata]
+name = "Gogh Hot Dog Stand"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ea3323"
+foreground = "#ffffff"
+
+cursor_bg = "#ffff54"
+cursor_fg = "#000000"
+cursor_border = "#ffff54"
+
+selection_bg = "#ef6458"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#ffff54",
+  "#ffff54",
+  "#ffff54",
+  "#000000",
+  "#ffff54",
+  "#ffffff",
+  "#c6c6c6",
+]
+
+brights = [
+  "#000000",
+  "#ffff54",
+  "#ffff54",
+  "#ffff54",
+  "#000000",
+  "#ffff54",
+  "#ffffff",
+  "#c6c6c6",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Desert
+# Generated from Gogh's 'Desert.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Desert.yml
+
+[metadata]
+name = "Gogh Desert"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#333333"
+foreground = "#ffffff"
+
+cursor_bg = "#00ff00"
+cursor_fg = "#333333"
+cursor_border = "#00ff00"
+
+selection_bg = "#646464"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#4d4d4d",
+  "#ff2b2b",
+  "#98fb98",
+  "#f0e68c",
+  "#cd853f",
+  "#ffdead",
+  "#ffa0a0",
+  "#f5deb3",
+]
+
+brights = [
+  "#555555",
+  "#ff5555",
+  "#55ff55",
+  "#ffff55",
+  "#87ceff",
+  "#ff55ff",
+  "#ffd700",
+  "#ffffff",
+]

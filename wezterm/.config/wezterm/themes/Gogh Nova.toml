@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nova
+# Generated from Gogh's 'Nova.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nova.yml
+
+[metadata]
+name = "Gogh Nova"
+author = "George Essig, Trevor D. Miller (https://github.com/gessig)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3c4c55"
+foreground = "#c5d4dd"
+
+cursor_bg = "#c5d4dd"
+cursor_fg = "#3c4c55"
+cursor_border = "#c5d4dd"
+
+selection_bg = "#5d6d76"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#3c4c55",
+  "#83afe5",
+  "#7fc1ca",
+  "#a8ce93",
+  "#83afe5",
+  "#9a93e1",
+  "#f2c38f",
+  "#c5d4dd",
+]
+
+brights = [
+  "#899ba6",
+  "#83afe5",
+  "#7fc1ca",
+  "#a8ce93",
+  "#83afe5",
+  "#9a93e1",
+  "#f2c38f",
+  "#556873",
+]

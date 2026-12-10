@@ -1,0 +1,41 @@
+# Color scheme: Gogh Arroz Con Dulce
+# Generated from Gogh's 'Arroz Con Dulce.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Arroz%20Con%20Dulce.yml
+
+[metadata]
+name = "Gogh Arroz Con Dulce"
+author = "Richard Martinez"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fff8e7"
+foreground = "#4a2c20"
+
+cursor_bg = "#4a2c20"
+cursor_fg = "#fff8e7"
+cursor_border = "#4a2c20"
+
+selection_bg = "#e6dbcb"
+selection_fg = "#4a2c20"
+
+ansi = [
+  "#fff8e7",
+  "#a11d48",
+  "#a2380c",
+  "#855500",
+  "#5940a0",
+  "#8c1f68",
+  "#98263e",
+  "#4a2c20",
+]
+
+brights = [
+  "#c8a77a",
+  "#a11d48",
+  "#a2380c",
+  "#855500",
+  "#5940a0",
+  "#8c1f68",
+  "#98263e",
+  "#21110b",
+]

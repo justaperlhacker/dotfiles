@@ -1,0 +1,41 @@
+# Color scheme: Gogh Penumbra Dark Contrast Plus Plus
+# Generated from Gogh's 'Penumbra Dark Contrast Plus Plus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Penumbra%20Dark%20Contrast%20Plus%20Plus.yml
+
+[metadata]
+name = "Gogh Penumbra Dark Contrast Plus Plus"
+author = "Zachary Weiss (https://github.com/zacharyweiss)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d0f13"
+foreground = "#dedede"
+
+cursor_bg = "#dedede"
+cursor_fg = "#0d0f13"
+cursor_border = "#dedede"
+
+selection_bg = "#3f4144"
+selection_fg = "#dedede"
+
+ansi = [
+  "#0d0f13",
+  "#f58c81",
+  "#54c794",
+  "#a9b852",
+  "#6eb2fd",
+  "#b69cf6",
+  "#00c4d7",
+  "#dedede",
+]
+
+brights = [
+  "#636363",
+  "#f58c81",
+  "#54c794",
+  "#a9b852",
+  "#6eb2fd",
+  "#b69cf6",
+  "#00c4d7",
+  "#fffdfb",
+]

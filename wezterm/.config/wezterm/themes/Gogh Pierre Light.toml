@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pierre Light
+# Generated from Gogh's 'Pierre Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pierre%20Light.yml
+
+[metadata]
+name = "Gogh Pierre Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#070707"
+
+cursor_bg = "#009fff"
+cursor_fg = "#1f1f21"
+cursor_border = "#009fff"
+
+selection_bg = "#dcdcdc"
+selection_fg = "#070707"
+
+ansi = [
+  "#1f1f21",
+  "#d52c36",
+  "#1d8138",
+  "#ac8816",
+  "#216cab",
+  "#a631be",
+  "#2182a1",
+  "#79797f",
+]
+
+brights = [
+  "#8e8e95",
+  "#ff2e3f",
+  "#0dbe4e",
+  "#d5a910",
+  "#009fff",
+  "#c635e4",
+  "#08c0ef",
+  "#dbdbdd",
+]

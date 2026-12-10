@@ -1,0 +1,41 @@
+# Color scheme: Gogh Embers Dark
+# Generated from Gogh's 'Embers Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Embers%20Dark.yml
+
+[metadata]
+name = "Gogh Embers Dark"
+author = "plyght (https://peril.lol)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#16130f"
+foreground = "#a39a90"
+
+cursor_bg = "#a39a90"
+cursor_fg = "#16130f"
+cursor_border = "#a39a90"
+
+selection_bg = "#38332e"
+selection_fg = "#a39a90"
+
+ansi = [
+  "#16130f",
+  "#826d57",
+  "#57826d",
+  "#6d8257",
+  "#6d5782",
+  "#82576d",
+  "#576d82",
+  "#a39a90",
+]
+
+brights = [
+  "#5a5047",
+  "#828257",
+  "#2c2620",
+  "#433b32",
+  "#8a8075",
+  "#beb6ae",
+  "#825757",
+  "#dbd6d1",
+]

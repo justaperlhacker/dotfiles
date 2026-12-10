@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kimbie Light
+# Generated from Gogh's 'Kimbie Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kimbie%20Light.yml
+
+[metadata]
+name = "Gogh Kimbie Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbebd4"
+foreground = "#6e5346"
+
+cursor_bg = "#6e5346"
+cursor_fg = "#fbebd4"
+cursor_border = "#6e5346"
+
+selection_bg = "#e7d6c0"
+selection_fg = "#6e5346"
+
+ansi = [
+  "#fbebd4",
+  "#d43552",
+  "#b8bb26",
+  "#f0c674",
+  "#7cafc2",
+  "#d3869b",
+  "#8abeb7",
+  "#6e5346",
+]
+
+brights = [
+  "#f7e4c6",
+  "#d43552",
+  "#b8bb26",
+  "#f0c674",
+  "#7cafc2",
+  "#d3869b",
+  "#8abeb7",
+  "#4a3631",
+]

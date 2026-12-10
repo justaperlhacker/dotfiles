@@ -1,0 +1,41 @@
+# Color scheme: Gogh Shrek
+# Generated from Gogh's 'Shrek.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Shrek.yml
+
+[metadata]
+name = "Gogh Shrek"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#475347"
+foreground = "#f0f0c0"
+
+cursor_bg = "#f0f0c0"
+cursor_fg = "#475347"
+cursor_border = "#f0f0c0"
+
+selection_bg = "#707964"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#472d1a",
+  "#ff1212",
+  "#7fff00",
+  "#ffd700",
+  "#3399ff",
+  "#9933ff",
+  "#00cccc",
+  "#ffffe0",
+]
+
+brights = [
+  "#3a5f3a",
+  "#ff3333",
+  "#adff2f",
+  "#ffea00",
+  "#66b2ff",
+  "#b266ff",
+  "#33ffff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh cyberpunk-icy
+# Generated from Gogh's 'cyberpunk-icy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/cyberpunk-icy.yml
+
+[metadata]
+name = "Gogh cyberpunk-icy"
+author = "Murderlon (https://github.com/Murderlon/cyberpunk-iterm)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a0a0f"
+foreground = "#d4b3f7"
+
+cursor_bg = "#00ffff"
+cursor_fg = "#0a0a0f"
+cursor_border = "#00ffff"
+
+selection_bg = "#3a3347"
+selection_fg = "#d4b3f7"
+
+ansi = [
+  "#1a1a2e",
+  "#ff0055",
+  "#00ff9f",
+  "#fffc00",
+  "#7b2fff",
+  "#ff00ff",
+  "#00ffff",
+  "#d4b3f7",
+]
+
+brights = [
+  "#2a2a4e",
+  "#ff3377",
+  "#33ffb2",
+  "#fffe33",
+  "#9955ff",
+  "#ff55ff",
+  "#55ffff",
+  "#ffffff",
+]

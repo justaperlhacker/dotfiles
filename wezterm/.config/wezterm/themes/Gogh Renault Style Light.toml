@@ -1,0 +1,41 @@
+# Color scheme: Gogh Renault Style Light
+# Generated from Gogh's 'Renault Style Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Renault%20Style%20Light.yml
+
+[metadata]
+name = "Gogh Renault Style Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3a3a3a"
+foreground = "#e9cb7b"
+
+cursor_bg = "#e9cb7b"
+cursor_fg = "#3a3a3a"
+cursor_border = "#e9cb7b"
+
+selection_bg = "#645d4a"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#da4839",
+  "#509f50",
+  "#ffd249",
+  "#46657d",
+  "#cfcfff",
+  "#87c1f1",
+  "#ffffff",
+]
+
+brights = [
+  "#323232",
+  "#ff7b6a",
+  "#83d082",
+  "#ffff7b",
+  "#9fcef0",
+  "#ffffff",
+  "#a4d4f8",
+  "#ffffff",
+]

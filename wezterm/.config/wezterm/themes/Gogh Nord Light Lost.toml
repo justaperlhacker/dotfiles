@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nord Light Lost
+# Generated from Gogh's 'Nord Light Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nord%20Light%20Lost.yml
+
+[metadata]
+name = "Gogh Nord Light Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ebeaf2"
+foreground = "#004f7c"
+
+cursor_bg = "#439ecf"
+cursor_fg = "#000000"
+cursor_border = "#439ecf"
+
+selection_bg = "#cad4e1"
+selection_fg = "#004f7c"
+
+ansi = [
+  "#003b4e",
+  "#e64569",
+  "#069f5f",
+  "#dab752",
+  "#439ecf",
+  "#d961dc",
+  "#00b1be",
+  "#b3b3b3",
+]
+
+brights = [
+  "#3e89a1",
+  "#e4859a",
+  "#a2cca1",
+  "#e1e387",
+  "#6fbbe2",
+  "#e586e7",
+  "#96dcda",
+  "#dedede",
+]

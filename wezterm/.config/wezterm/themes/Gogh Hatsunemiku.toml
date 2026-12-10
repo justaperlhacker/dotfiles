@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hatsunemiku
+# Generated from Gogh's 'Hatsunemiku.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hatsunemiku.yml
+
+[metadata]
+name = "Gogh Hatsunemiku"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#242829"
+foreground = "#dcd7d7"
+
+cursor_bg = "#dcd7d7"
+cursor_fg = "#242829"
+cursor_border = "#dcd7d7"
+
+selection_bg = "#505253"
+selection_fg = "#dcd7d7"
+
+ansi = [
+  "#242829",
+  "#df2683",
+  "#13868c",
+  "#fcfcdf",
+  "#1a86b9",
+  "#bc7fd2",
+  "#7cc7d6",
+  "#4a4b4b",
+]
+
+brights = [
+  "#7b8b99",
+  "#df2683",
+  "#13868c",
+  "#fcfcdf",
+  "#1a86b9",
+  "#bc7fd2",
+  "#7cc7d6",
+  "#dcd7d7",
+]

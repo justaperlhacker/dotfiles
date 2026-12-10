@@ -1,0 +1,41 @@
+# Color scheme: Gogh Campbell
+# Generated from Gogh's 'Campbell.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Campbell.yml
+
+[metadata]
+name = "Gogh Campbell"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0c0c"
+foreground = "#cccccc"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#0c0c0c"
+cursor_border = "#ffffff"
+
+selection_bg = "#3a3a3a"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#0c0c0c",
+  "#c50f1f",
+  "#13a10e",
+  "#c19c00",
+  "#0037da",
+  "#881798",
+  "#3a96dd",
+  "#cccccc",
+]
+
+brights = [
+  "#767676",
+  "#e74856",
+  "#16c60c",
+  "#f9f1a5",
+  "#3b78ff",
+  "#b4009e",
+  "#61d6d6",
+  "#f2f2f2",
+]

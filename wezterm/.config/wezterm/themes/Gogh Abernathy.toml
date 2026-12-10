@@ -1,0 +1,41 @@
+# Color scheme: Gogh Abernathy
+# Generated from Gogh's 'Abernathy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Abernathy.yml
+
+[metadata]
+name = "Gogh Abernathy"
+author = "barish (https://instagram.com/barish)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111416"
+foreground = "#eeeeec"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#111416"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#464849"
+selection_fg = "#eeeeec"
+
+ansi = [
+  "#000000",
+  "#cd0000",
+  "#00cd00",
+  "#cdcd00",
+  "#1093f5",
+  "#cd00cd",
+  "#00cdcd",
+  "#faebd7",
+]
+
+brights = [
+  "#404040",
+  "#ff0000",
+  "#00ff00",
+  "#ffff00",
+  "#11b5f6",
+  "#ff00ff",
+  "#00ffff",
+  "#ffffff",
+]

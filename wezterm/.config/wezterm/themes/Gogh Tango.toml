@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tango
+# Generated from Gogh's 'Tango.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tango.yml
+
+[metadata]
+name = "Gogh Tango"
+author = "@Schnouki, based on the Tango Desktop Project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2e3436"
+foreground = "#d3d7cf"
+
+cursor_bg = "#d3d7cf"
+cursor_fg = "#2e3436"
+cursor_border = "#d3d7cf"
+
+selection_bg = "#565b5b"
+selection_fg = "#d3d7cf"
+
+ansi = [
+  "#2e3436",
+  "#cc0000",
+  "#4e9a06",
+  "#c4a000",
+  "#3465a4",
+  "#75507b",
+  "#06989a",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#cc0000",
+  "#4e9a06",
+  "#c4a000",
+  "#3465a4",
+  "#75507b",
+  "#06989a",
+  "#eeeeec",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Papercolor Dark
+# Generated from Gogh's 'Papercolor Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Papercolor%20Dark.yml
+
+[metadata]
+name = "Gogh Papercolor Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1c1c"
+foreground = "#d0d0d0"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#1c1c1c"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#474747"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#1c1c1c",
+  "#af005f",
+  "#5faf00",
+  "#d7af5f",
+  "#5fafd7",
+  "#808080",
+  "#d7875f",
+  "#d0d0d0",
+]
+
+brights = [
+  "#585858",
+  "#5faf5f",
+  "#afd700",
+  "#af87d7",
+  "#ffaf00",
+  "#ff5faf",
+  "#00afaf",
+  "#5f8787",
+]

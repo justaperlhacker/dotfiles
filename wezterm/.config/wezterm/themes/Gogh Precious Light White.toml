@@ -1,0 +1,41 @@
+# Color scheme: Gogh Precious Light White
+# Generated from Gogh's 'Precious Light White.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Precious%20Light%20White.yml
+
+[metadata]
+name = "Gogh Precious Light White"
+author = "4lex4"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#555555"
+
+cursor_bg = "#555555"
+cursor_fg = "#ffffff"
+cursor_border = "#555555"
+
+selection_bg = "#e7e7e7"
+selection_fg = "#555555"
+
+ansi = [
+  "#ffffff",
+  "#af4947",
+  "#557301",
+  "#876500",
+  "#186daa",
+  "#7b4ecb",
+  "#087767",
+  "#555555",
+]
+
+brights = [
+  "#848484",
+  "#af4947",
+  "#557301",
+  "#876500",
+  "#186daa",
+  "#7b4ecb",
+  "#087767",
+  "#555555",
+]

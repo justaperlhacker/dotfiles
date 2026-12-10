@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kurayami
+# Generated from Gogh's 'Kurayami.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kurayami.yml
+
+[metadata]
+name = "Gogh Kurayami"
+author = "Kevin M (github.com/kevinm6)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1c1c"
+foreground = "#cccccc"
+
+cursor_bg = "#cccccc"
+cursor_fg = "#1c1c1c"
+cursor_border = "#cccccc"
+
+selection_bg = "#464646"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#2c2c2c",
+  "#bf616a",
+  "#00af87",
+  "#cecb00",
+  "#158c8a",
+  "#b48ead",
+  "#1a8fff",
+  "#dcdcdc",
+]
+
+brights = [
+  "#626262",
+  "#b2201f",
+  "#36f57a",
+  "#fffd00",
+  "#1a8fff",
+  "#cb1ed1",
+  "#14ffff",
+  "#ffffff",
+]

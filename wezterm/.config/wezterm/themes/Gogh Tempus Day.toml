@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Day
+# Generated from Gogh's 'Tempus Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Day.yml
+
+[metadata]
+name = "Gogh Tempus Day"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f2e5"
+foreground = "#464340"
+
+cursor_bg = "#464340"
+cursor_fg = "#f8f2e5"
+cursor_border = "#464340"
+
+selection_bg = "#dfdace"
+selection_fg = "#464340"
+
+ansi = [
+  "#464340",
+  "#c81000",
+  "#107410",
+  "#806000",
+  "#385dc4",
+  "#b63052",
+  "#007070",
+  "#e7e3d7",
+]
+
+brights = [
+  "#68607d",
+  "#b24000",
+  "#427040",
+  "#6f6600",
+  "#0f64c4",
+  "#8050a7",
+  "#336c87",
+  "#f8f2e5",
+]

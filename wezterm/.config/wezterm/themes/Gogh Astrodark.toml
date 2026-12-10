@@ -1,0 +1,41 @@
+# Color scheme: Gogh Astrodark
+# Generated from Gogh's 'Astrodark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Astrodark.yml
+
+[metadata]
+name = "Gogh Astrodark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1d23"
+foreground = "#9b9fa9"
+
+cursor_bg = "#caccd3"
+cursor_fg = "#1a1d23"
+cursor_border = "#caccd3"
+
+selection_bg = "#393c43"
+selection_fg = "#adb0bb"
+
+ansi = [
+  "#111317",
+  "#f8747e",
+  "#75ad47",
+  "#d09214",
+  "#50a4e9",
+  "#cc83e3",
+  "#00b298",
+  "#adb0bb",
+]
+
+brights = [
+  "#576176",
+  "#faa5ab",
+  "#a5cd84",
+  "#efbd58",
+  "#8dc3f1",
+  "#deaeed",
+  "#27ffdf",
+  "#caccd3",
+]

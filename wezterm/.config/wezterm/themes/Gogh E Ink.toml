@@ -1,0 +1,41 @@
+# Color scheme: Gogh E Ink
+# Generated from Gogh's 'E Ink.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/E%20Ink.yml
+
+[metadata]
+name = "Gogh E Ink"
+author = "Algilbert Gomez (https://github.com/alexxGmZ)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#cccccc"
+foreground = "#474747"
+
+cursor_bg = "#474747"
+cursor_fg = "#cccccc"
+cursor_border = "#474747"
+
+selection_bg = "#b9b9b9"
+selection_fg = "#474747"
+
+ansi = [
+  "#cccccc",
+  "#333333",
+  "#9a9a9a",
+  "#868686",
+  "#727272",
+  "#aeaeae",
+  "#4a4a4a",
+  "#5e5e5e",
+]
+
+brights = [
+  "#5e5e5e",
+  "#333333",
+  "#9a9a9a",
+  "#868686",
+  "#727272",
+  "#aeaeae",
+  "#4a4a4a",
+  "#7c7c7c",
+]

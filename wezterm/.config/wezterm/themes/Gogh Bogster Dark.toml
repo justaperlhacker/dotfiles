@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bogster Dark
+# Generated from Gogh's 'Bogster Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bogster%20Dark.yml
+
+[metadata]
+name = "Gogh Bogster Dark"
+author = "lhs"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161c23"
+foreground = "#c6bfba"
+
+cursor_bg = "#c6bfba"
+cursor_fg = "#161c23"
+cursor_border = "#c6bfba"
+
+selection_bg = "#404347"
+selection_fg = "#c6bfba"
+
+ansi = [
+  "#161c23",
+  "#bd2853",
+  "#549d2f",
+  "#cca734",
+  "#248baa",
+  "#b759dc",
+  "#23a580",
+  "#c6bfba",
+]
+
+brights = [
+  "#45576d",
+  "#db567c",
+  "#6fcc4c",
+  "#dfc26b",
+  "#4fbadb",
+  "#dc59c0",
+  "#59dcb7",
+  "#dfd7d0",
+]

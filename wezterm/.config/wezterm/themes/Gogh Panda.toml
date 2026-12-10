@@ -1,0 +1,41 @@
+# Color scheme: Gogh Panda
+# Generated from Gogh's 'Panda.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Panda.yml
+
+[metadata]
+name = "Gogh Panda"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1e20"
+foreground = "#f0f0f0"
+
+cursor_bg = "#f0f0f0"
+cursor_fg = "#1d1e20"
+cursor_border = "#f0f0f0"
+
+selection_bg = "#505052"
+selection_fg = "#f0f0f0"
+
+ansi = [
+  "#1f1f20",
+  "#fb055a",
+  "#26ffd4",
+  "#fdaa5a",
+  "#5c9fff",
+  "#fc59a6",
+  "#26ffd4",
+  "#f0f0f0",
+]
+
+brights = [
+  "#5c6370",
+  "#fb055a",
+  "#26ffd4",
+  "#febe7e",
+  "#55adff",
+  "#fd95d0",
+  "#26ffd4",
+  "#f0f0f0",
+]

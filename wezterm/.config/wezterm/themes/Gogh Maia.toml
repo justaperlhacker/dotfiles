@@ -1,0 +1,41 @@
+# Color scheme: Gogh Maia
+# Generated from Gogh's 'Maia.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Maia.yml
+
+[metadata]
+name = "Gogh Maia"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#31363b"
+foreground = "#bdc3c7"
+
+cursor_bg = "#bdc3c7"
+cursor_fg = "#31363b"
+cursor_border = "#bdc3c7"
+
+selection_bg = "#53585d"
+selection_fg = "#e0e0e0"
+
+ansi = [
+  "#232423",
+  "#ba2922",
+  "#7e807e",
+  "#4c4f4d",
+  "#16a085",
+  "#43746a",
+  "#00cccc",
+  "#e0e0e0",
+]
+
+brights = [
+  "#282928",
+  "#cc372c",
+  "#8d8f8d",
+  "#4e524f",
+  "#13bf9d",
+  "#487d72",
+  "#00d1d1",
+  "#e8e8e8",
+]

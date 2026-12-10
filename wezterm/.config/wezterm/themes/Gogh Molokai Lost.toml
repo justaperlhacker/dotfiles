@@ -1,0 +1,41 @@
+# Color scheme: Gogh Molokai Lost
+# Generated from Gogh's 'Molokai Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Molokai%20Lost.yml
+
+[metadata]
+name = "Gogh Molokai Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1d1e"
+foreground = "#bbbbbb"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#1b1d1e"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#414344"
+selection_fg = "#bbbbbb"
+
+ansi = [
+  "#1b1d1e",
+  "#7325fa",
+  "#23e298",
+  "#60d4df",
+  "#d08010",
+  "#ff0087",
+  "#d0a843",
+  "#bbbbbb",
+]
+
+brights = [
+  "#555555",
+  "#9d66f6",
+  "#5fe0b1",
+  "#6df2ff",
+  "#ffaf00",
+  "#ff87af",
+  "#ffce51",
+  "#ffffff",
+]

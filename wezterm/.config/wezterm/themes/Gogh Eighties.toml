@@ -1,0 +1,41 @@
+# Color scheme: Gogh Eighties
+# Generated from Gogh's 'Eighties.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Eighties.yml
+
+[metadata]
+name = "Gogh Eighties"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d2d2d"
+foreground = "#d3d0c8"
+
+cursor_bg = "#d3d0c8"
+cursor_fg = "#2d2d2d"
+cursor_border = "#d3d0c8"
+
+selection_bg = "#555452"
+selection_fg = "#d3d0c8"
+
+ansi = [
+  "#2d2d2d",
+  "#f2777a",
+  "#99cc99",
+  "#ffcc66",
+  "#6699cc",
+  "#cc99cc",
+  "#66cccc",
+  "#d3d0c8",
+]
+
+brights = [
+  "#747369",
+  "#f2777a",
+  "#99cc99",
+  "#ffcc66",
+  "#6699cc",
+  "#cc99cc",
+  "#66cccc",
+  "#f2f0ec",
+]

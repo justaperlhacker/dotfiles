@@ -1,0 +1,41 @@
+# Color scheme: Gogh Powershell
+# Generated from Gogh's 'Powershell.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Powershell.yml
+
+[metadata]
+name = "Gogh Powershell"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#052454"
+foreground = "#f6f6f7"
+
+cursor_bg = "#f6f6f7"
+cursor_fg = "#052454"
+cursor_border = "#f6f6f7"
+
+selection_bg = "#3f567b"
+selection_fg = "#f6f6f7"
+
+ansi = [
+  "#000000",
+  "#981a22",
+  "#098003",
+  "#c4a000",
+  "#4140c3",
+  "#d33682",
+  "#0e807f",
+  "#7f7c7f",
+]
+
+brights = [
+  "#808080",
+  "#ef2929",
+  "#1cfe3c",
+  "#fefe45",
+  "#268ad2",
+  "#fe13fa",
+  "#29fffe",
+  "#c2c1c3",
+]

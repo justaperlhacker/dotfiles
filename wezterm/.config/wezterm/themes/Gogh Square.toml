@@ -1,0 +1,41 @@
+# Color scheme: Gogh Square
+# Generated from Gogh's 'Square.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Square.yml
+
+[metadata]
+name = "Gogh Square"
+author = "baskerville (https://github.com/baskerville/iTerm-2-Color-Themes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a1a"
+foreground = "#acacab"
+
+cursor_bg = "#fcfbcc"
+cursor_fg = "#1a1a1a"
+cursor_border = "#fcfbcc"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#acacab"
+
+ansi = [
+  "#050505",
+  "#e9897c",
+  "#b6377d",
+  "#ecebbe",
+  "#a9cdeb",
+  "#75507b",
+  "#c9caec",
+  "#f2f2f2",
+]
+
+brights = [
+  "#141414",
+  "#f99286",
+  "#c3f786",
+  "#fcfbcc",
+  "#b6defb",
+  "#ad7fa8",
+  "#d7d9fc",
+  "#e2e2e2",
+]

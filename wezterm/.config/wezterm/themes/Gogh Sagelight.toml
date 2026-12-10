@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sagelight
+# Generated from Gogh's 'Sagelight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sagelight.yml
+
+[metadata]
+name = "Gogh Sagelight"
+author = "Carter Veldhuizen"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f8f8"
+foreground = "#383838"
+
+cursor_bg = "#383838"
+cursor_fg = "#f8f8f8"
+cursor_border = "#383838"
+
+selection_bg = "#dddddd"
+selection_fg = "#383838"
+
+ansi = [
+  "#f8f8f8",
+  "#fa8480",
+  "#a0d2c8",
+  "#ffdc61",
+  "#a0a7d2",
+  "#c8a0d2",
+  "#a2d6f5",
+  "#383838",
+]
+
+brights = [
+  "#b8b8b8",
+  "#fa8480",
+  "#a0d2c8",
+  "#ffdc61",
+  "#a0a7d2",
+  "#c8a0d2",
+  "#a2d6f5",
+  "#181818",
+]

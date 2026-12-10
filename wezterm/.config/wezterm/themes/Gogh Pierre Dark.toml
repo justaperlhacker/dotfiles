@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pierre Dark
+# Generated from Gogh's 'Pierre Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pierre%20Dark.yml
+
+[metadata]
+name = "Gogh Pierre Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#070707"
+foreground = "#fbfbfb"
+
+cursor_bg = "#009fff"
+cursor_fg = "#070707"
+cursor_border = "#009fff"
+
+selection_bg = "#424242"
+selection_fg = "#fbfbfb"
+
+ansi = [
+  "#141415",
+  "#ff2e3f",
+  "#0dbe4e",
+  "#ffca00",
+  "#009fff",
+  "#c635e4",
+  "#08c0ef",
+  "#c6c6c8",
+]
+
+brights = [
+  "#6c6c71",
+  "#ff6762",
+  "#5ecc71",
+  "#ffd452",
+  "#69b1ff",
+  "#d568ea",
+  "#68cdf2",
+  "#fbfbfb",
+]

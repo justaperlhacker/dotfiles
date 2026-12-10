@@ -1,0 +1,41 @@
+# Color scheme: Gogh iTerm2 Tango Dark
+# Generated from Gogh's 'iTerm2 Tango Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/iTerm2%20Tango%20Dark.yml
+
+[metadata]
+name = "Gogh iTerm2 Tango Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#000000"
+cursor_border = "#ffffff"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#d81e00",
+  "#5ea702",
+  "#cfae00",
+  "#427ab3",
+  "#89658e",
+  "#00a7aa",
+  "#dbded8",
+]
+
+brights = [
+  "#686a66",
+  "#f54235",
+  "#99e343",
+  "#fdeb61",
+  "#84b0d8",
+  "#bc94b7",
+  "#37e6e8",
+  "#f1f1f0",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oxblood
+# Generated from Gogh's 'Oxblood.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oxblood.yml
+
+[metadata]
+name = "Gogh Oxblood"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#140b0d"
+foreground = "#e8d2d4"
+
+cursor_bg = "#e0483a"
+cursor_fg = "#140b0d"
+cursor_border = "#e0483a"
+
+selection_bg = "#473b3d"
+selection_fg = "#e8d2d4"
+
+ansi = [
+  "#231417",
+  "#ff4d54",
+  "#c9a24a",
+  "#e0b24a",
+  "#d9743f",
+  "#e0556b",
+  "#e0a36a",
+  "#e8d2d4",
+]
+
+brights = [
+  "#7a5458",
+  "#ff686e",
+  "#cfad60",
+  "#d9743f",
+  "#e86b72",
+  "#c8324b",
+  "#e4ae7c",
+  "#ffffff",
+]

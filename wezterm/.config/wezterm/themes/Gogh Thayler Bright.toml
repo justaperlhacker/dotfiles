@@ -1,0 +1,41 @@
+# Color scheme: Gogh Thayler Bright
+# Generated from Gogh's 'Thayler Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Thayler%20Bright.yml
+
+[metadata]
+name = "Gogh Thayler Bright"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1d1e"
+foreground = "#adada9"
+
+cursor_bg = "#adada9"
+cursor_fg = "#1b1d1e"
+cursor_border = "#adada9"
+
+selection_bg = "#3e403f"
+selection_fg = "#adada9"
+
+ansi = [
+  "#1b1d1e",
+  "#f92672",
+  "#4df740",
+  "#3f78ff",
+  "#2656d6",
+  "#8c54fe",
+  "#37c8b4",
+  "#ccccc6",
+]
+
+brights = [
+  "#505354",
+  "#ff5995",
+  "#b6e354",
+  "#feed6c",
+  "#3f78ff",
+  "#9e6ffe",
+  "#23ced4",
+  "#f8f8f2",
+]

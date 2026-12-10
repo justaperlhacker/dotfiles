@@ -1,0 +1,41 @@
+# Color scheme: Gogh Xcode Dusk
+# Generated from Gogh's 'Xcode Dusk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Xcode%20Dusk.yml
+
+[metadata]
+name = "Gogh Xcode Dusk"
+author = "Elsa Gonsiorowski (https://github.com/gonsie)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282b35"
+foreground = "#939599"
+
+cursor_bg = "#939599"
+cursor_fg = "#282b35"
+cursor_border = "#939599"
+
+selection_bg = "#42444d"
+selection_fg = "#bebfc2"
+
+ansi = [
+  "#282b35",
+  "#b21889",
+  "#df0002",
+  "#438288",
+  "#790ead",
+  "#b21889",
+  "#00a0be",
+  "#939599",
+]
+
+brights = [
+  "#686a71",
+  "#b21889",
+  "#df0002",
+  "#438288",
+  "#790ead",
+  "#b21889",
+  "#00a0be",
+  "#bebfc2",
+]

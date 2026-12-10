@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base4Tone Modern N
+# Generated from Gogh's 'Base4Tone Modern N.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base4Tone%20Modern%20N.yml
+
+[metadata]
+name = "Gogh Base4Tone Modern N"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a2023"
+foreground = "#8a9da8"
+
+cursor_bg = "#85826f"
+cursor_fg = "#070b0d"
+cursor_border = "#85826f"
+
+selection_bg = "#353e43"
+selection_fg = "#e8ebee"
+
+ansi = [
+  "#1a2023",
+  "#d53975",
+  "#a48f04",
+  "#dcc218",
+  "#47b5f5",
+  "#8493f6",
+  "#c1aa15",
+  "#e8ebee",
+]
+
+brights = [
+  "#070b0d",
+  "#eb75a2",
+  "#e6ca1a",
+  "#f2e58c",
+  "#bbe4fb",
+  "#a0acf8",
+  "#b1e0fb",
+  "#f6f8f9",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cutie Pro
+# Generated from Gogh's 'Cutie Pro.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cutie%20Pro.yml
+
+[metadata]
+name = "Gogh Cutie Pro"
+author = "jezzy (https://github.com/jezzy-ultra)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181818"
+foreground = "#d5d0c9"
+
+cursor_bg = "#efc4cd"
+cursor_fg = "#181818"
+cursor_border = "#efc4cd"
+
+selection_bg = "#454442"
+selection_fg = "#d5d0c9"
+
+ansi = [
+  "#000000",
+  "#f56e7f",
+  "#bec975",
+  "#f58669",
+  "#42d9c5",
+  "#d286b7",
+  "#37cb8a",
+  "#d5c3c3",
+]
+
+brights = [
+  "#88847f",
+  "#e5a1a3",
+  "#e8d6a7",
+  "#f1bb79",
+  "#80c5de",
+  "#b294bb",
+  "#9dccbb",
+  "#ffffff",
+]

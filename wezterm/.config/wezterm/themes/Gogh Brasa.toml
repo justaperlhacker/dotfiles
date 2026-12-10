@@ -1,0 +1,41 @@
+# Color scheme: Gogh Brasa
+# Generated from Gogh's 'Brasa.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Brasa.yml
+
+[metadata]
+name = "Gogh Brasa"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a0f0a"
+foreground = "#f0d8c0"
+
+cursor_bg = "#f0d8c0"
+cursor_fg = "#1a0f0a"
+cursor_border = "#f0d8c0"
+
+selection_bg = "#4d3f36"
+selection_fg = "#f0d8c0"
+
+ansi = [
+  "#1a0f0a",
+  "#f2685a",
+  "#b8c24a",
+  "#f0b23a",
+  "#9aa6e0",
+  "#e68aa2",
+  "#6bc8b8",
+  "#f0d8c0",
+]
+
+brights = [
+  "#7a6150",
+  "#f2685a",
+  "#b8c24a",
+  "#f0b23a",
+  "#9aa6e0",
+  "#e68aa2",
+  "#6bc8b8",
+  "#fbead8",
+]

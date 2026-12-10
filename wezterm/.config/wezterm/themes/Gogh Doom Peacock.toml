@@ -1,0 +1,41 @@
+# Color scheme: Gogh Doom Peacock
+# Generated from Gogh's 'Doom Peacock.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Doom%20Peacock.yml
+
+[metadata]
+name = "Gogh Doom Peacock"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2b2a27"
+foreground = "#ede0ce"
+
+cursor_bg = "#9c9c9d"
+cursor_fg = "#2b2a27"
+cursor_border = "#9c9c9d"
+
+selection_bg = "#5a564f"
+selection_fg = "#ede0ce"
+
+ansi = [
+  "#1c1f24",
+  "#cb4b16",
+  "#26a6a6",
+  "#bcd42a",
+  "#2a6cc6",
+  "#a9a1e1",
+  "#5699af",
+  "#ede0ce",
+]
+
+brights = [
+  "#2b2a27",
+  "#ff5d38",
+  "#98be65",
+  "#e6f972",
+  "#51afef",
+  "#c678dd",
+  "#46d9ff",
+  "#dfdfdf",
+]

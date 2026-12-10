@@ -1,0 +1,41 @@
+# Color scheme: Gogh Blue Berry Pie
+# Generated from Gogh's 'Blue Berry Pie.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Blue%20Berry%20Pie.yml
+
+[metadata]
+name = "Gogh Blue Berry Pie"
+author = "murmurlilia (https://www.instagram.com/the.julias/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c0c28"
+foreground = "#babab9"
+
+cursor_bg = "#fcfad6"
+cursor_fg = "#1c0c28"
+cursor_border = "#fcfad6"
+
+selection_bg = "#42364b"
+selection_fg = "#babab9"
+
+ansi = [
+  "#0a4c62",
+  "#99246e",
+  "#5cb1b3",
+  "#eab9a8",
+  "#90a5bd",
+  "#9d54a7",
+  "#7e83cc",
+  "#f0e8d6",
+]
+
+brights = [
+  "#201637",
+  "#c87272",
+  "#0a6c7e",
+  "#7a3188",
+  "#39173d",
+  "#bc94b7",
+  "#5e6071",
+  "#0a6c7e",
+]

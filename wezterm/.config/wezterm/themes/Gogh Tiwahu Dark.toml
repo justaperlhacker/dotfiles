@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tiwahu Dark
+# Generated from Gogh's 'Tiwahu Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tiwahu%20Dark.yml
+
+[metadata]
+name = "Gogh Tiwahu Dark"
+author = "Tim Huber (http://www.tiwahu.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181818"
+foreground = "#dddddd"
+
+cursor_bg = "#888888"
+cursor_fg = "#181818"
+cursor_border = "#888888"
+
+selection_bg = "#474747"
+selection_fg = "#dddddd"
+
+ansi = [
+  "#000000",
+  "#aa0000",
+  "#008800",
+  "#aaaa00",
+  "#0077aa",
+  "#880088",
+  "#00aa99",
+  "#bbbbbb",
+]
+
+brights = [
+  "#777777",
+  "#ff8888",
+  "#88ff88",
+  "#ffff66",
+  "#88ccff",
+  "#ff88ff",
+  "#88ffcc",
+  "#ffffff",
+]

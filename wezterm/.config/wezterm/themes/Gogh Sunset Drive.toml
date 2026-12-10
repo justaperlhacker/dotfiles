@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sunset Drive
+# Generated from Gogh's 'Sunset Drive.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sunset%20Drive.yml
+
+[metadata]
+name = "Gogh Sunset Drive"
+author = "tahayvr (https://github.com/tahayvr)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f0f19"
+foreground = "#ededfd"
+
+cursor_bg = "#ededfd"
+cursor_fg = "#0f0f19"
+cursor_border = "#ededfd"
+
+selection_bg = "#444450"
+selection_fg = "#ededfd"
+
+ansi = [
+  "#0a0a12",
+  "#ff3366",
+  "#00f59b",
+  "#ffea00",
+  "#33a1ff",
+  "#ff66f6",
+  "#3cffed",
+  "#ededfe",
+]
+
+brights = [
+  "#181824",
+  "#ff9a8f",
+  "#57f8bd",
+  "#ffff80",
+  "#5a9eff",
+  "#ff99ff",
+  "#80ffff",
+  "#f8f8ff",
+]

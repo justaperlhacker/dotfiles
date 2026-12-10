@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Savanna Dark
+# Generated from Gogh's 'Atelier Savanna Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Savanna%20Dark.yml
+
+[metadata]
+name = "Gogh Atelier Savanna Dark"
+author = "Bram de Haan (https://github.com/atelierbram)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171c19"
+foreground = "#87928a"
+
+cursor_bg = "#87928a"
+cursor_fg = "#171c19"
+cursor_border = "#87928a"
+
+selection_bg = "#323834"
+selection_fg = "#ecf4ee"
+
+ansi = [
+  "#171c19",
+  "#b16139",
+  "#489963",
+  "#a07e3b",
+  "#478c90",
+  "#55859b",
+  "#1c9aa0",
+  "#87928a",
+]
+
+brights = [
+  "#5f6d64",
+  "#9f713c",
+  "#232a25",
+  "#526057",
+  "#78877d",
+  "#dfe7e2",
+  "#867469",
+  "#ecf4ee",
+]

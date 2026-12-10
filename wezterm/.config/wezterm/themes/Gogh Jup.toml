@@ -1,0 +1,41 @@
+# Color scheme: Gogh Jup
+# Generated from Gogh's 'Jup.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Jup.yml
+
+[metadata]
+name = "Gogh Jup"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#758480"
+foreground = "#23476a"
+
+cursor_bg = "#23476a"
+cursor_fg = "#f2f2f2"
+cursor_border = "#23476a"
+
+selection_bg = "#61757b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#dd006f",
+  "#6fdd00",
+  "#dd6f00",
+  "#006fdd",
+  "#6f00dd",
+  "#00dd6f",
+  "#f2f2f2",
+]
+
+brights = [
+  "#7d7d7d",
+  "#ff74b9",
+  "#b9ff74",
+  "#ffb974",
+  "#74b9ff",
+  "#b974ff",
+  "#74ffb9",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Shadesmear Dark
+# Generated from Gogh's 'Shadesmear Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Shadesmear%20Dark.yml
+
+[metadata]
+name = "Gogh Shadesmear Dark"
+author = "Kyle Giammarco (http://kyle.giammar.co)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232323"
+foreground = "#dbdbdb"
+
+cursor_bg = "#dbdbdb"
+cursor_fg = "#232323"
+cursor_border = "#dbdbdb"
+
+selection_bg = "#4f4f4f"
+selection_fg = "#dbdbdb"
+
+ansi = [
+  "#232323",
+  "#cc5450",
+  "#71983b",
+  "#307878",
+  "#376388",
+  "#d7ab54",
+  "#c57d42",
+  "#dbdbdb",
+]
+
+brights = [
+  "#c0c0c0",
+  "#cc5450",
+  "#71983b",
+  "#307878",
+  "#376388",
+  "#d7ab54",
+  "#c57d42",
+  "#1c1c1c",
+]

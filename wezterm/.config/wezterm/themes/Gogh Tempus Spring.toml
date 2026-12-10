@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Spring
+# Generated from Gogh's 'Tempus Spring.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Spring.yml
+
+[metadata]
+name = "Gogh Tempus Spring"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#283a37"
+foreground = "#b5b8b7"
+
+cursor_bg = "#b5b8b7"
+cursor_fg = "#283a37"
+cursor_border = "#b5b8b7"
+
+selection_bg = "#4a5856"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#283a37",
+  "#ff8b5f",
+  "#5ec04d",
+  "#b0b01a",
+  "#39bace",
+  "#e99399",
+  "#36c08e",
+  "#99afae",
+]
+
+brights = [
+  "#2a453d",
+  "#e19e00",
+  "#73be0d",
+  "#c6a843",
+  "#70afef",
+  "#d095e2",
+  "#3cbfaf",
+  "#b5b8b7",
+]

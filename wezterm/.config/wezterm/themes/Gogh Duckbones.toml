@@ -1,0 +1,41 @@
+# Color scheme: Gogh Duckbones
+# Generated from Gogh's 'Duckbones.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Duckbones.yml
+
+[metadata]
+name = "Gogh Duckbones"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e101a"
+foreground = "#ebefc0"
+
+cursor_bg = "#edf2c2"
+cursor_fg = "#0e101a"
+cursor_border = "#edf2c2"
+
+selection_bg = "#434642"
+selection_fg = "#ebefc0"
+
+ansi = [
+  "#0e101a",
+  "#e03600",
+  "#5dcd97",
+  "#e39500",
+  "#00a3cb",
+  "#795ccc",
+  "#00a3cb",
+  "#ebefc0",
+]
+
+brights = [
+  "#2b2f46",
+  "#ff4821",
+  "#58db9e",
+  "#f6a100",
+  "#00b4e0",
+  "#b3a1e6",
+  "#00b4e0",
+  "#b3b692",
+]

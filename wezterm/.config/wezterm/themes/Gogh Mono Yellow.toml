@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mono Yellow
+# Generated from Gogh's 'Mono Yellow.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mono%20Yellow.yml
+
+[metadata]
+name = "Gogh Mono Yellow"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2b2400"
+foreground = "#ffd300"
+
+cursor_bg = "#ffd300"
+cursor_fg = "#2b2400"
+cursor_border = "#ffd300"
+
+selection_bg = "#5e4e00"
+selection_fg = "#ffd300"
+
+ansi = [
+  "#403500",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+]
+
+brights = [
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+  "#ffd300",
+]

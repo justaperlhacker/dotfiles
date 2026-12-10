@@ -1,0 +1,41 @@
+# Color scheme: Gogh Apathy
+# Generated from Gogh's 'Apathy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Apathy.yml
+
+[metadata]
+name = "Gogh Apathy"
+author = "Jannik Siebert (https://github.com/janniks)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#031a16"
+foreground = "#81b5ac"
+
+cursor_bg = "#81b5ac"
+cursor_fg = "#031a16"
+cursor_border = "#81b5ac"
+
+selection_bg = "#213f3a"
+selection_fg = "#81b5ac"
+
+ansi = [
+  "#031a16",
+  "#3e9688",
+  "#883e96",
+  "#3e4c96",
+  "#96883e",
+  "#4c963e",
+  "#963e4c",
+  "#81b5ac",
+]
+
+brights = [
+  "#2b685e",
+  "#3e9688",
+  "#883e96",
+  "#3e4c96",
+  "#96883e",
+  "#4c963e",
+  "#963e4c",
+  "#d2e7e4",
+]

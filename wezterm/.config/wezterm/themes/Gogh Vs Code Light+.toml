@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vs Code Light+
+# Generated from Gogh's 'Vs Code Light+.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vs%20Code%20Light%2B.yml
+
+[metadata]
+name = "Gogh Vs Code Light+"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f9f9f9"
+foreground = "#020202"
+
+cursor_bg = "#020202"
+cursor_fg = "#f9f9f9"
+cursor_border = "#020202"
+
+selection_bg = "#d6d6d6"
+selection_fg = "#020202"
+
+ansi = [
+  "#020202",
+  "#cd3232",
+  "#00bc00",
+  "#a5a900",
+  "#0752a8",
+  "#bc05bc",
+  "#0598bc",
+  "#343434",
+]
+
+brights = [
+  "#5e5e5e",
+  "#cd3333",
+  "#1bce1a",
+  "#adbb5b",
+  "#0752a8",
+  "#c451ce",
+  "#52a8c7",
+  "#a6a3a6",
+]

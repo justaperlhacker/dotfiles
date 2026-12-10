@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Dark Classic - Deep Light
+# Generated from Gogh's 'One Dark Classic - Deep Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Dark%20Classic%20-%20Deep%20Light.yml
+
+[metadata]
+name = "Gogh One Dark Classic - Deep Light"
+author = "navarasu (https://github.com/navarasu/onedark.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e7edf9"
+foreground = "#29354d"
+
+cursor_bg = "#29354d"
+cursor_fg = "#e7edf9"
+cursor_border = "#29354d"
+
+selection_bg = "#ccd3e1"
+selection_fg = "#29354d"
+
+ansi = [
+  "#c9cfdb",
+  "#ea2f28",
+  "#2c9c30",
+  "#975b00",
+  "#2467ff",
+  "#a800a7",
+  "#007bc1",
+  "#757d8e",
+]
+
+brights = [
+  "#939cad",
+  "#ea2f28",
+  "#2c9c30",
+  "#975b00",
+  "#2467ff",
+  "#a800a7",
+  "#007bc1",
+  "#29354d",
+]

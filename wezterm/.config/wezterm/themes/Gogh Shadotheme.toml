@@ -1,0 +1,41 @@
+# Color scheme: Gogh Shadotheme
+# Generated from Gogh's 'Shadotheme.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Shadotheme.yml
+
+[metadata]
+name = "Gogh Shadotheme"
+author = "Shadorain (kitty port by kelpwave)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#191724"
+foreground = "#e3c7fc"
+
+cursor_bg = "#e3c7fc"
+cursor_fg = "#191724"
+cursor_border = "#e3c7fc"
+
+selection_bg = "#494158"
+selection_fg = "#e3c7fc"
+
+ansi = [
+  "#140a1d",
+  "#b52a5b",
+  "#ff4971",
+  "#8897f4",
+  "#bd93f9",
+  "#e9729d",
+  "#f18fb0",
+  "#f1c4e0",
+]
+
+brights = [
+  "#a8899c",
+  "#b52a5b",
+  "#ff4971",
+  "#8897f4",
+  "#bd93f9",
+  "#e9729d",
+  "#f18fb0",
+  "#f1c4e0",
+]

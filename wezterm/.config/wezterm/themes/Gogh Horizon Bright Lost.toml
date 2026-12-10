@@ -1,0 +1,41 @@
+# Color scheme: Gogh Horizon Bright Lost
+# Generated from Gogh's 'Horizon Bright Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Horizon%20Bright%20Lost.yml
+
+[metadata]
+name = "Gogh Horizon Bright Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fdf0ed"
+foreground = "#1c1e26"
+
+cursor_bg = "#1c1e26"
+cursor_fg = "#fdf0ed"
+cursor_border = "#1c1e26"
+
+selection_bg = "#ded3d1"
+selection_fg = "#1c1e26"
+
+ansi = [
+  "#16161c",
+  "#da103f",
+  "#1eb980",
+  "#f6661e",
+  "#26bbd9",
+  "#ee64ae",
+  "#1d8991",
+  "#fadad1",
+]
+
+brights = [
+  "#1a1c23",
+  "#f43e5c",
+  "#07da8c",
+  "#f77d26",
+  "#3fc6de",
+  "#f075b7",
+  "#1eaeae",
+  "#fdf0ed",
+]

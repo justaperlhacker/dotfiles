@@ -1,0 +1,41 @@
+# Color scheme: Gogh Seoulbones Dark
+# Generated from Gogh's 'Seoulbones Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Seoulbones%20Dark.yml
+
+[metadata]
+name = "Gogh Seoulbones Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#4b4b4b"
+foreground = "#dddddd"
+
+cursor_bg = "#e2e2e2"
+cursor_fg = "#4b4b4b"
+cursor_border = "#e2e2e2"
+
+selection_bg = "#6e6e6e"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#4b4b4b",
+  "#e388a3",
+  "#98bd99",
+  "#ffdf9b",
+  "#97bdde",
+  "#a5a6c5",
+  "#6fbdbe",
+  "#dddddd",
+]
+
+brights = [
+  "#6c6465",
+  "#eb99b1",
+  "#8fcd92",
+  "#ffe5b3",
+  "#a2c8e9",
+  "#b2b3da",
+  "#6bcacb",
+  "#a8a8a8",
+]

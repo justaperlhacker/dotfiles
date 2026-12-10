@@ -1,0 +1,41 @@
+# Color scheme: Gogh Phanes
+# Generated from Gogh's 'Phanes.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Phanes.yml
+
+[metadata]
+name = "Gogh Phanes"
+author = "dbw (https://github.com/wolgamot)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222021"
+foreground = "#9f999b"
+
+cursor_bg = "#9f999b"
+cursor_fg = "#222021"
+cursor_border = "#9f999b"
+
+selection_bg = "#403d3e"
+selection_fg = "#ffebf2"
+
+ansi = [
+  "#222021",
+  "#6e5b86",
+  "#cca133",
+  "#ffcc4d",
+  "#8b78a3",
+  "#cca133",
+  "#9067cf",
+  "#9f999b",
+]
+
+brights = [
+  "#635f60",
+  "#ddaf3c",
+  "#2f2d2e",
+  "#565254",
+  "#706b6d",
+  "#b28ce7",
+  "#c39622",
+  "#ffebf2",
+]

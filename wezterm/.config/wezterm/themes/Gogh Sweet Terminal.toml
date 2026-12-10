@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sweet Terminal
+# Generated from Gogh's 'Sweet Terminal.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sweet%20Terminal.yml
+
+[metadata]
+name = "Gogh Sweet Terminal"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222235"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#222235"
+cursor_border = "#ffffff"
+
+selection_bg = "#575765"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#3f3f54",
+  "#f60055",
+  "#06c993",
+  "#9700be",
+  "#f69154",
+  "#ec89cb",
+  "#60adec",
+  "#abb2bf",
+]
+
+brights = [
+  "#959dcb",
+  "#f60055",
+  "#06c993",
+  "#9700be",
+  "#f69154",
+  "#ec89cb",
+  "#00dded",
+  "#ffffff",
+]

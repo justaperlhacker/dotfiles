@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nocturnal Winter
+# Generated from Gogh's 'Nocturnal Winter.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nocturnal%20Winter.yml
+
+[metadata]
+name = "Gogh Nocturnal Winter"
+author = "Shriram Balaji (https://github.com/Shriram-Balaji)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d0d17"
+foreground = "#e6e5e5"
+
+cursor_bg = "#e6e5e5"
+cursor_fg = "#0d0d17"
+cursor_border = "#e6e5e5"
+
+selection_bg = "#414148"
+selection_fg = "#e6e5e5"
+
+ansi = [
+  "#4d4d4d",
+  "#f12d52",
+  "#09cd7e",
+  "#f5f17a",
+  "#3182e0",
+  "#ff2b6d",
+  "#09c87a",
+  "#fcfcfc",
+]
+
+brights = [
+  "#808080",
+  "#f16d86",
+  "#0ae78d",
+  "#fffc67",
+  "#6096ff",
+  "#ff78a2",
+  "#0ae78d",
+  "#ffffff",
+]

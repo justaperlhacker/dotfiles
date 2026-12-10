@@ -1,0 +1,41 @@
+# Color scheme: Gogh Rose Pine Dawn
+# Generated from Gogh's 'Rose Pine Dawn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Rose%20Pine%20Dawn.yml
+
+[metadata]
+name = "Gogh Rose Pine Dawn"
+author = "Rosé Pine (https://github.com/orgs/rose-pine/people)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#faf4ed"
+foreground = "#575279"
+
+cursor_bg = "#575279"
+cursor_fg = "#faf4ed"
+cursor_border = "#575279"
+
+selection_bg = "#e3dddd"
+selection_fg = "#575279"
+
+ansi = [
+  "#f2e9e1",
+  "#b4637a",
+  "#286983",
+  "#ea9d34",
+  "#56949f",
+  "#907aa9",
+  "#d7827e",
+  "#575279",
+]
+
+brights = [
+  "#9893a5",
+  "#b4637a",
+  "#286983",
+  "#ea9d34",
+  "#56949f",
+  "#907aa9",
+  "#d7827e",
+  "#575279",
+]

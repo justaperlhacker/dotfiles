@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Vivid
+# Generated from Gogh's 'Material Vivid.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Vivid.yml
+
+[metadata]
+name = "Gogh Material Vivid"
+author = "joshyrobot"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202124"
+foreground = "#80868b"
+
+cursor_bg = "#80868b"
+cursor_fg = "#000000"
+cursor_border = "#80868b"
+
+selection_bg = "#37393d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#202124",
+  "#f44336",
+  "#00e676",
+  "#ffeb3b",
+  "#2196f3",
+  "#673ab7",
+  "#00bcd4",
+  "#80868b",
+]
+
+brights = [
+  "#44464d",
+  "#f44336",
+  "#00e676",
+  "#ffeb3b",
+  "#2196f3",
+  "#673ab7",
+  "#00bcd4",
+  "#ffffff",
+]

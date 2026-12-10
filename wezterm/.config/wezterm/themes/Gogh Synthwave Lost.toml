@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synthwave Lost
+# Generated from Gogh's 'Synthwave Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synthwave%20Lost.yml
+
+[metadata]
+name = "Gogh Synthwave Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262335"
+foreground = "#ffffff"
+
+cursor_bg = "#03edf9"
+cursor_fg = "#262335"
+cursor_border = "#03edf9"
+
+selection_bg = "#5a5865"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#011627",
+  "#fe4450",
+  "#72f1b8",
+  "#fede5d",
+  "#03edf9",
+  "#ff7edb",
+  "#03edf9",
+  "#ffffff",
+]
+
+brights = [
+  "#575656",
+  "#fe4450",
+  "#72f1b8",
+  "#fede5d",
+  "#03edf9",
+  "#ff7edb",
+  "#03edf9",
+  "#ffffff",
+]

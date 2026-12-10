@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lime
+# Generated from Gogh's 'Lime.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lime.yml
+
+[metadata]
+name = "Gogh Lime"
+author = "limelier"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a2f"
+foreground = "#818175"
+
+cursor_bg = "#818175"
+cursor_fg = "#000000"
+cursor_border = "#818175"
+
+selection_bg = "#333340"
+selection_fg = "#fff8e1"
+
+ansi = [
+  "#1a1a2f",
+  "#ff662a",
+  "#8cd97c",
+  "#ffd15e",
+  "#2b926f",
+  "#1b825f",
+  "#4cad83",
+  "#818175",
+]
+
+brights = [
+  "#313140",
+  "#ff662a",
+  "#8cd97c",
+  "#ffd15e",
+  "#2b926f",
+  "#1b825f",
+  "#4cad83",
+  "#fff8e1",
+]

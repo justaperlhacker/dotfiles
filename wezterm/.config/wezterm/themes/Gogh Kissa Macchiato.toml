@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kissa Macchiato
+# Generated from Gogh's 'Kissa Macchiato.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kissa%20Macchiato.yml
+
+[metadata]
+name = "Gogh Kissa Macchiato"
+author = "rwendell (https://github.com/rwendell/kissa)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1c16"
+foreground = "#faf0e6"
+
+cursor_bg = "#faf0e6"
+cursor_fg = "#1f1c16"
+cursor_border = "#faf0e6"
+
+selection_bg = "#544f48"
+selection_fg = "#faf0e6"
+
+ansi = [
+  "#1f1c16",
+  "#e87777",
+  "#8cb870",
+  "#eac67a",
+  "#7fa8d4",
+  "#b094cc",
+  "#6ab8b0",
+  "#faf0e6",
+]
+
+brights = [
+  "#b8a48c",
+  "#e87777",
+  "#8cb870",
+  "#eac67a",
+  "#7fa8d4",
+  "#b094cc",
+  "#6ab8b0",
+  "#fef4e4",
+]

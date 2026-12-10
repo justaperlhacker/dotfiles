@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vesper
+# Generated from Gogh's 'Vesper.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vesper.yml
+
+[metadata]
+name = "Gogh Vesper"
+author = "raunofreiberg (https://github.com/raunofreiberg)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101010"
+foreground = "#ffffff"
+
+cursor_bg = "#acb1ab"
+cursor_fg = "#101010"
+cursor_border = "#acb1ab"
+
+selection_bg = "#494949"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#101010",
+  "#f5a191",
+  "#90b99f",
+  "#e6b99d",
+  "#aca1cf",
+  "#e29eca",
+  "#ea83a5",
+  "#a0a0a0",
+]
+
+brights = [
+  "#7e7e7e",
+  "#ff8080",
+  "#99ffe4",
+  "#ffc799",
+  "#b9aeda",
+  "#ecaad6",
+  "#f591b2",
+  "#ffffff",
+]

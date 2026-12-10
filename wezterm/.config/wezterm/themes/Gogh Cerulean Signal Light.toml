@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cerulean Signal Light
+# Generated from Gogh's 'Cerulean Signal Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cerulean%20Signal%20Light.yml
+
+[metadata]
+name = "Gogh Cerulean Signal Light"
+author = "Aaron Colichia (https://aaron.colichia.org/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f7f9fc"
+foreground = "#232b38"
+
+cursor_bg = "#232b38"
+cursor_fg = "#f7f9fc"
+cursor_border = "#232b38"
+
+selection_bg = "#d9dce1"
+selection_fg = "#232b38"
+
+ansi = [
+  "#f7f9fc",
+  "#b4233d",
+  "#17795e",
+  "#6f6300",
+  "#006fa8",
+  "#a0007d",
+  "#00727e",
+  "#232b38",
+]
+
+brights = [
+  "#637287",
+  "#c7354d",
+  "#247b4e",
+  "#7b6500",
+  "#0078b5",
+  "#b5149e",
+  "#007787",
+  "#141d2a",
+]

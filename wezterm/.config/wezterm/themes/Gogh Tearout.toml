@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tearout
+# Generated from Gogh's 'Tearout.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tearout.yml
+
+[metadata]
+name = "Gogh Tearout"
+author = "leobeosab (https://github.com/leobeosab)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#34392d"
+foreground = "#f4d2ae"
+
+cursor_bg = "#d7c483"
+cursor_fg = "#34392d"
+cursor_border = "#d7c483"
+
+selection_bg = "#625e4c"
+selection_fg = "#f4d2ae"
+
+ansi = [
+  "#685742",
+  "#cc967b",
+  "#97976d",
+  "#6c9861",
+  "#b5955e",
+  "#c9a554",
+  "#d7c483",
+  "#b5955e",
+]
+
+brights = [
+  "#75644f",
+  "#cc967b",
+  "#97976d",
+  "#6c9861",
+  "#b5955e",
+  "#c9a554",
+  "#d7c483",
+  "#b5955e",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Eclipse
+# Generated from Gogh's 'Eclipse.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Eclipse.yml
+
+[metadata]
+name = "Gogh Eclipse"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e1116"
+foreground = "#dce3ed"
+
+cursor_bg = "#f6c45f"
+cursor_fg = "#0e1116"
+cursor_border = "#f6c45f"
+
+selection_bg = "#3f434a"
+selection_fg = "#dce3ed"
+
+ansi = [
+  "#0a0d12",
+  "#ff6366",
+  "#85df5e",
+  "#f1c655",
+  "#5fb9ff",
+  "#cea5ff",
+  "#3addc4",
+  "#b7c0ce",
+]
+
+brights = [
+  "#5c6675",
+  "#ff8688",
+  "#a0ec7e",
+  "#fad77c",
+  "#84ccff",
+  "#ddbfff",
+  "#68ead3",
+  "#f4f8fd",
+]

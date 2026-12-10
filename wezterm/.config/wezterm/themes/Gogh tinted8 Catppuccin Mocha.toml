@@ -1,0 +1,41 @@
+# Color scheme: Gogh tinted8 Catppuccin Mocha
+# Generated from Gogh's 'tinted8 Catppuccin Mocha.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/tinted8%20Catppuccin%20Mocha.yml
+
+[metadata]
+name = "Gogh tinted8 Catppuccin Mocha"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+
+cursor_bg = "#cdd6f4"
+cursor_fg = "#1e1e2e"
+cursor_border = "#cdd6f4"
+
+selection_bg = "#484a5e"
+selection_fg = "#cdd6f4"
+
+ansi = [
+  "#1e1e2e",
+  "#f38ba8",
+  "#a6e3a1",
+  "#f9e2af",
+  "#89b4fa",
+  "#cba6f7",
+  "#94e2d5",
+  "#cdd6f4",
+]
+
+brights = [
+  "#353554",
+  "#f9c2d2",
+  "#d3f1d0",
+  "#fcf6e9",
+  "#c4d9fc",
+  "#ece0fb",
+  "#c4efe8",
+  "#ffffff",
+]

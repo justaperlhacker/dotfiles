@@ -1,0 +1,41 @@
+# Color scheme: Gogh Belafonte Night
+# Generated from Gogh's 'Belafonte Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Belafonte%20Night.yml
+
+[metadata]
+name = "Gogh Belafonte Night"
+author = "idleberg (https://github.com/idleberg)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#20111b"
+foreground = "#968c83"
+
+cursor_bg = "#968c83"
+cursor_fg = "#20111b"
+cursor_border = "#968c83"
+
+selection_bg = "#3c2f34"
+selection_fg = "#d5ccba"
+
+ansi = [
+  "#20111b",
+  "#be100e",
+  "#858162",
+  "#eaa549",
+  "#426a79",
+  "#97522c",
+  "#989a9c",
+  "#968c83",
+]
+
+brights = [
+  "#5e5252",
+  "#be100e",
+  "#858162",
+  "#eaa549",
+  "#426a79",
+  "#97522c",
+  "#989a9c",
+  "#d5ccba",
+]

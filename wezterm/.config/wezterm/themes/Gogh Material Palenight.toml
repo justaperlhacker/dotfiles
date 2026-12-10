@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Palenight
+# Generated from Gogh's 'Material Palenight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Palenight.yml
+
+[metadata]
+name = "Gogh Material Palenight"
+author = "Nate Peterson"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292d3e"
+foreground = "#a6accd"
+
+cursor_bg = "#a6accd"
+cursor_fg = "#292d3e"
+cursor_border = "#a6accd"
+
+selection_bg = "#474b60"
+selection_fg = "#d3d7cf"
+
+ansi = [
+  "#2e3436",
+  "#ff5370",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#f07178",
+  "#c3e88d",
+  "#f78c6c",
+  "#729fcf",
+  "#bb80b3",
+  "#89ddff",
+  "#eeeeec",
+]

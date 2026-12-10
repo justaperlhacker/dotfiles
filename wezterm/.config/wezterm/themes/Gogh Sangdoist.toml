@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sangdoist
+# Generated from Gogh's 'Sangdoist.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sangdoist.yml
+
+[metadata]
+name = "Gogh Sangdoist"
+author = "Lee Yunjin (https://oborona.zip)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#131417"
+foreground = "#cececc"
+
+cursor_bg = "#cececc"
+cursor_fg = "#131417"
+cursor_border = "#cececc"
+
+selection_bg = "#404142"
+selection_fg = "#cececc"
+
+ansi = [
+  "#131417",
+  "#ec6029",
+  "#a1c246",
+  "#e5bd2b",
+  "#2d7aec",
+  "#b95485",
+  "#a3cbc2",
+  "#e0e0dc",
+]
+
+brights = [
+  "#62627a",
+  "#e43e1d",
+  "#75bf52",
+  "#e4c92e",
+  "#3641cf",
+  "#d3579d",
+  "#bfc9e1",
+  "#e7e7e4",
+]

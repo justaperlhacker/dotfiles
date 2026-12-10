@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chinoiserie
+# Generated from Gogh's 'Chinoiserie.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chinoiserie.yml
+
+[metadata]
+name = "Gogh Chinoiserie"
+author = "Di Wang (https://cs.cmu.edu/~diw3)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#4a4035"
+
+cursor_bg = "#4a4035"
+cursor_fg = "#ffffff"
+cursor_border = "#4a4035"
+
+selection_bg = "#e6e4e3"
+selection_fg = "#4a4035"
+
+ansi = [
+  "#ffffff",
+  "#c04851",
+  "#428675",
+  "#d6a01d",
+  "#815c94",
+  "#c08eaf",
+  "#2b73af",
+  "#4a4035",
+]
+
+brights = [
+  "#80766e",
+  "#c04851",
+  "#428675",
+  "#d6a01d",
+  "#815c94",
+  "#c08eaf",
+  "#2b73af",
+  "#131124",
+]

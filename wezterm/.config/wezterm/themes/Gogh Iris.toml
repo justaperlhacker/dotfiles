@@ -1,0 +1,41 @@
+# Color scheme: Gogh Iris
+# Generated from Gogh's 'Iris.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Iris.yml
+
+[metadata]
+name = "Gogh Iris"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#272537"
+foreground = "#e8e6e9"
+
+cursor_bg = "#e8e6e9"
+cursor_fg = "#272537"
+cursor_border = "#e8e6e9"
+
+selection_bg = "#555362"
+selection_fg = "#e8e6e9"
+
+ansi = [
+  "#111133",
+  "#d61d52",
+  "#48a842",
+  "#e1a51c",
+  "#5556d3",
+  "#8650d3",
+  "#52afb7",
+  "#9f9aa7",
+]
+
+brights = [
+  "#484867",
+  "#e15877",
+  "#71ab3a",
+  "#c6a642",
+  "#6d6dc9",
+  "#956ad3",
+  "#6ab6bd",
+  "#e8e6e9",
+]

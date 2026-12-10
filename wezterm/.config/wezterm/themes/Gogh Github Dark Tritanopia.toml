@@ -1,0 +1,41 @@
+# Color scheme: Gogh Github Dark Tritanopia
+# Generated from Gogh's 'Github Dark Tritanopia.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Github%20Dark%20Tritanopia.yml
+
+[metadata]
+name = "Gogh Github Dark Tritanopia"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d1117"
+foreground = "#c9d1d9"
+
+cursor_bg = "#c9d1d9"
+cursor_fg = "#0d1117"
+cursor_border = "#c9d1d9"
+
+selection_bg = "#3a3f46"
+selection_fg = "#c9d1d9"
+
+ansi = [
+  "#484f58",
+  "#ff7b72",
+  "#58a6ff",
+  "#d29922",
+  "#58a6ff",
+  "#bc8cff",
+  "#39c5cf",
+  "#b1bac4",
+]
+
+brights = [
+  "#6e7681",
+  "#ffa198",
+  "#79c0ff",
+  "#e3b341",
+  "#79c0ff",
+  "#bc8cff",
+  "#39c5cf",
+  "#b1bac4",
+]

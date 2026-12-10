@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Ocean
+# Generated from Gogh's 'Material Ocean.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Ocean.yml
+
+[metadata]
+name = "Gogh Material Ocean"
+author = "fr3fou (https://github.com/fr3fou)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f111a"
+foreground = "#8f93a2"
+
+cursor_bg = "#ffcc00"
+cursor_fg = "#0f111a"
+cursor_border = "#ffcc00"
+
+selection_bg = "#2e303b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#546e7a",
+  "#ff5370",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#ffffff",
+]
+
+brights = [
+  "#546e7a",
+  "#ff5370",
+  "#c3e88d",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#89ddff",
+  "#ffffff",
+]

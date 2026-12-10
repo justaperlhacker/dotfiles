@@ -1,0 +1,41 @@
+# Color scheme: Gogh TokyoNight Day
+# Generated from Gogh's 'TokyoNight Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/TokyoNight%20Day.yml
+
+[metadata]
+name = "Gogh TokyoNight Day"
+author = "folke (https://github.com/folke/tokyonight.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e1e2e7"
+foreground = "#3760bf"
+
+cursor_bg = "#3760bf"
+cursor_fg = "#e1e2e7"
+cursor_border = "#3760bf"
+
+selection_bg = "#c9d0e1"
+selection_fg = "#000000"
+
+ansi = [
+  "#e9e9ed",
+  "#f52a65",
+  "#587539",
+  "#8c6c3e",
+  "#2e7de9",
+  "#9854f1",
+  "#007197",
+  "#6172b0",
+]
+
+brights = [
+  "#a1a6c5",
+  "#f52a65",
+  "#587539",
+  "#8c6c3e",
+  "#2e7de9",
+  "#9854f1",
+  "#007197",
+  "#3760bf",
+]

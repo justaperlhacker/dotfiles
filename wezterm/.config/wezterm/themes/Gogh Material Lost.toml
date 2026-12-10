@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Lost
+# Generated from Gogh's 'Material Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Lost.yml
+
+[metadata]
+name = "Gogh Material Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e282c"
+foreground = "#c3c7d1"
+
+cursor_bg = "#657b83"
+cursor_fg = "#000000"
+cursor_border = "#657b83"
+
+selection_bg = "#464e54"
+selection_fg = "#c3c7d1"
+
+ansi = [
+  "#073641",
+  "#eb606b",
+  "#c3e88d",
+  "#f7eb95",
+  "#80cbc3",
+  "#ff2490",
+  "#aeddff",
+  "#ffffff",
+]
+
+brights = [
+  "#002b36",
+  "#eb606b",
+  "#c3e88d",
+  "#f7eb95",
+  "#7dc6bf",
+  "#6c71c3",
+  "#34434d",
+  "#ffffff",
+]

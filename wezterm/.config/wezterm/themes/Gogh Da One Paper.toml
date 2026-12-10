@@ -1,0 +1,41 @@
+# Color scheme: Gogh Da One Paper
+# Generated from Gogh's 'Da One Paper.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Da%20One%20Paper.yml
+
+[metadata]
+name = "Gogh Da One Paper"
+author = "NNB (https://github.com/NNBnh)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#faf0dc"
+foreground = "#181818"
+
+cursor_bg = "#181818"
+cursor_fg = "#faf0dc"
+cursor_border = "#181818"
+
+selection_bg = "#dad2c1"
+selection_fg = "#181818"
+
+ansi = [
+  "#faf0dc",
+  "#de5d6e",
+  "#76a85d",
+  "#b3684f",
+  "#5890f8",
+  "#c173d1",
+  "#64b5a7",
+  "#181818",
+]
+
+brights = [
+  "#585858",
+  "#de5d6e",
+  "#76a85d",
+  "#b3684f",
+  "#5890f8",
+  "#c173d1",
+  "#64b5a7",
+  "#000000",
+]

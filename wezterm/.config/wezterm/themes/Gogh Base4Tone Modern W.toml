@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base4Tone Modern W
+# Generated from Gogh's 'Base4Tone Modern W.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base4Tone%20Modern%20W.yml
+
+[metadata]
+name = "Gogh Base4Tone Modern W"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#201d1e"
+foreground = "#9e9498"
+
+cursor_bg = "#6a878a"
+cursor_fg = "#0d080a"
+cursor_border = "#6a878a"
+
+selection_bg = "#3e3a3b"
+selection_fg = "#ede8ea"
+
+ansi = [
+  "#201d1e",
+  "#21a00d",
+  "#1398aa",
+  "#3ccadd",
+  "#eb75a2",
+  "#e97263",
+  "#23b4c7",
+  "#ede8ea",
+]
+
+brights = [
+  "#0d080a",
+  "#39c723",
+  "#5ad2e2",
+  "#a4e6ef",
+  "#f8bfd5",
+  "#f18c7e",
+  "#f6b1cc",
+  "#f9f6f7",
+]

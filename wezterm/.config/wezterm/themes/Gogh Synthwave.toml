@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synthwave
+# Generated from Gogh's 'Synthwave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synthwave.yml
+
+[metadata]
+name = "Gogh Synthwave"
+author = "brettstil (https://github.com/brettstil/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#dad9c7"
+
+cursor_bg = "#19cde6"
+cursor_fg = "#000000"
+cursor_border = "#19cde6"
+
+selection_bg = "#343430"
+selection_fg = "#dad9c7"
+
+ansi = [
+  "#000000",
+  "#f6188f",
+  "#1ebb2b",
+  "#fdf834",
+  "#2186ec",
+  "#f85a21",
+  "#12c3e2",
+  "#ffffff",
+]
+
+brights = [
+  "#7f7094",
+  "#f841a0",
+  "#25c141",
+  "#fdf454",
+  "#2f9ded",
+  "#f97137",
+  "#19cde6",
+  "#ffffff",
+]

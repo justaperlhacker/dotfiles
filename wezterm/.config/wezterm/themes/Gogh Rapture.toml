@@ -1,0 +1,41 @@
+# Color scheme: Gogh Rapture
+# Generated from Gogh's 'Rapture.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Rapture.yml
+
+[metadata]
+name = "Gogh Rapture"
+author = "Pustur (https://github.com/Pustur)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111e2a"
+foreground = "#c0c9e5"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#111e2a"
+cursor_border = "#ffffff"
+
+selection_bg = "#3b4757"
+selection_fg = "#c0c9e5"
+
+ansi = [
+  "#000000",
+  "#fc644d",
+  "#7afde1",
+  "#fff09b",
+  "#6c9bf5",
+  "#ff4fa1",
+  "#64e0ff",
+  "#c0c9e5",
+]
+
+brights = [
+  "#304b66",
+  "#fc644d",
+  "#7afde1",
+  "#fff09b",
+  "#6c9bf5",
+  "#ff4fa1",
+  "#64e0ff",
+  "#ffffff",
+]

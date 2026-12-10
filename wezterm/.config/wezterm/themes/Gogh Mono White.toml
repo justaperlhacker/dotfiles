@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mono White
+# Generated from Gogh's 'Mono White.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mono%20White.yml
+
+[metadata]
+name = "Gogh Mono White"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262626"
+foreground = "#fafafa"
+
+cursor_bg = "#fafafa"
+cursor_fg = "#262626"
+cursor_border = "#fafafa"
+
+selection_bg = "#595959"
+selection_fg = "#fafafa"
+
+ansi = [
+  "#3b3b3b",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+]
+
+brights = [
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+  "#fafafa",
+]

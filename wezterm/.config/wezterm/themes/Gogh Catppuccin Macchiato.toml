@@ -1,0 +1,41 @@
+# Color scheme: Gogh Catppuccin Macchiato
+# Generated from Gogh's 'Catppuccin Macchiato.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Catppuccin%20Macchiato.yml
+
+[metadata]
+name = "Gogh Catppuccin Macchiato"
+author = "Catppuccin (https://github.com/catppuccin)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#24273a"
+foreground = "#cad3f5"
+
+cursor_bg = "#f4dbd6"
+cursor_fg = "#24273a"
+cursor_border = "#f4dbd6"
+
+selection_bg = "#4c5067"
+selection_fg = "#cad3f5"
+
+ansi = [
+  "#494d64",
+  "#ed8796",
+  "#a6da95",
+  "#eed49f",
+  "#8aadf4",
+  "#f5bde6",
+  "#8bd5ca",
+  "#a5adcb",
+]
+
+brights = [
+  "#5b6078",
+  "#ec7486",
+  "#8ccf7f",
+  "#e1c682",
+  "#78a1f6",
+  "#f2a9dd",
+  "#63cbc0",
+  "#b8c0e0",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Yesterday Night
+# Generated from Gogh's 'Yesterday Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Yesterday%20Night.yml
+
+[metadata]
+name = "Gogh Yesterday Night"
+author = "FroZnShiva (https://github.com/FroZnShiva)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#343d46"
+foreground = "#dfe1e8"
+
+cursor_bg = "#dfe1e8"
+cursor_fg = "#343d46"
+cursor_border = "#dfe1e8"
+
+selection_bg = "#5d646d"
+selection_fg = "#dfe1e8"
+
+ansi = [
+  "#343d46",
+  "#cc6666",
+  "#b5bd68",
+  "#f0c674",
+  "#81a2be",
+  "#b294bb",
+  "#8abeb7",
+  "#dfe1e8",
+]
+
+brights = [
+  "#a7adba",
+  "#cc6666",
+  "#b5bd68",
+  "#f0c674",
+  "#81a2be",
+  "#b294bb",
+  "#8abeb7",
+  "#ffffff",
+]

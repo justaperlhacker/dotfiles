@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monet - Brume
+# Generated from Gogh's 'Monet - Brume.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monet%20-%20Brume.yml
+
+[metadata]
+name = "Gogh Monet - Brume"
+author = "Gallery Zero (https://bigcactuslabs.github.io/gallery-zero/#monet-brume)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#31413b"
+foreground = "#e0dacc"
+
+cursor_bg = "#f77c56"
+cursor_fg = "#202f2c"
+cursor_border = "#f77c56"
+
+selection_bg = "#5b665e"
+selection_fg = "#f1efe4"
+
+ansi = [
+  "#202f2c",
+  "#ff8d6a",
+  "#9bbba1",
+  "#ccab7f",
+  "#8db8ce",
+  "#d5a2a1",
+  "#8dbcb8",
+  "#c7c5b6",
+]
+
+brights = [
+  "#7e8a80",
+  "#ffbba6",
+  "#bbd6bf",
+  "#e5c9a3",
+  "#afd4e7",
+  "#eec1c0",
+  "#afd7d4",
+  "#f1efe4",
+]

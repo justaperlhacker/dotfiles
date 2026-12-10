@@ -1,0 +1,41 @@
+# Color scheme: Gogh Retrowave Light
+# Generated from Gogh's 'Retrowave Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Retrowave%20Light.yml
+
+[metadata]
+name = "Gogh Retrowave Light"
+author = "BrokenSideViewMirror (https://github.com/BrokenSideViewMirror)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2ebbf"
+foreground = "#5c4b51"
+
+cursor_bg = "#5c4b51"
+cursor_fg = "#f2ebbf"
+cursor_border = "#5c4b51"
+
+selection_bg = "#ddd5b0"
+selection_fg = "#5c4b51"
+
+ansi = [
+  "#bfba9c",
+  "#9c4e27",
+  "#788663",
+  "#9b6d18",
+  "#1c6470",
+  "#a31b42",
+  "#4a8e7c",
+  "#5c4b51",
+]
+
+brights = [
+  "#9b977f",
+  "#68341a",
+  "#4e5641",
+  "#7a5512",
+  "#113f47",
+  "#681a30",
+  "#2d5b4f",
+  "#3d3135",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Peppermint
+# Generated from Gogh's 'Peppermint.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Peppermint.yml
+
+[metadata]
+name = "Gogh Peppermint"
+author = "Noah Frederick (https://noahfrederick.com/log/lion-terminal-theme-peppermint)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#c8c8c8"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#000000"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#303030"
+selection_fg = "#c8c8c8"
+
+ansi = [
+  "#353535",
+  "#e74669",
+  "#89d287",
+  "#dab853",
+  "#449fd0",
+  "#da62dc",
+  "#65aaaf",
+  "#b4b4b4",
+]
+
+brights = [
+  "#535353",
+  "#e4859b",
+  "#a3cca2",
+  "#e1e487",
+  "#6fbce2",
+  "#e586e7",
+  "#96dcdb",
+  "#dfdfdf",
+]

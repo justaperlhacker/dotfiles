@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyo Night Light
+# Generated from Gogh's 'Tokyo Night Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyo%20Night%20Light.yml
+
+[metadata]
+name = "Gogh Tokyo Night Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#d5d6db"
+foreground = "#565a6e"
+
+cursor_bg = "#565a6e"
+cursor_fg = "#d5d6db"
+cursor_border = "#565a6e"
+
+selection_bg = "#c3c5cc"
+selection_fg = "#343b58"
+
+ansi = [
+  "#0f0f14",
+  "#8c4351",
+  "#485e30",
+  "#8f5e15",
+  "#34548a",
+  "#5a4a78",
+  "#0f4b6e",
+  "#343b58",
+]
+
+brights = [
+  "#9699a3",
+  "#8c4351",
+  "#485e30",
+  "#8f5e15",
+  "#34548a",
+  "#5a4a78",
+  "#0f4b6e",
+  "#343b58",
+]

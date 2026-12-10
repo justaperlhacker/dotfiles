@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Evening
+# Generated from Gogh's 'Base2Tone Evening.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Evening.yml
+
+[metadata]
+name = "Gogh Base2Tone Evening"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a2734"
+foreground = "#a4a1b5"
+
+cursor_bg = "#b37537"
+cursor_fg = "#000000"
+cursor_border = "#b37537"
+
+selection_bg = "#474453"
+selection_fg = "#eeebff"
+
+ansi = [
+  "#2a2734",
+  "#8a75f5",
+  "#ffad5c",
+  "#ffcc99",
+  "#9a86fd",
+  "#ffad5c",
+  "#afa0fe",
+  "#a4a1b5",
+]
+
+brights = [
+  "#6c6783",
+  "#ffb870",
+  "#363342",
+  "#545167",
+  "#787391",
+  "#d9d2fe",
+  "#ffa142",
+  "#eeebff",
+]

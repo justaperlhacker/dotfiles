@@ -1,0 +1,41 @@
+# Color scheme: Gogh JetBrains Darcula
+# Generated from Gogh's 'JetBrains Darcula.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/JetBrains%20Darcula.yml
+
+[metadata]
+name = "Gogh JetBrains Darcula"
+author = "vitstr (https://github.com/vitstr)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202020"
+foreground = "#adadad"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#202020"
+cursor_border = "#ffffff"
+
+selection_bg = "#424242"
+selection_fg = "#eeeeee"
+
+ansi = [
+  "#000000",
+  "#fa5355",
+  "#126e00",
+  "#c2c300",
+  "#4581eb",
+  "#fa54ff",
+  "#33c2c1",
+  "#adadad",
+]
+
+brights = [
+  "#555555",
+  "#fb7172",
+  "#67ff4f",
+  "#ffff00",
+  "#6d9df1",
+  "#fb82ff",
+  "#60d3d1",
+  "#eeeeee",
+]

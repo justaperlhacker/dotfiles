@@ -1,0 +1,41 @@
+# Color scheme: Gogh Google
+# Generated from Gogh's 'Google.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Google.yml
+
+[metadata]
+name = "Gogh Google"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1f21"
+foreground = "#c5c8c6"
+
+cursor_bg = "#c5c8c6"
+cursor_fg = "#1d1f21"
+cursor_border = "#c5c8c6"
+
+selection_bg = "#454849"
+selection_fg = "#c5c8c6"
+
+ansi = [
+  "#1d1f21",
+  "#cc342b",
+  "#198844",
+  "#fba922",
+  "#3971ed",
+  "#a36ac7",
+  "#3971ed",
+  "#c5c8c6",
+]
+
+brights = [
+  "#969896",
+  "#cc342b",
+  "#198844",
+  "#fba922",
+  "#3971ed",
+  "#a36ac7",
+  "#3971ed",
+  "#ffffff",
+]

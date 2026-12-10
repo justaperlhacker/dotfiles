@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mountain
+# Generated from Gogh's 'Mountain.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mountain.yml
+
+[metadata]
+name = "Gogh Mountain"
+author = "Stefan Weigl-Bosker, based on Mountain Theme (https://github.com/sweiglbosker)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f0f0f"
+foreground = "#cacaca"
+
+cursor_bg = "#cacaca"
+cursor_fg = "#0f0f0f"
+cursor_border = "#cacaca"
+
+selection_bg = "#3c3c3c"
+selection_fg = "#cacaca"
+
+ansi = [
+  "#0f0f0f",
+  "#ac8a8c",
+  "#8aac8b",
+  "#aca98a",
+  "#8f8aac",
+  "#ac8aac",
+  "#8aabac",
+  "#cacaca",
+]
+
+brights = [
+  "#393939",
+  "#c49ea0",
+  "#9ec49f",
+  "#c4c19e",
+  "#a39ec4",
+  "#c49ec4",
+  "#9ec3c4",
+  "#f0f0f0",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lunaria Eclipse
+# Generated from Gogh's 'Lunaria Eclipse.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lunaria%20Eclipse.yml
+
+[metadata]
+name = "Gogh Lunaria Eclipse"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#323f46"
+foreground = "#c9cdd7"
+
+cursor_bg = "#c9cdd7"
+cursor_fg = "#323f46"
+cursor_border = "#c9cdd7"
+
+selection_bg = "#566169"
+selection_fg = "#dfe2ed"
+
+ansi = [
+  "#323f46",
+  "#83615b",
+  "#7f9781",
+  "#a69875",
+  "#53516f",
+  "#856880",
+  "#7d96b2",
+  "#c9cdd7",
+]
+
+brights = [
+  "#3d4950",
+  "#ba9088",
+  "#bedbc1",
+  "#f1dfb4",
+  "#767495",
+  "#be9cb8",
+  "#bcdbff",
+  "#dfe2ed",
+]

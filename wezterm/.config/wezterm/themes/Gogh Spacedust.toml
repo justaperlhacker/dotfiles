@@ -1,0 +1,41 @@
+# Color scheme: Gogh Spacedust
+# Generated from Gogh's 'Spacedust.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Spacedust.yml
+
+[metadata]
+name = "Gogh Spacedust"
+author = "mhallendal (https://github.com/mhallendal/spacedust-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a1e24"
+foreground = "#ecf0c1"
+
+cursor_bg = "#708284"
+cursor_fg = "#000000"
+cursor_border = "#708284"
+
+selection_bg = "#40504a"
+selection_fg = "#ecf0c1"
+
+ansi = [
+  "#6e5346",
+  "#e35b00",
+  "#5cab96",
+  "#e3cd7b",
+  "#0f548b",
+  "#e35b00",
+  "#06afc7",
+  "#f0f1ce",
+]
+
+brights = [
+  "#684c31",
+  "#ff8a3a",
+  "#aecab8",
+  "#ffc878",
+  "#67a0ce",
+  "#ff8a3a",
+  "#83a7b4",
+  "#fefff1",
+]

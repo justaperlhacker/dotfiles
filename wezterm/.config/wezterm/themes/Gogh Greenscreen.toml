@@ -1,0 +1,41 @@
+# Color scheme: Gogh Greenscreen
+# Generated from Gogh's 'Greenscreen.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Greenscreen.yml
+
+[metadata]
+name = "Gogh Greenscreen"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#001100"
+foreground = "#00bb00"
+
+cursor_bg = "#00bb00"
+cursor_fg = "#001100"
+cursor_border = "#00bb00"
+
+selection_bg = "#003a00"
+selection_fg = "#00bb00"
+
+ansi = [
+  "#001100",
+  "#007700",
+  "#00bb00",
+  "#007700",
+  "#009900",
+  "#00bb00",
+  "#005500",
+  "#00bb00",
+]
+
+brights = [
+  "#007700",
+  "#007700",
+  "#00bb00",
+  "#007700",
+  "#009900",
+  "#00bb00",
+  "#005500",
+  "#00ff00",
+]

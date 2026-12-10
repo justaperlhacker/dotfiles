@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Cave Dark
+# Generated from Gogh's 'Atelier Cave Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Cave%20Dark.yml
+
+[metadata]
+name = "Gogh Atelier Cave Dark"
+author = "Bram de Haan (https://github.com/atelierbram)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#19171c"
+foreground = "#8b8792"
+
+cursor_bg = "#8b8792"
+cursor_fg = "#19171c"
+cursor_border = "#8b8792"
+
+selection_bg = "#343238"
+selection_fg = "#efecf4"
+
+ansi = [
+  "#19171c",
+  "#be4678",
+  "#2a9292",
+  "#a06e3b",
+  "#576ddb",
+  "#955ae7",
+  "#398bc6",
+  "#8b8792",
+]
+
+brights = [
+  "#655f6d",
+  "#aa573c",
+  "#26232a",
+  "#585260",
+  "#7e7887",
+  "#e2dfe7",
+  "#bf40bf",
+  "#efecf4",
+]

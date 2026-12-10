@@ -1,0 +1,41 @@
+# Color scheme: Gogh Windows 10 Light
+# Generated from Gogh's 'Windows 10 Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Windows%2010%20Light.yml
+
+[metadata]
+name = "Gogh Windows 10 Light"
+author = "Fergus Collins (https://github.com/ferguscollins)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2f2f2"
+foreground = "#767676"
+
+cursor_bg = "#767676"
+cursor_fg = "#000000"
+cursor_border = "#767676"
+
+selection_bg = "#e1e1e1"
+selection_fg = "#0c0c0c"
+
+ansi = [
+  "#f2f2f2",
+  "#c50f1f",
+  "#13a10e",
+  "#c19c00",
+  "#0037da",
+  "#881798",
+  "#3a96dd",
+  "#767676",
+]
+
+brights = [
+  "#cccccc",
+  "#c50f1f",
+  "#13a10e",
+  "#c19c00",
+  "#0037da",
+  "#881798",
+  "#3a96dd",
+  "#0c0c0c",
+]

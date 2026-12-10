@@ -1,0 +1,41 @@
+# Color scheme: Gogh Precious Light Warm
+# Generated from Gogh's 'Precious Light Warm.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Precious%20Light%20Warm.yml
+
+[metadata]
+name = "Gogh Precious Light Warm"
+author = "4lex4"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fff5e5"
+foreground = "#4e5359"
+
+cursor_bg = "#4e5359"
+cursor_fg = "#fff5e5"
+cursor_border = "#4e5359"
+
+selection_bg = "#e6ded1"
+selection_fg = "#4e5359"
+
+ansi = [
+  "#fff5e5",
+  "#b14745",
+  "#557300",
+  "#876500",
+  "#246da5",
+  "#7a50c6",
+  "#0e7767",
+  "#4e5359",
+]
+
+brights = [
+  "#7f8080",
+  "#b14745",
+  "#557300",
+  "#876500",
+  "#246da5",
+  "#7a50c6",
+  "#0e7767",
+  "#4e5359",
+]

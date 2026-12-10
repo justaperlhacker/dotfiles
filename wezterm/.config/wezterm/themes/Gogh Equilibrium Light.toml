@@ -1,0 +1,41 @@
+# Color scheme: Gogh Equilibrium Light
+# Generated from Gogh's 'Equilibrium Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Equilibrium%20Light.yml
+
+[metadata]
+name = "Gogh Equilibrium Light"
+author = "Carlo Abelli"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f5f0e7"
+foreground = "#43474e"
+
+cursor_bg = "#43474e"
+cursor_fg = "#f5f0e7"
+cursor_border = "#43474e"
+
+selection_bg = "#dcd8d2"
+selection_fg = "#43474e"
+
+ansi = [
+  "#f5f0e7",
+  "#d02023",
+  "#637200",
+  "#9d6f00",
+  "#0073b5",
+  "#4e66b6",
+  "#007a72",
+  "#43474e",
+]
+
+brights = [
+  "#73777f",
+  "#d02023",
+  "#637200",
+  "#9d6f00",
+  "#0073b5",
+  "#4e66b6",
+  "#007a72",
+  "#181c22",
+]

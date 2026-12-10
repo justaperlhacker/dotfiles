@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kanagawa
+# Generated from Gogh's 'Kanagawa.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kanagawa.yml
+
+[metadata]
+name = "Gogh Kanagawa"
+author = "Tommaso Laurenzi (https://github.com/rebelot)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1f28"
+foreground = "#dcd7ba"
+
+cursor_bg = "#dcd7ba"
+cursor_fg = "#1f1f28"
+cursor_border = "#dcd7ba"
+
+selection_bg = "#4c4b4b"
+selection_fg = "#dcd7ba"
+
+ansi = [
+  "#1f1f28",
+  "#c34043",
+  "#76946a",
+  "#c0a36e",
+  "#7e9cd8",
+  "#957fb8",
+  "#6a9589",
+  "#dcd7ba",
+]
+
+brights = [
+  "#54546d",
+  "#c34043",
+  "#76946a",
+  "#c0a36e",
+  "#7e9cd8",
+  "#957fb8",
+  "#6a9589",
+  "#717c7c",
+]

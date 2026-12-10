@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terminal Basic Dark
+# Generated from Gogh's 'Terminal Basic Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terminal%20Basic%20Dark.yml
+
+[metadata]
+name = "Gogh Terminal Basic Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1e1d"
+foreground = "#ffffff"
+
+cursor_bg = "#9d9d9d"
+cursor_fg = "#1d1e1d"
+cursor_border = "#9d9d9d"
+
+selection_bg = "#535453"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#c65339",
+  "#6ac44b",
+  "#b8b74a",
+  "#6444ed",
+  "#d357db",
+  "#69c1cf",
+  "#d1d1d1",
+]
+
+brights = [
+  "#909090",
+  "#eb5a3a",
+  "#77ea51",
+  "#efef53",
+  "#d09af9",
+  "#eb5af7",
+  "#78f1f2",
+  "#ededed",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Slate
+# Generated from Gogh's 'Slate.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Slate.yml
+
+[metadata]
+name = "Gogh Slate"
+author = "deneshshan (https://github.com/deneshshan)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#35b1d2"
+
+cursor_bg = "#87d3c4"
+cursor_fg = "#222222"
+cursor_border = "#87d3c4"
+
+selection_bg = "#27444c"
+selection_fg = "#02c5e0"
+
+ansi = [
+  "#222222",
+  "#e2a8bf",
+  "#81d778",
+  "#c4c9c0",
+  "#264b49",
+  "#a481d3",
+  "#15ab9c",
+  "#02c5e0",
+]
+
+brights = [
+  "#ffffff",
+  "#ffcdd9",
+  "#beffa8",
+  "#d0ccca",
+  "#7ab0d2",
+  "#c5a7d9",
+  "#8cdfe0",
+  "#e0e0e0",
+]

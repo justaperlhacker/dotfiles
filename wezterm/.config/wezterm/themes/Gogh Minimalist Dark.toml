@@ -1,0 +1,41 @@
+# Color scheme: Gogh Minimalist Dark
+# Generated from Gogh's 'Minimalist Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Minimalist%20Dark.yml
+
+[metadata]
+name = "Gogh Minimalist Dark"
+author = "Gabriel Soares (https://github.com/Gabrielsoac)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#13141f"
+foreground = "#f5f5f5"
+
+cursor_bg = "#f5f5f5"
+cursor_fg = "#13141f"
+cursor_border = "#f5f5f5"
+
+selection_bg = "#494a52"
+selection_fg = "#f5f5f5"
+
+ansi = [
+  "#f5f5f5",
+  "#b81414",
+  "#1b9f6b",
+  "#d28f79",
+  "#aa5a24",
+  "#9e40a3",
+  "#fe8330",
+  "#a5a2a2",
+]
+
+brights = [
+  "#5c5855",
+  "#e8bbd0",
+  "#006400",
+  "#4a4543",
+  "#a16a94",
+  "#a020f0",
+  "#ff69b4",
+  "#cacad0",
+]

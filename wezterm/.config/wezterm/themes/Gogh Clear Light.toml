@@ -1,0 +1,41 @@
+# Color scheme: Gogh Clear Light
+# Generated from Gogh's 'Clear Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Clear%20Light.yml
+
+[metadata]
+name = "Gogh Clear Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#3a4851"
+
+cursor_bg = "#919191"
+cursor_fg = "#000000"
+cursor_border = "#919191"
+
+selection_bg = "#e3e5e7"
+selection_fg = "#3a4851"
+
+ansi = [
+  "#2d3840",
+  "#b45648",
+  "#6caa71",
+  "#c4ac62",
+  "#5685a8",
+  "#ad64be",
+  "#69c6c9",
+  "#b4bbbf",
+]
+
+brights = [
+  "#506573",
+  "#df6c5a",
+  "#79be7e",
+  "#d8bb65",
+  "#49a2e1",
+  "#d389e5",
+  "#5ec7cb",
+  "#d8e1e7",
+]

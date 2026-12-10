@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atom One Light
+# Generated from Gogh's 'Atom One Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atom%20One%20Light.yml
+
+[metadata]
+name = "Gogh Atom One Light"
+author = "iamstarkov (https://github.com/iamstarkov)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f9f9f9"
+foreground = "#2a2c33"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#000000"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#dcdcdd"
+selection_fg = "#2a2c33"
+
+ansi = [
+  "#000000",
+  "#de3e35",
+  "#3f953a",
+  "#d2b67c",
+  "#2f5af3",
+  "#950095",
+  "#3f953a",
+  "#bbbbbb",
+]
+
+brights = [
+  "#000000",
+  "#de3e35",
+  "#3f953a",
+  "#d2b67c",
+  "#2f5af3",
+  "#a00095",
+  "#3f953a",
+  "#ffffff",
+]

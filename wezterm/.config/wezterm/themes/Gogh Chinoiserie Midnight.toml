@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chinoiserie Midnight
+# Generated from Gogh's 'Chinoiserie Midnight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chinoiserie%20Midnight.yml
+
+[metadata]
+name = "Gogh Chinoiserie Midnight"
+author = "Di Wang (https://cs.cmu.edu/~diw3)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1d1d"
+foreground = "#c4cbcf"
+
+cursor_bg = "#c4cbcf"
+cursor_fg = "#1d1d1d"
+cursor_border = "#c4cbcf"
+
+selection_bg = "#454748"
+selection_fg = "#c4cbcf"
+
+ansi = [
+  "#1d1d1d",
+  "#ed5a56",
+  "#aeb831",
+  "#fbb957",
+  "#81a2a2",
+  "#cf8997",
+  "#88b68d",
+  "#c4cbcf",
+]
+
+brights = [
+  "#918072",
+  "#ed5a56",
+  "#aeb831",
+  "#fbb957",
+  "#81a2a2",
+  "#cf8997",
+  "#88b68d",
+  "#fffef9",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chesterish
+# Generated from Gogh's 'Chesterish.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chesterish.yml
+
+[metadata]
+name = "Gogh Chesterish"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#293340"
+foreground = "#cdd2e9"
+
+cursor_bg = "#cdd2e9"
+cursor_fg = "#293340"
+cursor_border = "#cdd2e9"
+
+selection_bg = "#505969"
+selection_fg = "#cdd2e9"
+
+ansi = [
+  "#293340",
+  "#e17e85",
+  "#61ba86",
+  "#ffec8e",
+  "#4cb2ff",
+  "#be86e3",
+  "#2dced0",
+  "#cdd2e9",
+]
+
+brights = [
+  "#546386",
+  "#e17e85",
+  "#61ba86",
+  "#ffec8e",
+  "#4cb2ff",
+  "#be86e3",
+  "#2dced0",
+  "#cdd2e9",
+]

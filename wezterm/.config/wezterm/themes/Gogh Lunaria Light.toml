@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lunaria Light
+# Generated from Gogh's 'Lunaria Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lunaria%20Light.yml
+
+[metadata]
+name = "Gogh Lunaria Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ebe4e1"
+foreground = "#484646"
+
+cursor_bg = "#484646"
+cursor_fg = "#ebe4e1"
+cursor_border = "#484646"
+
+selection_bg = "#d4cecb"
+selection_fg = "#484646"
+
+ansi = [
+  "#3e3c3d",
+  "#783c1f",
+  "#497d46",
+  "#8f750b",
+  "#3f3566",
+  "#793f62",
+  "#3778a9",
+  "#d5cfcc",
+]
+
+brights = [
+  "#484646",
+  "#b06240",
+  "#7bc175",
+  "#dcb735",
+  "#5c4f89",
+  "#b56895",
+  "#64baff",
+  "#ebe4e1",
+]

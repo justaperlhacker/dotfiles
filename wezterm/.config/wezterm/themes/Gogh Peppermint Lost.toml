@@ -1,0 +1,41 @@
+# Color scheme: Gogh Peppermint Lost
+# Generated from Gogh's 'Peppermint Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Peppermint%20Lost.yml
+
+[metadata]
+name = "Gogh Peppermint Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#c7c7c7"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#000000"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#303030"
+selection_fg = "#c7c7c7"
+
+ansi = [
+  "#353535",
+  "#e64569",
+  "#89d287",
+  "#dab752",
+  "#439ecf",
+  "#d961dc",
+  "#64aaaf",
+  "#b3b3b3",
+]
+
+brights = [
+  "#535353",
+  "#e4859a",
+  "#a2cca1",
+  "#e1e387",
+  "#6fbbe2",
+  "#e586e7",
+  "#96dcda",
+  "#dedede",
+]

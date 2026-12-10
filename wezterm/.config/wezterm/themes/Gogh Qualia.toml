@@ -1,0 +1,41 @@
+# Color scheme: Gogh Qualia
+# Generated from Gogh's 'Qualia.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Qualia.yml
+
+[metadata]
+name = "Gogh Qualia"
+author = "isaacwhanson"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101010"
+foreground = "#c0c0c0"
+
+cursor_bg = "#c0c0c0"
+cursor_fg = "#101010"
+cursor_border = "#c0c0c0"
+
+selection_bg = "#3a3a3a"
+selection_fg = "#c0c0c0"
+
+ansi = [
+  "#101010",
+  "#efa6a2",
+  "#80c990",
+  "#e6a3dc",
+  "#50cacd",
+  "#e0af85",
+  "#c8c874",
+  "#c0c0c0",
+]
+
+brights = [
+  "#454545",
+  "#efa6a2",
+  "#80c990",
+  "#e6a3dc",
+  "#50cacd",
+  "#e0af85",
+  "#c8c874",
+  "#454545",
+]

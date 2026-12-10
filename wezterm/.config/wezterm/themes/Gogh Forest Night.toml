@@ -1,0 +1,41 @@
+# Color scheme: Gogh Forest Night
+# Generated from Gogh's 'Forest Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Forest%20Night.yml
+
+[metadata]
+name = "Gogh Forest Night"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3c4c55"
+foreground = "#ffebc3"
+
+cursor_bg = "#ffebc3"
+cursor_fg = "#3c4c55"
+cursor_border = "#ffebc3"
+
+selection_bg = "#6b726f"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#7f8f9f",
+  "#fd8489",
+  "#a9dd9d",
+  "#f0aa8a",
+  "#bdd0e5",
+  "#daccf0",
+  "#a9dd9d",
+  "#ffebc3",
+]
+
+brights = [
+  "#7f8f9f",
+  "#fd8489",
+  "#a9dd9d",
+  "#eed094",
+  "#bdd0e5",
+  "#daccf0",
+  "#a9dd9d",
+  "#ffebc3",
+]

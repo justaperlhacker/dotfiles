@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terminal Green 1999
+# Generated from Gogh's 'Terminal Green 1999.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terminal%20Green%201999.yml
+
+[metadata]
+name = "Gogh Terminal Green 1999"
+author = "theebest.com (https://www.theebest.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#03120a"
+foreground = "#d8ffe6"
+
+cursor_bg = "#d8ffe6"
+cursor_fg = "#03120a"
+cursor_border = "#d8ffe6"
+
+selection_bg = "#364b3f"
+selection_fg = "#d8ffe6"
+
+ansi = [
+  "#32463a",
+  "#ff5c7a",
+  "#22c55e",
+  "#00d26a",
+  "#7dd3fc",
+  "#9dff57",
+  "#39ff88",
+  "#8fd6a9",
+]
+
+brights = [
+  "#274335",
+  "#ff7d95",
+  "#4ed17e",
+  "#2eda85",
+  "#97dcfd",
+  "#b1ff79",
+  "#61ffa0",
+  "#d8ffe6",
+]

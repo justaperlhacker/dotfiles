@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gleam
+# Generated from Gogh's 'Gleam.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gleam.yml
+
+[metadata]
+name = "Gogh Gleam"
+author = "trag1c (https://github.com/trag1c)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292d3e"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#292d3e"
+cursor_border = "#ffffff"
+
+selection_bg = "#5c5f6c"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#f44747",
+  "#aadd8b",
+  "#ffd596",
+  "#6796e6",
+  "#fe7ab2",
+  "#b181ec",
+  "#f7f7f7",
+]
+
+brights = [
+  "#808080",
+  "#ff4a4a",
+  "#c8ffa7",
+  "#fdffab",
+  "#9ce7ff",
+  "#ffaff3",
+  "#d9baff",
+  "#ffffff",
+]

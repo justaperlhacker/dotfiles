@@ -1,0 +1,41 @@
+# Color scheme: Gogh Box
+# Generated from Gogh's 'Box.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Box.yml
+
+[metadata]
+name = "Gogh Box"
+author = "D3vil0p3r (https://github.com/D3vil0p3r)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141d2b"
+foreground = "#9fef00"
+
+cursor_bg = "#9fef00"
+cursor_fg = "#141d2b"
+cursor_border = "#9fef00"
+
+selection_bg = "#354f21"
+selection_fg = "#9fef00"
+
+ansi = [
+  "#000000",
+  "#cc0403",
+  "#19cb00",
+  "#cecb00",
+  "#0d73cc",
+  "#cb1ed1",
+  "#0dcdcd",
+  "#dddddd",
+]
+
+brights = [
+  "#767676",
+  "#f2201f",
+  "#23fd00",
+  "#fffd00",
+  "#1a8fff",
+  "#fd28ff",
+  "#14ffff",
+  "#ffffff",
+]

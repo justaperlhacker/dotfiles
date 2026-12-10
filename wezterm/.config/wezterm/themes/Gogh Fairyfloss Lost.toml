@@ -1,0 +1,41 @@
+# Color scheme: Gogh Fairyfloss Lost
+# Generated from Gogh's 'Fairyfloss Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Fairyfloss%20Lost.yml
+
+[metadata]
+name = "Gogh Fairyfloss Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#5a5475"
+foreground = "#c2ffdf"
+
+cursor_bg = "#ffb8d1"
+cursor_fg = "#42395d"
+cursor_border = "#ffb8d1"
+
+selection_bg = "#737d8e"
+selection_fg = "#000000"
+
+ansi = [
+  "#42395d",
+  "#a8757b",
+  "#ff857f",
+  "#e6c000",
+  "#ae81ff",
+  "#716799",
+  "#c2ffdf",
+  "#f8f8f2",
+]
+
+brights = [
+  "#75507b",
+  "#ffb8d1",
+  "#f1568e",
+  "#d5a425",
+  "#c5a3ff",
+  "#8077a8",
+  "#c2ffff",
+  "#f8f8f0",
+]

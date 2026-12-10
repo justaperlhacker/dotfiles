@@ -1,0 +1,41 @@
+# Color scheme: Gogh 12-bit Rainbow
+# Generated from Gogh's '12-bit Rainbow.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/12-bit%20Rainbow.yml
+
+[metadata]
+name = "Gogh 12-bit Rainbow"
+author = "xxxserxxx (https://github.com/xxxserxxx)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#040404"
+foreground = "#feffff"
+
+cursor_bg = "#e0d000"
+cursor_fg = "#040404"
+cursor_border = "#e0d000"
+
+selection_bg = "#404040"
+selection_fg = "#feffff"
+
+ansi = [
+  "#000000",
+  "#a03050",
+  "#40d080",
+  "#e09040",
+  "#3060b0",
+  "#603090",
+  "#0090c0",
+  "#dbded8",
+]
+
+brights = [
+  "#685656",
+  "#c06060",
+  "#90d050",
+  "#e0d000",
+  "#00b0c0",
+  "#801070",
+  "#20b0c0",
+  "#ffffff",
+]

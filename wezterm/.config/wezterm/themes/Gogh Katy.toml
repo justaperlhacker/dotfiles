@@ -1,0 +1,41 @@
+# Color scheme: Gogh Katy
+# Generated from Gogh's 'Katy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Katy.yml
+
+[metadata]
+name = "Gogh Katy"
+author = "George Essig (https://github.com/gessig)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292d3e"
+foreground = "#959dcb"
+
+cursor_bg = "#959dcb"
+cursor_fg = "#292d3e"
+cursor_border = "#959dcb"
+
+selection_bg = "#434860"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#292d3e",
+  "#6e98e1",
+  "#78c06e",
+  "#e0a557",
+  "#82aaff",
+  "#c792ea",
+  "#83b7e5",
+  "#959dcb",
+]
+
+brights = [
+  "#676e95",
+  "#6e98e1",
+  "#78c06e",
+  "#e0a557",
+  "#82aaff",
+  "#c792ea",
+  "#83b7e5",
+  "#ffffff",
+]

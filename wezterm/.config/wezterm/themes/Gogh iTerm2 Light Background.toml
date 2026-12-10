@@ -1,0 +1,41 @@
+# Color scheme: Gogh iTerm2 Light Background
+# Generated from Gogh's 'iTerm2 Light Background.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/iTerm2%20Light%20Background.yml
+
+[metadata]
+name = "Gogh iTerm2 Light Background"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#ffffff"
+cursor_border = "#000000"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#c91b00",
+  "#00c200",
+  "#c7c400",
+  "#0225c7",
+  "#ca30c7",
+  "#00c5c7",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#ff6e67",
+  "#5ffa68",
+  "#fffc67",
+  "#6871ff",
+  "#ff77ff",
+  "#60fdff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Constant Perceptual Luminosity Dark
+# Generated from Gogh's 'Constant Perceptual Luminosity Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Constant%20Perceptual%20Luminosity%20Dark.yml
+
+[metadata]
+name = "Gogh Constant Perceptual Luminosity Dark"
+author = "Aaron Hall"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#777777"
+
+cursor_bg = "#777777"
+cursor_fg = "#000000"
+cursor_border = "#777777"
+
+selection_bg = "#1d1d1d"
+selection_fg = "#ababab"
+
+ansi = [
+  "#000000",
+  "#b10b00",
+  "#007232",
+  "#745b00",
+  "#3123ff",
+  "#9b0097",
+  "#006a78",
+  "#777777",
+]
+
+brights = [
+  "#464646",
+  "#ff3d2b",
+  "#00ae50",
+  "#b18c00",
+  "#6786ff",
+  "#eb00e4",
+  "#00a3b7",
+  "#ababab",
+]

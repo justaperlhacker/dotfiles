@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terafox
+# Generated from Gogh's 'Terafox.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terafox.yml
+
+[metadata]
+name = "Gogh Terafox"
+author = "EdenEast (https://github.com/edeneast/nightfox.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#152528"
+foreground = "#e6eaea"
+
+cursor_bg = "#e6eaea"
+cursor_fg = "#152528"
+cursor_border = "#e6eaea"
+
+selection_bg = "#475457"
+selection_fg = "#e6eaea"
+
+ansi = [
+  "#2f3239",
+  "#e85c51",
+  "#7aa4a1",
+  "#fda47f",
+  "#5a93aa",
+  "#ad5c7c",
+  "#a1cdd8",
+  "#ebebeb",
+]
+
+brights = [
+  "#4e5157",
+  "#eb746b",
+  "#8eb2af",
+  "#fdb292",
+  "#73a3b7",
+  "#b97490",
+  "#afd4de",
+  "#eeeeee",
+]

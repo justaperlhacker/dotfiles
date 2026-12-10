@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mathias
+# Generated from Gogh's 'Mathias.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mathias.yml
+
+[metadata]
+name = "Gogh Mathias"
+author = "mathiasbynens (https://github.com/mathiasbynens/dotfiles)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#bbbbbb"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#000000"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#2d2d2d"
+selection_fg = "#bbbbbb"
+
+ansi = [
+  "#000000",
+  "#e52222",
+  "#a6e32d",
+  "#fc951e",
+  "#c48dff",
+  "#fa2573",
+  "#67d9f0",
+  "#f2f2f2",
+]
+
+brights = [
+  "#555555",
+  "#ff5555",
+  "#55ff55",
+  "#ffff55",
+  "#5555ff",
+  "#ff55ff",
+  "#55ffff",
+  "#ffffff",
+]

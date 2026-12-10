@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sauber
+# Generated from Gogh's 'Sauber.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sauber.yml
+
+[metadata]
+name = "Gogh Sauber"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f0fee8"
+foreground = "#2244ed"
+
+cursor_bg = "#000000"
+cursor_fg = "#f0fee8"
+cursor_border = "#000000"
+
+selection_bg = "#d3e4e9"
+selection_fg = "#2244ed"
+
+ansi = [
+  "#15191e",
+  "#a74532",
+  "#57bf38",
+  "#c7c43f",
+  "#2e43c0",
+  "#b149b8",
+  "#59c2c6",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#d07e78",
+  "#82e498",
+  "#eae24a",
+  "#a7abed",
+  "#d483dc",
+  "#3d898e",
+  "#9f8133",
+]

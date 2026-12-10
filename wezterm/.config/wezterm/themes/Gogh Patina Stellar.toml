@@ -1,0 +1,41 @@
+# Color scheme: Gogh Patina Stellar
+# Generated from Gogh's 'Patina Stellar.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Patina%20Stellar.yml
+
+[metadata]
+name = "Gogh Patina Stellar"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f5f2ed"
+foreground = "#2e2a24"
+
+cursor_bg = "#2e2a24"
+cursor_fg = "#f5f2ed"
+cursor_border = "#2e2a24"
+
+selection_bg = "#d9d6d1"
+selection_fg = "#2e2a24"
+
+ansi = [
+  "#2e2a24",
+  "#a84040",
+  "#3a7055",
+  "#6e5817",
+  "#2f626f",
+  "#8a5a50",
+  "#387775",
+  "#5a5248",
+]
+
+brights = [
+  "#6a6258",
+  "#bf3c3c",
+  "#3e7a5e",
+  "#826743",
+  "#3f7381",
+  "#9d594b",
+  "#337675",
+  "#393a34",
+]

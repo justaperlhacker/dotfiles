@@ -1,0 +1,41 @@
+# Color scheme: Gogh Fun Forrest
+# Generated from Gogh's 'Fun Forrest.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Fun%20Forrest.yml
+
+[metadata]
+name = "Gogh Fun Forrest"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#251200"
+foreground = "#dec165"
+
+cursor_bg = "#e5591c"
+cursor_fg = "#251200"
+cursor_border = "#e5591c"
+
+selection_bg = "#513c18"
+selection_fg = "#dec165"
+
+ansi = [
+  "#000000",
+  "#d6262b",
+  "#919c00",
+  "#be8a13",
+  "#4699a3",
+  "#8d4331",
+  "#da8213",
+  "#ddc265",
+]
+
+brights = [
+  "#7f6a55",
+  "#e55a1c",
+  "#bfc65a",
+  "#ffcb1b",
+  "#7cc9cf",
+  "#d26349",
+  "#e6a96b",
+  "#ffeaa3",
+]

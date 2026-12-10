@@ -1,0 +1,41 @@
+# Color scheme: Gogh Wez
+# Generated from Gogh's 'Wez.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Wez.yml
+
+[metadata]
+name = "Gogh Wez"
+author = "wez (https://gist.github.com/wez/850268/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#b3b3b3"
+
+cursor_bg = "#53ae71"
+cursor_fg = "#000000"
+cursor_border = "#53ae71"
+
+selection_bg = "#2b2b2b"
+selection_fg = "#b3b3b3"
+
+ansi = [
+  "#000000",
+  "#cc5555",
+  "#55cc55",
+  "#cdcd55",
+  "#5555cc",
+  "#cc55cc",
+  "#7acaca",
+  "#cccccc",
+]
+
+brights = [
+  "#555555",
+  "#ff5555",
+  "#55ff55",
+  "#ffff55",
+  "#5555ff",
+  "#ff55ff",
+  "#55ffff",
+  "#ffffff",
+]

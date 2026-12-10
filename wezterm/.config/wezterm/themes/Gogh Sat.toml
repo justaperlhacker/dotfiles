@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sat
+# Generated from Gogh's 'Sat.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sat.yml
+
+[metadata]
+name = "Gogh Sat"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#758480"
+foreground = "#23476a"
+
+cursor_bg = "#23476a"
+cursor_fg = "#f2f2f2"
+cursor_border = "#23476a"
+
+selection_bg = "#61757b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#dd0007",
+  "#07dd00",
+  "#ddd600",
+  "#0007dd",
+  "#d600dd",
+  "#00ddd6",
+  "#f2f2f2",
+]
+
+brights = [
+  "#7d7d7d",
+  "#ff7478",
+  "#78ff74",
+  "#fffa74",
+  "#7478ff",
+  "#fa74ff",
+  "#74fffa",
+  "#ffffff",
+]

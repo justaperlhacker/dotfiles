@@ -1,0 +1,41 @@
+# Color scheme: Gogh Builtin Solarized Dark
+# Generated from Gogh's 'Builtin Solarized Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Builtin%20Solarized%20Dark.yml
+
+[metadata]
+name = "Gogh Builtin Solarized Dark"
+author = "FredHappyface (https://github.com/fredHappyface)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002b36"
+foreground = "#b2b8ad"
+
+cursor_bg = "#b2b8ad"
+cursor_fg = "#002b36"
+cursor_border = "#b2b8ad"
+
+selection_bg = "#2b4d53"
+selection_fg = "#b2b8ad"
+
+ansi = [
+  "#002b36",
+  "#dc322f",
+  "#859900",
+  "#839496",
+  "#268bd2",
+  "#d33682",
+  "#2aa198",
+  "#b2b8ad",
+]
+
+brights = [
+  "#3b5a5d",
+  "#cb4b16",
+  "#586e75",
+  "#657b83",
+  "#839496",
+  "#6c71c4",
+  "#93a1a1",
+  "#fdf6e3",
+]

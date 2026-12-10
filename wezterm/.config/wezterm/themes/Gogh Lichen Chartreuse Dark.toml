@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lichen Chartreuse Dark
+# Generated from Gogh's 'Lichen Chartreuse Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lichen%20Chartreuse%20Dark.yml
+
+[metadata]
+name = "Gogh Lichen Chartreuse Dark"
+author = "Aaron Colichia (https://aaron.colichia.org/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151613"
+foreground = "#e0e5da"
+
+cursor_bg = "#e0e5da"
+cursor_fg = "#151613"
+cursor_border = "#e0e5da"
+
+selection_bg = "#464843"
+selection_fg = "#e0e5da"
+
+ansi = [
+  "#151613",
+  "#e28b82",
+  "#83bda5",
+  "#b2d084",
+  "#78adc4",
+  "#bfa6d4",
+  "#9cc6c9",
+  "#e0e5da",
+]
+
+brights = [
+  "#899282",
+  "#e28b82",
+  "#cfe4ae",
+  "#d5ad73",
+  "#a3b8c2",
+  "#d2a0b2",
+  "#97c9c9",
+  "#fcfcfa",
+]

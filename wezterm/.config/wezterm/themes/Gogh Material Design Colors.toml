@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Design Colors
+# Generated from Gogh's 'Material Design Colors.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Design%20Colors.yml
+
+[metadata]
+name = "Gogh Material Design Colors"
+author = "MartinSeeler (https://www.martinseeler.com/iterm2-material-design)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d262a"
+foreground = "#e7ebed"
+
+cursor_bg = "#eaeaea"
+cursor_fg = "#1d262a"
+cursor_border = "#eaeaea"
+
+selection_bg = "#4d5559"
+selection_fg = "#e7ebed"
+
+ansi = [
+  "#435b67",
+  "#fc3841",
+  "#5cf19e",
+  "#fed032",
+  "#37b6ff",
+  "#fc226e",
+  "#59ffd1",
+  "#ffffff",
+]
+
+brights = [
+  "#a1b0b8",
+  "#fc746d",
+  "#adf7be",
+  "#fee16c",
+  "#70cfff",
+  "#fc669b",
+  "#9affe6",
+  "#ffffff",
+]

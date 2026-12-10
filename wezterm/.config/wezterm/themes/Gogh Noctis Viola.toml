@@ -1,0 +1,41 @@
+# Color scheme: Gogh Noctis Viola
+# Generated from Gogh's 'Noctis Viola.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Noctis%20Viola.yml
+
+[metadata]
+name = "Gogh Noctis Viola"
+author = "Liviu Schera (https://github.com/liviuschera)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#30243d"
+foreground = "#ccbfd9"
+
+cursor_bg = "#ccbfd9"
+cursor_fg = "#30243d"
+cursor_border = "#ccbfd9"
+
+selection_bg = "#554962"
+selection_fg = "#ccbfd9"
+
+ansi = [
+  "#362f3d",
+  "#e66533",
+  "#49e9a6",
+  "#e4b781",
+  "#49ace9",
+  "#df769b",
+  "#49d6e9",
+  "#bfafcf",
+]
+
+brights = [
+  "#594e65",
+  "#e97749",
+  "#60ebb1",
+  "#e69533",
+  "#60b6eb",
+  "#e798b3",
+  "#60dbeb",
+  "#ccbfd9",
+]

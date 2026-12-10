@@ -1,0 +1,41 @@
+# Color scheme: Gogh Relaxed
+# Generated from Gogh's 'Relaxed.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Relaxed.yml
+
+[metadata]
+name = "Gogh Relaxed"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#353a44"
+foreground = "#d9d9d9"
+
+cursor_bg = "#d9d9d9"
+cursor_fg = "#353a44"
+cursor_border = "#d9d9d9"
+
+selection_bg = "#5c6068"
+selection_fg = "#f7f7f7"
+
+ansi = [
+  "#151515",
+  "#bc5653",
+  "#909d63",
+  "#ebc17a",
+  "#6a8799",
+  "#b06698",
+  "#c9dfff",
+  "#d9d9d9",
+]
+
+brights = [
+  "#636363",
+  "#bc5653",
+  "#a0ac77",
+  "#ebc17a",
+  "#7eaac7",
+  "#b06698",
+  "#acbbd0",
+  "#f7f7f7",
+]

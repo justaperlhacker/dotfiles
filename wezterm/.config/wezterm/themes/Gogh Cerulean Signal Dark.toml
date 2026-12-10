@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cerulean Signal Dark
+# Generated from Gogh's 'Cerulean Signal Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cerulean%20Signal%20Dark.yml
+
+[metadata]
+name = "Gogh Cerulean Signal Dark"
+author = "Aaron Colichia (https://aaron.colichia.org/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101722"
+foreground = "#dce6f2"
+
+cursor_bg = "#dce6f2"
+cursor_fg = "#101722"
+cursor_border = "#dce6f2"
+
+selection_bg = "#414954"
+selection_fg = "#dce6f2"
+
+ansi = [
+  "#101722",
+  "#ff8a9a",
+  "#70e1b0",
+  "#e2c85f",
+  "#7dd3ff",
+  "#ff74d4",
+  "#58d9df",
+  "#dce6f2",
+]
+
+brights = [
+  "#8fa0b5",
+  "#ff9cac",
+  "#8be7bd",
+  "#f4dc76",
+  "#9adfff",
+  "#ff8bdd",
+  "#72e7eb",
+  "#f7f9fc",
+]

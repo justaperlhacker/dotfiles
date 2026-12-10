@@ -1,0 +1,41 @@
+# Color scheme: Gogh Terracotta Dark
+# Generated from Gogh's 'Terracotta Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Terracotta%20Dark.yml
+
+[metadata]
+name = "Gogh Terracotta Dark"
+author = "Alexander Rossell Hayes (https://github.com/rossellhayes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#241d1a"
+foreground = "#b8a59d"
+
+cursor_bg = "#b8a59d"
+cursor_fg = "#241d1a"
+cursor_border = "#b8a59d"
+
+selection_bg = "#483e39"
+selection_fg = "#dcd2ce"
+
+ansi = [
+  "#241d1a",
+  "#f6998f",
+  "#b6c68a",
+  "#ffc37a",
+  "#b0a4c3",
+  "#d8a2b0",
+  "#c0bcdb",
+  "#b8a59d",
+]
+
+brights = [
+  "#594740",
+  "#f6998f",
+  "#b6c68a",
+  "#ffc37a",
+  "#b0a4c3",
+  "#d8a2b0",
+  "#c0bcdb",
+  "#dcd2ce",
+]

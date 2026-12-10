@@ -1,0 +1,41 @@
+# Color scheme: Gogh Havn Daggry
+# Generated from Gogh's 'Havn Daggry.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Havn%20Daggry.yml
+
+[metadata]
+name = "Gogh Havn Daggry"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f9fb"
+foreground = "#3e4a77"
+
+cursor_bg = "#386a51"
+cursor_fg = "#f8f9fb"
+cursor_border = "#386a51"
+
+selection_bg = "#dee0e9"
+selection_fg = "#3e4a77"
+
+ansi = [
+  "#212840",
+  "#8f564b",
+  "#5c705b",
+  "#b36f00",
+  "#40567a",
+  "#775d93",
+  "#8a5a7e",
+  "#d7dbea",
+]
+
+brights = [
+  "#212840",
+  "#bd533e",
+  "#79957b",
+  "#f3b550",
+  "#6988bc",
+  "#7b7393",
+  "#a4879c",
+  "#d7dbea",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Arc Dark
+# Generated from Gogh's 'Arc Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Arc%20Dark.yml
+
+[metadata]
+name = "Gogh Arc Dark"
+author = "https://hesamrad.com"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d1117"
+foreground = "#9198a1"
+
+cursor_bg = "#00ff00"
+cursor_fg = "#0d1117"
+cursor_border = "#00ff00"
+
+selection_bg = "#2d3138"
+selection_fg = "#e8ecf2"
+
+ansi = [
+  "#0d1117",
+  "#c32424",
+  "#24c391",
+  "#c3a924",
+  "#2455c3",
+  "#c224c3",
+  "#24bac3",
+  "#e8ecf2",
+]
+
+brights = [
+  "#3b4d68",
+  "#d93030",
+  "#30d9a4",
+  "#d9bd30",
+  "#3063d9",
+  "#d930d9",
+  "#30d1d9",
+  "#ffffff",
+]

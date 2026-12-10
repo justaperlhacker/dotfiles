@@ -1,0 +1,41 @@
+# Color scheme: Gogh Selenized White
+# Generated from Gogh's 'Selenized White.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Selenized%20White.yml
+
+[metadata]
+name = "Gogh Selenized White"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#474747"
+
+cursor_bg = "#282828"
+cursor_fg = "#ffffff"
+cursor_border = "#282828"
+
+selection_bg = "#e5e5e5"
+selection_fg = "#474747"
+
+ansi = [
+  "#ebebeb",
+  "#d6000c",
+  "#1d9700",
+  "#c49700",
+  "#0064e4",
+  "#dd0f9d",
+  "#00ad9c",
+  "#878787",
+]
+
+brights = [
+  "#cdcdcd",
+  "#bf0000",
+  "#008400",
+  "#af8500",
+  "#0054cf",
+  "#c7008b",
+  "#009a8a",
+  "#282828",
+]

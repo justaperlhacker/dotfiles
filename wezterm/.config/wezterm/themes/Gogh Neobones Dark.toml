@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neobones Dark
+# Generated from Gogh's 'Neobones Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neobones%20Dark.yml
+
+[metadata]
+name = "Gogh Neobones Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f191f"
+foreground = "#c6d5cf"
+
+cursor_bg = "#ceddd7"
+cursor_fg = "#0f191f"
+cursor_border = "#ceddd7"
+
+selection_bg = "#3b4649"
+selection_fg = "#c6d5cf"
+
+ansi = [
+  "#0f191f",
+  "#de6e7c",
+  "#90ff6b",
+  "#b77e64",
+  "#8190d4",
+  "#b279a7",
+  "#66a5ad",
+  "#c6d5cf",
+]
+
+brights = [
+  "#263945",
+  "#e8838f",
+  "#a0ff85",
+  "#d68c67",
+  "#92a0e2",
+  "#cf86c1",
+  "#65b8c1",
+  "#98a39e",
+]

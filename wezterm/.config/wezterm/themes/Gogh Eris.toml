@@ -1,0 +1,41 @@
+# Color scheme: Gogh Eris
+# Generated from Gogh's 'Eris.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Eris.yml
+
+[metadata]
+name = "Gogh Eris"
+author = "ed, Tinted Theming (https://codeberg.org/ed)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a0920"
+foreground = "#606bac"
+
+cursor_bg = "#606bac"
+cursor_fg = "#ffffff"
+cursor_border = "#606bac"
+
+selection_bg = "#1f2142"
+selection_fg = "#9aaae5"
+
+ansi = [
+  "#0a0920",
+  "#f768a3",
+  "#a2faa8",
+  "#f7d668",
+  "#258fc4",
+  "#c368f7",
+  "#a2faf0",
+  "#606bac",
+]
+
+brights = [
+  "#333773",
+  "#f768a3",
+  "#a2faa8",
+  "#f7d668",
+  "#258fc4",
+  "#c368f7",
+  "#a2faf0",
+  "#9aaae5",
+]

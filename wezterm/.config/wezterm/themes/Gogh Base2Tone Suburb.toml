@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Suburb
+# Generated from Gogh's 'Base2Tone Suburb.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Suburb.yml
+
+[metadata]
+name = "Gogh Base2Tone Suburb"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e202f"
+foreground = "#878ba6"
+
+cursor_bg = "#d14781"
+cursor_fg = "#000000"
+cursor_border = "#d14781"
+
+selection_bg = "#373a4c"
+selection_fg = "#ebedff"
+
+ansi = [
+  "#1e202f",
+  "#7586f5",
+  "#fb6fa9",
+  "#ffb3d2",
+  "#8696fd",
+  "#fb6fa9",
+  "#a0acfe",
+  "#878ba6",
+]
+
+brights = [
+  "#4f5472",
+  "#fe81b5",
+  "#292c3d",
+  "#444864",
+  "#5b6080",
+  "#d2d8fe",
+  "#f764a1",
+  "#ebedff",
+]

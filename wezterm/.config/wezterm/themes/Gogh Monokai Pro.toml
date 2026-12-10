@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Pro
+# Generated from Gogh's 'Monokai Pro.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Pro.yml
+
+[metadata]
+name = "Gogh Monokai Pro"
+author = "Monokai (https://monokai.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d2a2e"
+foreground = "#fcfcfa"
+
+cursor_bg = "#c1c0c0"
+cursor_fg = "#2d2a2e"
+cursor_border = "#c1c0c0"
+
+selection_bg = "#5f5c5f"
+selection_fg = "#fcfcfa"
+
+ansi = [
+  "#2d2a2e",
+  "#ff6188",
+  "#a9dc76",
+  "#ffd866",
+  "#fc9867",
+  "#ab9df2",
+  "#78dce8",
+  "#fcfcfa",
+]
+
+brights = [
+  "#727072",
+  "#ff6188",
+  "#a9dc76",
+  "#ffd866",
+  "#fc9867",
+  "#ab9df2",
+  "#78dce8",
+  "#fcfcfa",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Eldritch Dark
+# Generated from Gogh's 'Eldritch Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Eldritch%20Dark.yml
+
+[metadata]
+name = "Gogh Eldritch Dark"
+author = "jacobrreed"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171928"
+foreground = "#ebfafa"
+
+cursor_bg = "#ebfafa"
+cursor_fg = "#171928"
+cursor_border = "#ebfafa"
+
+selection_bg = "#4a4f5a"
+selection_fg = "#ebfafa"
+
+ansi = [
+  "#21222c",
+  "#f9515d",
+  "#37f499",
+  "#e9f941",
+  "#9071f4",
+  "#f265b5",
+  "#04d1f9",
+  "#ebfafa",
+]
+
+brights = [
+  "#7081d0",
+  "#f16c75",
+  "#69f8b3",
+  "#f1fc79",
+  "#a48cf2",
+  "#fd92ce",
+  "#66e4fd",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Electron Highlighter
+# Generated from Gogh's 'Electron Highlighter.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Electron%20Highlighter.yml
+
+[metadata]
+name = "Gogh Electron Highlighter"
+author = "mikemcbride (https://github.com/mikemcbride)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#24283b"
+foreground = "#a8b5d1"
+
+cursor_bg = "#a8b5d1"
+cursor_fg = "#24283b"
+cursor_border = "#a8b5d1"
+
+selection_bg = "#444a5f"
+selection_fg = "#c5cde0"
+
+ansi = [
+  "#15161e",
+  "#f7768e",
+  "#58ffc7",
+  "#ffecb8",
+  "#82aaff",
+  "#d2a6ef",
+  "#5ce1ff",
+  "#7586b3",
+]
+
+brights = [
+  "#4e5b88",
+  "#f7768e",
+  "#58ffc7",
+  "#ffecb8",
+  "#82aaff",
+  "#d2a6ef",
+  "#5ce1ff",
+  "#c5cde0",
+]

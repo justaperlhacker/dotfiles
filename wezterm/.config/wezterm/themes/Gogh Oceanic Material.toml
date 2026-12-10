@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oceanic Material
+# Generated from Gogh's 'Oceanic Material.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oceanic%20Material.yml
+
+[metadata]
+name = "Gogh Oceanic Material"
+author = "rahulpatel (https://github.com/rahulpatel)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c262b"
+foreground = "#c2c8d7"
+
+cursor_bg = "#b3b8c3"
+cursor_fg = "#1c262b"
+cursor_border = "#b3b8c3"
+
+selection_bg = "#444d54"
+selection_fg = "#c2c8d7"
+
+ansi = [
+  "#000000",
+  "#ee2b2a",
+  "#40a33f",
+  "#ffea2e",
+  "#1e80f0",
+  "#8800a0",
+  "#16afca",
+  "#a4a4a4",
+]
+
+brights = [
+  "#777777",
+  "#dc5c60",
+  "#70be71",
+  "#fff163",
+  "#54a4f3",
+  "#aa4dbc",
+  "#42c7da",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Doom One
+# Generated from Gogh's 'Doom One.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Doom%20One.yml
+
+[metadata]
+name = "Gogh Doom One"
+author = "Henrik Lissner"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282c34"
+foreground = "#bbc2cf"
+
+cursor_bg = "#51afef"
+cursor_fg = "#282c34"
+cursor_border = "#51afef"
+
+selection_bg = "#4b5059"
+selection_fg = "#bbc2cf"
+
+ansi = [
+  "#000000",
+  "#ff6c6b",
+  "#98be65",
+  "#ecbe7b",
+  "#a9a1e1",
+  "#c678dd",
+  "#51afef",
+  "#bbc2cf",
+]
+
+brights = [
+  "#000000",
+  "#ff6655",
+  "#99bb66",
+  "#ecbe7b",
+  "#a9a1e1",
+  "#c678dd",
+  "#51afef",
+  "#bfbfbf",
+]

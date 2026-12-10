@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kokiri
+# Generated from Gogh's 'Kokiri.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kokiri.yml
+
+[metadata]
+name = "Gogh Kokiri"
+author = "Chuck"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#c5d8a0"
+foreground = "#704518"
+
+cursor_bg = "#704518"
+cursor_fg = "#c5d8a0"
+cursor_border = "#704518"
+
+selection_bg = "#b9c38d"
+selection_fg = "#000000"
+
+ansi = [
+  "#a0c080",
+  "#b8860b",
+  "#4a7a4a",
+  "#8a6830",
+  "#4a6a8a",
+  "#7a5a7a",
+  "#4a7a7a",
+  "#c9a654",
+]
+
+brights = [
+  "#704518",
+  "#d4a420",
+  "#5a8a5a",
+  "#a07838",
+  "#5a7a9a",
+  "#8a6a8a",
+  "#5a8a8a",
+  "#ddc070",
+]

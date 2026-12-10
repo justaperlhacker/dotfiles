@@ -1,0 +1,41 @@
+# Color scheme: Gogh Darkviolet
+# Generated from Gogh's 'Darkviolet.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Darkviolet.yml
+
+[metadata]
+name = "Gogh Darkviolet"
+author = "ruler501 (https://github.com/ruler501/base16-darkviolet)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#b08ae6"
+
+cursor_bg = "#b08ae6"
+cursor_fg = "#000000"
+cursor_border = "#b08ae6"
+
+selection_bg = "#2a2137"
+selection_fg = "#b08ae6"
+
+ansi = [
+  "#000000",
+  "#a82ee6",
+  "#4595e6",
+  "#f29df2",
+  "#4136d9",
+  "#7e5ce6",
+  "#40dfff",
+  "#b08ae6",
+]
+
+brights = [
+  "#593380",
+  "#a82ee6",
+  "#4595e6",
+  "#f29df2",
+  "#4136d9",
+  "#7e5ce6",
+  "#40dfff",
+  "#a366ff",
+]

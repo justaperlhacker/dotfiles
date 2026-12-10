@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Soda
+# Generated from Gogh's 'Monokai Soda.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Soda.yml
+
+[metadata]
+name = "Gogh Monokai Soda"
+author = "deepsweet (https://github.com/deepsweet/Monokai-Soda-iTerm)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a1a"
+foreground = "#c4c5b5"
+
+cursor_bg = "#f6f7ec"
+cursor_fg = "#1a1a1a"
+cursor_border = "#f6f7ec"
+
+selection_bg = "#43433f"
+selection_fg = "#c4c5b5"
+
+ansi = [
+  "#1a1a1a",
+  "#f4005f",
+  "#98e024",
+  "#fa8419",
+  "#9d65ff",
+  "#f4005f",
+  "#58d1eb",
+  "#c4c5b5",
+]
+
+brights = [
+  "#625e4c",
+  "#f4005f",
+  "#98e024",
+  "#e0d561",
+  "#9d65ff",
+  "#f4005f",
+  "#58d1eb",
+  "#f6f6ef",
+]

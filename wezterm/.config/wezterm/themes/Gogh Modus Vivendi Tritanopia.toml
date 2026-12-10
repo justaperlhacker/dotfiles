@@ -1,0 +1,41 @@
+# Color scheme: Gogh Modus Vivendi Tritanopia
+# Generated from Gogh's 'Modus Vivendi Tritanopia.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Modus%20Vivendi%20Tritanopia.yml
+
+[metadata]
+name = "Gogh Modus Vivendi Tritanopia"
+author = "Protesilaos Stavrou (https://github.com/protesilaos)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#000000"
+cursor_border = "#ffffff"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#ff5f59",
+  "#44bc44",
+  "#cabf00",
+  "#2fafff",
+  "#feacd0",
+  "#00d3d0",
+  "#a6a6a6",
+]
+
+brights = [
+  "#595959",
+  "#ff6740",
+  "#00c06f",
+  "#ffa00f",
+  "#79a8ff",
+  "#b6a0ff",
+  "#6ae4b9",
+  "#ffffff",
+]

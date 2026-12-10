@@ -1,0 +1,41 @@
+# Color scheme: Gogh Darkside
+# Generated from Gogh's 'Darkside.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Darkside.yml
+
+[metadata]
+name = "Gogh Darkside"
+author = "bahlo (https://github.com/bahlo/iterm-colors)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222324"
+foreground = "#bababa"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#222324"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#464748"
+selection_fg = "#bababa"
+
+ansi = [
+  "#000000",
+  "#e8341c",
+  "#68c256",
+  "#f2d42c",
+  "#1c98e8",
+  "#8e69c9",
+  "#1c98e8",
+  "#bababa",
+]
+
+brights = [
+  "#000000",
+  "#e05a4f",
+  "#77b869",
+  "#efd64b",
+  "#387cd3",
+  "#957bbe",
+  "#3d97e2",
+  "#bababa",
+]

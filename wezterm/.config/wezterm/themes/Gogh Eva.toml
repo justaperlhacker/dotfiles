@@ -1,0 +1,41 @@
+# Color scheme: Gogh Eva
+# Generated from Gogh's 'Eva.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Eva.yml
+
+[metadata]
+name = "Gogh Eva"
+author = "kjakapat (https://github.com/kjakapat)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a3b4d"
+foreground = "#9fa2a6"
+
+cursor_bg = "#9fa2a6"
+cursor_fg = "#000000"
+cursor_border = "#9fa2a6"
+
+selection_bg = "#465462"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#2a3b4d",
+  "#c4676c",
+  "#66ff66",
+  "#ffff66",
+  "#15f4ee",
+  "#9c6cd3",
+  "#4b8f77",
+  "#9fa2a6",
+]
+
+brights = [
+  "#55799c",
+  "#c4676c",
+  "#66ff66",
+  "#ffff66",
+  "#15f4ee",
+  "#9c6cd3",
+  "#4b8f77",
+  "#ffffff",
+]

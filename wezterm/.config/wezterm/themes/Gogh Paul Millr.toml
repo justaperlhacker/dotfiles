@@ -1,0 +1,41 @@
+# Color scheme: Gogh Paul Millr
+# Generated from Gogh's 'Paul Millr.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Paul%20Millr.yml
+
+[metadata]
+name = "Gogh Paul Millr"
+author = "paulmillr (https://github.com/paulmillr/dotfiles/tree/master/terminal)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#f2f2f2"
+
+cursor_bg = "#4d4d4d"
+cursor_fg = "#ffffff"
+cursor_border = "#4d4d4d"
+
+selection_bg = "#3a3a3a"
+selection_fg = "#f2f2f2"
+
+ansi = [
+  "#2a2a2a",
+  "#ff0000",
+  "#79ff0f",
+  "#e7bf00",
+  "#396bd7",
+  "#b449be",
+  "#66ccff",
+  "#bbbbbb",
+]
+
+brights = [
+  "#666666",
+  "#ff0080",
+  "#66ff66",
+  "#f3d64e",
+  "#709aed",
+  "#db67e6",
+  "#7adff2",
+  "#ffffff",
+]

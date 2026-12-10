@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Phosphor
+# Generated from Gogh's 'SeedFlip Phosphor.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Phosphor.yml
+
+[metadata]
+name = "Gogh SeedFlip Phosphor"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0c0c"
+foreground = "#b3ffb3"
+
+cursor_bg = "#00ff88"
+cursor_fg = "#0c0c0c"
+cursor_border = "#00ff88"
+
+selection_bg = "#344634"
+selection_fg = "#b3ffb3"
+
+ansi = [
+  "#070707",
+  "#f04242",
+  "#42f07c",
+  "#f0d342",
+  "#428bf0",
+  "#f042f0",
+  "#42f0f0",
+  "#cdffcd",
+]
+
+brights = [
+  "#3f3f3f",
+  "#f58989",
+  "#89f5ad",
+  "#f5e389",
+  "#89b6f5",
+  "#f589f5",
+  "#89f5f5",
+  "#ffffff",
+]

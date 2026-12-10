@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chicago Night
+# Generated from Gogh's 'Chicago Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chicago%20Night.yml
+
+[metadata]
+name = "Gogh Chicago Night"
+author = "Wendell, Ryan"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e2a24"
+foreground = "#a7b8af"
+
+cursor_bg = "#a7b8af"
+cursor_fg = "#1e2a24"
+cursor_border = "#a7b8af"
+
+selection_bg = "#3f4c45"
+selection_fg = "#dbe3de"
+
+ansi = [
+  "#1e2a24",
+  "#c60c30",
+  "#009b3a",
+  "#f9e300",
+  "#522398",
+  "#e27ea6",
+  "#00a1de",
+  "#a7b8af",
+]
+
+brights = [
+  "#5f7368",
+  "#c60c30",
+  "#009b3a",
+  "#f9e300",
+  "#522398",
+  "#e27ea6",
+  "#00a1de",
+  "#dbe3de",
+]

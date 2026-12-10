@@ -1,0 +1,41 @@
+# Color scheme: Gogh Inferno
+# Generated from Gogh's 'Inferno.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Inferno.yml
+
+[metadata]
+name = "Gogh Inferno"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#270d06"
+foreground = "#d9d9d9"
+
+cursor_bg = "#d9d9d9"
+cursor_fg = "#270d06"
+cursor_border = "#d9d9d9"
+
+selection_bg = "#523e39"
+selection_fg = "#d9d9d9"
+
+ansi = [
+  "#330000",
+  "#ff3300",
+  "#ff6600",
+  "#ff9900",
+  "#ffcc00",
+  "#ff6600",
+  "#ff9900",
+  "#d9d9d9",
+]
+
+brights = [
+  "#663300",
+  "#ff6633",
+  "#ff9966",
+  "#ffcc99",
+  "#ffcc33",
+  "#ff9966",
+  "#ffcc99",
+  "#d9d9d9",
+]

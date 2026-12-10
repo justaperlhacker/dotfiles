@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ayu Mirage
+# Generated from Gogh's 'Ayu Mirage.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ayu%20Mirage.yml
+
+[metadata]
+name = "Gogh Ayu Mirage"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f2430"
+foreground = "#cccac2"
+
+cursor_bg = "#ffcc66"
+cursor_fg = "#1f2430"
+cursor_border = "#ffcc66"
+
+selection_bg = "#494c53"
+selection_fg = "#cccac2"
+
+ansi = [
+  "#171b24",
+  "#ed8274",
+  "#87d96c",
+  "#facc6e",
+  "#6dcbfa",
+  "#dabafa",
+  "#90e1c6",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#f28779",
+  "#d5ff80",
+  "#ffd173",
+  "#73d0ff",
+  "#dfbfff",
+  "#95e6cb",
+  "#ffffff",
+]

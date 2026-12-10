@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dark Plus
+# Generated from Gogh's 'Dark Plus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dark%20Plus.yml
+
+[metadata]
+name = "Gogh Dark Plus"
+author = "FredHappyface (https://github.com/fredHappyface)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e0e0e"
+foreground = "#c5c5c5"
+
+cursor_bg = "#c5c5c5"
+cursor_fg = "#0e0e0e"
+cursor_border = "#c5c5c5"
+
+selection_bg = "#3a3a3a"
+selection_fg = "#c5c5c5"
+
+ansi = [
+  "#0e0e0e",
+  "#cd3131",
+  "#0dbc79",
+  "#3b8eea",
+  "#2472c8",
+  "#bc3fbc",
+  "#11a8cd",
+  "#c5c5c5",
+]
+
+brights = [
+  "#858585",
+  "#f14c4c",
+  "#23d18b",
+  "#f5f543",
+  "#3b8eea",
+  "#d670d6",
+  "#29b8db",
+  "#e5e5e5",
+]

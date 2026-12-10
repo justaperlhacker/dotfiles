@@ -1,0 +1,41 @@
+# Color scheme: Gogh Yorumi Mist
+# Generated from Gogh's 'Yorumi Mist.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Yorumi%20Mist.yml
+
+[metadata]
+name = "Gogh Yorumi Mist"
+author = "yorumicolors"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#bdbfcb"
+foreground = "#060914"
+
+cursor_bg = "#060914"
+cursor_fg = "#bdbfcb"
+cursor_border = "#060914"
+
+selection_bg = "#a3a6b1"
+selection_fg = "#060914"
+
+ansi = [
+  "#060914",
+  "#4e0e0e",
+  "#1c4642",
+  "#543407",
+  "#0d2c4e",
+  "#4c1036",
+  "#104351",
+  "#878996",
+]
+
+brights = [
+  "#1d202b",
+  "#913b3b",
+  "#697f4d",
+  "#a06a2c",
+  "#42608a",
+  "#8d3f5a",
+  "#478584",
+  "#bdbfcb",
+]

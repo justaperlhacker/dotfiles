@@ -1,0 +1,41 @@
+# Color scheme: Gogh Shadesmear Light
+# Generated from Gogh's 'Shadesmear Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Shadesmear%20Light.yml
+
+[metadata]
+name = "Gogh Shadesmear Light"
+author = "Kyle Giammarco (http://kyle.giammar.co)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#dbdbdb"
+foreground = "#232323"
+
+cursor_bg = "#232323"
+cursor_fg = "#dbdbdb"
+cursor_border = "#232323"
+
+selection_bg = "#c1c1c1"
+selection_fg = "#232323"
+
+ansi = [
+  "#dbdbdb",
+  "#cc5450",
+  "#71983b",
+  "#307878",
+  "#376388",
+  "#d7ab54",
+  "#c57d42",
+  "#232323",
+]
+
+brights = [
+  "#4e4e4e",
+  "#cc5450",
+  "#71983b",
+  "#307878",
+  "#376388",
+  "#d7ab54",
+  "#c57d42",
+  "#e4e4e4",
+]

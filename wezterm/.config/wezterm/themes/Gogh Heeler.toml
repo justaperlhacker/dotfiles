@@ -1,0 +1,41 @@
+# Color scheme: Gogh Heeler
+# Generated from Gogh's 'Heeler.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Heeler.yml
+
+[metadata]
+name = "Gogh Heeler"
+author = "tacolegs2004 (https://github.com/tacolegs2004)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#211f44"
+foreground = "#fdfdfd"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#211f44"
+cursor_border = "#ffffff"
+
+selection_bg = "#565470"
+selection_fg = "#fdfdfd"
+
+ansi = [
+  "#000000",
+  "#d3573b",
+  "#c1d041",
+  "#eecf75",
+  "#6da3ec",
+  "#fd9bc1",
+  "#fe9d6e",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#d3573b",
+  "#c1d041",
+  "#eecf75",
+  "#2c86ff",
+  "#fd9bc1",
+  "#92a5df",
+  "#ffffff",
+]

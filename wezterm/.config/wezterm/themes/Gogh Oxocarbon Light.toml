@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oxocarbon Light
+# Generated from Gogh's 'Oxocarbon Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oxocarbon%20Light.yml
+
+[metadata]
+name = "Gogh Oxocarbon Light"
+author = "shaunsingh/IBM, Tinted Theming (https://github.com/tinted-theming)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2f4f8"
+foreground = "#525f70"
+
+cursor_bg = "#525f70"
+cursor_fg = "#f2f4f8"
+cursor_border = "#525f70"
+
+selection_bg = "#dcdfe5"
+selection_fg = "#525f70"
+
+ansi = [
+  "#f2f4f8",
+  "#ff7eb6",
+  "#42be65",
+  "#ff6f00",
+  "#0f62fe",
+  "#be95ff",
+  "#673ab7",
+  "#525f70",
+]
+
+brights = [
+  "#a1acba",
+  "#ff7eb6",
+  "#42be65",
+  "#ff6f00",
+  "#0f62fe",
+  "#be95ff",
+  "#673ab7",
+  "#272d35",
+]

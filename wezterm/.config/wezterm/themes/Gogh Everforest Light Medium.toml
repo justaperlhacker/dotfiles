@@ -1,0 +1,41 @@
+# Color scheme: Gogh Everforest Light Medium
+# Generated from Gogh's 'Everforest Light Medium.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Everforest%20Light%20Medium.yml
+
+[metadata]
+name = "Gogh Everforest Light Medium"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fdf6e3"
+foreground = "#5c6a72"
+
+cursor_bg = "#5c6a72"
+cursor_fg = "#fdf6e3"
+cursor_border = "#5c6a72"
+
+selection_bg = "#e6e2d3"
+selection_fg = "#343f44"
+
+ansi = [
+  "#5c6a72",
+  "#f85552",
+  "#8da101",
+  "#dfa000",
+  "#3a94c5",
+  "#df69ba",
+  "#35a77c",
+  "#dfddc8",
+]
+
+brights = [
+  "#343f44",
+  "#e67e80",
+  "#a7c080",
+  "#dbbc7f",
+  "#7fbbb3",
+  "#d699b6",
+  "#83c092",
+  "#d3c6aa",
+]

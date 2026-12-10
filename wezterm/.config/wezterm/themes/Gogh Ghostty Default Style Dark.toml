@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ghostty Default Style Dark
+# Generated from Gogh's 'Ghostty Default Style Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ghostty%20Default%20Style%20Dark.yml
+
+[metadata]
+name = "Gogh Ghostty Default Style Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292c33"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#292c33"
+cursor_border = "#ffffff"
+
+selection_bg = "#5c5f64"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#1d1f21",
+  "#bf6b69",
+  "#b7bd73",
+  "#e9c880",
+  "#88a1bb",
+  "#ad95b8",
+  "#95bdb7",
+  "#c5c8c6",
+]
+
+brights = [
+  "#666666",
+  "#c55757",
+  "#bcc95f",
+  "#e1c65e",
+  "#83a5d6",
+  "#bc99d4",
+  "#83beb1",
+  "#eaeaea",
+]

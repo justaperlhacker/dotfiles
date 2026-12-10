@@ -1,0 +1,41 @@
+# Color scheme: Gogh Patina
+# Generated from Gogh's 'Patina.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Patina.yml
+
+[metadata]
+name = "Gogh Patina"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e1613"
+foreground = "#dce5de"
+
+cursor_bg = "#e0c36a"
+cursor_fg = "#0e1613"
+cursor_border = "#e0c36a"
+
+selection_bg = "#3f4844"
+selection_fg = "#dce5de"
+
+ansi = [
+  "#16201c",
+  "#d9603f",
+  "#9fc08c",
+  "#c8a24a",
+  "#5fc9b0",
+  "#d7b45a",
+  "#7fd0c0",
+  "#dce5de",
+]
+
+brights = [
+  "#5c7068",
+  "#df785c",
+  "#abc89a",
+  "#d98e5a",
+  "#5fc9b0",
+  "#e0c36a",
+  "#8ed6c8",
+  "#ffffff",
+]

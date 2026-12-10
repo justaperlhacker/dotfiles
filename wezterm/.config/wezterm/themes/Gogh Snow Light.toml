@@ -1,0 +1,41 @@
+# Color scheme: Gogh Snow Light
+# Generated from Gogh's 'Snow Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Snow%20Light.yml
+
+[metadata]
+name = "Gogh Snow Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbffff"
+foreground = "#535c65"
+
+cursor_bg = "#535c65"
+cursor_fg = "#fbffff"
+cursor_border = "#535c65"
+
+selection_bg = "#e3e8e9"
+selection_fg = "#535c65"
+
+ansi = [
+  "#fbffff",
+  "#ae5865",
+  "#4d7f43",
+  "#906c33",
+  "#2b7ab2",
+  "#8f63a2",
+  "#008483",
+  "#535c65",
+]
+
+brights = [
+  "#6d7782",
+  "#ae5865",
+  "#4d7f43",
+  "#906c33",
+  "#2b7ab2",
+  "#8f63a2",
+  "#008483",
+  "#434951",
+]

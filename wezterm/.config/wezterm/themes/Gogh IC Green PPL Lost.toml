@@ -1,0 +1,41 @@
+# Color scheme: Gogh IC Green PPL Lost
+# Generated from Gogh's 'IC Green PPL Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/IC%20Green%20PPL%20Lost.yml
+
+[metadata]
+name = "Gogh IC Green PPL Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3a3d3f"
+foreground = "#d9efd3"
+
+cursor_bg = "#d9efd3"
+cursor_fg = "#3a3d3f"
+cursor_border = "#d9efd3"
+
+selection_bg = "#606863"
+selection_fg = "#d9efd3"
+
+ansi = [
+  "#1f1f1f",
+  "#fb002a",
+  "#339c24",
+  "#659b25",
+  "#149b45",
+  "#53b82c",
+  "#2cb868",
+  "#e0ffef",
+]
+
+brights = [
+  "#032710",
+  "#a7ff3f",
+  "#9fff6d",
+  "#d2ff6d",
+  "#72ffb5",
+  "#50ff3e",
+  "#22ff71",
+  "#daefd0",
+]

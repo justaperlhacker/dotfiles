@@ -1,0 +1,41 @@
+# Color scheme: Gogh Standardized Light
+# Generated from Gogh's 'Standardized Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Standardized%20Light.yml
+
+[metadata]
+name = "Gogh Standardized Light"
+author = "ali (https://github.com/ali-githb/base16-standardized-scheme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#444444"
+
+cursor_bg = "#444444"
+cursor_fg = "#ffffff"
+cursor_border = "#444444"
+
+selection_bg = "#e5e5e5"
+selection_fg = "#444444"
+
+ansi = [
+  "#ffffff",
+  "#d03e3e",
+  "#31861f",
+  "#ad8200",
+  "#3173c5",
+  "#9e57c2",
+  "#00998f",
+  "#444444",
+]
+
+brights = [
+  "#767676",
+  "#d03e3e",
+  "#31861f",
+  "#ad8200",
+  "#3173c5",
+  "#9e57c2",
+  "#00998f",
+  "#222222",
+]

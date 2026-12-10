@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai SublimeText
+# Generated from Gogh's 'Monokai SublimeText.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20SublimeText.yml
+
+[metadata]
+name = "Gogh Monokai SublimeText"
+author = "Howar31 (https://github.com/howar31/monokai-sublimetext)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#272822"
+foreground = "#f8f8f2"
+
+cursor_bg = "#f8f8f0"
+cursor_fg = "#272822"
+cursor_border = "#f8f8f0"
+
+selection_bg = "#595a54"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#333333",
+  "#c4265e",
+  "#86b42b",
+  "#b3b42b",
+  "#6a7ec8",
+  "#8c6bc8",
+  "#56adbc",
+  "#e3e3dd",
+]
+
+brights = [
+  "#666666",
+  "#f92672",
+  "#a6e22e",
+  "#e2e22e",
+  "#819aff",
+  "#ae81ff",
+  "#66d9ef",
+  "#f8f8f2",
+]

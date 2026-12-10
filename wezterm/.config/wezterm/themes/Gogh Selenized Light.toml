@@ -1,0 +1,41 @@
+# Color scheme: Gogh Selenized Light
+# Generated from Gogh's 'Selenized Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Selenized%20Light.yml
+
+[metadata]
+name = "Gogh Selenized Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbf3db"
+foreground = "#53676d"
+
+cursor_bg = "#53676d"
+cursor_fg = "#fbf3db"
+cursor_border = "#53676d"
+
+selection_bg = "#e3dfcc"
+selection_fg = "#3a4d53"
+
+ansi = [
+  "#ece3cc",
+  "#d2212d",
+  "#489100",
+  "#ad8900",
+  "#0072d4",
+  "#ca4898",
+  "#009c8f",
+  "#53676d",
+]
+
+brights = [
+  "#909995",
+  "#cc1729",
+  "#428b00",
+  "#a78300",
+  "#006dce",
+  "#c44392",
+  "#00978a",
+  "#3a4d53",
+]

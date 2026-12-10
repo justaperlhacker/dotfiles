@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Autumn
+# Generated from Gogh's 'Tempus Autumn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Autumn.yml
+
+[metadata]
+name = "Gogh Tempus Autumn"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#302420"
+foreground = "#a9a2a6"
+
+cursor_bg = "#a9a2a6"
+cursor_fg = "#302420"
+cursor_border = "#a9a2a6"
+
+selection_bg = "#4d4240"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#302420",
+  "#f46f55",
+  "#85a400",
+  "#b09640",
+  "#799aca",
+  "#df798e",
+  "#52a885",
+  "#a8948a",
+]
+
+brights = [
+  "#36302a",
+  "#e27e3d",
+  "#43aa7a",
+  "#ba9400",
+  "#958fdf",
+  "#ce7dc4",
+  "#2fa6b7",
+  "#a9a2a6",
+]

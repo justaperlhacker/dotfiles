@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sakura
+# Generated from Gogh's 'Sakura.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sakura.yml
+
+[metadata]
+name = "Gogh Sakura"
+author = "0xN0ri (https://github.com/0xN0ri)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#18131e"
+foreground = "#dd7bdc"
+
+cursor_bg = "#ff65fd"
+cursor_fg = "#18131e"
+cursor_border = "#ff65fd"
+
+selection_bg = "#472c4c"
+selection_fg = "#dd7bdc"
+
+ansi = [
+  "#000000",
+  "#d52370",
+  "#41af1a",
+  "#bc7053",
+  "#6964ab",
+  "#c71fbf",
+  "#939393",
+  "#998eac",
+]
+
+brights = [
+  "#786d69",
+  "#f41d99",
+  "#22e529",
+  "#f59574",
+  "#9892f1",
+  "#e90cdd",
+  "#eeeeee",
+  "#cbb6ff",
+]

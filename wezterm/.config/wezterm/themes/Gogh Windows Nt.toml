@@ -1,0 +1,41 @@
+# Color scheme: Gogh Windows Nt
+# Generated from Gogh's 'Windows Nt.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Windows%20Nt.yml
+
+[metadata]
+name = "Gogh Windows Nt"
+author = "Fergus Collins (https://github.com/ferguscollins)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#c0c0c0"
+
+cursor_bg = "#c0c0c0"
+cursor_fg = "#000000"
+cursor_border = "#c0c0c0"
+
+selection_bg = "#2e2e2e"
+selection_fg = "#c0c0c0"
+
+ansi = [
+  "#000000",
+  "#ff0000",
+  "#00ff00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00ffff",
+  "#c0c0c0",
+]
+
+brights = [
+  "#808080",
+  "#ff0000",
+  "#00ff00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00ffff",
+  "#ffffff",
+]

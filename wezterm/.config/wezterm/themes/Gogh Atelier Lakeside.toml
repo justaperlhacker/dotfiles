@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Lakeside
+# Generated from Gogh's 'Atelier Lakeside.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Lakeside.yml
+
+[metadata]
+name = "Gogh Atelier Lakeside"
+author = "Bram de Haan (http://atelierbram.github.io/syntax-highlighting/atelier-schemes/lakeside)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161b1d"
+foreground = "#7195a8"
+
+cursor_bg = "#7195a8"
+cursor_fg = "#161b1d"
+cursor_border = "#7195a8"
+
+selection_bg = "#2c383e"
+selection_fg = "#ebf8ff"
+
+ansi = [
+  "#161b1d",
+  "#d22d72",
+  "#568c3b",
+  "#8a8a0f",
+  "#257fad",
+  "#6b6bb8",
+  "#2d8f6f",
+  "#7ea2b4",
+]
+
+brights = [
+  "#5a7b8c",
+  "#935c25",
+  "#568c3b",
+  "#8a8a0f",
+  "#257fad",
+  "#6b6bb8",
+  "#2d8f6f",
+  "#ebf8ff",
+]

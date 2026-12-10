@@ -1,0 +1,41 @@
+# Color scheme: Gogh Measured Dark
+# Generated from Gogh's 'Measured Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Measured%20Dark.yml
+
+[metadata]
+name = "Gogh Measured Dark"
+author = "Measured (https://measured.co)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#00211f"
+foreground = "#dcdcdc"
+
+cursor_bg = "#dcdcdc"
+cursor_fg = "#00211f"
+cursor_border = "#dcdcdc"
+
+selection_bg = "#354e4c"
+selection_fg = "#dcdcdc"
+
+ansi = [
+  "#00211f",
+  "#ce7e8e",
+  "#56c16f",
+  "#bfac4e",
+  "#88b0da",
+  "#b39be0",
+  "#62c0be",
+  "#dcdcdc",
+]
+
+brights = [
+  "#ababab",
+  "#ce7e8e",
+  "#56c16f",
+  "#bfac4e",
+  "#88b0da",
+  "#b39be0",
+  "#62c0be",
+  "#f5f5f5",
+]

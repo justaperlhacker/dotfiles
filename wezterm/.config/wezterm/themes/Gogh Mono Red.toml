@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mono Red
+# Generated from Gogh's 'Mono Red.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mono%20Red.yml
+
+[metadata]
+name = "Gogh Mono Red"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2b0c00"
+foreground = "#ff3600"
+
+cursor_bg = "#ff3600"
+cursor_fg = "#2b0c00"
+cursor_border = "#ff3600"
+
+selection_bg = "#5e1600"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#401200",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+]
+
+brights = [
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+  "#ff3600",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Midnight In Mojave
+# Generated from Gogh's 'Midnight In Mojave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Midnight%20In%20Mojave.yml
+
+[metadata]
+name = "Gogh Midnight In Mojave"
+author = "OberstKrueger (https://github.com/oberstkrueger)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1e1e"
+foreground = "#ffffff"
+
+cursor_bg = "#32d74b"
+cursor_fg = "#1e1e1e"
+cursor_border = "#32d74b"
+
+selection_bg = "#545454"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#1e1e1e",
+  "#ff453a",
+  "#32d74b",
+  "#ffd60a",
+  "#0a84ff",
+  "#bf5af2",
+  "#5ac8fa",
+  "#ffffff",
+]
+
+brights = [
+  "#1e1e1e",
+  "#ff453a",
+  "#32d74b",
+  "#ffd60a",
+  "#0a84ff",
+  "#bf5af2",
+  "#5ac8fa",
+  "#ffffff",
+]

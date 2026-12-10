@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kanagawa Lotus
+# Generated from Gogh's 'Kanagawa Lotus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kanagawa%20Lotus.yml
+
+[metadata]
+name = "Gogh Kanagawa Lotus"
+author = "rebelot (https://github.com/rebelot)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2ecbc"
+foreground = "#545464"
+
+cursor_bg = "#43436c"
+cursor_fg = "#f2ecbc"
+cursor_border = "#43436c"
+
+selection_bg = "#dcd7b0"
+selection_fg = "#545464"
+
+ansi = [
+  "#1f1f28",
+  "#c84053",
+  "#6f894e",
+  "#77713f",
+  "#4d699b",
+  "#b35b79",
+  "#597b75",
+  "#545464",
+]
+
+brights = [
+  "#8a8980",
+  "#d7474b",
+  "#6e915f",
+  "#836f4a",
+  "#6693bf",
+  "#624c83",
+  "#5e857a",
+  "#43436c",
+]

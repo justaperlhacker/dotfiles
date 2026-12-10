@@ -1,0 +1,41 @@
+# Color scheme: Gogh Adwaita Darker
+# Generated from Gogh's 'Adwaita Darker.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Adwaita%20Darker.yml
+
+[metadata]
+name = "Gogh Adwaita Darker"
+author = "Emil Löfquist (https://github.com/ewal)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#deddda"
+
+cursor_bg = "#deddda"
+cursor_fg = "#000000"
+cursor_border = "#deddda"
+
+selection_bg = "#353534"
+selection_fg = "#deddda"
+
+ansi = [
+  "#000000",
+  "#ed333b",
+  "#57e389",
+  "#ff7800",
+  "#62a0ea",
+  "#9141ac",
+  "#5bc8af",
+  "#deddda",
+]
+
+brights = [
+  "#9a9996",
+  "#f66151",
+  "#8ff0a4",
+  "#ffa348",
+  "#99c1f1",
+  "#dc8add",
+  "#93ddc2",
+  "#f6f5f4",
+]

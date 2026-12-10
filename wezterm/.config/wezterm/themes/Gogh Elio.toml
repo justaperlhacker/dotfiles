@@ -1,0 +1,41 @@
+# Color scheme: Gogh Elio
+# Generated from Gogh's 'Elio.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Elio.yml
+
+[metadata]
+name = "Gogh Elio"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#041a3b"
+foreground = "#f2f2f2"
+
+cursor_bg = "#f2f2f2"
+cursor_fg = "#041a3b"
+cursor_border = "#f2f2f2"
+
+selection_bg = "#3d4e67"
+selection_fg = "#f2f2f2"
+
+ansi = [
+  "#303030",
+  "#e1321a",
+  "#6ab017",
+  "#ffc005",
+  "#729fcf",
+  "#ec0048",
+  "#2aa7e7",
+  "#f2f2f2",
+]
+
+brights = [
+  "#5d5d5d",
+  "#ff361e",
+  "#7bc91f",
+  "#ffd00a",
+  "#0071ff",
+  "#ff1d62",
+  "#4bb8fd",
+  "#a020f0",
+]

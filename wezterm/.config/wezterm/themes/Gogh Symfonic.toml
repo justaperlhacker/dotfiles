@@ -1,0 +1,41 @@
+# Color scheme: Gogh Symfonic
+# Generated from Gogh's 'Symfonic.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Symfonic.yml
+
+[metadata]
+name = "Gogh Symfonic"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#dc322f"
+cursor_fg = "#000000"
+cursor_border = "#dc322f"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#dc322f",
+  "#56db3a",
+  "#ff8400",
+  "#0084d4",
+  "#b729d9",
+  "#ccccff",
+  "#ffffff",
+]
+
+brights = [
+  "#1b1d21",
+  "#dc322f",
+  "#56db3a",
+  "#ff8400",
+  "#0084d4",
+  "#b729d9",
+  "#ccccff",
+  "#ffffff",
+]

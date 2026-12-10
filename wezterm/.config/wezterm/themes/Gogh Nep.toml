@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nep
+# Generated from Gogh's 'Nep.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nep.yml
+
+[metadata]
+name = "Gogh Nep"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#758480"
+foreground = "#23476a"
+
+cursor_bg = "#23476a"
+cursor_fg = "#f2f2f2"
+cursor_border = "#23476a"
+
+selection_bg = "#61757b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#dd6f00",
+  "#00dd6f",
+  "#6fdd00",
+  "#6f00dd",
+  "#dd006f",
+  "#006fdd",
+  "#f2f2f2",
+]
+
+brights = [
+  "#7d7d7d",
+  "#ffb974",
+  "#74ffb9",
+  "#b9ff74",
+  "#b974ff",
+  "#ff74b9",
+  "#74b9ff",
+  "#ffffff",
+]

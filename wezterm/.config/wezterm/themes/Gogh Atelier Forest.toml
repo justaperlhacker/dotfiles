@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Forest
+# Generated from Gogh's 'Atelier Forest.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Forest.yml
+
+[metadata]
+name = "Gogh Atelier Forest"
+author = "Bram de Haan (http://atelierbram.github.io/syntax-highlighting/atelier-schemes/forest)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1918"
+foreground = "#9c9491"
+
+cursor_bg = "#9c9491"
+cursor_fg = "#1b1918"
+cursor_border = "#9c9491"
+
+selection_bg = "#3a3735"
+selection_fg = "#a8a19f"
+
+ansi = [
+  "#1b1918",
+  "#f22c40",
+  "#7b9726",
+  "#c38418",
+  "#407ee7",
+  "#6666ea",
+  "#3d97b8",
+  "#a8a19f",
+]
+
+brights = [
+  "#766e6b",
+  "#df5320",
+  "#7b9726",
+  "#c38418",
+  "#407ee7",
+  "#6666ea",
+  "#3d97b8",
+  "#f1efee",
+]

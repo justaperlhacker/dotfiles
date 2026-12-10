@@ -1,0 +1,41 @@
+# Color scheme: Gogh Rebecca
+# Generated from Gogh's 'Rebecca.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Rebecca.yml
+
+[metadata]
+name = "Gogh Rebecca"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292a44"
+foreground = "#e8e6ed"
+
+cursor_bg = "#b89bf9"
+cursor_fg = "#292a44"
+cursor_border = "#b89bf9"
+
+selection_bg = "#57576d"
+selection_fg = "#e8e6ed"
+
+ansi = [
+  "#12131e",
+  "#dd7755",
+  "#04dbb5",
+  "#f2e7b7",
+  "#7aa5ff",
+  "#bf9cf9",
+  "#56d3c2",
+  "#e4e3e9",
+]
+
+brights = [
+  "#666699",
+  "#ff92cd",
+  "#01eac0",
+  "#fffca8",
+  "#69c0fa",
+  "#c17ff8",
+  "#8bfde1",
+  "#f4f2f9",
+]

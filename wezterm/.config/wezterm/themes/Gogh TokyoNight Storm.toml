@@ -1,0 +1,41 @@
+# Color scheme: Gogh TokyoNight Storm
+# Generated from Gogh's 'TokyoNight Storm.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/TokyoNight%20Storm.yml
+
+[metadata]
+name = "Gogh TokyoNight Storm"
+author = "folke (https://github.com/folke/tokyonight.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#24283b"
+foreground = "#c0caf5"
+
+cursor_bg = "#c0caf5"
+cursor_fg = "#24283b"
+cursor_border = "#c0caf5"
+
+selection_bg = "#494f68"
+selection_fg = "#c0caf5"
+
+ansi = [
+  "#1d202f",
+  "#f7768e",
+  "#9ece6a",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#a9b1d6",
+]
+
+brights = [
+  "#414868",
+  "#f7768e",
+  "#9ece6a",
+  "#e0af68",
+  "#7aa2f7",
+  "#bb9af7",
+  "#7dcfff",
+  "#c0caf5",
+]

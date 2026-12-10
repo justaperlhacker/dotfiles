@@ -1,0 +1,41 @@
+# Color scheme: Gogh Summerfruit Dark
+# Generated from Gogh's 'Summerfruit Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Summerfruit%20Dark.yml
+
+[metadata]
+name = "Gogh Summerfruit Dark"
+author = "Christopher Corley (http://christop.club/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151515"
+foreground = "#d0d0d0"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#151515"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#424242"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#151515",
+  "#ff0086",
+  "#00c918",
+  "#aba800",
+  "#3777e6",
+  "#ad00a1",
+  "#1faaaa",
+  "#d0d0d0",
+]
+
+brights = [
+  "#505050",
+  "#ff0086",
+  "#00c918",
+  "#aba800",
+  "#3777e6",
+  "#ad00a1",
+  "#1faaaa",
+  "#ffffff",
+]

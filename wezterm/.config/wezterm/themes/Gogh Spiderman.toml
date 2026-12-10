@@ -1,0 +1,41 @@
+# Color scheme: Gogh Spiderman
+# Generated from Gogh's 'Spiderman.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Spiderman.yml
+
+[metadata]
+name = "Gogh Spiderman"
+author = "pyrophos (https://github.com/pyrophos)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1d1e"
+foreground = "#e3e3e3"
+
+cursor_bg = "#2c3fff"
+cursor_fg = "#fffef6"
+cursor_border = "#2c3fff"
+
+selection_bg = "#4b4d4d"
+selection_fg = "#e3e3e3"
+
+ansi = [
+  "#1b1d1e",
+  "#e60813",
+  "#e22928",
+  "#e24756",
+  "#2c3fff",
+  "#2435db",
+  "#3256ff",
+  "#fffef6",
+]
+
+brights = [
+  "#505354",
+  "#ff0325",
+  "#ff3338",
+  "#fe3a35",
+  "#1d50ff",
+  "#747cff",
+  "#6184ff",
+  "#fffff9",
+]

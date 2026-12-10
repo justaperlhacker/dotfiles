@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cassette Tape
+# Generated from Gogh's 'Cassette Tape.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cassette%20Tape.yml
+
+[metadata]
+name = "Gogh Cassette Tape"
+author = "theebest.com (https://www.theebest.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fff7ed"
+foreground = "#2b1b12"
+
+cursor_bg = "#2b1b12"
+cursor_fg = "#fff7ed"
+cursor_border = "#2b1b12"
+
+selection_bg = "#e1d8ce"
+selection_fg = "#2b1b12"
+
+ansi = [
+  "#514339",
+  "#b91c1c",
+  "#3f6212",
+  "#be123c",
+  "#7c2d12",
+  "#0f766e",
+  "#b45309",
+  "#6b4f3f",
+]
+
+brights = [
+  "#c4b39a",
+  "#941616",
+  "#324e0e",
+  "#9c0f31",
+  "#63240e",
+  "#0c5e58",
+  "#904207",
+  "#2b1b12",
+]

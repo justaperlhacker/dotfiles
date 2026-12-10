@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pink Lavender
+# Generated from Gogh's 'Pink Lavender.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pink%20Lavender.yml
+
+[metadata]
+name = "Gogh Pink Lavender"
+author = "playerofceleste"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0611"
+foreground = "#eed8e5"
+
+cursor_bg = "#eed8e5"
+cursor_fg = "#0c0611"
+cursor_border = "#eed8e5"
+
+selection_bg = "#423844"
+selection_fg = "#eed8e5"
+
+ansi = [
+  "#0c0611",
+  "#b292ac",
+  "#c8a3bc",
+  "#dab2cc",
+  "#a697a0",
+  "#b292ac",
+  "#c8a3bc",
+  "#dab2cc",
+]
+
+brights = [
+  "#90758d",
+  "#c29eb6",
+  "#bb9fc2",
+  "#eed8e5",
+  "#90758d",
+  "#c29eb6",
+  "#bb9fc2",
+  "#eed8e5",
+]

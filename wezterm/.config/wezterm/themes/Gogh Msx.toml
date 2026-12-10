@@ -1,0 +1,41 @@
+# Color scheme: Gogh Msx
+# Generated from Gogh's 'Msx.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Msx.yml
+
+[metadata]
+name = "Gogh Msx"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#5955e0"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#5955e0"
+cursor_border = "#ffffff"
+
+selection_bg = "#817ee7"
+selection_fg = "#000000"
+
+ansi = [
+  "#5955e0",
+  "#b95e51",
+  "#3aa241",
+  "#ccc35e",
+  "#000000",
+  "#db6559",
+  "#3eb849",
+  "#cccccc",
+]
+
+brights = [
+  "#8076f1",
+  "#ff897d",
+  "#74d07d",
+  "#ded087",
+  "#cccccc",
+  "#b766b5",
+  "#65dbef",
+  "#ffffff",
+]

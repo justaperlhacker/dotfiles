@@ -1,0 +1,41 @@
+# Color scheme: Gogh Spacegray Bright
+# Generated from Gogh's 'Spacegray Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Spacegray%20Bright.yml
+
+[metadata]
+name = "Gogh Spacegray Bright"
+author = "nicksay (https://github.com/nicksay)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a2e3a"
+foreground = "#f3f3f3"
+
+cursor_bg = "#c6c6c6"
+cursor_fg = "#2a2e3a"
+cursor_border = "#c6c6c6"
+
+selection_bg = "#5a5d66"
+selection_fg = "#f3f3f3"
+
+ansi = [
+  "#080808",
+  "#bc5553",
+  "#a0b56c",
+  "#f6c987",
+  "#7baec1",
+  "#b98aae",
+  "#85c9b8",
+  "#d8d8d8",
+]
+
+brights = [
+  "#626262",
+  "#bc5553",
+  "#a0b56c",
+  "#f6c987",
+  "#7baec1",
+  "#b98aae",
+  "#85c9b8",
+  "#f7f7f7",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Builtin Pastel Dark
+# Generated from Gogh's 'Builtin Pastel Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Builtin%20Pastel%20Dark.yml
+
+[metadata]
+name = "Gogh Builtin Pastel Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#bbbbbb"
+
+cursor_bg = "#ffa560"
+cursor_fg = "#000000"
+cursor_border = "#ffa560"
+
+selection_bg = "#2d2d2d"
+selection_fg = "#bbbbbb"
+
+ansi = [
+  "#4f4f4f",
+  "#ff6c60",
+  "#a8ff60",
+  "#ffffb6",
+  "#96cbfe",
+  "#ff73fd",
+  "#c6c5fe",
+  "#eeeeee",
+]
+
+brights = [
+  "#7c7c7c",
+  "#ffb6b0",
+  "#ceffac",
+  "#ffffcc",
+  "#b5dcff",
+  "#ff9cfe",
+  "#dfdffe",
+  "#ffffff",
+]

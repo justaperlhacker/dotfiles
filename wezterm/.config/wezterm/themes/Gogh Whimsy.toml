@@ -1,0 +1,41 @@
+# Color scheme: Gogh Whimsy
+# Generated from Gogh's 'Whimsy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Whimsy.yml
+
+[metadata]
+name = "Gogh Whimsy"
+author = "Rod (https://github.com/rod)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#29283b"
+foreground = "#b3b0d6"
+
+cursor_bg = "#b3b0d6"
+cursor_fg = "#29283b"
+cursor_border = "#b3b0d6"
+
+selection_bg = "#4a4960"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#535178",
+  "#ef6487",
+  "#5eca89",
+  "#fdd877",
+  "#65aef7",
+  "#aa7ff0",
+  "#43c1be",
+  "#ffffff",
+]
+
+brights = [
+  "#535178",
+  "#ef6487",
+  "#5eca89",
+  "#fdd877",
+  "#65aef7",
+  "#aa7ff0",
+  "#43c1be",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ayu Mirage Lost
+# Generated from Gogh's 'Ayu Mirage Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ayu%20Mirage%20Lost.yml
+
+[metadata]
+name = "Gogh Ayu Mirage Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f2430"
+foreground = "#cbccc6"
+
+cursor_bg = "#ffcc66"
+cursor_fg = "#1f2430"
+cursor_border = "#ffcc66"
+
+selection_bg = "#484c54"
+selection_fg = "#cbccc6"
+
+ansi = [
+  "#1f2430",
+  "#ff3333",
+  "#bae67e",
+  "#ffa759",
+  "#73d0ff",
+  "#d4bfff",
+  "#95e6cb",
+  "#cbccc6",
+]
+
+brights = [
+  "#707a8c",
+  "#ff3333",
+  "#bae67e",
+  "#ffa759",
+  "#73d0ff",
+  "#d4bfff",
+  "#95e6cb",
+  "#cbccc6",
+]

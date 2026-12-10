@@ -1,0 +1,41 @@
+# Color scheme: Gogh Poimandres Storm
+# Generated from Gogh's 'Poimandres Storm.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Poimandres%20Storm.yml
+
+[metadata]
+name = "Gogh Poimandres Storm"
+author = "drcmda (https://github.com/drcmda/poimandres-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#252b37"
+foreground = "#a6accd"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#252b37"
+cursor_border = "#ffffff"
+
+selection_bg = "#444a5b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#252b37",
+  "#d0679d",
+  "#5de4c7",
+  "#fffac2",
+  "#89ddff",
+  "#f087bd",
+  "#89ddff",
+  "#ffffff",
+]
+
+brights = [
+  "#a6accd",
+  "#d0679d",
+  "#5de4c7",
+  "#fffac2",
+  "#add7ff",
+  "#f087bd",
+  "#add7ff",
+  "#ffffff",
+]

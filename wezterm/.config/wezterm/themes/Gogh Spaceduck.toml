@@ -1,0 +1,41 @@
+# Color scheme: Gogh Spaceduck
+# Generated from Gogh's 'Spaceduck.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Spaceduck.yml
+
+[metadata]
+name = "Gogh Spaceduck"
+author = "Guillermo Rodriguez, packaged by Gabriel Fontes (https://github.com/pineapplegiant)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#16172d"
+foreground = "#ecf0c1"
+
+cursor_bg = "#ecf0c1"
+cursor_fg = "#16172d"
+cursor_border = "#ecf0c1"
+
+selection_bg = "#494b51"
+selection_fg = "#ecf0c1"
+
+ansi = [
+  "#16172d",
+  "#e33400",
+  "#5ccc96",
+  "#f2ce00",
+  "#7a5ccc",
+  "#b3a1e6",
+  "#00a3cc",
+  "#ecf0c1",
+]
+
+brights = [
+  "#686f9a",
+  "#e33400",
+  "#5ccc96",
+  "#f2ce00",
+  "#7a5ccc",
+  "#b3a1e6",
+  "#00a3cc",
+  "#ffffff",
+]

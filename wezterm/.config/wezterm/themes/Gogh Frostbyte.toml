@@ -1,0 +1,41 @@
+# Color scheme: Gogh Frostbyte
+# Generated from Gogh's 'Frostbyte.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Frostbyte.yml
+
+[metadata]
+name = "Gogh Frostbyte"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#eef5fc"
+foreground = "#283645"
+
+cursor_bg = "#1f73cc"
+cursor_fg = "#ffffff"
+cursor_border = "#1f73cc"
+
+selection_bg = "#d2dae2"
+selection_fg = "#283645"
+
+ansi = [
+  "#283645",
+  "#c2384f",
+  "#2e7a56",
+  "#876010",
+  "#1a66be",
+  "#5552cc",
+  "#1a7e9e",
+  "#586878",
+]
+
+brights = [
+  "#93a4b6",
+  "#c2384f",
+  "#2e7a56",
+  "#9a5220",
+  "#1a66be",
+  "#5552cc",
+  "#1a7e9e",
+  "#283645",
+]

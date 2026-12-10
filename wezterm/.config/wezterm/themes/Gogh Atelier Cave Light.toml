@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Cave Light
+# Generated from Gogh's 'Atelier Cave Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Cave%20Light.yml
+
+[metadata]
+name = "Gogh Atelier Cave Light"
+author = "Bram de Haan (http://atelierbramdehaan.nl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#efecf4"
+foreground = "#585260"
+
+cursor_bg = "#585260"
+cursor_fg = "#efecf4"
+cursor_border = "#585260"
+
+selection_bg = "#dad6df"
+selection_fg = "#585260"
+
+ansi = [
+  "#efecf4",
+  "#be4678",
+  "#2a9292",
+  "#a06e3b",
+  "#576ddb",
+  "#955ae7",
+  "#398bc6",
+  "#585260",
+]
+
+brights = [
+  "#7e7887",
+  "#be4678",
+  "#2a9292",
+  "#a06e3b",
+  "#576ddb",
+  "#955ae7",
+  "#398bc6",
+  "#19171c",
+]

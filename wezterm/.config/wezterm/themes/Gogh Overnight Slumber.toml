@@ -1,0 +1,41 @@
+# Color scheme: Gogh Overnight Slumber
+# Generated from Gogh's 'Overnight Slumber.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Overnight%20Slumber.yml
+
+[metadata]
+name = "Gogh Overnight Slumber"
+author = "Cristian Velasquez Ramos (https://github.com/cevr/overnight)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e1729"
+foreground = "#ced2d6"
+
+cursor_bg = "#ffa7c4"
+cursor_fg = "#0e1729"
+cursor_border = "#ffa7c4"
+
+selection_bg = "#3c4453"
+selection_fg = "#ced2d6"
+
+ansi = [
+  "#0a1222",
+  "#ffa7c4",
+  "#85cc95",
+  "#ffcb8b",
+  "#8dabe1",
+  "#c792eb",
+  "#78ccf0",
+  "#ffffff",
+]
+
+brights = [
+  "#575656",
+  "#ffa7c4",
+  "#85cc95",
+  "#ffcb8b",
+  "#8dabe1",
+  "#c792eb",
+  "#ffa7c4",
+  "#ffffff",
+]

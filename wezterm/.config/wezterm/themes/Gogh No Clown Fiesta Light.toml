@@ -1,0 +1,41 @@
+# Color scheme: Gogh No Clown Fiesta Light
+# Generated from Gogh's 'No Clown Fiesta Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/No%20Clown%20Fiesta%20Light.yml
+
+[metadata]
+name = "Gogh No Clown Fiesta Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e1e1e1"
+foreground = "#151515"
+
+cursor_bg = "#151515"
+cursor_fg = "#e1e1e1"
+cursor_border = "#151515"
+
+selection_bg = "#c4c4c4"
+selection_fg = "#151515"
+
+ansi = [
+  "#d6d6d6",
+  "#874e42",
+  "#677940",
+  "#b89058",
+  "#8ba1bf",
+  "#aa759f",
+  "#3e5f66",
+  "#151515",
+]
+
+brights = [
+  "#2b2b2b",
+  "#637786",
+  "#677940",
+  "#b89058",
+  "#93a2ab",
+  "#aa759f",
+  "#99ab93",
+  "#373737",
+]

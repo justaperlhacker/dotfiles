@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oceanic Next
+# Generated from Gogh's 'Oceanic Next.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oceanic%20Next.yml
+
+[metadata]
+name = "Gogh Oceanic Next"
+author = "mhartington (https://github.com/mhartington/oceanic-next-iterm)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b2b34"
+foreground = "#c1c5cd"
+
+cursor_bg = "#c1c5cd"
+cursor_fg = "#1b2b34"
+cursor_border = "#c1c5cd"
+
+selection_bg = "#435059"
+selection_fg = "#c1c5cd"
+
+ansi = [
+  "#1b2b34",
+  "#db686b",
+  "#a2c699",
+  "#f2ca73",
+  "#7198c8",
+  "#bd96c2",
+  "#74b1b2",
+  "#ffffff",
+]
+
+brights = [
+  "#68737d",
+  "#db686b",
+  "#a2c699",
+  "#f2ca73",
+  "#7198c8",
+  "#bd96c2",
+  "#74b1b2",
+  "#ffffff",
+]

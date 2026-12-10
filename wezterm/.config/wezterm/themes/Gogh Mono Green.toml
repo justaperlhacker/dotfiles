@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mono Green
+# Generated from Gogh's 'Mono Green.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mono%20Green.yml
+
+[metadata]
+name = "Gogh Mono Green"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#022b00"
+foreground = "#0bff00"
+
+cursor_bg = "#0bff00"
+cursor_fg = "#022b00"
+cursor_border = "#0bff00"
+
+selection_bg = "#045e00"
+selection_fg = "#0bff00"
+
+ansi = [
+  "#034000",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+]
+
+brights = [
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+  "#0bff00",
+]

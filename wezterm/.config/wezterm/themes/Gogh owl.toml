@@ -1,0 +1,41 @@
+# Color scheme: Gogh owl
+# Generated from Gogh's 'owl.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/owl.yml
+
+[metadata]
+name = "Gogh owl"
+author = "dkeg (https://github.com/dkeg/crayolo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2f2b2c"
+foreground = "#dedede"
+
+cursor_bg = "#dedede"
+cursor_fg = "#2f2b2c"
+cursor_border = "#dedede"
+
+selection_bg = "#595657"
+selection_fg = "#dedede"
+
+ansi = [
+  "#302c2c",
+  "#5a5a5a",
+  "#989898",
+  "#cacaca",
+  "#656565",
+  "#b1b1b1",
+  "#7f7f7f",
+  "#dedede",
+]
+
+brights = [
+  "#5d595b",
+  "#da5b2c",
+  "#989898",
+  "#cacaca",
+  "#656565",
+  "#b1b1b1",
+  "#7f7f7f",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aco
+# Generated from Gogh's 'Aco.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aco.yml
+
+[metadata]
+name = "Gogh Aco"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1305"
+foreground = "#b4e1fd"
+
+cursor_bg = "#b4e1fd"
+cursor_fg = "#1f1305"
+cursor_border = "#b4e1fd"
+
+selection_bg = "#434441"
+selection_fg = "#b4e1fd"
+
+ansi = [
+  "#3f3f3f",
+  "#ff0883",
+  "#83ff08",
+  "#ff8308",
+  "#0883ff",
+  "#8308ff",
+  "#08ff83",
+  "#bebebe",
+]
+
+brights = [
+  "#474747",
+  "#ff1e8e",
+  "#8eff1e",
+  "#ff8e1e",
+  "#1e8eff",
+  "#8e1eff",
+  "#1eff8e",
+  "#c4c4c4",
+]

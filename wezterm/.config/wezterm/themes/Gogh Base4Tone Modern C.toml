@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base4Tone Modern C
+# Generated from Gogh's 'Base4Tone Modern C.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base4Tone%20Modern%20C.yml
+
+[metadata]
+name = "Gogh Base4Tone Modern C"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#221f1c"
+foreground = "#a39b8f"
+
+cursor_bg = "#817479"
+cursor_fg = "#000000"
+cursor_border = "#817479"
+
+selection_bg = "#413d38"
+selection_fg = "#eeebe8"
+
+ansi = [
+  "#221f1c",
+  "#5c6feb",
+  "#dd407c",
+  "#f17eaa",
+  "#e6971a",
+  "#1bbba6",
+  "#e96396",
+  "#eeebe8",
+]
+
+brights = [
+  "#0d0b07",
+  "#929ff7",
+  "#f391b6",
+  "#f6b1cc",
+  "#f5d8a8",
+  "#1ed2ba",
+  "#f3cd91",
+  "#f9f8f6",
+]

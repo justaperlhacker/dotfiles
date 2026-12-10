@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Light
+# Generated from Gogh's 'One Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Light.yml
+
+[metadata]
+name = "Gogh One Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f8f8"
+foreground = "#2a2b32"
+
+cursor_bg = "#2a2b32"
+cursor_fg = "#f8f8f8"
+cursor_border = "#2a2b32"
+
+selection_bg = "#dbdbdc"
+selection_fg = "#2a2b32"
+
+ansi = [
+  "#000000",
+  "#da3e39",
+  "#41933e",
+  "#855504",
+  "#315eee",
+  "#930092",
+  "#0e6fad",
+  "#8e8f96",
+]
+
+brights = [
+  "#2a2b32",
+  "#da3e39",
+  "#41933e",
+  "#855504",
+  "#315eee",
+  "#930092",
+  "#0e6fad",
+  "#fffefe",
+]

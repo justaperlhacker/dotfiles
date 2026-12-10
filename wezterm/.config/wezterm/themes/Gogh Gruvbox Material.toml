@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gruvbox Material
+# Generated from Gogh's 'Gruvbox Material.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gruvbox%20Material.yml
+
+[metadata]
+name = "Gogh Gruvbox Material"
+author = "sainnhe (https://github.com/sainnhe)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d2021"
+foreground = "#d4be98"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#1d2021"
+cursor_border = "#ffffff"
+
+selection_bg = "#49463e"
+selection_fg = "#d4be98"
+
+ansi = [
+  "#141617",
+  "#ea6926",
+  "#c1d041",
+  "#eecf75",
+  "#6da3ec",
+  "#fd9bc1",
+  "#fe9d6e",
+  "#ffffff",
+]
+
+brights = [
+  "#4c4c4c",
+  "#d3573b",
+  "#c1d041",
+  "#eecf75",
+  "#2c86ff",
+  "#fd9bc1",
+  "#92a5df",
+  "#ffffff",
+]

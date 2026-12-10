@@ -1,0 +1,41 @@
+# Color scheme: Gogh Farin
+# Generated from Gogh's 'Farin.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Farin.yml
+
+[metadata]
+name = "Gogh Farin"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1e1e"
+foreground = "#aaaaaa"
+
+cursor_bg = "#aaaaaa"
+cursor_fg = "#1e1e1e"
+cursor_border = "#aaaaaa"
+
+selection_bg = "#404040"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#444444",
+  "#ff1155",
+  "#11ff55",
+  "#ffbb33",
+  "#1155ff",
+  "#ed53c9",
+  "#00ffbb",
+  "#cccccc",
+]
+
+brights = [
+  "#666666",
+  "#ff4488",
+  "#44ff88",
+  "#ffdd66",
+  "#4488ff",
+  "#dd66ff",
+  "#66ffdd",
+  "#ffffff",
+]

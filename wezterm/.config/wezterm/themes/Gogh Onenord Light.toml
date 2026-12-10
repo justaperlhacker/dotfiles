@@ -1,0 +1,41 @@
+# Color scheme: Gogh Onenord Light
+# Generated from Gogh's 'Onenord Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Onenord%20Light.yml
+
+[metadata]
+name = "Gogh Onenord Light"
+author = "Ryan Mehri (https://github.com/rmehri01/onenord.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f7f8fa"
+foreground = "#2e3440"
+
+cursor_bg = "#3879c5"
+cursor_fg = "#000000"
+cursor_border = "#3879c5"
+
+selection_bg = "#dbdde0"
+selection_fg = "#2e3440"
+
+ansi = [
+  "#2e3440",
+  "#cb4f53",
+  "#48a53d",
+  "#ee5e25",
+  "#3879c5",
+  "#9f4aca",
+  "#3ea1ad",
+  "#e5e9f0",
+]
+
+brights = [
+  "#646a76",
+  "#d16366",
+  "#5f9e9d",
+  "#ba793e",
+  "#1b40a6",
+  "#9665af",
+  "#8fbcbb",
+  "#eceff4",
+]

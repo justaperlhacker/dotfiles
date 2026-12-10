@@ -1,0 +1,41 @@
+# Color scheme: Gogh Electron Highlighter Day
+# Generated from Gogh's 'Electron Highlighter Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Electron%20Highlighter%20Day.yml
+
+[metadata]
+name = "Gogh Electron Highlighter Day"
+author = "mikemcbride (https://github.com/mikemcbride)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#eef0f5"
+foreground = "#2f3b54"
+
+cursor_bg = "#2f3b54"
+cursor_fg = "#eef0f5"
+cursor_border = "#2f3b54"
+
+selection_bg = "#d3d7de"
+selection_fg = "#2f3b54"
+
+ansi = [
+  "#c2c6d4",
+  "#f52a65",
+  "#10a877",
+  "#df8e1d",
+  "#366ff0",
+  "#8b4fe0",
+  "#0a9fbf",
+  "#59647e",
+]
+
+brights = [
+  "#7b88a8",
+  "#f52a65",
+  "#10a877",
+  "#df8e1d",
+  "#366ff0",
+  "#8b4fe0",
+  "#0a9fbf",
+  "#2f3b54",
+]

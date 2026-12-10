@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chester
+# Generated from Gogh's 'Chester.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chester.yml
+
+[metadata]
+name = "Gogh Chester"
+author = "KH (https://github.com/spectralkh)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c3643"
+foreground = "#ffffff"
+
+cursor_bg = "#b4b1b1"
+cursor_fg = "#2c3643"
+cursor_border = "#b4b1b1"
+
+selection_bg = "#5f6670"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#080200",
+  "#fa5e5b",
+  "#16c98d",
+  "#ffc83f",
+  "#288ad6",
+  "#d34590",
+  "#28ddde",
+  "#e7e7e7",
+]
+
+brights = [
+  "#6f6b68",
+  "#fa5e5b",
+  "#16c98d",
+  "#feef6d",
+  "#278ad6",
+  "#d34590",
+  "#27dede",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Warm Burnout Dark
+# Generated from Gogh's 'Warm Burnout Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Warm%20Burnout%20Dark.yml
+
+[metadata]
+name = "Gogh Warm Burnout Dark"
+author = "Felipe Lima (https://github.com/felipefdl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1510"
+foreground = "#bfbdb6"
+
+cursor_bg = "#f5c56e"
+cursor_fg = "#1a1510"
+cursor_border = "#f5c56e"
+
+selection_bg = "#423d38"
+selection_fg = "#bfbdb6"
+
+ansi = [
+  "#23211b",
+  "#f06b73",
+  "#70bf56",
+  "#fdb04c",
+  "#4fbfff",
+  "#d0a1ff",
+  "#93e2c8",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#f07178",
+  "#aad94c",
+  "#ffb454",
+  "#59c2ff",
+  "#d2a6ff",
+  "#95e6cb",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh 3024
+# Generated from Gogh's '3024.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/3024.yml
+
+[metadata]
+name = "Gogh 3024"
+author = "Jan T. Sott (http://github.com/idleberg)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#090300"
+foreground = "#a5a2a2"
+
+cursor_bg = "#a5a2a2"
+cursor_fg = "#090300"
+cursor_border = "#a5a2a2"
+
+selection_bg = "#2e2927"
+selection_fg = "#a5a2a2"
+
+ansi = [
+  "#090300",
+  "#db2d20",
+  "#01a252",
+  "#fded02",
+  "#01a0e4",
+  "#a16a94",
+  "#b5e4f4",
+  "#a5a2a2",
+]
+
+brights = [
+  "#5c5855",
+  "#db2d20",
+  "#01a252",
+  "#fded02",
+  "#01a0e4",
+  "#a16a94",
+  "#b5e4f4",
+  "#f7f7f7",
+]

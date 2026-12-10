@@ -1,0 +1,41 @@
+# Color scheme: Gogh Blueberry Mango
+# Generated from Gogh's 'Blueberry Mango.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Blueberry%20Mango.yml
+
+[metadata]
+name = "Gogh Blueberry Mango"
+author = "janbridley"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181321"
+foreground = "#feffe0"
+
+cursor_bg = "#feffe0"
+cursor_fg = "#181321"
+cursor_border = "#feffe0"
+
+selection_bg = "#4f4c4f"
+selection_fg = "#feffe0"
+
+ansi = [
+  "#16141e",
+  "#ed7481",
+  "#54b99d",
+  "#e0c750",
+  "#6ee4de",
+  "#ca476a",
+  "#6fb3bf",
+  "#f1f1f1",
+]
+
+brights = [
+  "#4a5060",
+  "#f0a2a3",
+  "#a0c180",
+  "#f5e47d",
+  "#abfcf3",
+  "#cc75d0",
+  "#c7f1fc",
+  "#fefefe",
+]

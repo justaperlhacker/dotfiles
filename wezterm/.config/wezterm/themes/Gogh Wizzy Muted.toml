@@ -1,0 +1,41 @@
+# Color scheme: Gogh Wizzy Muted
+# Generated from Gogh's 'Wizzy Muted.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Wizzy%20Muted.yml
+
+[metadata]
+name = "Gogh Wizzy Muted"
+author = "erin"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#100814"
+foreground = "#b2b8c4"
+
+cursor_bg = "#b2b8c4"
+cursor_fg = "#100814"
+cursor_border = "#b2b8c4"
+
+selection_bg = "#37323e"
+selection_fg = "#b2b8c4"
+
+ansi = [
+  "#444444",
+  "#9d5776",
+  "#398484",
+  "#6b6b88",
+  "#4a6684",
+  "#6f579d",
+  "#42769d",
+  "#9aadb2",
+]
+
+brights = [
+  "#4e4e4e",
+  "#cf5e91",
+  "#64b7b7",
+  "#8d8dba",
+  "#588bc4",
+  "#8f73c4",
+  "#71a7cf",
+  "#d1d1d1",
+]

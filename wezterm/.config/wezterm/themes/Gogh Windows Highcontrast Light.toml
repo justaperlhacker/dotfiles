@@ -1,0 +1,41 @@
+# Color scheme: Gogh Windows Highcontrast Light
+# Generated from Gogh's 'Windows Highcontrast Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Windows%20Highcontrast%20Light.yml
+
+[metadata]
+name = "Gogh Windows Highcontrast Light"
+author = "Fergus Collins (https://github.com/ferguscollins)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fcfcfc"
+foreground = "#545454"
+
+cursor_bg = "#545454"
+cursor_fg = "#fcfcfc"
+cursor_border = "#545454"
+
+selection_bg = "#e4e4e4"
+selection_fg = "#545454"
+
+ansi = [
+  "#fcfcfc",
+  "#800000",
+  "#008000",
+  "#808000",
+  "#000080",
+  "#800080",
+  "#008080",
+  "#545454",
+]
+
+brights = [
+  "#c0c0c0",
+  "#800000",
+  "#008000",
+  "#808000",
+  "#000080",
+  "#800080",
+  "#008080",
+  "#000000",
+]

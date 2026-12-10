@@ -1,0 +1,41 @@
+# Color scheme: Gogh Serendipity Midnight
+# Generated from Gogh's 'Serendipity Midnight.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Serendipity%20Midnight.yml
+
+[metadata]
+name = "Gogh Serendipity Midnight"
+author = "Michael Andreuzza (https://github.com/michael-andreuzza)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151726"
+foreground = "#dee0ef"
+
+cursor_bg = "#6b6d7c"
+cursor_fg = "#ffffff"
+cursor_border = "#6b6d7c"
+
+selection_bg = "#454756"
+selection_fg = "#dee0ef"
+
+ansi = [
+  "#232534",
+  "#ee8679",
+  "#5ba2d0",
+  "#a78bfa",
+  "#94b8ff",
+  "#9ccfd8",
+  "#f8d2c9",
+  "#dee0ef",
+]
+
+brights = [
+  "#8d8f9e",
+  "#ee8679",
+  "#5ba2d0",
+  "#a78bfa",
+  "#94b8ff",
+  "#9ccfd8",
+  "#f8d2c9",
+  "#dee0ef",
+]

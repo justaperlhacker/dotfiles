@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dracula Lost
+# Generated from Gogh's 'Dracula Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dracula%20Lost.yml
+
+[metadata]
+name = "Gogh Dracula Lost"
+author = "Dracula (https://draculatheme.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282a36"
+foreground = "#f8f8f2"
+
+cursor_bg = "#f8f8f2"
+cursor_fg = "#282a36"
+cursor_border = "#f8f8f2"
+
+selection_bg = "#5a5b63"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#262626",
+  "#e64747",
+  "#42e66c",
+  "#e4f34a",
+  "#9b6bdf",
+  "#e356a7",
+  "#75d7ec",
+  "#f8f8f2",
+]
+
+brights = [
+  "#7a7a7a",
+  "#ff5555",
+  "#50fa7b",
+  "#f1fa8c",
+  "#bd93f9",
+  "#ff79c6",
+  "#8be9fd",
+  "#f9f9fb",
+]

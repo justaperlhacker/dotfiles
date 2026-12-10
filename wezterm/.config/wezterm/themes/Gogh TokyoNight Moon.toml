@@ -1,0 +1,41 @@
+# Color scheme: Gogh TokyoNight Moon
+# Generated from Gogh's 'TokyoNight Moon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/TokyoNight%20Moon.yml
+
+[metadata]
+name = "Gogh TokyoNight Moon"
+author = "folke (https://github.com/folke/tokyonight.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222436"
+foreground = "#c8d3f5"
+
+cursor_bg = "#c8d3f5"
+cursor_fg = "#222436"
+cursor_border = "#c8d3f5"
+
+selection_bg = "#4a4e64"
+selection_fg = "#c8d3f5"
+
+ansi = [
+  "#1b1d2b",
+  "#ff757f",
+  "#c3e88d",
+  "#ffc777",
+  "#82aaff",
+  "#c099ff",
+  "#86e1fc",
+  "#828bb8",
+]
+
+brights = [
+  "#444a73",
+  "#ff757f",
+  "#c3e88d",
+  "#ffc777",
+  "#82aaff",
+  "#c099ff",
+  "#86e1fc",
+  "#c8d3f5",
+]

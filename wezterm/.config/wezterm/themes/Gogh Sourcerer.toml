@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sourcerer
+# Generated from Gogh's 'Sourcerer.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sourcerer.yml
+
+[metadata]
+name = "Gogh Sourcerer"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#c2c2b0"
+
+cursor_bg = "#c2c2b0"
+cursor_fg = "#222222"
+cursor_border = "#c2c2b0"
+
+selection_bg = "#484844"
+selection_fg = "#c2c2b0"
+
+ansi = [
+  "#111111",
+  "#aa4450",
+  "#719611",
+  "#ff9800",
+  "#6688aa",
+  "#8f6f8f",
+  "#528b8b",
+  "#d3d3d3",
+]
+
+brights = [
+  "#181818",
+  "#ff6a6a",
+  "#b1d631",
+  "#87875f",
+  "#90b0d1",
+  "#8181a6",
+  "#87ceeb",
+  "#c1cdc1",
+]

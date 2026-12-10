@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aztec
+# Generated from Gogh's 'Aztec.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aztec.yml
+
+[metadata]
+name = "Gogh Aztec"
+author = "TheNeverMan (github.com/TheNeverMan)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101600"
+foreground = "#ffda51"
+
+cursor_bg = "#ffda51"
+cursor_fg = "#101600"
+cursor_border = "#ffda51"
+
+selection_bg = "#494513"
+selection_fg = "#ffda51"
+
+ansi = [
+  "#101600",
+  "#ee2e00",
+  "#63d932",
+  "#eebb00",
+  "#5b4a9f",
+  "#883e9f",
+  "#3d94a5",
+  "#ffda51",
+]
+
+brights = [
+  "#2e2e05",
+  "#ee2e00",
+  "#63d932",
+  "#eebb00",
+  "#5b4a9f",
+  "#883e9f",
+  "#3d94a5",
+  "#ffeba0",
+]

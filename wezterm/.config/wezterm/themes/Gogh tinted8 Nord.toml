@@ -1,0 +1,41 @@
+# Color scheme: Gogh tinted8 Nord
+# Generated from Gogh's 'tinted8 Nord.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/tinted8%20Nord.yml
+
+[metadata]
+name = "Gogh tinted8 Nord"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2e3440"
+foreground = "#e5e9f0"
+
+cursor_bg = "#e5e9f0"
+cursor_fg = "#2e3440"
+cursor_border = "#e5e9f0"
+
+selection_bg = "#5a5f6a"
+selection_fg = "#e5e9f0"
+
+ansi = [
+  "#2e3440",
+  "#bf616a",
+  "#a3be8c",
+  "#ebcb8b",
+  "#81a1c1",
+  "#b48ead",
+  "#88c0d0",
+  "#e5e9f0",
+]
+
+brights = [
+  "#465165",
+  "#d18d93",
+  "#c2d4b3",
+  "#f4e2bf",
+  "#aac0d5",
+  "#ccb3c8",
+  "#b4d7e1",
+  "#eceff4",
+]

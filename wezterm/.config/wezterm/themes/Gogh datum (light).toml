@@ -1,0 +1,41 @@
+# Color scheme: Gogh datum (light)
+# Generated from Gogh's 'datum (light).yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/datum%20%28light%29.yml
+
+[metadata]
+name = "Gogh datum (light)"
+author = "w0zro (https://github.com/w0zro)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f1f6fd"
+foreground = "#292e35"
+
+cursor_bg = "#973070"
+cursor_fg = "#f1f6fd"
+cursor_border = "#973070"
+
+selection_bg = "#d5dae1"
+selection_fg = "#292e35"
+
+ansi = [
+  "#292e35",
+  "#a24500",
+  "#007553",
+  "#656023",
+  "#0176b8",
+  "#973070",
+  "#0d7a7f",
+  "#ced3d9",
+]
+
+brights = [
+  "#616a76",
+  "#976700",
+  "#007553",
+  "#4d3919",
+  "#2f516c",
+  "#633750",
+  "#154b4e",
+  "#e7ecf2",
+]

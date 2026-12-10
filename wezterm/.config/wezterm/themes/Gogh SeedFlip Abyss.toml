@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Abyss
+# Generated from Gogh's 'SeedFlip Abyss.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Abyss.yml
+
+[metadata]
+name = "Gogh SeedFlip Abyss"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#050510"
+foreground = "#e0e0f0"
+
+cursor_bg = "#6e56cf"
+cursor_fg = "#f1f1f8"
+cursor_border = "#6e56cf"
+
+selection_bg = "#3a3a46"
+selection_fg = "#e0e0f0"
+
+ansi = [
+  "#030308",
+  "#d26060",
+  "#60d286",
+  "#d2bf60",
+  "#6090d2",
+  "#d260d2",
+  "#60d2d2",
+  "#f1f1f8",
+]
+
+brights = [
+  "#3d3d70",
+  "#e39c9c",
+  "#9ce3b3",
+  "#e3d79c",
+  "#9cb9e3",
+  "#e39ce3",
+  "#9ce3e3",
+  "#ffffff",
+]

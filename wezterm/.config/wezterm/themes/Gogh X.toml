@@ -1,0 +1,41 @@
+# Color scheme: Gogh X
+# Generated from Gogh's 'X.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/X.yml
+
+[metadata]
+name = "Gogh X"
+author = "xscriptor (https://github.com/xscriptor)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#050505"
+foreground = "#f7f1ff"
+
+cursor_bg = "#f7f1ff"
+cursor_fg = "#050505"
+cursor_border = "#f7f1ff"
+
+selection_bg = "#3f3e41"
+selection_fg = "#f7f1ff"
+
+ansi = [
+  "#0a0a0a",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#fd9353",
+  "#948ae3",
+  "#5ad4e6",
+  "#f7f1ff",
+]
+
+brights = [
+  "#0f0f0f",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#fd9353",
+  "#948ae3",
+  "#5ad4e6",
+  "#f7f1ff",
+]

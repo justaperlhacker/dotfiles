@@ -1,0 +1,41 @@
+# Color scheme: Gogh Borland
+# Generated from Gogh's 'Borland.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Borland.yml
+
+[metadata]
+name = "Gogh Borland"
+author = "delip (https://gist.github.com/delip/9e16c606d9331d69d681)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0000a4"
+foreground = "#ffff4e"
+
+cursor_bg = "#ffa560"
+cursor_fg = "#0000a4"
+cursor_border = "#ffa560"
+
+selection_bg = "#3d3d8f"
+selection_fg = "#ffff4e"
+
+ansi = [
+  "#4f4f4f",
+  "#ff6c60",
+  "#a8ff60",
+  "#ffffb6",
+  "#96cbfe",
+  "#ff73fd",
+  "#c6c5fe",
+  "#eeeeee",
+]
+
+brights = [
+  "#7c7c7c",
+  "#ffb6b0",
+  "#ceffac",
+  "#ffffcc",
+  "#b5dcff",
+  "#ff9cfe",
+  "#dfdffe",
+  "#ffffff",
+]

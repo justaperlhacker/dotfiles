@@ -1,0 +1,41 @@
+# Color scheme: Gogh Red Alert
+# Generated from Gogh's 'Red Alert.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Red%20Alert.yml
+
+[metadata]
+name = "Gogh Red Alert"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#762423"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#762423"
+cursor_border = "#ffffff"
+
+selection_bg = "#975958"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#d62e4e",
+  "#71be6b",
+  "#beb86b",
+  "#489bee",
+  "#e979d7",
+  "#6bbeb8",
+  "#d6d6d6",
+]
+
+brights = [
+  "#262626",
+  "#e02553",
+  "#aff08c",
+  "#dfddb7",
+  "#65aaf1",
+  "#ddb7df",
+  "#b7dfdd",
+  "#ffffff",
+]

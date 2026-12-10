@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ura
+# Generated from Gogh's 'Ura.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ura.yml
+
+[metadata]
+name = "Gogh Ura"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#feffee"
+foreground = "#23476a"
+
+cursor_bg = "#23476a"
+cursor_fg = "#feffee"
+cursor_border = "#23476a"
+
+selection_bg = "#dfe5dc"
+selection_fg = "#23476a"
+
+ansi = [
+  "#000000",
+  "#c21b6f",
+  "#6fc21b",
+  "#c26f1b",
+  "#1b6fc2",
+  "#6f1bc2",
+  "#1bc26f",
+  "#808080",
+]
+
+brights = [
+  "#808080",
+  "#ee84b9",
+  "#b9ee84",
+  "#eeb984",
+  "#84b9ee",
+  "#b984ee",
+  "#84eeb9",
+  "#e5e5e5",
+]

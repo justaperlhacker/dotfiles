@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kimber
+# Generated from Gogh's 'Kimber.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kimber.yml
+
+[metadata]
+name = "Gogh Kimber"
+author = "Mishka Nguyen (https://github.com/akhsiM)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#dedee7"
+
+cursor_bg = "#dedee7"
+cursor_fg = "#222222"
+cursor_border = "#dedee7"
+
+selection_bg = "#4f4f51"
+selection_fg = "#dedee7"
+
+ansi = [
+  "#222222",
+  "#c88c8c",
+  "#99c899",
+  "#d8b56d",
+  "#537c9c",
+  "#86cacd",
+  "#78b4b4",
+  "#dedee7",
+]
+
+brights = [
+  "#644646",
+  "#c88c8c",
+  "#99c899",
+  "#d8b56d",
+  "#537c9c",
+  "#86cacd",
+  "#78b4b4",
+  "#ffffe6",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Noctis Azureus
+# Generated from Gogh's 'Noctis Azureus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Noctis%20Azureus.yml
+
+[metadata]
+name = "Gogh Noctis Azureus"
+author = "Liviu Schera (https://github.com/liviuschera)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#07273b"
+foreground = "#becfda"
+
+cursor_bg = "#becfda"
+cursor_fg = "#07273b"
+cursor_border = "#becfda"
+
+selection_bg = "#334f61"
+selection_fg = "#becfda"
+
+ansi = [
+  "#28353e",
+  "#e66533",
+  "#49e9a6",
+  "#e4b781",
+  "#49ace9",
+  "#df769b",
+  "#49d6e9",
+  "#aec3d0",
+]
+
+brights = [
+  "#475e6c",
+  "#e97749",
+  "#60ebb1",
+  "#e69533",
+  "#60b6eb",
+  "#e798b3",
+  "#60dbeb",
+  "#becfda",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Squirrelsong Dark
+# Generated from Gogh's 'Squirrelsong Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Squirrelsong%20Dark.yml
+
+[metadata]
+name = "Gogh Squirrelsong Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#352a21"
+foreground = "#ad9c8b"
+
+cursor_bg = "#ad9c8b"
+cursor_fg = "#352a21"
+cursor_border = "#ad9c8b"
+
+selection_bg = "#52453a"
+selection_fg = "#cfbaa5"
+
+ansi = [
+  "#352a21",
+  "#ac493e",
+  "#558240",
+  "#ceb250",
+  "#5993c2",
+  "#7f61b3",
+  "#4f9593",
+  "#cfbaa5",
+]
+
+brights = [
+  "#6b503c",
+  "#ce574a",
+  "#719955",
+  "#e2c358",
+  "#63a2d6",
+  "#9672d4",
+  "#72aaa8",
+  "#edd5be",
+]

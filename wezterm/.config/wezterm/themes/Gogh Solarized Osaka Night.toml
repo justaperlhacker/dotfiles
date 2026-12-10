@@ -1,0 +1,41 @@
+# Color scheme: Gogh Solarized Osaka Night
+# Generated from Gogh's 'Solarized Osaka Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Solarized%20Osaka%20Night.yml
+
+[metadata]
+name = "Gogh Solarized Osaka Night"
+author = "craftzdog (https://github.com/craftzdog/solarized-osaka.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1b25"
+foreground = "#c2caf1"
+
+cursor_bg = "#c2caf1"
+cursor_fg = "#1a1b25"
+cursor_border = "#c2caf1"
+
+selection_bg = "#424556"
+selection_fg = "#c2caf1"
+
+ansi = [
+  "#15161d",
+  "#e77d8f",
+  "#a8cd76",
+  "#d8b172",
+  "#82a1f1",
+  "#b69bf1",
+  "#90cdfa",
+  "#aab1d3",
+]
+
+brights = [
+  "#424866",
+  "#e77d8f",
+  "#a8cd76",
+  "#d8b172",
+  "#82a1f1",
+  "#b69bf1",
+  "#90cdfa",
+  "#c2caf1",
+]

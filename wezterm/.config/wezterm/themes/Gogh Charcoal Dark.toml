@@ -1,0 +1,41 @@
+# Color scheme: Gogh Charcoal Dark
+# Generated from Gogh's 'Charcoal Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Charcoal%20Dark.yml
+
+[metadata]
+name = "Gogh Charcoal Dark"
+author = "Mubin Muhammad (https://github.com/mubin6th)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f0b05"
+foreground = "#c3a983"
+
+cursor_bg = "#c3a983"
+cursor_fg = "#0f0b05"
+cursor_border = "#c3a983"
+
+selection_bg = "#3a3123"
+selection_fg = "#c3a983"
+
+ansi = [
+  "#0f0b05",
+  "#a88c62",
+  "#dec8a7",
+  "#dec8a7",
+  "#c3a983",
+  "#a88c62",
+  "#dec8a7",
+  "#c3a983",
+]
+
+brights = [
+  "#57462c",
+  "#a88c62",
+  "#dec8a7",
+  "#dec8a7",
+  "#c3a983",
+  "#a88c62",
+  "#dec8a7",
+  "#231b0e",
+]

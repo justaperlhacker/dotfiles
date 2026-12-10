@@ -1,0 +1,41 @@
+# Color scheme: Gogh Enfocado Light
+# Generated from Gogh's 'Enfocado Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Enfocado%20Light.yml
+
+[metadata]
+name = "Gogh Enfocado Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#474747"
+
+cursor_bg = "#474747"
+cursor_fg = "#ffffff"
+cursor_border = "#474747"
+
+selection_bg = "#e5e5e5"
+selection_fg = "#474747"
+
+ansi = [
+  "#282828",
+  "#d6000c",
+  "#1d9700",
+  "#c49700",
+  "#0064e4",
+  "#dd0f9d",
+  "#00ad9c",
+  "#cdcdcd",
+]
+
+brights = [
+  "#878787",
+  "#df0000",
+  "#008400",
+  "#af8500",
+  "#0054cf",
+  "#c7008b",
+  "#009a8a",
+  "#ebebeb",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh School Boy Colored
+# Generated from Gogh's 'School Boy Colored.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/School%20Boy%20Colored.yml
+
+[metadata]
+name = "Gogh School Boy Colored"
+author = "BrokenSideViewMirror (https://github.com/BrokenSideViewMirror)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b230a"
+foreground = "#bfbfbf"
+
+cursor_bg = "#bfbfbf"
+cursor_fg = "#0b230a"
+cursor_border = "#bfbfbf"
+
+selection_bg = "#364835"
+selection_fg = "#bfbfbf"
+
+ansi = [
+  "#174715",
+  "#fca4a4",
+  "#9bfc94",
+  "#fcf45f",
+  "#6384f9",
+  "#f771fc",
+  "#7ee9fc",
+  "#bfbfbf",
+]
+
+brights = [
+  "#21631e",
+  "#fcc2c2",
+  "#bcfcb8",
+  "#fcf797",
+  "#8aa3fc",
+  "#f99ffc",
+  "#a9effc",
+  "#dddddd",
+]

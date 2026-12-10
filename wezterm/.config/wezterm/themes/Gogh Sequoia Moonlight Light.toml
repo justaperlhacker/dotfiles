@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sequoia Moonlight Light
+# Generated from Gogh's 'Sequoia Moonlight Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sequoia%20Moonlight%20Light.yml
+
+[metadata]
+name = "Gogh Sequoia Moonlight Light"
+author = "Michael Andreuzza (https://github.com/michael-andreuzza)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#edeef2"
+foreground = "#282930"
+
+cursor_bg = "#565760"
+cursor_fg = "#edeef2"
+cursor_border = "#565760"
+
+selection_bg = "#d1d2d7"
+selection_fg = "#282930"
+
+ansi = [
+  "#d4d5dc",
+  "#c94da8",
+  "#4a85d4",
+  "#6a6a78",
+  "#9a5fd9",
+  "#282930",
+  "#d9884a",
+  "#282930",
+]
+
+brights = [
+  "#42434e",
+  "#c94da8",
+  "#4a85d4",
+  "#6a6a78",
+  "#9a5fd9",
+  "#282930",
+  "#d9884a",
+  "#282930",
+]

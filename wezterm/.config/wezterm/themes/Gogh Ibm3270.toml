@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ibm3270
+# Generated from Gogh's 'Ibm3270.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ibm3270.yml
+
+[metadata]
+name = "Gogh Ibm3270"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#fdfdfd"
+
+cursor_bg = "#fdfdfd"
+cursor_fg = "#000000"
+cursor_border = "#fdfdfd"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#fdfdfd"
+
+ansi = [
+  "#222222",
+  "#f01818",
+  "#24d830",
+  "#f0d824",
+  "#7890f0",
+  "#f078d8",
+  "#54e4e4",
+  "#a5a5a5",
+]
+
+brights = [
+  "#888888",
+  "#ef8383",
+  "#7ed684",
+  "#efe28b",
+  "#b3bfef",
+  "#efb3e3",
+  "#9ce2e2",
+  "#ffffff",
+]

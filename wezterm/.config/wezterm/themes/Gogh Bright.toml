@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bright
+# Generated from Gogh's 'Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bright.yml
+
+[metadata]
+name = "Gogh Bright"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#e0e0e0"
+
+cursor_bg = "#e0e0e0"
+cursor_fg = "#000000"
+cursor_border = "#e0e0e0"
+
+selection_bg = "#363636"
+selection_fg = "#e0e0e0"
+
+ansi = [
+  "#000000",
+  "#fb0120",
+  "#a1c659",
+  "#fda331",
+  "#6fb3d2",
+  "#d381c3",
+  "#76c7b7",
+  "#e0e0e0",
+]
+
+brights = [
+  "#b0b0b0",
+  "#fb0120",
+  "#a1c659",
+  "#fda331",
+  "#6fb3d2",
+  "#d381c3",
+  "#76c7b7",
+  "#ffffff",
+]

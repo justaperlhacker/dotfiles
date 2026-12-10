@@ -1,0 +1,41 @@
+# Color scheme: Gogh Velvet Court
+# Generated from Gogh's 'Velvet Court.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Velvet%20Court.yml
+
+[metadata]
+name = "Gogh Velvet Court"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f0e1c"
+foreground = "#f2dcea"
+
+cursor_bg = "#f0c44e"
+cursor_fg = "#1f0e1c"
+cursor_border = "#f0c44e"
+
+selection_bg = "#523f4d"
+selection_fg = "#f2dcea"
+
+ansi = [
+  "#2f1629",
+  "#ee5c82",
+  "#9ad08a",
+  "#f0c44e",
+  "#b392e8",
+  "#d087e0",
+  "#6fd0c8",
+  "#e2c8d8",
+]
+
+brights = [
+  "#836075",
+  "#ee5c82",
+  "#9ad08a",
+  "#e8964f",
+  "#b392e8",
+  "#d087e0",
+  "#6fd0c8",
+  "#f2dcea",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ocote
+# Generated from Gogh's 'Ocote.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ocote.yml
+
+[metadata]
+name = "Gogh Ocote"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#14100c"
+foreground = "#e7dcc6"
+
+cursor_bg = "#e7dcc6"
+cursor_fg = "#14100c"
+cursor_border = "#e7dcc6"
+
+selection_bg = "#474139"
+selection_fg = "#e7dcc6"
+
+ansi = [
+  "#14100c",
+  "#e8635a",
+  "#7dc97a",
+  "#e8b43a",
+  "#82a6e0",
+  "#c58ae0",
+  "#6dd8c8",
+  "#e7dcc6",
+]
+
+brights = [
+  "#6b6253",
+  "#e8635a",
+  "#7dc97a",
+  "#e8b43a",
+  "#82a6e0",
+  "#c58ae0",
+  "#6dd8c8",
+  "#faf6ec",
+]

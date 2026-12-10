@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vulcan
+# Generated from Gogh's 'Vulcan.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vulcan.yml
+
+[metadata]
+name = "Gogh Vulcan"
+author = "Andrey Varfolomeev"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#041523"
+foreground = "#5b778c"
+
+cursor_bg = "#5b778c"
+cursor_fg = "#ffffff"
+cursor_border = "#5b778c"
+
+selection_bg = "#192d3c"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#041523",
+  "#818591",
+  "#977d7c",
+  "#adb4b9",
+  "#977d7c",
+  "#9198a3",
+  "#977d7c",
+  "#5b778c",
+]
+
+brights = [
+  "#7a5759",
+  "#818591",
+  "#977d7c",
+  "#adb4b9",
+  "#977d7c",
+  "#9198a3",
+  "#977d7c",
+  "#214d68",
+]

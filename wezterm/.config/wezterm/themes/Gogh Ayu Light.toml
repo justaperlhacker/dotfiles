@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ayu Light
+# Generated from Gogh's 'Ayu Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ayu%20Light.yml
+
+[metadata]
+name = "Gogh Ayu Light"
+author = "alebcay (https://github.com/alebcay)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f9fa"
+foreground = "#5c6166"
+
+cursor_bg = "#ffaa33"
+cursor_fg = "#000000"
+cursor_border = "#ffaa33"
+
+selection_bg = "#e2e4e5"
+selection_fg = "#5c6166"
+
+ansi = [
+  "#000000",
+  "#ea6c6d",
+  "#6cbf43",
+  "#eca944",
+  "#3199e1",
+  "#9e75c7",
+  "#46ba94",
+  "#bababa",
+]
+
+brights = [
+  "#686868",
+  "#f07171",
+  "#86b300",
+  "#f2ae49",
+  "#399ee6",
+  "#a37acc",
+  "#4cbf99",
+  "#d1d1d1",
+]

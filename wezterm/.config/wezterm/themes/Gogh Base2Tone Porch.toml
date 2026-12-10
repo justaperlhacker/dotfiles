@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Porch
+# Generated from Gogh's 'Base2Tone Porch.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Porch.yml
+
+[metadata]
+name = "Gogh Base2Tone Porch"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#221e24"
+foreground = "#9f95a3"
+
+cursor_bg = "#c46731"
+cursor_fg = "#000000"
+cursor_border = "#c46731"
+
+selection_bg = "#403b42"
+selection_fg = "#f2e3f7"
+
+ansi = [
+  "#221e24",
+  "#9466a3",
+  "#f39b68",
+  "#ffc29e",
+  "#a77cb6",
+  "#f39b68",
+  "#ba95c6",
+  "#9f95a3",
+]
+
+brights = [
+  "#645a68",
+  "#f8aa7c",
+  "#302a32",
+  "#574e5a",
+  "#716774",
+  "#dfcbe6",
+  "#ec8d55",
+  "#f2e3f7",
+]

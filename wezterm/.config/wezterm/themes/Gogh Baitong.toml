@@ -1,0 +1,41 @@
+# Color scheme: Gogh Baitong
+# Generated from Gogh's 'Baitong.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Baitong.yml
+
+[metadata]
+name = "Gogh Baitong"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#112a2a"
+foreground = "#33ff33"
+
+cursor_bg = "#33ff33"
+cursor_fg = "#112a2a"
+cursor_border = "#33ff33"
+
+selection_bg = "#195d2c"
+selection_fg = "#33ff33"
+
+ansi = [
+  "#000000",
+  "#f77272",
+  "#33ff33",
+  "#1ae642",
+  "#68fdfe",
+  "#ff66ff",
+  "#87cefa",
+  "#dbdbd9",
+]
+
+brights = [
+  "#ffffff",
+  "#f77272",
+  "#33ff33",
+  "#1ae642",
+  "#68fdfe",
+  "#ff66ff",
+  "#68fdfe",
+  "#dbdbd9",
+]

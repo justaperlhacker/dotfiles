@@ -1,0 +1,41 @@
+# Color scheme: Gogh Leaf Dark
+# Generated from Gogh's 'Leaf Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Leaf%20Dark.yml
+
+[metadata]
+name = "Gogh Leaf Dark"
+author = "qewer33, brought to kitty by KodiakWeb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2e2c2f"
+foreground = "#e1e4dc"
+
+cursor_bg = "#e1e4dc"
+cursor_fg = "#2e2c2f"
+cursor_border = "#e1e4dc"
+
+selection_bg = "#595859"
+selection_fg = "#e1e4dc"
+
+ansi = [
+  "#2e2c2f",
+  "#ba5860",
+  "#729b79",
+  "#ccaa6c",
+  "#5292c6",
+  "#8c6aa8",
+  "#489ca5",
+  "#e1e4dc",
+]
+
+brights = [
+  "#403f42",
+  "#d6797a",
+  "#98cca4",
+  "#e3c882",
+  "#76ace6",
+  "#b798e6",
+  "#77c5da",
+  "#fcfff6",
+]

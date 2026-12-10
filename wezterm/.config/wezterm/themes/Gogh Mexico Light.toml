@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mexico Light
+# Generated from Gogh's 'Mexico Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mexico%20Light.yml
+
+[metadata]
+name = "Gogh Mexico Light"
+author = "Sheldon Johnson"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f8f8"
+foreground = "#383838"
+
+cursor_bg = "#383838"
+cursor_fg = "#f8f8f8"
+cursor_border = "#383838"
+
+selection_bg = "#dddddd"
+selection_fg = "#383838"
+
+ansi = [
+  "#f8f8f8",
+  "#ab4642",
+  "#538947",
+  "#f79a0e",
+  "#7cafc2",
+  "#96609e",
+  "#4b8093",
+  "#383838",
+]
+
+brights = [
+  "#b8b8b8",
+  "#ab4642",
+  "#538947",
+  "#f79a0e",
+  "#7cafc2",
+  "#96609e",
+  "#4b8093",
+  "#181818",
+]

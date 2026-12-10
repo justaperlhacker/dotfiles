@@ -1,0 +1,41 @@
+# Color scheme: Gogh Earthsong
+# Generated from Gogh's 'Earthsong.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Earthsong.yml
+
+[metadata]
+name = "Gogh Earthsong"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292520"
+foreground = "#e5c7a9"
+
+cursor_bg = "#f6f7ec"
+cursor_fg = "#292520"
+cursor_border = "#f6f7ec"
+
+selection_bg = "#564c41"
+selection_fg = "#e5c7a9"
+
+ansi = [
+  "#121418",
+  "#c94234",
+  "#85c54c",
+  "#f5ae2e",
+  "#1398b9",
+  "#d0633d",
+  "#509552",
+  "#e5c6aa",
+]
+
+brights = [
+  "#675f54",
+  "#ff645a",
+  "#98e036",
+  "#e0d561",
+  "#5fdaff",
+  "#ff9269",
+  "#84f088",
+  "#f6f7ec",
+]

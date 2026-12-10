@@ -1,0 +1,41 @@
+# Color scheme: Gogh Snow Dark
+# Generated from Gogh's 'Snow Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Snow%20Dark.yml
+
+[metadata]
+name = "Gogh Snow Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c2d30"
+foreground = "#afb7c0"
+
+cursor_bg = "#afb7c0"
+cursor_fg = "#2c2d30"
+cursor_border = "#afb7c0"
+
+selection_bg = "#4b4e53"
+selection_fg = "#cbd2d9"
+
+ansi = [
+  "#2c2d30",
+  "#be868c",
+  "#7f9d77",
+  "#ab916d",
+  "#759abd",
+  "#a88cb3",
+  "#5da19f",
+  "#afb7c0",
+]
+
+brights = [
+  "#363a3e",
+  "#be868c",
+  "#7f9d77",
+  "#ab916d",
+  "#759abd",
+  "#a88cb3",
+  "#5da19f",
+  "#cbd2d9",
+]

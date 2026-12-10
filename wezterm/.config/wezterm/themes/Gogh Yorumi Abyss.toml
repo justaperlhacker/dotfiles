@@ -1,0 +1,41 @@
+# Color scheme: Gogh Yorumi Abyss
+# Generated from Gogh's 'Yorumi Abyss.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Yorumi%20Abyss.yml
+
+[metadata]
+name = "Gogh Yorumi Abyss"
+author = "yorumicolors"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#060914"
+foreground = "#bdbfcb"
+
+cursor_bg = "#bdbfcb"
+cursor_fg = "#060914"
+cursor_border = "#bdbfcb"
+
+selection_bg = "#323540"
+selection_fg = "#bdbfcb"
+
+ansi = [
+  "#060914",
+  "#c65e53",
+  "#8cb167",
+  "#c39d55",
+  "#597bc0",
+  "#bb5d7d",
+  "#67bbb9",
+  "#bdbfcb",
+]
+
+brights = [
+  "#343742",
+  "#f47571",
+  "#a9d07c",
+  "#e1c084",
+  "#798ddc",
+  "#e184af",
+  "#85e0cb",
+  "#d7e1b7",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Purple People Eater
+# Generated from Gogh's 'Purple People Eater.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Purple%20People%20Eater.yml
+
+[metadata]
+name = "Gogh Purple People Eater"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161b22"
+foreground = "#c9d1d9"
+
+cursor_bg = "#c9d1d9"
+cursor_fg = "#161b22"
+cursor_border = "#c9d1d9"
+
+selection_bg = "#41474e"
+selection_fg = "#c9d1d9"
+
+ansi = [
+  "#0d1117",
+  "#e34c26",
+  "#238636",
+  "#ed9a51",
+  "#a5d6ff",
+  "#6eb0e8",
+  "#c09aeb",
+  "#c9d1d9",
+]
+
+brights = [
+  "#0d1117",
+  "#ff7b72",
+  "#3bab4a",
+  "#ffa657",
+  "#a5d6ff",
+  "#79c0ff",
+  "#b694df",
+  "#c9d1d9",
+]

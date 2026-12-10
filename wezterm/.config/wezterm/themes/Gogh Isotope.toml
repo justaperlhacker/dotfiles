@@ -1,0 +1,41 @@
+# Color scheme: Gogh Isotope
+# Generated from Gogh's 'Isotope.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Isotope.yml
+
+[metadata]
+name = "Gogh Isotope"
+author = "Jan T. Sott"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#d0d0d0"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#000000"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#323232"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#000000",
+  "#ff0000",
+  "#33ff00",
+  "#ff0099",
+  "#0066ff",
+  "#cc00ff",
+  "#00ffff",
+  "#d0d0d0",
+]
+
+brights = [
+  "#808080",
+  "#ff0000",
+  "#33ff00",
+  "#ff0099",
+  "#0066ff",
+  "#cc00ff",
+  "#00ffff",
+  "#ffffff",
+]

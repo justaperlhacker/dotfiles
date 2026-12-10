@@ -1,0 +1,41 @@
+# Color scheme: Gogh Website
+# Generated from Gogh's 'Website.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Website.yml
+
+[metadata]
+name = "Gogh Website"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#132f35"
+foreground = "#d1b890"
+
+cursor_bg = "#d1b890"
+cursor_fg = "#132f35"
+cursor_border = "#d1b890"
+
+selection_bg = "#41504b"
+selection_fg = "#ffe8c1"
+
+ansi = [
+  "#183c44",
+  "#da4949",
+  "#bcca15",
+  "#ffb02e",
+  "#35a6e6",
+  "#d343a2",
+  "#38c995",
+  "#ffe8c1",
+]
+
+brights = [
+  "#235662",
+  "#ff5757",
+  "#ecff14",
+  "#ffd694",
+  "#4cbfff",
+  "#ff4cc2",
+  "#35ffb6",
+  "#ffd48f",
+]

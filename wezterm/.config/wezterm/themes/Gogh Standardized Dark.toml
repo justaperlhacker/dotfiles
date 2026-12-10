@@ -1,0 +1,41 @@
+# Color scheme: Gogh Standardized Dark
+# Generated from Gogh's 'Standardized Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Standardized%20Dark.yml
+
+[metadata]
+name = "Gogh Standardized Dark"
+author = "ali (https://github.com/ali-githb/base16-standardized-scheme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#c0c0c0"
+
+cursor_bg = "#c0c0c0"
+cursor_fg = "#222222"
+cursor_border = "#c0c0c0"
+
+selection_bg = "#484848"
+selection_fg = "#c0c0c0"
+
+ansi = [
+  "#222222",
+  "#e15d67",
+  "#5db129",
+  "#e1b31a",
+  "#00a3f2",
+  "#b46ee0",
+  "#21c992",
+  "#c0c0c0",
+]
+
+brights = [
+  "#898989",
+  "#e15d67",
+  "#5db129",
+  "#e1b31a",
+  "#00a3f2",
+  "#b46ee0",
+  "#21c992",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Night Owl
+# Generated from Gogh's 'Night Owl.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Night%20Owl.yml
+
+[metadata]
+name = "Gogh Night Owl"
+author = "zasdaym (https://github.com/zasdaym)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#011627"
+foreground = "#d6deeb"
+
+cursor_bg = "#7e57c2"
+cursor_fg = "#ffffff"
+cursor_border = "#7e57c2"
+
+selection_bg = "#344656"
+selection_fg = "#d6deeb"
+
+ansi = [
+  "#011627",
+  "#ef5350",
+  "#22da6e",
+  "#addb67",
+  "#82aaff",
+  "#c792ea",
+  "#21c7a8",
+  "#ffffff",
+]
+
+brights = [
+  "#575656",
+  "#ef5350",
+  "#22da6e",
+  "#ffeb95",
+  "#82aaff",
+  "#c792ea",
+  "#7fdbca",
+  "#ffffff",
+]

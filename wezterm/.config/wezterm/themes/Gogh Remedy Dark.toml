@@ -1,0 +1,41 @@
+# Color scheme: Gogh Remedy Dark
+# Generated from Gogh's 'Remedy Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Remedy%20Dark.yml
+
+[metadata]
+name = "Gogh Remedy Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c2b2a"
+foreground = "#f9e7c4"
+
+cursor_bg = "#f9e7c4"
+cursor_fg = "#2c2b2a"
+cursor_border = "#f9e7c4"
+
+selection_bg = "#5d584f"
+selection_fg = "#f9e7c4"
+
+ansi = [
+  "#282a2e",
+  "#a54242",
+  "#8c9440",
+  "#de935f",
+  "#5f819d",
+  "#85678f",
+  "#5e8d87",
+  "#707880",
+]
+
+brights = [
+  "#373b41",
+  "#cc6666",
+  "#b5bd68",
+  "#f0c674",
+  "#81a2be",
+  "#b294bb",
+  "#8abeb7",
+  "#c5c8c6",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Estuary
+# Generated from Gogh's 'Atelier Estuary.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Estuary.yml
+
+[metadata]
+name = "Gogh Atelier Estuary"
+author = "Bram de Haan (http://atelierbram.github.io/syntax-highlighting/atelier-schemes/estuary)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#22221b"
+foreground = "#878573"
+
+cursor_bg = "#878573"
+cursor_fg = "#000000"
+cursor_border = "#878573"
+
+selection_bg = "#3a3a30"
+selection_fg = "#f4f3ec"
+
+ansi = [
+  "#22221b",
+  "#ba6236",
+  "#7d9726",
+  "#a5980d",
+  "#36a166",
+  "#5f9182",
+  "#5b9d48",
+  "#929181",
+]
+
+brights = [
+  "#6c6b5a",
+  "#ae7313",
+  "#7d9726",
+  "#a5980d",
+  "#36a166",
+  "#5f9182",
+  "#5b9d48",
+  "#f4f3ec",
+]

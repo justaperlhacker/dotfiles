@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mezcal
+# Generated from Gogh's 'Mezcal.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mezcal.yml
+
+[metadata]
+name = "Gogh Mezcal"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#13110e"
+foreground = "#e0d8c8"
+
+cursor_bg = "#e0d8c8"
+cursor_fg = "#13110e"
+cursor_border = "#e0d8c8"
+
+selection_bg = "#44413b"
+selection_fg = "#e0d8c8"
+
+ansi = [
+  "#13110e",
+  "#da6e54",
+  "#a8b84a",
+  "#d9a441",
+  "#8aa6c0",
+  "#c28aa8",
+  "#6fc8ae",
+  "#e0d8c8",
+]
+
+brights = [
+  "#6e6450",
+  "#da6e54",
+  "#a8b84a",
+  "#d9a441",
+  "#8aa6c0",
+  "#c28aa8",
+  "#6fc8ae",
+  "#f2ead6",
+]

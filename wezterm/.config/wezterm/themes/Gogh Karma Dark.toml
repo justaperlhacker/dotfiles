@@ -1,0 +1,41 @@
+# Color scheme: Gogh Karma Dark
+# Generated from Gogh's 'Karma Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Karma%20Dark.yml
+
+[metadata]
+name = "Gogh Karma Dark"
+author = "Sreetam Das (https://github.com/sreetamdas)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a0e14"
+foreground = "#f7f1ff"
+
+cursor_bg = "#fce566"
+cursor_fg = "#0a0e14"
+cursor_border = "#fce566"
+
+selection_bg = "#43444c"
+selection_fg = "#f7f1ff"
+
+ansi = [
+  "#0a0e14",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#5ad4e6",
+  "#af98e6",
+  "#5ad4e6",
+  "#bab6c0",
+]
+
+brights = [
+  "#69676c",
+  "#ff7ba0",
+  "#9ce3ab",
+  "#fce566",
+  "#7fe0ee",
+  "#c3b0f0",
+  "#7fe0ee",
+  "#f7f1ff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Rigel
+# Generated from Gogh's 'Rigel.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Rigel.yml
+
+[metadata]
+name = "Gogh Rigel"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002635"
+foreground = "#e6e6dc"
+
+cursor_bg = "#e6e6dc"
+cursor_fg = "#002635"
+cursor_border = "#e6e6dc"
+
+selection_bg = "#37545d"
+selection_fg = "#e6e6dc"
+
+ansi = [
+  "#00384d",
+  "#c43061",
+  "#7fc06e",
+  "#f08e48",
+  "#1c8db2",
+  "#c694ff",
+  "#00cccc",
+  "#77929e",
+]
+
+brights = [
+  "#517f8d",
+  "#ff5a67",
+  "#9cf087",
+  "#ffcc1b",
+  "#7eb2dd",
+  "#fb94ff",
+  "#00ffff",
+  "#b7cff9",
+]

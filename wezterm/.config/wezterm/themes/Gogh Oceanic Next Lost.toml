@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oceanic Next Lost
+# Generated from Gogh's 'Oceanic Next Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oceanic%20Next%20Lost.yml
+
+[metadata]
+name = "Gogh Oceanic Next Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121b21"
+foreground = "#b3b8c3"
+
+cursor_bg = "#b3b8c3"
+cursor_fg = "#121b21"
+cursor_border = "#b3b8c3"
+
+selection_bg = "#394148"
+selection_fg = "#b3b8c3"
+
+ansi = [
+  "#121c21",
+  "#e44754",
+  "#89bd82",
+  "#f7bd51",
+  "#5486c0",
+  "#b77eb8",
+  "#50a5a4",
+  "#ffffff",
+]
+
+brights = [
+  "#52606b",
+  "#e44754",
+  "#89bd82",
+  "#f7bd51",
+  "#5486c0",
+  "#b77eb8",
+  "#50a5a4",
+  "#ffffff",
+]

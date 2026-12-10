@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neutron
+# Generated from Gogh's 'Neutron.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neutron.yml
+
+[metadata]
+name = "Gogh Neutron"
+author = "Ch4s3 (https://github.com/Ch4s3/iTerm2-Neutron)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1e22"
+foreground = "#e6e8ef"
+
+cursor_bg = "#f6f7ec"
+cursor_fg = "#1c1e22"
+cursor_border = "#f6f7ec"
+
+selection_bg = "#4c4e53"
+selection_fg = "#e6e8ef"
+
+ansi = [
+  "#23252b",
+  "#b54036",
+  "#5ab977",
+  "#deb566",
+  "#6a7c93",
+  "#a4799d",
+  "#3f94a8",
+  "#e6e8ef",
+]
+
+brights = [
+  "#23252b",
+  "#b54036",
+  "#5ab977",
+  "#deb566",
+  "#6a7c93",
+  "#a4799d",
+  "#3f94a8",
+  "#ebedf2",
+]

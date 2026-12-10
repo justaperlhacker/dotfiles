@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pop
+# Generated from Gogh's 'Pop.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pop.yml
+
+[metadata]
+name = "Gogh Pop"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#d0d0d0"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#000000"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#323232"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#000000",
+  "#eb008a",
+  "#37b349",
+  "#f8ca12",
+  "#0e5a94",
+  "#b31e8d",
+  "#00aabb",
+  "#d0d0d0",
+]
+
+brights = [
+  "#505050",
+  "#eb008a",
+  "#37b349",
+  "#f8ca12",
+  "#0e5a94",
+  "#b31e8d",
+  "#00aabb",
+  "#ffffff",
+]

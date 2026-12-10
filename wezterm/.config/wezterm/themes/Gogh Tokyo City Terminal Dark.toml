@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokyo City Terminal Dark
+# Generated from Gogh's 'Tokyo City Terminal Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokyo%20City%20Terminal%20Dark.yml
+
+[metadata]
+name = "Gogh Tokyo City Terminal Dark"
+author = "Michaël Ball"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171d23"
+foreground = "#d8e2ec"
+
+cursor_bg = "#d8e2ec"
+cursor_fg = "#171d23"
+cursor_border = "#d8e2ec"
+
+selection_bg = "#454c53"
+selection_fg = "#d8e2ec"
+
+ansi = [
+  "#171d23",
+  "#d95468",
+  "#8bd49c",
+  "#ebbf83",
+  "#539afc",
+  "#b62d65",
+  "#70e1e8",
+  "#d8e2ec",
+]
+
+brights = [
+  "#526270",
+  "#d95468",
+  "#8bd49c",
+  "#ebbf83",
+  "#539afc",
+  "#b62d65",
+  "#70e1e8",
+  "#fbfbfd",
+]

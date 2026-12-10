@@ -1,0 +1,41 @@
+# Color scheme: Gogh De Amaral - Piramide D
+# Generated from Gogh's 'De Amaral - Piramide D.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/De%20Amaral%20-%20Piramide%20D.yml
+
+[metadata]
+name = "Gogh De Amaral - Piramide D"
+author = "Gallery Zero (https://bigcactuslabs.github.io/gallery-zero/#de-amaral-piramide-d)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#95621c"
+foreground = "#fffbf5"
+
+cursor_bg = "#f7e2b8"
+cursor_fg = "#3d3021"
+cursor_border = "#f7e2b8"
+
+selection_bg = "#ae8750"
+selection_fg = "#000000"
+
+ansi = [
+  "#3d3021",
+  "#ffcca1",
+  "#f3d4a5",
+  "#ffe7b0",
+  "#ecd3b4",
+  "#f2d0b8",
+  "#ebe0cb",
+  "#ebdcc2",
+]
+
+brights = [
+  "#dcc7af",
+  "#ffd9b9",
+  "#ffddaa",
+  "#fff2d4",
+  "#ffdbab",
+  "#ffd9be",
+  "#fae9ca",
+  "#fffbf5",
+]

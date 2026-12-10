@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neon Night
+# Generated from Gogh's 'Neon Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neon%20Night.yml
+
+[metadata]
+name = "Gogh Neon Night"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#20242d"
+foreground = "#c7c8ff"
+
+cursor_bg = "#c7c8ff"
+cursor_fg = "#20242d"
+cursor_border = "#c7c8ff"
+
+selection_bg = "#484b5f"
+selection_fg = "#c7c8ff"
+
+ansi = [
+  "#20242d",
+  "#ff8e8e",
+  "#7efdd0",
+  "#fcad3f",
+  "#69b4f9",
+  "#dd92f6",
+  "#8ce8ff",
+  "#c9cccd",
+]
+
+brights = [
+  "#20242d",
+  "#ff8e8e",
+  "#7efdd0",
+  "#fcad3f",
+  "#69b4f9",
+  "#dd92f6",
+  "#8ce8ff",
+  "#c9cccd",
+]

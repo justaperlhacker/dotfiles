@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vivid Punk
+# Generated from Gogh's 'Vivid Punk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vivid%20Punk.yml
+
+[metadata]
+name = "Gogh Vivid Punk"
+author = "CarleScript"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171a26"
+foreground = "#f88132"
+
+cursor_bg = "#f88132"
+cursor_fg = "#171a26"
+cursor_border = "#f88132"
+
+selection_bg = "#4d3329"
+selection_fg = "#dadad7"
+
+ansi = [
+  "#010101",
+  "#a32522",
+  "#115a24",
+  "#d5a243",
+  "#263788",
+  "#793664",
+  "#128ca1",
+  "#dadad7",
+]
+
+brights = [
+  "#757575",
+  "#d53b3e",
+  "#0a8439",
+  "#f5bf59",
+  "#6c85e8",
+  "#b75492",
+  "#7accd4",
+  "#f3f3f2",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monoindustrial
+# Generated from Gogh's 'Monoindustrial.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monoindustrial.yml
+
+[metadata]
+name = "Gogh Monoindustrial"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222c28"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#222c28"
+cursor_border = "#ffffff"
+
+selection_bg = "#575f5c"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#151c19",
+  "#a39e64",
+  "#a8b3ab",
+  "#e98800",
+  "#648bd2",
+  "#588e60",
+  "#c23800",
+  "#ffffff",
+]
+
+brights = [
+  "#151c19",
+  "#a39e64",
+  "#a8b3ab",
+  "#c87500",
+  "#5879b7",
+  "#588e60",
+  "#990000",
+  "#eeeeee",
+]

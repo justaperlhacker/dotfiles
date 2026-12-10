@@ -1,0 +1,41 @@
+# Color scheme: Gogh Amber CRT Retro
+# Generated from Gogh's 'Amber CRT Retro.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Amber%20CRT%20Retro.yml
+
+[metadata]
+name = "Gogh Amber CRT Retro"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1200"
+foreground = "#ffb000"
+
+cursor_bg = "#ffb000"
+cursor_fg = "#1a1200"
+cursor_border = "#ffb000"
+
+selection_bg = "#513800"
+selection_fg = "#ffb000"
+
+ansi = [
+  "#2a1e00",
+  "#ff6a00",
+  "#ffb000",
+  "#ffc742",
+  "#ff8c00",
+  "#ffa033",
+  "#ffd27f",
+  "#ffd9a0",
+]
+
+brights = [
+  "#6a4e00",
+  "#ff8a1e",
+  "#ffc742",
+  "#ffe08a",
+  "#ffab3d",
+  "#ffc266",
+  "#ffe3b0",
+  "#fff0d6",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Firewatch
+# Generated from Gogh's 'Firewatch.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Firewatch.yml
+
+[metadata]
+name = "Gogh Firewatch"
+author = "Sebastian Szturo (https://github.com/SebastianSzturo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e2027"
+foreground = "#9ba2b2"
+
+cursor_bg = "#f6f7ec"
+cursor_fg = "#1e2027"
+cursor_border = "#f6f7ec"
+
+selection_bg = "#3c3f48"
+selection_fg = "#e6e5ff"
+
+ansi = [
+  "#585f6d",
+  "#d95360",
+  "#5ab977",
+  "#dfb563",
+  "#4d89c4",
+  "#d55119",
+  "#44a8b6",
+  "#e6e5ff",
+]
+
+brights = [
+  "#585f6d",
+  "#d95360",
+  "#5ab977",
+  "#dfb563",
+  "#4c89c5",
+  "#d55119",
+  "#44a8b6",
+  "#e6e5ff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Zenburn Lost
+# Generated from Gogh's 'Zenburn Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Zenburn%20Lost.yml
+
+[metadata]
+name = "Gogh Zenburn Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3a3a3a"
+foreground = "#dcdccc"
+
+cursor_bg = "#dcdccc"
+cursor_fg = "#3a3a3a"
+cursor_border = "#dcdccc"
+
+selection_bg = "#61615d"
+selection_fg = "#f0efd0"
+
+ansi = [
+  "#333333",
+  "#cc9393",
+  "#efef87",
+  "#ffd7a7",
+  "#c3bf97",
+  "#bca3a3",
+  "#93b3a3",
+  "#f0efd0",
+]
+
+brights = [
+  "#757575",
+  "#dfaf87",
+  "#ffff87",
+  "#ffcfaf",
+  "#d7d7af",
+  "#d7afaf",
+  "#93bea3",
+  "#dcdccc",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dot Gov
+# Generated from Gogh's 'Dot Gov.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dot%20Gov.yml
+
+[metadata]
+name = "Gogh Dot Gov"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262c35"
+foreground = "#ebebeb"
+
+cursor_bg = "#d9002f"
+cursor_fg = "#ffffff"
+cursor_border = "#d9002f"
+
+selection_bg = "#555a61"
+selection_fg = "#ebebeb"
+
+ansi = [
+  "#191919",
+  "#bf091d",
+  "#3d9751",
+  "#f6bb34",
+  "#17b2e0",
+  "#7830b0",
+  "#8bd2ed",
+  "#ffffff",
+]
+
+brights = [
+  "#191919",
+  "#bf091d",
+  "#3d9751",
+  "#f6bb34",
+  "#17b2e0",
+  "#7830b0",
+  "#8bd2ed",
+  "#ffffff",
+]

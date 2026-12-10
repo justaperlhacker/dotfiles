@@ -1,0 +1,41 @@
+# Color scheme: Gogh Papercolor Light
+# Generated from Gogh's 'Papercolor Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Papercolor%20Light.yml
+
+[metadata]
+name = "Gogh Papercolor Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#eeeeee"
+foreground = "#444444"
+
+cursor_bg = "#444444"
+cursor_fg = "#eeeeee"
+cursor_border = "#444444"
+
+selection_bg = "#d6d6d6"
+selection_fg = "#444444"
+
+ansi = [
+  "#eeeeee",
+  "#af0000",
+  "#008700",
+  "#5f8700",
+  "#0087af",
+  "#878787",
+  "#005f87",
+  "#444444",
+]
+
+brights = [
+  "#bcbcbc",
+  "#d70000",
+  "#d70087",
+  "#8700af",
+  "#d75f00",
+  "#d75f00",
+  "#005faf",
+  "#005f87",
+]

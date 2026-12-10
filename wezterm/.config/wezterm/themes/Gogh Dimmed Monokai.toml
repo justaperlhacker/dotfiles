@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dimmed Monokai
+# Generated from Gogh's 'Dimmed Monokai.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dimmed%20Monokai.yml
+
+[metadata]
+name = "Gogh Dimmed Monokai"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1f1f"
+foreground = "#b9bcba"
+
+cursor_bg = "#f83e19"
+cursor_fg = "#000000"
+cursor_border = "#f83e19"
+
+selection_bg = "#444544"
+selection_fg = "#b9bcba"
+
+ansi = [
+  "#3a3d43",
+  "#be3f48",
+  "#879a3b",
+  "#c5a635",
+  "#4f76a1",
+  "#855c8d",
+  "#578fa4",
+  "#b9bcba",
+]
+
+brights = [
+  "#888987",
+  "#fb001f",
+  "#0f722f",
+  "#c47033",
+  "#186de3",
+  "#fb0067",
+  "#2e706d",
+  "#fdffb9",
+]

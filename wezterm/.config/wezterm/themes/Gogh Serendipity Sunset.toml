@@ -1,0 +1,41 @@
+# Color scheme: Gogh Serendipity Sunset
+# Generated from Gogh's 'Serendipity Sunset.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Serendipity%20Sunset.yml
+
+[metadata]
+name = "Gogh Serendipity Sunset"
+author = "Michael Andreuzza (https://github.com/michael-andreuzza)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202231"
+foreground = "#dee0ef"
+
+cursor_bg = "#8d8f9e"
+cursor_fg = "#202231"
+cursor_border = "#8d8f9e"
+
+selection_bg = "#4e505f"
+selection_fg = "#dee0ef"
+
+ansi = [
+  "#363847",
+  "#d1918f",
+  "#709bbd",
+  "#a392dc",
+  "#a0b6e8",
+  "#aac9d4",
+  "#d6b4b4",
+  "#dee0ef",
+]
+
+brights = [
+  "#6b6d7c",
+  "#d1918f",
+  "#709bbd",
+  "#a392dc",
+  "#a0b6e8",
+  "#aac9d4",
+  "#d6b4b4",
+  "#dee0ef",
+]

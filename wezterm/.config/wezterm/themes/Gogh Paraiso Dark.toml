@@ -1,0 +1,41 @@
+# Color scheme: Gogh Paraiso Dark
+# Generated from Gogh's 'Paraiso Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Paraiso%20Dark.yml
+
+[metadata]
+name = "Gogh Paraiso Dark"
+author = "idleberg (https://github.com/idleberg)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2f1e2e"
+foreground = "#a39e9b"
+
+cursor_bg = "#a39e9b"
+cursor_fg = "#2f1e2e"
+cursor_border = "#a39e9b"
+
+selection_bg = "#4b3d48"
+selection_fg = "#e7e9db"
+
+ansi = [
+  "#2f1e2e",
+  "#ef6155",
+  "#48b685",
+  "#fec418",
+  "#06b6ef",
+  "#815ba4",
+  "#5bc4bf",
+  "#a39e9b",
+]
+
+brights = [
+  "#776e71",
+  "#ef6155",
+  "#48b685",
+  "#fec418",
+  "#06b6ef",
+  "#815ba4",
+  "#5bc4bf",
+  "#e7e9db",
+]

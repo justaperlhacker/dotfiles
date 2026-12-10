@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Garden
+# Generated from Gogh's 'Base2Tone Garden.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Garden.yml
+
+[metadata]
+name = "Gogh Base2Tone Garden"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1f1e"
+foreground = "#969c96"
+
+cursor_bg = "#bd5d0f"
+cursor_fg = "#000000"
+cursor_border = "#bd5d0f"
+
+selection_bg = "#3b3d3b"
+selection_fg = "#dcf0db"
+
+ansi = [
+  "#1e1f1e",
+  "#3fac39",
+  "#db9257",
+  "#e0cab8",
+  "#4cb946",
+  "#db9257",
+  "#6bcc66",
+  "#969c96",
+]
+
+brights = [
+  "#5d605c",
+  "#dba070",
+  "#2b2c2a",
+  "#505350",
+  "#696d69",
+  "#b7e3b5",
+  "#dd843c",
+  "#dcf0db",
+]

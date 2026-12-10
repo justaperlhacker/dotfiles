@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Pro Ristretto
+# Generated from Gogh's 'Monokai Pro Ristretto.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Pro%20Ristretto.yml
+
+[metadata]
+name = "Gogh Monokai Pro Ristretto"
+author = "Monokai (https://monokai.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c2525"
+foreground = "#fff1f3"
+
+cursor_bg = "#c3b7b8"
+cursor_fg = "#2c2525"
+cursor_border = "#c3b7b8"
+
+selection_bg = "#5f5656"
+selection_fg = "#fff1f3"
+
+ansi = [
+  "#2c2525",
+  "#fd6883",
+  "#adda78",
+  "#f9cc6c",
+  "#f38d70",
+  "#a8a9eb",
+  "#85dacc",
+  "#fff1f3",
+]
+
+brights = [
+  "#72696a",
+  "#fd6883",
+  "#adda78",
+  "#f9cc6c",
+  "#f38d70",
+  "#a8a9eb",
+  "#85dacc",
+  "#fff1f3",
+]

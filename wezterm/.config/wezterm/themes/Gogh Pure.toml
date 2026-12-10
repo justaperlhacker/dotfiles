@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pure
+# Generated from Gogh's 'Pure.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pure.yml
+
+[metadata]
+name = "Gogh Pure"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161719"
+foreground = "#c5c8c6"
+
+cursor_bg = "#c5c8c6"
+cursor_fg = "#161719"
+cursor_border = "#c5c8c6"
+
+selection_bg = "#404143"
+selection_fg = "#c5c8c6"
+
+ansi = [
+  "#000000",
+  "#ff4060",
+  "#55a12d",
+  "#ffd7b1",
+  "#80bbff",
+  "#b9b6fc",
+  "#85befd",
+  "#e0e0e0",
+]
+
+brights = [
+  "#444444",
+  "#ff4060",
+  "#94fa36",
+  "#f5ffa8",
+  "#96cbfe",
+  "#b9b6fc",
+  "#85befd",
+  "#e0e0e0",
+]

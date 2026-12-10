@@ -1,0 +1,41 @@
+# Color scheme: Gogh CGA
+# Generated from Gogh's 'CGA.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/CGA.yml
+
+[metadata]
+name = "Gogh CGA"
+author = "jdhmtl (https://github.com/jdhmtl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#aaaaaa"
+
+cursor_bg = "#b8b8b8"
+cursor_fg = "#000000"
+cursor_border = "#b8b8b8"
+
+selection_bg = "#292929"
+selection_fg = "#aaaaaa"
+
+ansi = [
+  "#000000",
+  "#aa0000",
+  "#00aa00",
+  "#aa5500",
+  "#0000aa",
+  "#aa00aa",
+  "#00aaaa",
+  "#aaaaaa",
+]
+
+brights = [
+  "#555555",
+  "#ff5555",
+  "#55ff55",
+  "#ffff55",
+  "#5555ff",
+  "#ff55ff",
+  "#55ffff",
+  "#ffffff",
+]

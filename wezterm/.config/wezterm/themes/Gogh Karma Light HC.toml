@@ -1,0 +1,41 @@
+# Color scheme: Gogh Karma Light HC
+# Generated from Gogh's 'Karma Light HC.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Karma%20Light%20HC.yml
+
+[metadata]
+name = "Gogh Karma Light HC"
+author = "Sreetam Das (https://github.com/sreetamdas)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#4d2d9a"
+cursor_fg = "#ffffff"
+cursor_border = "#4d2d9a"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#c01650",
+  "#1a6e1c",
+  "#9c6800",
+  "#2f5e9e",
+  "#4d2d9a",
+  "#2f5e9e",
+  "#2e2c30",
+]
+
+brights = [
+  "#999999",
+  "#c01650",
+  "#1a6e1c",
+  "#9c6800",
+  "#2f5e9e",
+  "#4d2d9a",
+  "#2f5e9e",
+  "#0a0e14",
+]

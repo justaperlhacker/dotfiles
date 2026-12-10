@@ -1,0 +1,41 @@
+# Color scheme: Gogh Alabaster Dark
+# Generated from Gogh's 'Alabaster Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Alabaster%20Dark.yml
+
+[metadata]
+name = "Gogh Alabaster Dark"
+author = "Nikita Prokopov"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e1415"
+foreground = "#cecece"
+
+cursor_bg = "#cecece"
+cursor_fg = "#0e1415"
+cursor_border = "#cecece"
+
+selection_bg = "#3c4141"
+selection_fg = "#cecece"
+
+ansi = [
+  "#000000",
+  "#e25d56",
+  "#73ca50",
+  "#e9bf57",
+  "#4a88e4",
+  "#915caf",
+  "#23acdd",
+  "#cecece",
+]
+
+brights = [
+  "#777777",
+  "#f36868",
+  "#88db3f",
+  "#f0bf7a",
+  "#6f8fdb",
+  "#e987e9",
+  "#4ac9e2",
+  "#ffffff",
+]

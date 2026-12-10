@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Motel
+# Generated from Gogh's 'Base2Tone Motel.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Motel.yml
+
+[metadata]
+name = "Gogh Base2Tone Motel"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#242323"
+foreground = "#a5979a"
+
+cursor_bg = "#e24f32"
+cursor_fg = "#000000"
+cursor_border = "#e24f32"
+
+selection_bg = "#433f40"
+selection_fg = "#f0dbdf"
+
+ansi = [
+  "#242323",
+  "#956f76",
+  "#f8917c",
+  "#ffc8bd",
+  "#a7868b",
+  "#f8917c",
+  "#b89da2",
+  "#a5979a",
+]
+
+brights = [
+  "#766b6c",
+  "#ffa28f",
+  "#373434",
+  "#5a5354",
+  "#86797b",
+  "#dec9cc",
+  "#f77c64",
+  "#f0dbdf",
+]

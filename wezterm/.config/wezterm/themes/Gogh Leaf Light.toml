@@ -1,0 +1,41 @@
+# Color scheme: Gogh Leaf Light
+# Generated from Gogh's 'Leaf Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Leaf%20Light.yml
+
+[metadata]
+name = "Gogh Leaf Light"
+author = "qewer33, brought to kitty by KodiakWeb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e1e4dc"
+foreground = "#2e2c2f"
+
+cursor_bg = "#2e2c2f"
+cursor_fg = "#e1e4dc"
+cursor_border = "#2e2c2f"
+
+selection_bg = "#c8cac4"
+selection_fg = "#2e2c2f"
+
+ansi = [
+  "#2e2c2f",
+  "#ba5860",
+  "#729b79",
+  "#ccaa6c",
+  "#5292c6",
+  "#8c6aa8",
+  "#489ca5",
+  "#e1e4dc",
+]
+
+brights = [
+  "#403f42",
+  "#9d4b53",
+  "#59795f",
+  "#a78a58",
+  "#40739a",
+  "#715688",
+  "#3b8187",
+  "#b1b3ad",
+]

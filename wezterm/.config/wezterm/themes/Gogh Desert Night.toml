@@ -1,0 +1,41 @@
+# Color scheme: Gogh Desert Night
+# Generated from Gogh's 'Desert Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Desert%20Night.yml
+
+[metadata]
+name = "Gogh Desert Night"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#24221c"
+foreground = "#d4b07b"
+
+cursor_bg = "#d4b07b"
+cursor_fg = "#24221c"
+cursor_border = "#d4b07b"
+
+selection_bg = "#4e4433"
+selection_fg = "#d4b07b"
+
+ansi = [
+  "#473f31",
+  "#e56b55",
+  "#99b05f",
+  "#e18245",
+  "#949fb4",
+  "#d261a5",
+  "#bfab36",
+  "#87765d",
+]
+
+brights = [
+  "#473f31",
+  "#e56b55",
+  "#99b05f",
+  "#e5a440",
+  "#949fb4",
+  "#d261a5",
+  "#bfab36",
+  "#87765d",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Digital Rain
+# Generated from Gogh's 'Digital Rain.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Digital%20Rain.yml
+
+[metadata]
+name = "Gogh Digital Rain"
+author = "Nathan Byrd (https://github.com/cognitivegears)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#00ff00"
+
+cursor_bg = "#00ff00"
+cursor_fg = "#000000"
+cursor_border = "#00ff00"
+
+selection_bg = "#003d00"
+selection_fg = "#00ff00"
+
+ansi = [
+  "#000000",
+  "#c85a46",
+  "#64c83c",
+  "#a67a50",
+  "#5482af",
+  "#9472b4",
+  "#468c78",
+  "#00ff00",
+]
+
+brights = [
+  "#7c8d7c",
+  "#c85a46",
+  "#64c83c",
+  "#a67a50",
+  "#5482af",
+  "#9472b4",
+  "#468c78",
+  "#d8e2dc",
+]

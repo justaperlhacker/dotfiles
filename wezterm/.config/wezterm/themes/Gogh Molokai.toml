@@ -1,0 +1,41 @@
+# Color scheme: Gogh Molokai
+# Generated from Gogh's 'Molokai.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Molokai.yml
+
+[metadata]
+name = "Gogh Molokai"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#bbbbbb"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#121212"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#3b3b3b"
+selection_fg = "#bbbbbb"
+
+ansi = [
+  "#121212",
+  "#fa2573",
+  "#98e123",
+  "#dfd460",
+  "#1080d0",
+  "#8700ff",
+  "#43a8d0",
+  "#bbbbbb",
+]
+
+brights = [
+  "#555555",
+  "#f6669d",
+  "#b1e05f",
+  "#fff26d",
+  "#00afff",
+  "#af87ff",
+  "#51ceff",
+  "#ffffff",
+]

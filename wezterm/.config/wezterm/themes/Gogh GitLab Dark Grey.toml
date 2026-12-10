@@ -1,0 +1,41 @@
+# Color scheme: Gogh GitLab Dark Grey
+# Generated from Gogh's 'GitLab Dark Grey.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/GitLab%20Dark%20Grey.yml
+
+[metadata]
+name = "Gogh GitLab Dark Grey"
+author = "Antonio Camargo (https://github.com/apcamargo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#222222"
+cursor_border = "#ffffff"
+
+selection_bg = "#575757"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#f57f6c",
+  "#52b87a",
+  "#d99530",
+  "#7fb6ed",
+  "#f88aaf",
+  "#32c5d2",
+  "#ffffff",
+]
+
+brights = [
+  "#666666",
+  "#fcb5aa",
+  "#91d4a8",
+  "#e9be74",
+  "#498dd1",
+  "#fcacc5",
+  "#5edee3",
+  "#ffffff",
+]

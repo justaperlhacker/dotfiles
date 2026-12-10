@@ -1,0 +1,41 @@
+# Color scheme: Gogh Breath
+# Generated from Gogh's 'Breath.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Breath.yml
+
+[metadata]
+name = "Gogh Breath"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e2229"
+foreground = "#17a88b"
+
+cursor_bg = "#17a88b"
+cursor_fg = "#1e2229"
+cursor_border = "#17a88b"
+
+selection_bg = "#1c4241"
+selection_fg = "#fcfcfc"
+
+ansi = [
+  "#1e2229",
+  "#ed1515",
+  "#44853a",
+  "#f67400",
+  "#1d99f3",
+  "#9b59b6",
+  "#1abc9c",
+  "#fcfcfc",
+]
+
+brights = [
+  "#7f8c8d",
+  "#c0392b",
+  "#55a649",
+  "#fdbc4b",
+  "#3daee9",
+  "#8e44ad",
+  "#16a085",
+  "#ffffff",
+]

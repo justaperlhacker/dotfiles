@@ -1,0 +1,41 @@
+# Color scheme: Gogh Calamity
+# Generated from Gogh's 'Calamity.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Calamity.yml
+
+[metadata]
+name = "Gogh Calamity"
+author = "Pustur (https://github.com/Pustur)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2f2833"
+foreground = "#d5ced9"
+
+cursor_bg = "#d5ced9"
+cursor_fg = "#2f2833"
+cursor_border = "#d5ced9"
+
+selection_bg = "#57505b"
+selection_fg = "#d5ced9"
+
+ansi = [
+  "#2f2833",
+  "#fc644d",
+  "#a5f69c",
+  "#e9d7a5",
+  "#3b79c7",
+  "#f92672",
+  "#74d3de",
+  "#d5ced9",
+]
+
+brights = [
+  "#7e6c88",
+  "#fc644d",
+  "#a5f69c",
+  "#e9d7a5",
+  "#3b79c7",
+  "#f92672",
+  "#74d3de",
+  "#ffffff",
+]

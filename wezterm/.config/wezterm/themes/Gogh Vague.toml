@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vague
+# Generated from Gogh's 'Vague.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vague.yml
+
+[metadata]
+name = "Gogh Vague"
+author = "vague2k (https://github.com/vague2k)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141415"
+foreground = "#cdcdcd"
+
+cursor_bg = "#cdcdcd"
+cursor_fg = "#141415"
+cursor_border = "#cdcdcd"
+
+selection_bg = "#404041"
+selection_fg = "#cdcdcd"
+
+ansi = [
+  "#252530",
+  "#d8647e",
+  "#7fa563",
+  "#f3be7c",
+  "#6e94b2",
+  "#bb9dbd",
+  "#aeaed1",
+  "#cdcdcd",
+]
+
+brights = [
+  "#606079",
+  "#e08398",
+  "#99b782",
+  "#f5cb96",
+  "#8ba9c1",
+  "#c9b1ca",
+  "#bebeda",
+  "#d7d7d7",
+]

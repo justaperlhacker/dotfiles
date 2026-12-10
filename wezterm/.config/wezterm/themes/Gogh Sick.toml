@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sick
+# Generated from Gogh's 'Sick.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sick.yml
+
+[metadata]
+name = "Gogh Sick"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#272935"
+foreground = "#aeaeb1"
+
+cursor_bg = "#aeaeb1"
+cursor_fg = "#272935"
+cursor_border = "#aeaeb1"
+
+selection_bg = "#474953"
+selection_fg = "#d3d7cf"
+
+ansi = [
+  "#2e3436",
+  "#f47375",
+  "#6bf1be",
+  "#e5f081",
+  "#6aa1fd",
+  "#c481ff",
+  "#6de4fd",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#f47375",
+  "#6bf1be",
+  "#e5f081",
+  "#6aa1fd",
+  "#c481ff",
+  "#6de4fd",
+  "#eeeeec",
+]

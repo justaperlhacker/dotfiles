@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aardvark Ink
+# Generated from Gogh's 'Aardvark Ink.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aardvark%20Ink.yml
+
+[metadata]
+name = "Gogh Aardvark Ink"
+author = "joshka (https://github.com/joshka)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f141f"
+foreground = "#b4bcca"
+
+cursor_bg = "#b4bcca"
+cursor_fg = "#0f141f"
+cursor_border = "#b4bcca"
+
+selection_bg = "#373c48"
+selection_fg = "#b4bcca"
+
+ansi = [
+  "#222734",
+  "#c26265",
+  "#52aa60",
+  "#ad9b49",
+  "#487fd4",
+  "#af5bd1",
+  "#269d9a",
+  "#5a6377",
+]
+
+brights = [
+  "#3a4152",
+  "#e48383",
+  "#75cf84",
+  "#c7b461",
+  "#76a8f2",
+  "#d58bf0",
+  "#52c4c0",
+  "#dfe5ee",
+]

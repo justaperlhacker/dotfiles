@@ -1,0 +1,41 @@
+# Color scheme: Gogh Elementary
+# Generated from Gogh's 'Elementary.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Elementary.yml
+
+[metadata]
+name = "Gogh Elementary"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181818"
+foreground = "#efefef"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#181818"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#4c4c4c"
+selection_fg = "#efefef"
+
+ansi = [
+  "#242424",
+  "#d71c15",
+  "#5aa513",
+  "#fdb40c",
+  "#063b8c",
+  "#e40038",
+  "#2595e1",
+  "#efefef",
+]
+
+brights = [
+  "#4b4b4b",
+  "#fc1c18",
+  "#6bc219",
+  "#fec80e",
+  "#0955ff",
+  "#fb0050",
+  "#3ea8fc",
+  "#8c00ec",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Plateau Light
+# Generated from Gogh's 'Atelier Plateau Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Plateau%20Light.yml
+
+[metadata]
+name = "Gogh Atelier Plateau Light"
+author = "Bram de Haan (http://atelierbramdehaan.nl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f4ecec"
+foreground = "#585050"
+
+cursor_bg = "#585050"
+cursor_fg = "#f4ecec"
+cursor_border = "#585050"
+
+selection_bg = "#ded6d6"
+selection_fg = "#585050"
+
+ansi = [
+  "#f4ecec",
+  "#ca4949",
+  "#4b8b8b",
+  "#a06e3b",
+  "#7272ca",
+  "#8464c4",
+  "#5485b6",
+  "#585050",
+]
+
+brights = [
+  "#7e7777",
+  "#ca4949",
+  "#4b8b8b",
+  "#a06e3b",
+  "#7272ca",
+  "#8464c4",
+  "#5485b6",
+  "#1b1818",
+]

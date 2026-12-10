@@ -1,0 +1,41 @@
+# Color scheme: Gogh Space Grey Eighties Dull
+# Generated from Gogh's 'Space Grey Eighties Dull.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Space%20Grey%20Eighties%20Dull.yml
+
+[metadata]
+name = "Gogh Space Grey Eighties Dull"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#9a9fa6"
+
+cursor_bg = "#9a9fa6"
+cursor_fg = "#212121"
+cursor_border = "#9a9fa6"
+
+selection_bg = "#3e3f41"
+selection_fg = "#b2b8c2"
+
+ansi = [
+  "#15171c",
+  "#b14956",
+  "#91b377",
+  "#5485c0",
+  "#7b8fa4",
+  "#a5779e",
+  "#7fcccb",
+  "#b2b8c2",
+]
+
+brights = [
+  "#555555",
+  "#ec5f67",
+  "#88e985",
+  "#fdc253",
+  "#5485c0",
+  "#bf83c0",
+  "#58c2c0",
+  "#ffffff",
+]

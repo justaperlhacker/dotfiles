@@ -1,0 +1,41 @@
+# Color scheme: Gogh Iterm Solardark
+# Generated from Gogh's 'Iterm Solardark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Iterm%20Solardark.yml
+
+[metadata]
+name = "Gogh Iterm Solardark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002833"
+foreground = "#a5abb6"
+
+cursor_bg = "#a5abb6"
+cursor_fg = "#002833"
+cursor_border = "#a5abb6"
+
+selection_bg = "#284752"
+selection_fg = "#eee8d5"
+
+ansi = [
+  "#003440",
+  "#dc312e",
+  "#7cc67f",
+  "#b58900",
+  "#268ad2",
+  "#d33582",
+  "#2aa197",
+  "#eee8d5",
+]
+
+brights = [
+  "#00779a",
+  "#f9314b",
+  "#5bee96",
+  "#c08f34",
+  "#109fd2",
+  "#e9679f",
+  "#00bdae",
+  "#fdf6e3",
+]

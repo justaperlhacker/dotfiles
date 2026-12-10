@@ -1,0 +1,41 @@
+# Color scheme: Gogh Grey Green
+# Generated from Gogh's 'Grey Green.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Grey%20Green.yml
+
+[metadata]
+name = "Gogh Grey Green"
+author = "lee (https://github.com/yg66)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002a1a"
+foreground = "#ffffff"
+
+cursor_bg = "#fff400"
+cursor_fg = "#002a1a"
+cursor_border = "#fff400"
+
+selection_bg = "#3d5d51"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#fe1414",
+  "#74ff00",
+  "#f1ff01",
+  "#00deff",
+  "#ff00f0",
+  "#00ffbc",
+  "#ffffff",
+]
+
+brights = [
+  "#666666",
+  "#ff3939",
+  "#00ff44",
+  "#ffd100",
+  "#00afff",
+  "#ff008a",
+  "#00ffd3",
+  "#f5ecec",
+]

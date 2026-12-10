@@ -1,0 +1,41 @@
+# Color scheme: Gogh Noctis Obscuro
+# Generated from Gogh's 'Noctis Obscuro.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Noctis%20Obscuro.yml
+
+[metadata]
+name = "Gogh Noctis Obscuro"
+author = "Liviu Schera (https://github.com/liviuschera)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#031417"
+foreground = "#b2cacd"
+
+cursor_bg = "#b2cacd"
+cursor_fg = "#031417"
+cursor_border = "#b2cacd"
+
+selection_bg = "#2d4043"
+selection_fg = "#b2cacd"
+
+ansi = [
+  "#324a4d",
+  "#e66533",
+  "#49e9a6",
+  "#e4b781",
+  "#49ace9",
+  "#df769b",
+  "#49d6e9",
+  "#b2cacd",
+]
+
+brights = [
+  "#47686c",
+  "#e97749",
+  "#60ebb1",
+  "#e69533",
+  "#60b6eb",
+  "#e798b3",
+  "#60dbeb",
+  "#c1d4d7",
+]

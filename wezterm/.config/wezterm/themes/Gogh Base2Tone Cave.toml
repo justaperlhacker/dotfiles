@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Cave
+# Generated from Gogh's 'Base2Tone Cave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Cave.yml
+
+[metadata]
+name = "Gogh Base2Tone Cave"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222021"
+foreground = "#9f999b"
+
+cursor_bg = "#996e00"
+cursor_fg = "#000000"
+cursor_border = "#996e00"
+
+selection_bg = "#403d3e"
+selection_fg = "#ffebf2"
+
+ansi = [
+  "#222021",
+  "#936c7a",
+  "#cca133",
+  "#ffcc4d",
+  "#9c818b",
+  "#cca133",
+  "#d27998",
+  "#9f999b",
+]
+
+brights = [
+  "#635f60",
+  "#ddaf3c",
+  "#2f2d2e",
+  "#565254",
+  "#706b6d",
+  "#f0a8c1",
+  "#c39622",
+  "#ffebf2",
+]

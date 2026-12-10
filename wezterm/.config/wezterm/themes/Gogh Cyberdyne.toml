@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cyberdyne
+# Generated from Gogh's 'Cyberdyne.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cyberdyne.yml
+
+[metadata]
+name = "Gogh Cyberdyne"
+author = "ReagentX (https://github.com/ReagentX)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#151144"
+foreground = "#00ff92"
+
+cursor_bg = "#00ff9c"
+cursor_fg = "#151144"
+cursor_border = "#00ff9c"
+
+selection_bg = "#104a57"
+selection_fg = "#00ff92"
+
+ansi = [
+  "#080808",
+  "#ff8373",
+  "#00c172",
+  "#d2a700",
+  "#0071cf",
+  "#ff90fe",
+  "#6bffdd",
+  "#f1f1f1",
+]
+
+brights = [
+  "#2e2e2e",
+  "#ffc4be",
+  "#d6fcba",
+  "#fffed5",
+  "#c2e3ff",
+  "#ffb2fe",
+  "#e6e7fe",
+  "#ffffff",
+]

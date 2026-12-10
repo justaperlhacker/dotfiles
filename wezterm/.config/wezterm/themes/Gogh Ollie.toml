@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ollie
+# Generated from Gogh's 'Ollie.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ollie.yml
+
+[metadata]
+name = "Gogh Ollie"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222125"
+foreground = "#8a8dae"
+
+cursor_bg = "#5b6ea7"
+cursor_fg = "#ffffff"
+cursor_border = "#5b6ea7"
+
+selection_bg = "#3b3b46"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#ac2e31",
+  "#31ac61",
+  "#ac4300",
+  "#2d57ac",
+  "#b08528",
+  "#1fa6ac",
+  "#8a8eac",
+]
+
+brights = [
+  "#5b3725",
+  "#ff3d48",
+  "#3bff99",
+  "#ff5e1e",
+  "#4488ff",
+  "#ffc21d",
+  "#1ffaff",
+  "#5b6ea7",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Konsole Linux
+# Generated from Gogh's 'Konsole Linux.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Konsole%20Linux.yml
+
+[metadata]
+name = "Gogh Konsole Linux"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1f1f"
+foreground = "#e3e3e3"
+
+cursor_bg = "#e3e3e3"
+cursor_fg = "#1f1f1f"
+cursor_border = "#e3e3e3"
+
+selection_bg = "#4e4e4e"
+selection_fg = "#e3e3e3"
+
+ansi = [
+  "#000000",
+  "#b21818",
+  "#18b218",
+  "#b26818",
+  "#1818b2",
+  "#b218b2",
+  "#18b2b2",
+  "#b2b2b2",
+]
+
+brights = [
+  "#686868",
+  "#ff5454",
+  "#54ff54",
+  "#ffff54",
+  "#5454ff",
+  "#ff54ff",
+  "#54ffff",
+  "#ffffff",
+]

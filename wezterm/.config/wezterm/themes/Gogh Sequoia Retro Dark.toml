@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sequoia Retro Dark
+# Generated from Gogh's 'Sequoia Retro Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sequoia%20Retro%20Dark.yml
+
+[metadata]
+name = "Gogh Sequoia Retro Dark"
+author = "Michael Andreuzza (https://github.com/michael-andreuzza)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0f1014"
+foreground = "#868690"
+
+cursor_bg = "#43444d"
+cursor_fg = "#ffffff"
+cursor_border = "#43444d"
+
+selection_bg = "#2c2c32"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#131317",
+  "#829fa7",
+  "#648f68",
+  "#da674b",
+  "#5c87a4",
+  "#e8b246",
+  "#a27e57",
+  "#868690",
+]
+
+brights = [
+  "#575861",
+  "#e8b246",
+  "#648f68",
+  "#da674b",
+  "#5c87a4",
+  "#829fa7",
+  "#a27e57",
+  "#868690",
+]

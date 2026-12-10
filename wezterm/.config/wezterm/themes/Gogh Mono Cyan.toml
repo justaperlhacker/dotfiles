@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mono Cyan
+# Generated from Gogh's 'Mono Cyan.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mono%20Cyan.yml
+
+[metadata]
+name = "Gogh Mono Cyan"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#00222b"
+foreground = "#00ccff"
+
+cursor_bg = "#00ccff"
+cursor_fg = "#00222b"
+cursor_border = "#00ccff"
+
+selection_bg = "#004b5e"
+selection_fg = "#00ccff"
+
+ansi = [
+  "#003340",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+]
+
+brights = [
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+  "#00ccff",
+]

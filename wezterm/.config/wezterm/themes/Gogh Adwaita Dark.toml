@@ -1,0 +1,41 @@
+# Color scheme: Gogh Adwaita Dark
+# Generated from Gogh's 'Adwaita Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Adwaita%20Dark.yml
+
+[metadata]
+name = "Gogh Adwaita Dark"
+author = "cnavajas (https://github.com/cnavajas)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1c1f"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#1c1c1f"
+cursor_border = "#ffffff"
+
+selection_bg = "#525255"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#241f31",
+  "#c01c28",
+  "#2ec27e",
+  "#f5c211",
+  "#1e78e4",
+  "#9841bb",
+  "#0ab9dc",
+  "#c0bfbc",
+]
+
+brights = [
+  "#5e5c64",
+  "#ed333b",
+  "#57e389",
+  "#f8e45c",
+  "#51a1ff",
+  "#c061cb",
+  "#4fd2fd",
+  "#f6f5f4",
+]

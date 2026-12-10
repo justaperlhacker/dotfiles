@@ -1,0 +1,41 @@
+# Color scheme: Gogh Copland OS
+# Generated from Gogh's 'Copland OS.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Copland%20OS.yml
+
+[metadata]
+name = "Gogh Copland OS"
+author = "CrystalPixie"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#001b33"
+foreground = "#6ebeff"
+
+cursor_bg = "#6ebeff"
+cursor_fg = "#001b33"
+cursor_border = "#6ebeff"
+
+selection_bg = "#1a4264"
+selection_fg = "#6ebeff"
+
+ansi = [
+  "#000000",
+  "#cb0102",
+  "#19cb00",
+  "#f0a300",
+  "#605bc6",
+  "#9c3fa4",
+  "#00d6a6",
+  "#dddddd",
+]
+
+brights = [
+  "#767676",
+  "#ed3a2c",
+  "#23fd00",
+  "#ffbc02",
+  "#8483f2",
+  "#bb5dc3",
+  "#00ffc8",
+  "#ffffff",
+]

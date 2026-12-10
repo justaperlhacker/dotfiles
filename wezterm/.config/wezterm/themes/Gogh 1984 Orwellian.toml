@@ -1,0 +1,41 @@
+# Color scheme: Gogh 1984 Orwellian
+# Generated from Gogh's '1984 Orwellian.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/1984%20Orwellian.yml
+
+[metadata]
+name = "Gogh 1984 Orwellian"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2e2923"
+foreground = "#f1f1f1"
+
+cursor_bg = "#f1f1f1"
+cursor_fg = "#2e2923"
+cursor_border = "#f1f1f1"
+
+selection_bg = "#5d5954"
+selection_fg = "#f1f1f1"
+
+ansi = [
+  "#000000",
+  "#e74946",
+  "#4cb605",
+  "#fcd395",
+  "#356fe4",
+  "#fcbe95",
+  "#3fc4ce",
+  "#f1f1f1",
+]
+
+brights = [
+  "#000000",
+  "#e74946",
+  "#4cb605",
+  "#fcd395",
+  "#356fe4",
+  "#fcbe95",
+  "#3fc4ce",
+  "#f1f1f1",
+]

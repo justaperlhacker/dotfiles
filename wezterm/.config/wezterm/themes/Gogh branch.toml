@@ -1,0 +1,41 @@
+# Color scheme: Gogh branch
+# Generated from Gogh's 'branch.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/branch.yml
+
+[metadata]
+name = "Gogh branch"
+author = "dkeg (https://github.com/dkeg/crayolo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#30231b"
+foreground = "#cdc1ac"
+
+cursor_bg = "#cdc1ac"
+cursor_fg = "#30231b"
+cursor_border = "#cdc1ac"
+
+selection_bg = "#56493e"
+selection_fg = "#cdc1ac"
+
+ansi = [
+  "#32251d",
+  "#b55c38",
+  "#99a667",
+  "#ca9d64",
+  "#528c8b",
+  "#ba8161",
+  "#6f9990",
+  "#cdc1ac",
+]
+
+brights = [
+  "#544a46",
+  "#b55c38",
+  "#99a667",
+  "#ca9d64",
+  "#528c8b",
+  "#ba8161",
+  "#6f9990",
+  "#cdc1ac",
+]

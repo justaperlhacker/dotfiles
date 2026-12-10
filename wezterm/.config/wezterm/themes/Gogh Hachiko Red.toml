@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hachiko Red
+# Generated from Gogh's 'Hachiko Red.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hachiko%20Red.yml
+
+[metadata]
+name = "Gogh Hachiko Red"
+author = "Mert18"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181818"
+foreground = "#ffdaf1"
+
+cursor_bg = "#ffdaf1"
+cursor_fg = "#181818"
+cursor_border = "#ffdaf1"
+
+selection_bg = "#4f474c"
+selection_fg = "#ffdaf1"
+
+ansi = [
+  "#181818",
+  "#960042",
+  "#ff0000",
+  "#ff5d05",
+  "#ff2044",
+  "#ffedcf",
+  "#6f0027",
+  "#ffdaf1",
+]
+
+brights = [
+  "#333333",
+  "#870300",
+  "#690000",
+  "#6f2700",
+  "#333333",
+  "#ffffb5",
+  "#f50056",
+  "#ffe6da",
+]

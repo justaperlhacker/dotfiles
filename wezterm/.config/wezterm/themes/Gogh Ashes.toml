@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ashes
+# Generated from Gogh's 'Ashes.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ashes.yml
+
+[metadata]
+name = "Gogh Ashes"
+author = "Jannik Siebert (https://github.com/janniks)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c2023"
+foreground = "#c7ccd1"
+
+cursor_bg = "#c7ccd1"
+cursor_fg = "#1c2023"
+cursor_border = "#c7ccd1"
+
+selection_bg = "#45494d"
+selection_fg = "#c7ccd1"
+
+ansi = [
+  "#1c2023",
+  "#c7ae95",
+  "#95c7ae",
+  "#aec795",
+  "#ae95c7",
+  "#c795ae",
+  "#95aec7",
+  "#c7ccd1",
+]
+
+brights = [
+  "#747c84",
+  "#c7ae95",
+  "#95c7ae",
+  "#aec795",
+  "#ae95c7",
+  "#c795ae",
+  "#95aec7",
+  "#f3f4f5",
+]

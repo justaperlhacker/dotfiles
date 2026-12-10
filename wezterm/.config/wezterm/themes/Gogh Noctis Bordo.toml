@@ -1,0 +1,41 @@
+# Color scheme: Gogh Noctis Bordo
+# Generated from Gogh's 'Noctis Bordo.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Noctis%20Bordo.yml
+
+[metadata]
+name = "Gogh Noctis Bordo"
+author = "Liviu Schera (https://github.com/liviuschera)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#322a2d"
+foreground = "#cbbec2"
+
+cursor_bg = "#cbbec2"
+cursor_fg = "#322a2d"
+cursor_border = "#cbbec2"
+
+selection_bg = "#574e51"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#47393e",
+  "#e66533",
+  "#49e9a6",
+  "#e4b781",
+  "#49ace9",
+  "#df769b",
+  "#49d6e9",
+  "#b9acb0",
+]
+
+brights = [
+  "#69545b",
+  "#e97749",
+  "#60ebb1",
+  "#e69533",
+  "#60b6eb",
+  "#e798b3",
+  "#60dbeb",
+  "#cbbec2",
+]

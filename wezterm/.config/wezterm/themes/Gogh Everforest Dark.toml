@@ -1,0 +1,41 @@
+# Color scheme: Gogh Everforest Dark
+# Generated from Gogh's 'Everforest Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Everforest%20Dark.yml
+
+[metadata]
+name = "Gogh Everforest Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2d353b"
+foreground = "#d3c6aa"
+
+cursor_bg = "#d3c6aa"
+cursor_fg = "#2d353b"
+cursor_border = "#d3c6aa"
+
+selection_bg = "#555856"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#475258",
+  "#e67e80",
+  "#a7c080",
+  "#dbbc7f",
+  "#7fbbb3",
+  "#d699b6",
+  "#83c092",
+  "#d3c6aa",
+]
+
+brights = [
+  "#475258",
+  "#e67e80",
+  "#a7c080",
+  "#dbbc7f",
+  "#7fbbb3",
+  "#d699b6",
+  "#83c092",
+  "#d3c6aa",
+]

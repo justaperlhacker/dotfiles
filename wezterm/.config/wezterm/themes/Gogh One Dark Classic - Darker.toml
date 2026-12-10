@@ -1,0 +1,41 @@
+# Color scheme: Gogh One Dark Classic - Darker
+# Generated from Gogh's 'One Dark Classic - Darker.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/One%20Dark%20Classic%20-%20Darker.yml
+
+[metadata]
+name = "Gogh One Dark Classic - Darker"
+author = "navarasu (https://github.com/navarasu/onedark.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f2329"
+foreground = "#a0a8b7"
+
+cursor_bg = "#a0a8b7"
+cursor_fg = "#1f2329"
+cursor_border = "#a0a8b7"
+
+selection_bg = "#3e434b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#0e1013",
+  "#e55561",
+  "#8ebd6b",
+  "#e2b86b",
+  "#4fa6ed",
+  "#bf68d9",
+  "#48b0bd",
+  "#a0a8b7",
+]
+
+brights = [
+  "#535965",
+  "#e55561",
+  "#8ebd6b",
+  "#e2b86b",
+  "#4fa6ed",
+  "#bf68d9",
+  "#48b0bd",
+  "#a0a8b7",
+]

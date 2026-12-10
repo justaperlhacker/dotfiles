@@ -1,0 +1,41 @@
+# Color scheme: Gogh Iceberg
+# Generated from Gogh's 'Iceberg.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Iceberg.yml
+
+[metadata]
+name = "Gogh Iceberg"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161821"
+foreground = "#c6c8d1"
+
+cursor_bg = "#d2d4de"
+cursor_fg = "#161821"
+cursor_border = "#d2d4de"
+
+selection_bg = "#40424b"
+selection_fg = "#c6c8d1"
+
+ansi = [
+  "#161821",
+  "#e27878",
+  "#b4be82",
+  "#e2a478",
+  "#84a0c6",
+  "#a093c7",
+  "#89b8c2",
+  "#c6c8d1",
+]
+
+brights = [
+  "#6b7089",
+  "#e98989",
+  "#c0ca8e",
+  "#e9b189",
+  "#91acd1",
+  "#ada0d3",
+  "#95c4ce",
+  "#d2d4de",
+]

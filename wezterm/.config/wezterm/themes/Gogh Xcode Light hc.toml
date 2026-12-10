@@ -1,0 +1,41 @@
+# Color scheme: Gogh Xcode Light hc
+# Generated from Gogh's 'Xcode Light hc.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Xcode%20Light%20hc.yml
+
+[metadata]
+name = "Gogh Xcode Light hc"
+author = "lunacookies (https://github.com/lunacookies/vim-colors-xcode)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#ffffff"
+cursor_border = "#000000"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#b4d8fd",
+  "#ad1805",
+  "#355d61",
+  "#78492a",
+  "#0058a1",
+  "#9c2191",
+  "#703daa",
+  "#000000",
+]
+
+brights = [
+  "#8a99a6",
+  "#ad1805",
+  "#174145",
+  "#78492a",
+  "#003f73",
+  "#9c2191",
+  "#441ea1",
+  "#000000",
+]

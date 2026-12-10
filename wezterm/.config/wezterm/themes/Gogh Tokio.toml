@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tokio
+# Generated from Gogh's 'Tokio.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tokio.yml
+
+[metadata]
+name = "Gogh Tokio"
+author = "xscriptor (https://github.com/xscriptor)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1c1d"
+foreground = "#f7f1ff"
+
+cursor_bg = "#f7f1ff"
+cursor_fg = "#1c1c1d"
+cursor_border = "#f7f1ff"
+
+selection_bg = "#514f53"
+selection_fg = "#f7f1ff"
+
+ansi = [
+  "#1c1c1d",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#fd9353",
+  "#948ae3",
+  "#5ad4e6",
+  "#f7f1ff",
+]
+
+brights = [
+  "#1c1c1d",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#fd9353",
+  "#948ae3",
+  "#5ad4e6",
+  "#f7f1ff",
+]

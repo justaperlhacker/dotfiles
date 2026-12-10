@@ -1,0 +1,41 @@
+# Color scheme: Gogh H Pux
+# Generated from Gogh's 'H Pux.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/H%20Pux.yml
+
+[metadata]
+name = "Gogh H Pux"
+author = "Jacob Chapman"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#d1bca7"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#d1bca7"
+cursor_border = "#000000"
+
+selection_bg = "#b4a290"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#8c0000",
+  "#007d00",
+  "#8c7000",
+  "#003cb4",
+  "#820082",
+  "#008b8b",
+  "#bbbbbb",
+]
+
+brights = [
+  "#545454",
+  "#ff0000",
+  "#00ee00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00cdcd",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Token Light
+# Generated from Gogh's 'Token Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Token%20Light.yml
+
+[metadata]
+name = "Gogh Token Light"
+author = "Thorsten Rhau (https://github.com/ThorstenRhau)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#faf9f5"
+foreground = "#2a2920"
+
+cursor_bg = "#2a2920"
+cursor_fg = "#faf9f5"
+cursor_border = "#2a2920"
+
+selection_bg = "#dddcd7"
+selection_fg = "#2a2920"
+
+ansi = [
+  "#2a2920",
+  "#b05555",
+  "#3f643c",
+  "#6e5c20",
+  "#527594",
+  "#7c619a",
+  "#2d6c6c",
+  "#b5b2ab",
+]
+
+brights = [
+  "#6c675f",
+  "#9a4929",
+  "#3a5e37",
+  "#876032",
+  "#486a88",
+  "#6f578c",
+  "#286363",
+  "#faf9f5",
+]

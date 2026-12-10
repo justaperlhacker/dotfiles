@@ -1,0 +1,41 @@
+# Color scheme: Gogh Foxnightly
+# Generated from Gogh's 'Foxnightly.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Foxnightly.yml
+
+[metadata]
+name = "Gogh Foxnightly"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a2a2e"
+foreground = "#d7d7db"
+
+cursor_bg = "#d7d7db"
+cursor_fg = "#2a2a2e"
+cursor_border = "#d7d7db"
+
+selection_bg = "#545458"
+selection_fg = "#d7d7db"
+
+ansi = [
+  "#2a2a2e",
+  "#b98eff",
+  "#ff7de9",
+  "#729fcf",
+  "#66a05b",
+  "#75507b",
+  "#acacae",
+  "#ffffff",
+]
+
+brights = [
+  "#a40000",
+  "#bf4040",
+  "#66a05b",
+  "#ffb86c",
+  "#729fcf",
+  "#8f5902",
+  "#c4a000",
+  "#5c3566",
+]

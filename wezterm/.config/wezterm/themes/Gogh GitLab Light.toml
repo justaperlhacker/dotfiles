@@ -1,0 +1,41 @@
+# Color scheme: Gogh GitLab Light
+# Generated from Gogh's 'GitLab Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/GitLab%20Light.yml
+
+[metadata]
+name = "Gogh GitLab Light"
+author = "Antonio Camargo (https://github.com/apcamargo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafaff"
+foreground = "#303030"
+
+cursor_bg = "#303030"
+cursor_fg = "#fafaff"
+cursor_border = "#303030"
+
+selection_bg = "#dedee2"
+selection_fg = "#303030"
+
+ansi = [
+  "#303030",
+  "#a31700",
+  "#0a7f3d",
+  "#af551d",
+  "#006cd8",
+  "#583cac",
+  "#00798a",
+  "#303030",
+]
+
+brights = [
+  "#303030",
+  "#a31700",
+  "#0a7f3d",
+  "#af551d",
+  "#006cd8",
+  "#583cac",
+  "#00798a",
+  "#303030",
+]

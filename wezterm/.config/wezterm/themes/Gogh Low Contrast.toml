@@ -1,0 +1,41 @@
+# Color scheme: Gogh Low Contrast
+# Generated from Gogh's 'Low Contrast.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Low%20Contrast.yml
+
+[metadata]
+name = "Gogh Low Contrast"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#333333"
+foreground = "#dddddd"
+
+cursor_bg = "#dddddd"
+cursor_fg = "#333333"
+cursor_border = "#dddddd"
+
+selection_bg = "#5c5c5c"
+selection_fg = "#dddddd"
+
+ansi = [
+  "#000000",
+  "#bb0000",
+  "#00bb00",
+  "#bbbb00",
+  "#0000bb",
+  "#bb00bb",
+  "#00bbbb",
+  "#bbbbbb",
+]
+
+brights = [
+  "#000000",
+  "#bb0000",
+  "#00bb00",
+  "#bbbb00",
+  "#0000bb",
+  "#bb00bb",
+  "#00bbbb",
+  "#bbbbbb",
+]

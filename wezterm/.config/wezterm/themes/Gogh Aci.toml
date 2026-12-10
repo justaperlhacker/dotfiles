@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aci
+# Generated from Gogh's 'Aci.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aci.yml
+
+[metadata]
+name = "Gogh Aci"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d1926"
+foreground = "#b4e1fd"
+
+cursor_bg = "#b4e1fd"
+cursor_fg = "#0d1926"
+cursor_border = "#b4e1fd"
+
+selection_bg = "#35495a"
+selection_fg = "#b4e1fd"
+
+ansi = [
+  "#363636",
+  "#ff0883",
+  "#83ff08",
+  "#ff8308",
+  "#0883ff",
+  "#8308ff",
+  "#08ff83",
+  "#b6b6b6",
+]
+
+brights = [
+  "#424242",
+  "#ff1e8e",
+  "#8eff1e",
+  "#ff8e1e",
+  "#1e8eff",
+  "#8e1eff",
+  "#1eff8e",
+  "#c2c2c2",
+]

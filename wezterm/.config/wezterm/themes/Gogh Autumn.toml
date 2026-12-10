@@ -1,0 +1,41 @@
+# Color scheme: Gogh Autumn
+# Generated from Gogh's 'Autumn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Autumn.yml
+
+[metadata]
+name = "Gogh Autumn"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232323"
+foreground = "#f3f2cc"
+
+cursor_bg = "#f3f2cc"
+cursor_fg = "#232323"
+cursor_border = "#f3f2cc"
+
+selection_bg = "#55554c"
+selection_fg = "#f3f2cc"
+
+ansi = [
+  "#212121",
+  "#f05e48",
+  "#99be70",
+  "#fad566",
+  "#86c1b9",
+  "#cfba8b",
+  "#72a59e",
+  "#c8c8c8",
+]
+
+brights = [
+  "#404040",
+  "#f05e48",
+  "#99be70",
+  "#ffff9f",
+  "#86c1b9",
+  "#cfba8b",
+  "#72a59e",
+  "#e8e8e8",
+]

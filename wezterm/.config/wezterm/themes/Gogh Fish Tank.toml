@@ -1,0 +1,41 @@
+# Color scheme: Gogh Fish Tank
+# Generated from Gogh's 'Fish Tank.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Fish%20Tank.yml
+
+[metadata]
+name = "Gogh Fish Tank"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232537"
+foreground = "#ecf0fe"
+
+cursor_bg = "#fecd5e"
+cursor_fg = "#232537"
+cursor_border = "#fecd5e"
+
+selection_bg = "#535667"
+selection_fg = "#ecf0fe"
+
+ansi = [
+  "#03073c",
+  "#c6004a",
+  "#acf157",
+  "#fecd5e",
+  "#525fb8",
+  "#986f82",
+  "#968763",
+  "#ecf0fc",
+]
+
+brights = [
+  "#6c5b30",
+  "#da4b8a",
+  "#dbffa9",
+  "#fee6a9",
+  "#b2befa",
+  "#fda5cd",
+  "#a5bd86",
+  "#f6ffec",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synth Midnight Light
+# Generated from Gogh's 'Synth Midnight Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synth%20Midnight%20Light.yml
+
+[metadata]
+name = "Gogh Synth Midnight Light"
+author = "Michaël Ball (http://github.com/michael-ball/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#dddfe0"
+foreground = "#28292a"
+
+cursor_bg = "#28292a"
+cursor_fg = "#dddfe0"
+cursor_border = "#28292a"
+
+selection_bg = "#c4c6c7"
+selection_fg = "#28292a"
+
+ansi = [
+  "#dddfe0",
+  "#b53b50",
+  "#06ea61",
+  "#c9d364",
+  "#03aeff",
+  "#ea5ce2",
+  "#42fff9",
+  "#28292a",
+]
+
+brights = [
+  "#a3a5a6",
+  "#b53b50",
+  "#06ea61",
+  "#c9d364",
+  "#03aeff",
+  "#ea5ce2",
+  "#42fff9",
+  "#050608",
+]

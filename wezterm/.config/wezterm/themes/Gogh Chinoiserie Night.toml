@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chinoiserie Night
+# Generated from Gogh's 'Chinoiserie Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chinoiserie%20Night.yml
+
+[metadata]
+name = "Gogh Chinoiserie Night"
+author = "Di Wang (https://cs.cmu.edu/~diw3)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1d1d"
+foreground = "#c4cbcf"
+
+cursor_bg = "#c4cbcf"
+cursor_fg = "#1d1d1d"
+cursor_border = "#c4cbcf"
+
+selection_bg = "#454748"
+selection_fg = "#c4cbcf"
+
+ansi = [
+  "#1d1d1d",
+  "#f07c82",
+  "#b2cf87",
+  "#f4ce69",
+  "#8fb2c9",
+  "#be9db9",
+  "#b0d5df",
+  "#c4cbcf",
+]
+
+brights = [
+  "#918072",
+  "#f07c82",
+  "#b2cf87",
+  "#f4ce69",
+  "#8fb2c9",
+  "#be9db9",
+  "#b0d5df",
+  "#fffef9",
+]

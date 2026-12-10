@@ -1,0 +1,41 @@
+# Color scheme: Gogh Space Grey Eighties
+# Generated from Gogh's 'Space Grey Eighties.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Space%20Grey%20Eighties.yml
+
+[metadata]
+name = "Gogh Space Grey Eighties"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#c7c6c2"
+
+cursor_bg = "#c7c6c2"
+cursor_fg = "#212121"
+cursor_border = "#c7c6c2"
+
+selection_bg = "#494948"
+selection_fg = "#c7c6c2"
+
+ansi = [
+  "#15171c",
+  "#ec5f67",
+  "#80a763",
+  "#4d83d0",
+  "#5485c0",
+  "#bf83c0",
+  "#57c2c0",
+  "#eeece7",
+]
+
+brights = [
+  "#555555",
+  "#ff6973",
+  "#93d393",
+  "#ffd156",
+  "#4d83d0",
+  "#ff55ff",
+  "#83e8e4",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Purpurite
+# Generated from Gogh's 'Purpurite.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Purpurite.yml
+
+[metadata]
+name = "Gogh Purpurite"
+author = "Ehan Ahamed and contributors"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f2533"
+foreground = "#ccddff"
+
+cursor_bg = "#ccddff"
+cursor_fg = "#1f2533"
+cursor_border = "#ccddff"
+
+selection_bg = "#495164"
+selection_fg = "#ccddff"
+
+ansi = [
+  "#1f2533",
+  "#ff6666",
+  "#99ff99",
+  "#ff9966",
+  "#99bbff",
+  "#ff99dd",
+  "#99ddff",
+  "#ccddff",
+]
+
+brights = [
+  "#3d4b66",
+  "#ff9999",
+  "#99ffdd",
+  "#ffcc66",
+  "#ccddff",
+  "#9999ff",
+  "#cceeff",
+  "#99ffdd",
+]

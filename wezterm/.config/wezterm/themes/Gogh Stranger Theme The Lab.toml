@@ -1,0 +1,41 @@
+# Color scheme: Gogh Stranger Theme The Lab
+# Generated from Gogh's 'Stranger Theme The Lab.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Stranger%20Theme%20The%20Lab.yml
+
+[metadata]
+name = "Gogh Stranger Theme The Lab"
+author = "Stranger Theme (https://strangertheme.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1d26"
+foreground = "#e0e5ec"
+
+cursor_bg = "#e0e5ec"
+cursor_fg = "#1a1d26"
+cursor_border = "#e0e5ec"
+
+selection_bg = "#4a4d56"
+selection_fg = "#e0e5ec"
+
+ansi = [
+  "#42454e",
+  "#ff4136",
+  "#2ecc40",
+  "#ffdc00",
+  "#7fdbff",
+  "#b10dc9",
+  "#39cccc",
+  "#e0e5ec",
+]
+
+brights = [
+  "#73879c",
+  "#ff5f54",
+  "#4cea5e",
+  "#fffa1e",
+  "#9df9ff",
+  "#cf2be7",
+  "#57eaea",
+  "#ffffff",
+]

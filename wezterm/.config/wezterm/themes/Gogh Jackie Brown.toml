@@ -1,0 +1,41 @@
+# Color scheme: Gogh Jackie Brown
+# Generated from Gogh's 'Jackie Brown.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Jackie%20Brown.yml
+
+[metadata]
+name = "Gogh Jackie Brown"
+author = "Unkulunkulu (https://github.com/Unkulunkulu)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c1d16"
+foreground = "#ffcc2f"
+
+cursor_bg = "#23ff18"
+cursor_fg = "#2c1d16"
+cursor_border = "#23ff18"
+
+selection_bg = "#5f471c"
+selection_fg = "#ffcc2f"
+
+ansi = [
+  "#2c1d16",
+  "#ef5734",
+  "#2baf2b",
+  "#bebf00",
+  "#246eb2",
+  "#d05ec1",
+  "#00acee",
+  "#bfbfbf",
+]
+
+brights = [
+  "#666666",
+  "#e50000",
+  "#86a93e",
+  "#e5e500",
+  "#0000ff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]

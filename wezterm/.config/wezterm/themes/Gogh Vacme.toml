@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vacme
+# Generated from Gogh's 'Vacme.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vacme.yml
+
+[metadata]
+name = "Gogh Vacme"
+author = "newptcai"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffec"
+foreground = "#424242"
+
+cursor_bg = "#030093"
+cursor_fg = "#ffffec"
+cursor_border = "#030093"
+
+selection_bg = "#e5e5d4"
+selection_fg = "#424242"
+
+ansi = [
+  "#424242",
+  "#b85c57",
+  "#57864e",
+  "#8f7634",
+  "#2a8dc5",
+  "#8888c7",
+  "#6aa7a8",
+  "#ffffec",
+]
+
+brights = [
+  "#999957",
+  "#e28c88",
+  "#7ab877",
+  "#9e9477",
+  "#7ec6eb",
+  "#a9abda",
+  "#7ad0d1",
+  "#d6d687",
+]

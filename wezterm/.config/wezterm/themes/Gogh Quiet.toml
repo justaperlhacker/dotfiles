@@ -1,0 +1,41 @@
+# Color scheme: Gogh Quiet
+# Generated from Gogh's 'Quiet.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Quiet.yml
+
+[metadata]
+name = "Gogh Quiet"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141414"
+foreground = "#b9b9b9"
+
+cursor_bg = "#a0a0a0"
+cursor_fg = "#141414"
+cursor_border = "#a0a0a0"
+
+selection_bg = "#3c3c3c"
+selection_fg = "#b9b9b9"
+
+ansi = [
+  "#141414",
+  "#c16262",
+  "#49b685",
+  "#c5b76d",
+  "#4992b6",
+  "#815bbe",
+  "#41a4a4",
+  "#c5c5c5",
+]
+
+brights = [
+  "#505050",
+  "#ed5e7a",
+  "#7ece7e",
+  "#dbdb70",
+  "#4dbfff",
+  "#c067e4",
+  "#70dbd8",
+  "#f0f0f0",
+]

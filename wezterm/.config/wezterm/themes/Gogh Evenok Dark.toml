@@ -1,0 +1,41 @@
+# Color scheme: Gogh Evenok Dark
+# Generated from Gogh's 'Evenok Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Evenok%20Dark.yml
+
+[metadata]
+name = "Gogh Evenok Dark"
+author = "Mekeor Melire"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#d0d0d0"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#000000"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#323232"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#000000",
+  "#f5708a",
+  "#54bc5c",
+  "#b8a300",
+  "#00aff2",
+  "#9095ff",
+  "#00bab3",
+  "#d0d0d0",
+]
+
+brights = [
+  "#505050",
+  "#f5708a",
+  "#54bc5c",
+  "#b8a300",
+  "#00aff2",
+  "#9095ff",
+  "#00bab3",
+  "#ffffff",
+]

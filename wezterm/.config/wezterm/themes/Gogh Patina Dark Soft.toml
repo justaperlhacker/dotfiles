@@ -1,0 +1,41 @@
+# Color scheme: Gogh Patina Dark Soft
+# Generated from Gogh's 'Patina Dark Soft.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Patina%20Dark%20Soft.yml
+
+[metadata]
+name = "Gogh Patina Dark Soft"
+author = "lmarkmann (https://github.com/lmarkmann)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a1a"
+foreground = "#dbd7ca"
+
+cursor_bg = "#dbd7ca"
+cursor_fg = "#1a1a1a"
+cursor_border = "#dbd7ca"
+
+selection_bg = "#484744"
+selection_fg = "#dbd7ca"
+
+ansi = [
+  "#2e2e2e",
+  "#cb7676",
+  "#549c7d",
+  "#e6cc77",
+  "#6db3c2",
+  "#c98a7d",
+  "#5da9a7",
+  "#dbd7ca",
+]
+
+brights = [
+  "#585858",
+  "#cb7676",
+  "#549c7d",
+  "#e6cc77",
+  "#6db3c2",
+  "#c98a7d",
+  "#5da9a7",
+  "#dbd7ca",
+]

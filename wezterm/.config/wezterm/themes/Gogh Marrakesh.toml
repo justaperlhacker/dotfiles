@@ -1,0 +1,41 @@
+# Color scheme: Gogh Marrakesh
+# Generated from Gogh's 'Marrakesh.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Marrakesh.yml
+
+[metadata]
+name = "Gogh Marrakesh"
+author = "Alexandre Gavioli (http://github.com/Alexx2/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#201602"
+foreground = "#948e48"
+
+cursor_bg = "#948e48"
+cursor_fg = "#201602"
+cursor_border = "#948e48"
+
+selection_bg = "#3c3313"
+selection_fg = "#faf0a5"
+
+ansi = [
+  "#201602",
+  "#c35359",
+  "#18974e",
+  "#a88339",
+  "#477ca1",
+  "#8868b3",
+  "#75a738",
+  "#948e48",
+]
+
+brights = [
+  "#6c6823",
+  "#c35359",
+  "#18974e",
+  "#a88339",
+  "#477ca1",
+  "#8868b3",
+  "#75a738",
+  "#faf0a5",
+]

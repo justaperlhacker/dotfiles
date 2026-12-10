@@ -1,0 +1,41 @@
+# Color scheme: Gogh Summercamp
+# Generated from Gogh's 'Summercamp.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Summercamp.yml
+
+[metadata]
+name = "Gogh Summercamp"
+author = "zoe firi (zoefiri.github.io)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1810"
+foreground = "#736e55"
+
+cursor_bg = "#736e55"
+cursor_fg = "#f8f5de"
+cursor_border = "#736e55"
+
+selection_bg = "#312d21"
+selection_fg = "#f8f5de"
+
+ansi = [
+  "#1c1810",
+  "#e35142",
+  "#5ceb5a",
+  "#f2ff27",
+  "#489bf0",
+  "#ff8080",
+  "#5aebbc",
+  "#736e55",
+]
+
+brights = [
+  "#504b38",
+  "#e35142",
+  "#5ceb5a",
+  "#f2ff27",
+  "#489bf0",
+  "#ff8080",
+  "#5aebbc",
+  "#f8f5de",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pastel Ega
+# Generated from Gogh's 'Pastel Ega.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pastel%20Ega.yml
+
+[metadata]
+name = "Gogh Pastel Ega"
+author = "Timo Heidutzek (trzyglow)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#414141"
+foreground = "#f6f6f6"
+
+cursor_bg = "#f6f6f6"
+cursor_fg = "#414141"
+cursor_border = "#f6f6f6"
+
+selection_bg = "#6c6c6c"
+selection_fg = "#f6f6f6"
+
+ansi = [
+  "#414141",
+  "#dd4274",
+  "#1db37b",
+  "#cbae25",
+  "#4c96d7",
+  "#bf2faf",
+  "#41bcbc",
+  "#bfbfbf",
+]
+
+brights = [
+  "#8d8d8d",
+  "#db7497",
+  "#70e6ae",
+  "#faf8ac",
+  "#a5d2f3",
+  "#df7cd3",
+  "#5fe4e4",
+  "#f6f6f6",
+]

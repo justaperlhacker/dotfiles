@@ -1,0 +1,41 @@
+# Color scheme: Gogh Brushtrees Dark
+# Generated from Gogh's 'Brushtrees Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Brushtrees%20Dark.yml
+
+[metadata]
+name = "Gogh Brushtrees Dark"
+author = "Abraham White"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#485867"
+foreground = "#b0c5c8"
+
+cursor_bg = "#b0c5c8"
+cursor_fg = "#000000"
+cursor_border = "#b0c5c8"
+
+selection_bg = "#61727e"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#485867",
+  "#b38686",
+  "#87b386",
+  "#aab386",
+  "#868cb3",
+  "#b386b2",
+  "#86b3b3",
+  "#b0c5c8",
+]
+
+brights = [
+  "#8299a1",
+  "#b38686",
+  "#87b386",
+  "#aab386",
+  "#868cb3",
+  "#b386b2",
+  "#86b3b3",
+  "#e3efef",
+]

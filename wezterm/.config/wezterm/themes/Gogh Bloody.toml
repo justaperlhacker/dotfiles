@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bloody
+# Generated from Gogh's 'Bloody.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bloody.yml
+
+[metadata]
+name = "Gogh Bloody"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1f29"
+foreground = "#aaaaaa"
+
+cursor_bg = "#aaaaaa"
+cursor_fg = "#1e1f29"
+cursor_border = "#aaaaaa"
+
+selection_bg = "#404048"
+selection_fg = "#f2efea"
+
+ansi = [
+  "#2e3436",
+  "#ff512f",
+  "#b2ffa9",
+  "#fffd82",
+  "#3185fc",
+  "#dd2476",
+  "#66d7d1",
+  "#f2efea",
+]
+
+brights = [
+  "#555753",
+  "#ff512f",
+  "#b2ffa9",
+  "#fffd82",
+  "#3185fc",
+  "#dd2476",
+  "#66d7d1",
+  "#f2efea",
+]

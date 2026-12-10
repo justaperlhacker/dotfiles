@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tinta
+# Generated from Gogh's 'Tinta.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tinta.yml
+
+[metadata]
+name = "Gogh Tinta"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101012"
+foreground = "#d8d6d0"
+
+cursor_bg = "#d8d6d0"
+cursor_fg = "#101012"
+cursor_border = "#d8d6d0"
+
+selection_bg = "#404040"
+selection_fg = "#d8d6d0"
+
+ansi = [
+  "#101012",
+  "#d0726a",
+  "#9aa890",
+  "#c8b86a",
+  "#8a9ab0",
+  "#b0a0b8",
+  "#80b8b4",
+  "#d8d6d0",
+]
+
+brights = [
+  "#62626a",
+  "#d0726a",
+  "#9aa890",
+  "#c8b86a",
+  "#8a9ab0",
+  "#b0a0b8",
+  "#80b8b4",
+  "#eeece6",
+]

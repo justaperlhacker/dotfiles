@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cyberpunk
+# Generated from Gogh's 'Cyberpunk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cyberpunk.yml
+
+[metadata]
+name = "Gogh Cyberpunk"
+author = "Murderlon (https://github.com/Murderlon/cyberpunk-iterm)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#332a57"
+foreground = "#e5e5e5"
+
+cursor_bg = "#21f6bc"
+cursor_fg = "#332a57"
+cursor_border = "#21f6bc"
+
+selection_bg = "#5e5779"
+selection_fg = "#e5e5e5"
+
+ansi = [
+  "#000000",
+  "#ff7092",
+  "#00fbac",
+  "#fffa6a",
+  "#00bfff",
+  "#df95ff",
+  "#86cbfe",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#ff8aa4",
+  "#21f6bc",
+  "#fff787",
+  "#1bccfd",
+  "#e6aefe",
+  "#99d6fc",
+  "#ffffff",
+]

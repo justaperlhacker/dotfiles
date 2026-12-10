@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pastelon De Amarillos Dark
+# Generated from Gogh's 'Pastelon De Amarillos Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pastelon%20De%20Amarillos%20Dark.yml
+
+[metadata]
+name = "Gogh Pastelon De Amarillos Dark"
+author = "Richard Martinez (https://sonofmartinus.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#180d18"
+foreground = "#ffe0a3"
+
+cursor_bg = "#ffe0a3"
+cursor_fg = "#180d18"
+cursor_border = "#ffe0a3"
+
+selection_bg = "#4f4039"
+selection_fg = "#ffe0a3"
+
+ansi = [
+  "#180d18",
+  "#d95361",
+  "#36aa72",
+  "#d8a93a",
+  "#4c84bd",
+  "#b765b0",
+  "#31a99e",
+  "#ffe0a3",
+]
+
+brights = [
+  "#a0747c",
+  "#ffd052",
+  "#3ed2c3",
+  "#43d98d",
+  "#e581dc",
+  "#ed7d51",
+  "#64abf4",
+  "#fff7e6",
+]

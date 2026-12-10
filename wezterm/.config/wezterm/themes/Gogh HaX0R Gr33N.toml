@@ -1,0 +1,41 @@
+# Color scheme: Gogh HaX0R Gr33N
+# Generated from Gogh's 'HaX0R Gr33N.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/HaX0R%20Gr33N.yml
+
+[metadata]
+name = "Gogh HaX0R Gr33N"
+author = "Pratik (https://github.com/pratikmullick)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#020f01"
+foreground = "#16b10e"
+
+cursor_bg = "#15d00d"
+cursor_fg = "#020f01"
+cursor_border = "#15d00d"
+
+selection_bg = "#073604"
+selection_fg = "#16b10e"
+
+ansi = [
+  "#001f0b",
+  "#15d00d",
+  "#15d00d",
+  "#15d00d",
+  "#15d00d",
+  "#15d00d",
+  "#15d00d",
+  "#fafafa",
+]
+
+brights = [
+  "#001510",
+  "#19e20e",
+  "#19e20e",
+  "#19e20e",
+  "#19e20e",
+  "#19e20e",
+  "#19e20e",
+  "#fefefe",
+]

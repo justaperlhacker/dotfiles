@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Dune Light
+# Generated from Gogh's 'Atelier Dune Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Dune%20Light.yml
+
+[metadata]
+name = "Gogh Atelier Dune Light"
+author = "Bram de Haan (http://atelierbramdehaan.nl)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fefbec"
+foreground = "#6e6b5e"
+
+cursor_bg = "#6e6b5e"
+cursor_fg = "#fefbec"
+cursor_border = "#6e6b5e"
+
+selection_bg = "#eae7d8"
+selection_fg = "#20201d"
+
+ansi = [
+  "#fefbec",
+  "#d73737",
+  "#60ac39",
+  "#ae9513",
+  "#6684e1",
+  "#b854d4",
+  "#1fad83",
+  "#6e6b5e",
+]
+
+brights = [
+  "#999580",
+  "#d73737",
+  "#60ac39",
+  "#ae9513",
+  "#6684e1",
+  "#b854d4",
+  "#1fad83",
+  "#20201d",
+]

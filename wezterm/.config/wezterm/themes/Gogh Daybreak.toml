@@ -1,0 +1,41 @@
+# Color scheme: Gogh Daybreak
+# Generated from Gogh's 'Daybreak.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Daybreak.yml
+
+[metadata]
+name = "Gogh Daybreak"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f3efe8"
+foreground = "#44413b"
+
+cursor_bg = "#a25327"
+cursor_fg = "#f3efe8"
+cursor_border = "#a25327"
+
+selection_bg = "#dad7d0"
+selection_fg = "#44413b"
+
+ansi = [
+  "#44413b",
+  "#af2817",
+  "#3c6a12",
+  "#795900",
+  "#186875",
+  "#754193",
+  "#006a62",
+  "#6e6b62",
+]
+
+brights = [
+  "#8c8579",
+  "#c03a27",
+  "#538625",
+  "#9a4c1f",
+  "#207887",
+  "#8552a3",
+  "#087a71",
+  "#2e2c27",
+]

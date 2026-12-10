@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kanso Pearl
+# Generated from Gogh's 'Kanso Pearl.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kanso%20Pearl.yml
+
+[metadata]
+name = "Gogh Kanso Pearl"
+author = "webhooked (https://github.com/webhooked)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2f1ef"
+foreground = "#22262d"
+
+cursor_bg = "#22262d"
+cursor_fg = "#f2f1ef"
+cursor_border = "#22262d"
+
+selection_bg = "#d5d5d4"
+selection_fg = "#22262d"
+
+ansi = [
+  "#22262d",
+  "#c84053",
+  "#6f894e",
+  "#77713f",
+  "#4d699b",
+  "#b35b79",
+  "#597b75",
+  "#545464",
+]
+
+brights = [
+  "#6d6f6e",
+  "#d7474b",
+  "#6e915f",
+  "#836f4a",
+  "#6693bf",
+  "#624c83",
+  "#5e857a",
+  "#43436c",
+]

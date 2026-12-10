@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dark Pastels
+# Generated from Gogh's 'Dark Pastels.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dark%20Pastels.yml
+
+[metadata]
+name = "Gogh Dark Pastels"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c2c2c"
+foreground = "#dcdccc"
+
+cursor_bg = "#dcdccc"
+cursor_fg = "#2c2c2c"
+cursor_border = "#dcdccc"
+
+selection_bg = "#565652"
+selection_fg = "#dcdccc"
+
+ansi = [
+  "#3f3f3f",
+  "#705050",
+  "#60b48a",
+  "#dfaf8f",
+  "#9ab8d7",
+  "#dc8cc3",
+  "#8cd0d3",
+  "#dcdccc",
+]
+
+brights = [
+  "#709080",
+  "#dca3a3",
+  "#72d5a3",
+  "#f0dfaf",
+  "#94bff3",
+  "#ec93d3",
+  "#93e0e3",
+  "#ffffff",
+]

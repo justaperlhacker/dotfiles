@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Winter
+# Generated from Gogh's 'Tempus Winter.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Winter.yml
+
+[metadata]
+name = "Gogh Tempus Winter"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202427"
+foreground = "#8da3b8"
+
+cursor_bg = "#8da3b8"
+cursor_fg = "#202427"
+cursor_border = "#8da3b8"
+
+selection_bg = "#3a424a"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#202427",
+  "#ed6e5a",
+  "#4aa920",
+  "#9a9921",
+  "#7b91df",
+  "#d17e80",
+  "#4fa394",
+  "#91959b",
+]
+
+brights = [
+  "#2a2e38",
+  "#de7b28",
+  "#00ab5f",
+  "#af9155",
+  "#329fcb",
+  "#ca77c5",
+  "#1ba6a4",
+  "#8da3b8",
+]

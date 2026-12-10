@@ -1,0 +1,41 @@
+# Color scheme: Gogh Halcyon
+# Generated from Gogh's 'Halcyon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Halcyon.yml
+
+[metadata]
+name = "Gogh Halcyon"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171c28"
+foreground = "#d7dce2"
+
+cursor_bg = "#d7dce2"
+cursor_fg = "#171c28"
+cursor_border = "#d7dce2"
+
+selection_bg = "#454a55"
+selection_fg = "#d7dce2"
+
+ansi = [
+  "#1d2433",
+  "#ef6b73",
+  "#bae67e",
+  "#ffd580",
+  "#6679a4",
+  "#c3a6ff",
+  "#5ccfe6",
+  "#d7dce2",
+]
+
+brights = [
+  "#1d2433",
+  "#ef6b73",
+  "#bae67e",
+  "#ffd580",
+  "#6679a4",
+  "#c3a6ff",
+  "#5ccfe6",
+  "#d7dce2",
+]

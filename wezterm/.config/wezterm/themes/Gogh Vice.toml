@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vice
+# Generated from Gogh's 'Vice.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vice.yml
+
+[metadata]
+name = "Gogh Vice"
+author = "Thomas Leon Highbaugh thighbaugh@zoho.com"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#17191e"
+foreground = "#8b9cbe"
+
+cursor_bg = "#8b9cbe"
+cursor_fg = "#17191e"
+cursor_border = "#8b9cbe"
+
+selection_bg = "#333844"
+selection_fg = "#f4f4f7"
+
+ansi = [
+  "#17191e",
+  "#ff29a8",
+  "#0badff",
+  "#f0ffaa",
+  "#00eaff",
+  "#00f6d9",
+  "#8265ff",
+  "#8b9cbe",
+]
+
+brights = [
+  "#383a47",
+  "#ff29a8",
+  "#0badff",
+  "#f0ffaa",
+  "#00eaff",
+  "#00f6d9",
+  "#8265ff",
+  "#f4f4f7",
+]

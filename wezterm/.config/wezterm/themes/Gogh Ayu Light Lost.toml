@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ayu Light Lost
+# Generated from Gogh's 'Ayu Light Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ayu%20Light%20Lost.yml
+
+[metadata]
+name = "Gogh Ayu Light Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafafa"
+foreground = "#575f66"
+
+cursor_bg = "#ff9940"
+cursor_fg = "#000000"
+cursor_border = "#ff9940"
+
+selection_bg = "#e3e4e5"
+selection_fg = "#575f66"
+
+ansi = [
+  "#575f66",
+  "#f51818",
+  "#86b300",
+  "#f2ae49",
+  "#399ee6",
+  "#a37acc",
+  "#4cbf99",
+  "#fafafa",
+]
+
+brights = [
+  "#8a9199",
+  "#f51818",
+  "#86b300",
+  "#f2ae49",
+  "#399ee6",
+  "#a37acc",
+  "#4cbf99",
+  "#fafafa",
+]

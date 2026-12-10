@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Voltage
+# Generated from Gogh's 'SeedFlip Voltage.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Voltage.yml
+
+[metadata]
+name = "Gogh SeedFlip Voltage"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0a0a0a"
+foreground = "#f0f0f0"
+
+cursor_bg = "#a6ff00"
+cursor_fg = "#0a0a0a"
+cursor_border = "#a6ff00"
+
+selection_bg = "#414141"
+selection_fg = "#f0f0f0"
+
+ansi = [
+  "#050505",
+  "#f04242",
+  "#42f07c",
+  "#f0d342",
+  "#428bf0",
+  "#f042f0",
+  "#42f0f0",
+  "#fdfdfd",
+]
+
+brights = [
+  "#3d3d3d",
+  "#f58989",
+  "#89f5ad",
+  "#f5e389",
+  "#89b6f5",
+  "#f589f5",
+  "#89f5f5",
+  "#ffffff",
+]

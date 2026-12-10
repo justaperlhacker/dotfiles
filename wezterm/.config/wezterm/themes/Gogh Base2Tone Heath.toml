@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Heath
+# Generated from Gogh's 'Base2Tone Heath.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Heath.yml
+
+[metadata]
+name = "Gogh Base2Tone Heath"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222022"
+foreground = "#9e999f"
+
+cursor_bg = "#995900"
+cursor_fg = "#fdebff"
+cursor_border = "#995900"
+
+selection_bg = "#403d40"
+selection_fg = "#fdebff"
+
+ansi = [
+  "#222022",
+  "#8f6c93",
+  "#cc8c33",
+  "#ffd599",
+  "#9a819c",
+  "#cc8c33",
+  "#cb79d2",
+  "#9e999f",
+]
+
+brights = [
+  "#635f63",
+  "#d9b98c",
+  "#2f2d2f",
+  "#575158",
+  "#6f6b70",
+  "#eaa8f0",
+  "#c38022",
+  "#fdebff",
+]

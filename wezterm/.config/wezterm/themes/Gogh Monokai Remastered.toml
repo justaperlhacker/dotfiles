@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Remastered
+# Generated from Gogh's 'Monokai Remastered.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Remastered.yml
+
+[metadata]
+name = "Gogh Monokai Remastered"
+author = "Monokai (https://monokai.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0c0c0c"
+foreground = "#d9d9d9"
+
+cursor_bg = "#fc971f"
+cursor_fg = "#0c0c0c"
+cursor_border = "#fc971f"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#d9d9d9"
+
+ansi = [
+  "#1a1a1a",
+  "#f4005f",
+  "#98e024",
+  "#fd971f",
+  "#9d65ff",
+  "#f4005f",
+  "#58d1eb",
+  "#c4c5b5",
+]
+
+brights = [
+  "#625e4c",
+  "#f4005f",
+  "#98e024",
+  "#e0d561",
+  "#9d65ff",
+  "#f4005f",
+  "#58d1eb",
+  "#f6f6ef",
+]

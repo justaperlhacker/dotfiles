@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neobones Light
+# Generated from Gogh's 'Neobones Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neobones%20Light.yml
+
+[metadata]
+name = "Gogh Neobones Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e5ede6"
+foreground = "#202e18"
+
+cursor_bg = "#202e18"
+cursor_fg = "#e5ede6"
+cursor_border = "#202e18"
+
+selection_bg = "#c9d2c9"
+selection_fg = "#202e18"
+
+ansi = [
+  "#e5ede6",
+  "#a8334c",
+  "#567a30",
+  "#944927",
+  "#286486",
+  "#88507d",
+  "#3b8992",
+  "#202e18",
+]
+
+brights = [
+  "#b3c6b6",
+  "#94253e",
+  "#3f5a22",
+  "#803d1c",
+  "#1d5573",
+  "#7b3b70",
+  "#2b747c",
+  "#415934",
+]

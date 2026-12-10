@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Totus
+# Generated from Gogh's 'Tempus Totus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Totus.yml
+
+[metadata]
+name = "Gogh Tempus Totus"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#4a484d"
+
+cursor_bg = "#4a484d"
+cursor_fg = "#ffffff"
+cursor_border = "#4a484d"
+
+selection_bg = "#e6e5e6"
+selection_fg = "#4a484d"
+
+ansi = [
+  "#4a484d",
+  "#a50000",
+  "#005d26",
+  "#714700",
+  "#1d3ccf",
+  "#88267a",
+  "#185570",
+  "#efefef",
+]
+
+brights = [
+  "#5e4b4f",
+  "#992030",
+  "#4a5500",
+  "#8a3600",
+  "#2d45b0",
+  "#700dc9",
+  "#005289",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Flat Remix
+# Generated from Gogh's 'Flat Remix.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Flat%20Remix.yml
+
+[metadata]
+name = "Gogh Flat Remix"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#272a34"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#272a34"
+cursor_border = "#ffffff"
+
+selection_bg = "#5b5d65"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#1f2229",
+  "#d41919",
+  "#5ebdab",
+  "#fea44c",
+  "#367bf0",
+  "#bf2e5d",
+  "#49aee6",
+  "#e6e6e6",
+]
+
+brights = [
+  "#8c42ab",
+  "#ec0101",
+  "#47d4b9",
+  "#ff8a18",
+  "#277fff",
+  "#d71655",
+  "#05a1f7",
+  "#ffffff",
+]

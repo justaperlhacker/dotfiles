@@ -1,0 +1,41 @@
+# Color scheme: Gogh Squintless
+# Generated from Gogh's 'Squintless.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Squintless.yml
+
+[metadata]
+name = "Gogh Squintless"
+author = "Sameer Zahir (https://github.com/sameerzahir97-cloud)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2e5bc"
+foreground = "#3c3836"
+
+cursor_bg = "#282828"
+cursor_fg = "#f2e5bc"
+cursor_border = "#282828"
+
+selection_bg = "#d9cda9"
+selection_fg = "#3c3836"
+
+ansi = [
+  "#f2e5bc",
+  "#9d0006",
+  "#79740e",
+  "#b57614",
+  "#076678",
+  "#8f3f71",
+  "#427b58",
+  "#7c6f64",
+]
+
+brights = [
+  "#928374",
+  "#9d0006",
+  "#79740e",
+  "#b57614",
+  "#076678",
+  "#8f3f71",
+  "#427b58",
+  "#3c3836",
+]

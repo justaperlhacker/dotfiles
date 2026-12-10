@@ -1,0 +1,41 @@
+# Color scheme: Gogh Retrowave Dark
+# Generated from Gogh's 'Retrowave Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Retrowave%20Dark.yml
+
+[metadata]
+name = "Gogh Retrowave Dark"
+author = "BrokenSideViewMirror (https://github.com/BrokenSideViewMirror)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#5c4b51"
+foreground = "#f3b562"
+
+cursor_bg = "#f3b562"
+cursor_fg = "#000000"
+cursor_border = "#f3b562"
+
+selection_bg = "#806455"
+selection_fg = "#fcf8de"
+
+ansi = [
+  "#7c676f",
+  "#f06060",
+  "#a5d164",
+  "#f3b562",
+  "#6a9fd8",
+  "#ed80b1",
+  "#8cbeb2",
+  "#f2ebbf",
+]
+
+brights = [
+  "#967e86",
+  "#fc8f8f",
+  "#c1ef7c",
+  "#fcd29c",
+  "#89bdf4",
+  "#fcabd0",
+  "#aee2d6",
+  "#fcf8de",
+]

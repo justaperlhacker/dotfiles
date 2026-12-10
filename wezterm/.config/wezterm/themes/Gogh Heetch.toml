@@ -1,0 +1,41 @@
+# Color scheme: Gogh Heetch
+# Generated from Gogh's 'Heetch.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Heetch.yml
+
+[metadata]
+name = "Gogh Heetch"
+author = "Geoffrey Teale (tealeg@gmail.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#190134"
+foreground = "#bdb6c5"
+
+cursor_bg = "#bdb6c5"
+cursor_fg = "#190134"
+cursor_border = "#bdb6c5"
+
+selection_bg = "#402c57"
+selection_fg = "#bdb6c5"
+
+ansi = [
+  "#190134",
+  "#27d9d5",
+  "#c33678",
+  "#8f6c97",
+  "#bd0152",
+  "#82034c",
+  "#f80059",
+  "#bdb6c5",
+]
+
+brights = [
+  "#7b6d8b",
+  "#27d9d5",
+  "#c33678",
+  "#8f6c97",
+  "#bd0152",
+  "#82034c",
+  "#f80059",
+  "#feffff",
+]

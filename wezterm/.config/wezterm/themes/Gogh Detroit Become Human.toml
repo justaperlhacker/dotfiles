@@ -1,0 +1,41 @@
+# Color scheme: Gogh Detroit Become Human
+# Generated from Gogh's 'Detroit Become Human.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Detroit%20Become%20Human.yml
+
+[metadata]
+name = "Gogh Detroit Become Human"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a18"
+foreground = "#6ae4f1"
+
+cursor_bg = "#6ae4f1"
+cursor_fg = "#1a1a18"
+cursor_border = "#6ae4f1"
+
+selection_bg = "#2d4a4c"
+selection_fg = "#6ae4f1"
+
+ansi = [
+  "#928c80",
+  "#dd563e",
+  "#78e05e",
+  "#f9ff4c",
+  "#78d6f2",
+  "#565bbc",
+  "#bce5d2",
+  "#ffffff",
+]
+
+brights = [
+  "#a0a0a0",
+  "#df806e",
+  "#b9e293",
+  "#e2d07a",
+  "#6dddf1",
+  "#6369db",
+  "#90e6bf",
+  "#fbfcff",
+]

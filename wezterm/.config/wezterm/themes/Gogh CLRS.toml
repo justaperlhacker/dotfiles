@@ -1,0 +1,41 @@
+# Color scheme: Gogh CLRS
+# Generated from Gogh's 'CLRS.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/CLRS.yml
+
+[metadata]
+name = "Gogh CLRS"
+author = "jasonlong (https://github.com/jasonlong/iterm-clrs)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#262626"
+
+cursor_bg = "#6fd3fc"
+cursor_fg = "#000000"
+cursor_border = "#6fd3fc"
+
+selection_bg = "#e1e1e1"
+selection_fg = "#262626"
+
+ansi = [
+  "#000000",
+  "#f8282a",
+  "#328a5d",
+  "#fa701d",
+  "#135cd0",
+  "#9f00bd",
+  "#33c3c1",
+  "#b3b3b3",
+]
+
+brights = [
+  "#555753",
+  "#fb0416",
+  "#2cc631",
+  "#fdd727",
+  "#1670ff",
+  "#e900b0",
+  "#3ad5ce",
+  "#eeeeec",
+]

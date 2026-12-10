@@ -1,0 +1,41 @@
+# Color scheme: Gogh base16-icy
+# Generated from Gogh's 'base16-icy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/base16-icy.yml
+
+[metadata]
+name = "Gogh base16-icy"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#021012"
+foreground = "#095b67"
+
+cursor_bg = "#16c2d9"
+cursor_fg = "#021012"
+cursor_border = "#16c2d9"
+
+selection_bg = "#042226"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#021012",
+  "#16c2d9",
+  "#4dd0e1",
+  "#80deea",
+  "#00bcd4",
+  "#00adc1",
+  "#26c6d6",
+  "#095b67",
+]
+
+brights = [
+  "#052e34",
+  "#b3ebf2",
+  "#4dd0e1",
+  "#80deea",
+  "#00bcd4",
+  "#00adc1",
+  "#26c6d6",
+  "#0c7c7c",
+]

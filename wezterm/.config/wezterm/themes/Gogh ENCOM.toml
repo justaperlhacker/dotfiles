@@ -1,0 +1,41 @@
+# Color scheme: Gogh ENCOM
+# Generated from Gogh's 'ENCOM.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/ENCOM.yml
+
+[metadata]
+name = "Gogh ENCOM"
+author = "Josh Braun (http://wideaperture.net)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#00a595"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#000000"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#002824"
+selection_fg = "#00a595"
+
+ansi = [
+  "#000000",
+  "#9f0000",
+  "#008b00",
+  "#ffd000",
+  "#0081ff",
+  "#bc00ca",
+  "#008b8b",
+  "#bbbbbb",
+]
+
+brights = [
+  "#555555",
+  "#ff0000",
+  "#00ee00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00cdcd",
+  "#ffffff",
+]

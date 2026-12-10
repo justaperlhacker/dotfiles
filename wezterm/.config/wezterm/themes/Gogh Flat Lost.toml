@@ -1,0 +1,41 @@
+# Color scheme: Gogh Flat Lost
+# Generated from Gogh's 'Flat Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Flat%20Lost.yml
+
+[metadata]
+name = "Gogh Flat Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f2d3a"
+foreground = "#1abc9c"
+
+cursor_bg = "#1abc9c"
+cursor_fg = "#1f2d3a"
+cursor_border = "#1abc9c"
+
+selection_bg = "#1e4f52"
+selection_fg = "#bdc3c7"
+
+ansi = [
+  "#2c3e50",
+  "#c0392b",
+  "#27ae60",
+  "#f39c12",
+  "#2980b9",
+  "#8e44ad",
+  "#16a085",
+  "#bdc3c7",
+]
+
+brights = [
+  "#34495e",
+  "#e74c3c",
+  "#2ecc71",
+  "#f1c40f",
+  "#3498db",
+  "#9b59b6",
+  "#2aa198",
+  "#ecf0f1",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Alacritty 0 12
+# Generated from Gogh's 'Alacritty 0 12.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Alacritty%200%2012.yml
+
+[metadata]
+name = "Gogh Alacritty 0 12"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1f21"
+foreground = "#c5c8c6"
+
+cursor_bg = "#c5c8c6"
+cursor_fg = "#1d1f21"
+cursor_border = "#c5c8c6"
+
+selection_bg = "#454849"
+selection_fg = "#c5c8c6"
+
+ansi = [
+  "#1d1f21",
+  "#cc6666",
+  "#b5bd68",
+  "#f0c674",
+  "#81a2be",
+  "#b294bb",
+  "#8abeb7",
+  "#c5c8c6",
+]
+
+brights = [
+  "#666666",
+  "#d54e53",
+  "#b9ca4a",
+  "#e7c547",
+  "#7aa6da",
+  "#c397d8",
+  "#70c0b1",
+  "#eaeaea",
+]

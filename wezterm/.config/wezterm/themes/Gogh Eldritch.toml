@@ -1,0 +1,41 @@
+# Color scheme: Gogh Eldritch
+# Generated from Gogh's 'Eldritch.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Eldritch.yml
+
+[metadata]
+name = "Gogh Eldritch"
+author = "Eldritch Theme (https://github.com/eldritch-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212337"
+foreground = "#ebfafa"
+
+cursor_bg = "#ebfafa"
+cursor_fg = "#212337"
+cursor_border = "#ebfafa"
+
+selection_bg = "#515766"
+selection_fg = "#ebfafa"
+
+ansi = [
+  "#212337",
+  "#f16c75",
+  "#37f499",
+  "#f1fc79",
+  "#39ddfd",
+  "#a48cf2",
+  "#04d1f9",
+  "#ebfafa",
+]
+
+brights = [
+  "#7081d0",
+  "#f89a9d",
+  "#6fffc1",
+  "#f9e9a1",
+  "#7ae9ff",
+  "#d4b3ff",
+  "#6ce9ff",
+  "#ffffff",
+]

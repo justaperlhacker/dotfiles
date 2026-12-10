@@ -1,0 +1,41 @@
+# Color scheme: Gogh Teerb
+# Generated from Gogh's 'Teerb.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Teerb.yml
+
+[metadata]
+name = "Gogh Teerb"
+author = "Teerb (https://gist.github.com/teerb/1360453)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262626"
+foreground = "#d0d0d0"
+
+cursor_bg = "#e4c9af"
+cursor_fg = "#262626"
+cursor_border = "#e4c9af"
+
+selection_bg = "#4f4f4f"
+selection_fg = "#d0d0d0"
+
+ansi = [
+  "#1c1c1c",
+  "#d68686",
+  "#aed686",
+  "#d7af87",
+  "#86aed6",
+  "#d6aed6",
+  "#8adbb4",
+  "#d0d0d0",
+]
+
+brights = [
+  "#1c1c1c",
+  "#d68686",
+  "#aed686",
+  "#e4c9af",
+  "#86aed6",
+  "#d6aed6",
+  "#b1e7dd",
+  "#efefef",
+]

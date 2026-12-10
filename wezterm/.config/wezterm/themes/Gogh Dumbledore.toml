@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dumbledore
+# Generated from Gogh's 'Dumbledore.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dumbledore.yml
+
+[metadata]
+name = "Gogh Dumbledore"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#422553"
+foreground = "#c4c8c5"
+
+cursor_bg = "#c4c8c5"
+cursor_fg = "#422553"
+cursor_border = "#c4c8c5"
+
+selection_bg = "#614c6e"
+selection_fg = "#c9c9c9"
+
+ansi = [
+  "#2b283d",
+  "#ae0000",
+  "#3e7c54",
+  "#f0c75e",
+  "#415baf",
+  "#9445ae",
+  "#008aff",
+  "#850000",
+]
+
+brights = [
+  "#413e53",
+  "#d3a624",
+  "#aaaaaa",
+  "#716254",
+  "#946a2c",
+  "#b294ba",
+  "#25de50",
+  "#c9c9c9",
+]

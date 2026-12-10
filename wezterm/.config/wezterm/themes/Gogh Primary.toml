@@ -1,0 +1,41 @@
+# Color scheme: Gogh Primary
+# Generated from Gogh's 'Primary.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Primary.yml
+
+[metadata]
+name = "Gogh Primary"
+author = "jayanthkoushik (https://github.com/jayanthkoushik)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#ffffff"
+cursor_border = "#000000"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#db4437",
+  "#0f9d58",
+  "#f4b400",
+  "#4285f4",
+  "#db4437",
+  "#4285f4",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#db4437",
+  "#0f9d58",
+  "#f4b400",
+  "#4285f4",
+  "#4285f4",
+  "#0f9d58",
+  "#ffffff",
+]

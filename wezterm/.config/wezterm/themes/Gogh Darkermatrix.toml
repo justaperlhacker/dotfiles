@@ -1,0 +1,41 @@
+# Color scheme: Gogh Darkermatrix
+# Generated from Gogh's 'Darkermatrix.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Darkermatrix.yml
+
+[metadata]
+name = "Gogh Darkermatrix"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#070c0e"
+foreground = "#28380d"
+
+cursor_bg = "#373a26"
+cursor_fg = "#ffffff"
+cursor_border = "#373a26"
+
+selection_bg = "#0f170e"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#091013",
+  "#002e18",
+  "#6fa64c",
+  "#595900",
+  "#00cb6b",
+  "#412a4d",
+  "#125459",
+  "#002e19",
+]
+
+brights = [
+  "#333333",
+  "#00381d",
+  "#90d762",
+  "#e2e500",
+  "#00ff87",
+  "#412a4d",
+  "#176c73",
+  "#00381e",
+]

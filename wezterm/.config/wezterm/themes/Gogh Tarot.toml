@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tarot
+# Generated from Gogh's 'Tarot.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tarot.yml
+
+[metadata]
+name = "Gogh Tarot"
+author = "ed (https://codeberg.org/ed)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e091d"
+foreground = "#aa556f"
+
+cursor_bg = "#aa556f"
+cursor_fg = "#ffffff"
+cursor_border = "#aa556f"
+
+selection_bg = "#331b31"
+selection_fg = "#dc8f7c"
+
+ansi = [
+  "#0e091d",
+  "#c53253",
+  "#a68e5a",
+  "#ff6565",
+  "#6e6080",
+  "#a45782",
+  "#8c9785",
+  "#aa556f",
+]
+
+brights = [
+  "#74316b",
+  "#c53253",
+  "#a68e5a",
+  "#ff6565",
+  "#6e6080",
+  "#a45782",
+  "#8c9785",
+  "#dc8f7c",
+]

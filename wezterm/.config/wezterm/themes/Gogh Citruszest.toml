@@ -1,0 +1,41 @@
+# Color scheme: Gogh Citruszest
+# Generated from Gogh's 'Citruszest.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Citruszest.yml
+
+[metadata]
+name = "Gogh Citruszest"
+author = "zootedb0t (https://github.com/zootedb0t)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#bfbfbf"
+
+cursor_bg = "#666666"
+cursor_fg = "#f9f9f9"
+cursor_border = "#666666"
+
+selection_bg = "#3c3c3c"
+selection_fg = "#bfbfbf"
+
+ansi = [
+  "#404040",
+  "#ff5454",
+  "#00cc7a",
+  "#ffd400",
+  "#00bfff",
+  "#ff90fe",
+  "#48d1cc",
+  "#bfbfbf",
+]
+
+brights = [
+  "#808080",
+  "#ff1a75",
+  "#1affa3",
+  "#ffff00",
+  "#33cfff",
+  "#ffb2fe",
+  "#00fff2",
+  "#f9f9f9",
+]

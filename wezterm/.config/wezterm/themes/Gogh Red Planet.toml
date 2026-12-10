@@ -1,0 +1,41 @@
+# Color scheme: Gogh Red Planet
+# Generated from Gogh's 'Red Planet.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Red%20Planet.yml
+
+[metadata]
+name = "Gogh Red Planet"
+author = "ibrokemypie (https://github.com/ibrokemypie)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222222"
+foreground = "#c2b790"
+
+cursor_bg = "#c2b790"
+cursor_fg = "#222222"
+cursor_border = "#c2b790"
+
+selection_bg = "#48463c"
+selection_fg = "#c2b790"
+
+ansi = [
+  "#202020",
+  "#8c3432",
+  "#728271",
+  "#e8bf6a",
+  "#69819e",
+  "#896492",
+  "#5b8390",
+  "#b9aa99",
+]
+
+brights = [
+  "#676767",
+  "#b55242",
+  "#869985",
+  "#ebeb91",
+  "#60827e",
+  "#de4974",
+  "#38add8",
+  "#d6bfb8",
+]

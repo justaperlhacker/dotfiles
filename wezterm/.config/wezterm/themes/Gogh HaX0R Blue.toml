@@ -1,0 +1,41 @@
+# Color scheme: Gogh HaX0R Blue
+# Generated from Gogh's 'HaX0R Blue.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/HaX0R%20Blue.yml
+
+[metadata]
+name = "Gogh HaX0R Blue"
+author = "Pratik (https://github.com/pratikmullick)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#010515"
+foreground = "#11b7ff"
+
+cursor_bg = "#10b6ff"
+cursor_fg = "#010515"
+cursor_border = "#10b6ff"
+
+selection_bg = "#05304d"
+selection_fg = "#11b7ff"
+
+ansi = [
+  "#010921",
+  "#10b6ff",
+  "#10b6ff",
+  "#10b6ff",
+  "#10b6ff",
+  "#10b6ff",
+  "#10b6ff",
+  "#fafafa",
+]
+
+brights = [
+  "#080117",
+  "#00b3f7",
+  "#00b3f7",
+  "#00b3f7",
+  "#00b3f7",
+  "#00b3f7",
+  "#00b3f7",
+  "#fefefe",
+]

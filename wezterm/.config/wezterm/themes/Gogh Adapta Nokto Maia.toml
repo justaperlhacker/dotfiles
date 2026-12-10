@@ -1,0 +1,41 @@
+# Color scheme: Gogh Adapta Nokto Maia
+# Generated from Gogh's 'Adapta Nokto Maia.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Adapta%20Nokto%20Maia.yml
+
+[metadata]
+name = "Gogh Adapta Nokto Maia"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222d31"
+foreground = "#d8d8d8"
+
+cursor_bg = "#d8d8d8"
+cursor_fg = "#222d31"
+cursor_border = "#d8d8d8"
+
+selection_bg = "#4e5659"
+selection_fg = "#d8d8d8"
+
+ansi = [
+  "#222d31",
+  "#ab4642",
+  "#7e807e",
+  "#f7ca88",
+  "#7cafc2",
+  "#ba8baf",
+  "#1abb9b",
+  "#d8d8d8",
+]
+
+brights = [
+  "#585858",
+  "#ab4642",
+  "#8d8f8d",
+  "#f7ca88",
+  "#7cafc2",
+  "#ba8baf",
+  "#1abb9b",
+  "#f8f8f8",
+]

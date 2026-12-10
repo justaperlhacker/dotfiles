@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aurora
+# Generated from Gogh's 'Aurora.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aurora.yml
+
+[metadata]
+name = "Gogh Aurora"
+author = "fcsmJS (https://github.com/fcsmJS/iTerm2-Color-Schemes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#23262e"
+foreground = "#ffca28"
+
+cursor_bg = "#ee5d43"
+cursor_fg = "#23262e"
+cursor_border = "#ee5d43"
+
+selection_bg = "#584d2d"
+selection_fg = "#ffca28"
+
+ansi = [
+  "#23262e",
+  "#f0266f",
+  "#8fd46d",
+  "#ffe66d",
+  "#0321d7",
+  "#ee5d43",
+  "#03d6b8",
+  "#c74ded",
+]
+
+brights = [
+  "#292e38",
+  "#f92672",
+  "#8fd46d",
+  "#ffe66d",
+  "#03d6b8",
+  "#ee5d43",
+  "#03d6b8",
+  "#c74ded",
+]

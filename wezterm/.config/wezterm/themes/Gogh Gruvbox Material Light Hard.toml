@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gruvbox Material Light Hard
+# Generated from Gogh's 'Gruvbox Material Light Hard.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gruvbox%20Material%20Light%20Hard.yml
+
+[metadata]
+name = "Gogh Gruvbox Material Light Hard"
+author = "Mayush Kumar, sainnhe (https://github.com/MayushKumar)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f9f5d7"
+foreground = "#654735"
+
+cursor_bg = "#654735"
+cursor_fg = "#f9f5d7"
+cursor_border = "#654735"
+
+selection_bg = "#e4ddc0"
+selection_fg = "#654735"
+
+ansi = [
+  "#f9f5d7",
+  "#c14a4a",
+  "#6c782e",
+  "#b47109",
+  "#45707a",
+  "#945e80",
+  "#4c7a5d",
+  "#654735",
+]
+
+brights = [
+  "#a89984",
+  "#c14a4a",
+  "#6c782e",
+  "#b47109",
+  "#45707a",
+  "#945e80",
+  "#4c7a5d",
+  "#282828",
+]

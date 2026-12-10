@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atlas
+# Generated from Gogh's 'Atlas.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atlas.yml
+
+[metadata]
+name = "Gogh Atlas"
+author = "Alex Lende (https://ajlende.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002635"
+foreground = "#a1a19a"
+
+cursor_bg = "#a1a19a"
+cursor_fg = "#002635"
+cursor_border = "#a1a19a"
+
+selection_bg = "#27444d"
+selection_fg = "#fafaf8"
+
+ansi = [
+  "#002635",
+  "#ff5a67",
+  "#7fc06e",
+  "#ffcc1b",
+  "#14747e",
+  "#9a70a4",
+  "#5dd7b9",
+  "#a1a19a",
+]
+
+brights = [
+  "#6c8b91",
+  "#ff5a67",
+  "#7fc06e",
+  "#ffcc1b",
+  "#14747e",
+  "#9a70a4",
+  "#5dd7b9",
+  "#fafaf8",
+]

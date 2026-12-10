@@ -1,0 +1,41 @@
+# Color scheme: Gogh Summer Pop
+# Generated from Gogh's 'Summer Pop.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Summer%20Pop.yml
+
+[metadata]
+name = "Gogh Summer Pop"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#272822"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#272822"
+cursor_border = "#ffffff"
+
+selection_bg = "#5b5c57"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#666666",
+  "#ff1e8e",
+  "#8eff1e",
+  "#fffb00",
+  "#1e8eff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]
+
+brights = [
+  "#666666",
+  "#ff1e8e",
+  "#8eff1e",
+  "#fffb00",
+  "#1e8eff",
+  "#e500e5",
+  "#00e5e5",
+  "#e5e5e5",
+]

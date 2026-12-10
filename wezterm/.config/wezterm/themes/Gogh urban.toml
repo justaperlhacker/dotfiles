@@ -1,0 +1,41 @@
+# Color scheme: Gogh urban
+# Generated from Gogh's 'urban.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/urban.yml
+
+[metadata]
+name = "Gogh urban"
+author = "dkeg (https://github.com/dkeg/crayolo)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#302e38"
+foreground = "#bca89c"
+
+cursor_bg = "#bca89c"
+cursor_fg = "#302e38"
+cursor_border = "#bca89c"
+
+selection_bg = "#524b50"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#32303a",
+  "#7e444f",
+  "#7a9256",
+  "#a78560",
+  "#5f5770",
+  "#704156",
+  "#534856",
+  "#bca89c",
+]
+
+brights = [
+  "#4e4b57",
+  "#7e444f",
+  "#7a9256",
+  "#a78560",
+  "#5f5770",
+  "#704156",
+  "#534856",
+  "#bca89c",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Japanesque
+# Generated from Gogh's 'Japanesque.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Japanesque.yml
+
+[metadata]
+name = "Gogh Japanesque"
+author = "aereal (https://github.com/aereal/dotfiles/blob/master/colors/Japanesque/Japanesque.itermcolors)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e1e1e"
+foreground = "#f7f6ec"
+
+cursor_bg = "#edcf4f"
+cursor_fg = "#1e1e1e"
+cursor_border = "#edcf4f"
+
+selection_bg = "#52524f"
+selection_fg = "#f7f6ec"
+
+ansi = [
+  "#343935",
+  "#cf3f61",
+  "#7bb75b",
+  "#e9b32a",
+  "#4c9ad4",
+  "#a57fc4",
+  "#389aad",
+  "#fafaf6",
+]
+
+brights = [
+  "#595b59",
+  "#d18fa6",
+  "#767f2c",
+  "#78592f",
+  "#135979",
+  "#604291",
+  "#76bbca",
+  "#b2b5ae",
+]

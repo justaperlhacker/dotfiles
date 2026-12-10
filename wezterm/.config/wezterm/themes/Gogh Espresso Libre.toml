@@ -1,0 +1,41 @@
+# Color scheme: Gogh Espresso Libre
+# Generated from Gogh's 'Espresso Libre.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Espresso%20Libre.yml
+
+[metadata]
+name = "Gogh Espresso Libre"
+author = "jurgemaister (https://github.com/jurgemaister/Espresso-Libre)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a211c"
+foreground = "#b8a898"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#2a211c"
+cursor_border = "#ffffff"
+
+selection_bg = "#4c413a"
+selection_fg = "#d3d7cf"
+
+ansi = [
+  "#000000",
+  "#cc0000",
+  "#1a921c",
+  "#f0e53a",
+  "#0066ff",
+  "#c5656b",
+  "#06989a",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#ef2929",
+  "#9aff87",
+  "#fffb5c",
+  "#43a8ed",
+  "#ff818a",
+  "#34e2e2",
+  "#eeeeec",
+]

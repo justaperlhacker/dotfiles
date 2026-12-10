@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dainty Dark
+# Generated from Gogh's 'Dainty Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dainty%20Dark.yml
+
+[metadata]
+name = "Gogh Dainty Dark"
+author = "Anshul Singh Chauhan (https://github.com/anshul-exe)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#011423"
+foreground = "#cbe0f0"
+
+cursor_bg = "#cbe0f0"
+cursor_fg = "#011423"
+cursor_border = "#cbe0f0"
+
+selection_bg = "#314554"
+selection_fg = "#cbe0f0"
+
+ansi = [
+  "#214969",
+  "#e52e2e",
+  "#44ffb1",
+  "#ffe073",
+  "#0fc5ed",
+  "#a277ff",
+  "#24eaf7",
+  "#24eaf7",
+]
+
+brights = [
+  "#214969",
+  "#e52e2e",
+  "#44ffb1",
+  "#ffe073",
+  "#a277ff",
+  "#a277ff",
+  "#24eaf7",
+  "#24eaf7",
+]

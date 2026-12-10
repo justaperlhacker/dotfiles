@@ -1,0 +1,41 @@
+# Color scheme: Gogh Taerminal
+# Generated from Gogh's 'Taerminal.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Taerminal.yml
+
+[metadata]
+name = "Gogh Taerminal"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#26282a"
+foreground = "#f0f0f0"
+
+cursor_bg = "#f0f0f0"
+cursor_fg = "#26282a"
+cursor_border = "#f0f0f0"
+
+selection_bg = "#56585a"
+selection_fg = "#f0f0f0"
+
+ansi = [
+  "#26282a",
+  "#ff8878",
+  "#b4fb73",
+  "#fffcb7",
+  "#8bbce5",
+  "#ffb2fe",
+  "#a2e1f8",
+  "#f1f1f1",
+]
+
+brights = [
+  "#6f6f6f",
+  "#fe978b",
+  "#d6fcba",
+  "#fffed5",
+  "#c2e3ff",
+  "#ffc6ff",
+  "#c0e9f8",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Night
+# Generated from Gogh's 'Tempus Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Night.yml
+
+[metadata]
+name = "Gogh Tempus Night"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a1a"
+foreground = "#e0e0e0"
+
+cursor_bg = "#e0e0e0"
+cursor_fg = "#1a1a1a"
+cursor_border = "#e0e0e0"
+
+selection_bg = "#4a4a4a"
+selection_fg = "#e0e0e0"
+
+ansi = [
+  "#1a1a1a",
+  "#ff929f",
+  "#5fc940",
+  "#c5b300",
+  "#5fb8ff",
+  "#ef91df",
+  "#1dc5c3",
+  "#c4bdaf",
+]
+
+brights = [
+  "#242536",
+  "#f69d6a",
+  "#88c400",
+  "#d7ae00",
+  "#8cb4f0",
+  "#de99f0",
+  "#00ca9a",
+  "#e0e0e0",
+]

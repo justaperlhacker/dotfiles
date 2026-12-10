@@ -1,0 +1,41 @@
+# Color scheme: Gogh Stella
+# Generated from Gogh's 'Stella.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Stella.yml
+
+[metadata]
+name = "Gogh Stella"
+author = "Shrimpram"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2b213c"
+foreground = "#998bad"
+
+cursor_bg = "#998bad"
+cursor_fg = "#2b213c"
+cursor_border = "#998bad"
+
+selection_bg = "#453a57"
+selection_fg = "#ebdcff"
+
+ansi = [
+  "#2b213c",
+  "#c79987",
+  "#acc79b",
+  "#c7c691",
+  "#a5aad4",
+  "#c594ff",
+  "#9bc7bf",
+  "#998bad",
+]
+
+brights = [
+  "#655978",
+  "#c79987",
+  "#acc79b",
+  "#c7c691",
+  "#a5aad4",
+  "#c594ff",
+  "#9bc7bf",
+  "#ebdcff",
+]

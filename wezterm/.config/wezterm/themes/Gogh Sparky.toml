@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sparky
+# Generated from Gogh's 'Sparky.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sparky.yml
+
+[metadata]
+name = "Gogh Sparky"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#072b31"
+foreground = "#f4f5f0"
+
+cursor_bg = "#f4f5f0"
+cursor_fg = "#072b31"
+cursor_border = "#f4f5f0"
+
+selection_bg = "#405b5f"
+selection_fg = "#f4f5f0"
+
+ansi = [
+  "#212322",
+  "#ff585d",
+  "#78d64b",
+  "#fbdd40",
+  "#4698cb",
+  "#d59ed7",
+  "#2dccd3",
+  "#dee6de",
+]
+
+brights = [
+  "#4b4f54",
+  "#ff7276",
+  "#8edd65",
+  "#f6eb61",
+  "#69b3e7",
+  "#f99fc9",
+  "#00c1d5",
+  "#d9e1e2",
+]

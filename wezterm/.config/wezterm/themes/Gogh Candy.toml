@@ -1,0 +1,41 @@
+# Color scheme: Gogh Candy
+# Generated from Gogh's 'Candy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Candy.yml
+
+[metadata]
+name = "Gogh Candy"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#aaaaaa"
+
+cursor_bg = "#aaaaaa"
+cursor_fg = "#000000"
+cursor_border = "#aaaaaa"
+
+selection_bg = "#292929"
+selection_fg = "#aaaaaa"
+
+ansi = [
+  "#2e3436",
+  "#fa2573",
+  "#a6e32d",
+  "#fc951e",
+  "#c48dff",
+  "#fa2573",
+  "#67d9f0",
+  "#f2f2f2",
+]
+
+brights = [
+  "#555753",
+  "#fa2573",
+  "#8ae234",
+  "#fce94f",
+  "#729fcf",
+  "#fa2573",
+  "#34e2e2",
+  "#eeeeec",
+]

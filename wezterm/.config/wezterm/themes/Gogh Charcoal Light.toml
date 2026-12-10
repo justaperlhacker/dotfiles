@@ -1,0 +1,41 @@
+# Color scheme: Gogh Charcoal Light
+# Generated from Gogh's 'Charcoal Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Charcoal%20Light.yml
+
+[metadata]
+name = "Gogh Charcoal Light"
+author = "Mubin Muhammad (https://github.com/mubin6th)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#cabda0"
+foreground = "#382e1b"
+
+cursor_bg = "#382e1b"
+cursor_fg = "#cabda0"
+cursor_border = "#382e1b"
+
+selection_bg = "#b6a98d"
+selection_fg = "#382e1b"
+
+ansi = [
+  "#cabda0",
+  "#382e1b",
+  "#110e06",
+  "#110e06",
+  "#251e0f",
+  "#382e1b",
+  "#110e06",
+  "#382e1b",
+]
+
+brights = [
+  "#645538",
+  "#382e1b",
+  "#110e06",
+  "#110e06",
+  "#251e0f",
+  "#382e1b",
+  "#110e06",
+  "#bcad8c",
+]

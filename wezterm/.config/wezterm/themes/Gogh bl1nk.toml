@@ -1,0 +1,41 @@
+# Color scheme: Gogh bl1nk
+# Generated from Gogh's 'bl1nk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/bl1nk.yml
+
+[metadata]
+name = "Gogh bl1nk"
+author = "dhay3"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111111"
+foreground = "#a0a0a0"
+
+cursor_bg = "#a0a0a0"
+cursor_fg = "#111111"
+cursor_border = "#a0a0a0"
+
+selection_bg = "#333333"
+selection_fg = "#a0a0a0"
+
+ansi = [
+  "#1a1c1d",
+  "#ff5894",
+  "#b5e354",
+  "#f5921d",
+  "#4e81aa",
+  "#8b54fe",
+  "#465456",
+  "#cbcbc5",
+]
+
+brights = [
+  "#505354",
+  "#f92571",
+  "#81b313",
+  "#feed6b",
+  "#0b72c1",
+  "#9d6efe",
+  "#889ba1",
+  "#f8f8f2",
+]

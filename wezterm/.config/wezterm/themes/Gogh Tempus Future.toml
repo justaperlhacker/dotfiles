@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Future
+# Generated from Gogh's 'Tempus Future.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Future.yml
+
+[metadata]
+name = "Gogh Tempus Future"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#090a18"
+foreground = "#b4abac"
+
+cursor_bg = "#b4abac"
+cursor_fg = "#090a18"
+cursor_border = "#b4abac"
+
+selection_bg = "#32313c"
+selection_fg = "#b4abac"
+
+ansi = [
+  "#090a18",
+  "#ff7e8f",
+  "#6aba39",
+  "#bfa51a",
+  "#4ab2d7",
+  "#e58f84",
+  "#2ab7bb",
+  "#a7a2c4",
+]
+
+brights = [
+  "#2b1329",
+  "#f78e2f",
+  "#60ba80",
+  "#de9b1d",
+  "#8ba7ea",
+  "#e08bd6",
+  "#2cbab6",
+  "#b4abac",
+]

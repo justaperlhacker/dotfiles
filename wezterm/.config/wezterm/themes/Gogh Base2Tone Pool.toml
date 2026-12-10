@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Pool
+# Generated from Gogh's 'Base2Tone Pool.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Pool.yml
+
+[metadata]
+name = "Gogh Base2Tone Pool"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2a2433"
+foreground = "#9a90a7"
+
+cursor_bg = "#cf504a"
+cursor_fg = "#000000"
+cursor_border = "#cf504a"
+
+selection_bg = "#453e4f"
+selection_fg = "#f3ebff"
+
+ansi = [
+  "#2a2433",
+  "#aa75f5",
+  "#f87972",
+  "#ffb6b3",
+  "#b886fd",
+  "#f87972",
+  "#c7a0fe",
+  "#9a90a7",
+]
+
+brights = [
+  "#635775",
+  "#fc8983",
+  "#372f42",
+  "#574b68",
+  "#706383",
+  "#e4d2fe",
+  "#f36f68",
+  "#f3ebff",
+]

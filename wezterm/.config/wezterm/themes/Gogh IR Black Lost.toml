@@ -1,0 +1,41 @@
+# Color scheme: Gogh IR Black Lost
+# Generated from Gogh's 'IR Black Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/IR%20Black%20Lost.yml
+
+[metadata]
+name = "Gogh IR Black Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#eeeeee"
+
+cursor_bg = "#ffa560"
+cursor_fg = "#000000"
+cursor_border = "#ffa560"
+
+selection_bg = "#393939"
+selection_fg = "#eeeeee"
+
+ansi = [
+  "#4e4e4e",
+  "#ff6c60",
+  "#a8ff60",
+  "#ffffb6",
+  "#69cbfe",
+  "#ff73fd",
+  "#c6c5fe",
+  "#eeeeee",
+]
+
+brights = [
+  "#7c7c7c",
+  "#ffb6b0",
+  "#ceffac",
+  "#ffffcb",
+  "#b5dcfe",
+  "#ff9cfe",
+  "#dfdffe",
+  "#ffffff",
+]

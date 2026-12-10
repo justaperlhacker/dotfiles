@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bosque
+# Generated from Gogh's 'Bosque.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bosque.yml
+
+[metadata]
+name = "Gogh Bosque"
+author = "Teshre"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e1410"
+foreground = "#cfe5d2"
+
+cursor_bg = "#cfe5d2"
+cursor_fg = "#0e1410"
+cursor_border = "#cfe5d2"
+
+selection_bg = "#3c463f"
+selection_fg = "#cfe5d2"
+
+ansi = [
+  "#0e1410",
+  "#e2706a",
+  "#6fc56e",
+  "#c8b84a",
+  "#6dae9e",
+  "#b894d0",
+  "#5fd0b8",
+  "#cfe5d2",
+]
+
+brights = [
+  "#5c6e5e",
+  "#e2706a",
+  "#6fc56e",
+  "#c8b84a",
+  "#6dae9e",
+  "#b894d0",
+  "#5fd0b8",
+  "#e4f0e2",
+]

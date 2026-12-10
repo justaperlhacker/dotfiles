@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neon Purple
+# Generated from Gogh's 'Neon Purple.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neon%20Purple.yml
+
+[metadata]
+name = "Gogh Neon Purple"
+author = "imcarvalho (https://github.com/imcarvalho/neonpurple)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#291b47"
+foreground = "#e5e5e5"
+
+cursor_bg = "#21f6bc"
+cursor_fg = "#291b47"
+cursor_border = "#21f6bc"
+
+selection_bg = "#564b6d"
+selection_fg = "#e5e5e5"
+
+ansi = [
+  "#000000",
+  "#cd0d76",
+  "#03eba5",
+  "#fffa6a",
+  "#00bfff",
+  "#ff00e0",
+  "#9aa5ed",
+  "#ffffff",
+]
+
+brights = [
+  "#a8fcff",
+  "#ff0da5",
+  "#00ffb6",
+  "#fff787",
+  "#1bccfd",
+  "#ff00f8",
+  "#a6b6ff",
+  "#ffffff",
+]

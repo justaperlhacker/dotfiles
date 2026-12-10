@@ -1,0 +1,41 @@
+# Color scheme: Gogh Minimal Kiwi Theme
+# Generated from Gogh's 'Minimal Kiwi Theme.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Minimal%20Kiwi%20Theme.yml
+
+[metadata]
+name = "Gogh Minimal Kiwi Theme"
+author = "ne1mnn"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#828989"
+
+cursor_bg = "#828989"
+cursor_fg = "#212121"
+cursor_border = "#828989"
+
+selection_bg = "#383a3a"
+selection_fg = "#b2ccd6"
+
+ansi = [
+  "#191919",
+  "#f44747",
+  "#c3e88d",
+  "#ffcb6b",
+  "#6796e6",
+  "#f07178",
+  "#89ddff",
+  "#b2ccd6",
+]
+
+brights = [
+  "#191919",
+  "#3d1212",
+  "#1a2536",
+  "#3d3019",
+  "#6796e6",
+  "#3d1d1f",
+  "#1f3538",
+  "#2b3236",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Default Light
+# Generated from Gogh's 'Default Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Default%20Light.yml
+
+[metadata]
+name = "Gogh Default Light"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8f8f8"
+foreground = "#383838"
+
+cursor_bg = "#383838"
+cursor_fg = "#f8f8f8"
+cursor_border = "#383838"
+
+selection_bg = "#dddddd"
+selection_fg = "#383838"
+
+ansi = [
+  "#f8f8f8",
+  "#ab4642",
+  "#a1b56c",
+  "#f7ca88",
+  "#7cafc2",
+  "#ba8baf",
+  "#86c1b9",
+  "#383838",
+]
+
+brights = [
+  "#b8b8b8",
+  "#ab4642",
+  "#a1b56c",
+  "#f7ca88",
+  "#7cafc2",
+  "#ba8baf",
+  "#86c1b9",
+  "#181818",
+]

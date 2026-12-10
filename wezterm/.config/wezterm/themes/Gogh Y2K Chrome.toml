@@ -1,0 +1,41 @@
+# Color scheme: Gogh Y2K Chrome
+# Generated from Gogh's 'Y2K Chrome.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Y2K%20Chrome.yml
+
+[metadata]
+name = "Gogh Y2K Chrome"
+author = "theebest.com (https://www.theebest.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f1f5f9"
+foreground = "#0f172a"
+
+cursor_bg = "#0f172a"
+cursor_fg = "#f1f5f9"
+cursor_border = "#0f172a"
+
+selection_bg = "#d1d6dc"
+selection_fg = "#0f172a"
+
+ansi = [
+  "#383f4f",
+  "#dc2626",
+  "#15803d",
+  "#0891b2",
+  "#f97316",
+  "#7c3aed",
+  "#2563eb",
+  "#475569",
+]
+
+brights = [
+  "#a3b1c4",
+  "#b01e1e",
+  "#116631",
+  "#077792",
+  "#c75c12",
+  "#632ebe",
+  "#1e4fbc",
+  "#0f172a",
+]

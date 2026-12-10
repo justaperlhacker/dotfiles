@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chicago Day
+# Generated from Gogh's 'Chicago Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chicago%20Day.yml
+
+[metadata]
+name = "Gogh Chicago Day"
+author = "Wendell, Ryan"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e8f0ea"
+foreground = "#364c40"
+
+cursor_bg = "#364c40"
+cursor_fg = "#e8f0ea"
+cursor_border = "#364c40"
+
+selection_bg = "#cfd9d2"
+selection_fg = "#364c40"
+
+ansi = [
+  "#e8f0ea",
+  "#c60c30",
+  "#009b3a",
+  "#968400",
+  "#522398",
+  "#e27ea6",
+  "#00a1de",
+  "#364c40",
+]
+
+brights = [
+  "#8a9a91",
+  "#c60c30",
+  "#009b3a",
+  "#968400",
+  "#522398",
+  "#e27ea6",
+  "#00a1de",
+  "#1e2a24",
+]

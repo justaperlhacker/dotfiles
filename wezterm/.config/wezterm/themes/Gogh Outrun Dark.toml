@@ -1,0 +1,41 @@
+# Color scheme: Gogh Outrun Dark
+# Generated from Gogh's 'Outrun Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Outrun%20Dark.yml
+
+[metadata]
+name = "Gogh Outrun Dark"
+author = "Hugo Delahousse (http://github.com/hugodelahousse/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#00002a"
+foreground = "#d0d0fa"
+
+cursor_bg = "#d0d0fa"
+cursor_fg = "#00002a"
+cursor_border = "#d0d0fa"
+
+selection_bg = "#32325c"
+selection_fg = "#d0d0fa"
+
+ansi = [
+  "#00002a",
+  "#ff4242",
+  "#59f176",
+  "#f3e877",
+  "#66b0ff",
+  "#f10596",
+  "#0ef0f0",
+  "#d0d0fa",
+]
+
+brights = [
+  "#50507a",
+  "#ff4242",
+  "#59f176",
+  "#f3e877",
+  "#66b0ff",
+  "#f10596",
+  "#0ef0f0",
+  "#f5f5ff",
+]

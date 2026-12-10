@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ascendancy
+# Generated from Gogh's 'Ascendancy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ascendancy.yml
+
+[metadata]
+name = "Gogh Ascendancy"
+author = "EmergentMind (https://github.com/emergentmind/ascendancy-scheme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282828"
+foreground = "#d5c7a1"
+
+cursor_bg = "#d5c7a1"
+cursor_fg = "#282828"
+cursor_border = "#d5c7a1"
+
+selection_bg = "#524e45"
+selection_fg = "#d5c7a1"
+
+ansi = [
+  "#282828",
+  "#d05000",
+  "#b8bb26",
+  "#ffcc1b",
+  "#458588",
+  "#fabd2f",
+  "#8f3f71",
+  "#d5c7a1",
+]
+
+brights = [
+  "#928374",
+  "#d05000",
+  "#b8bb26",
+  "#ffcc1b",
+  "#458588",
+  "#fabd2f",
+  "#8f3f71",
+  "#fbf1c7",
+]

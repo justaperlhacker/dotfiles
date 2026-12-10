@@ -1,0 +1,41 @@
+# Color scheme: Gogh Argonaut
+# Generated from Gogh's 'Argonaut.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Argonaut.yml
+
+[metadata]
+name = "Gogh Argonaut"
+author = "effkay (https://github.com/effkay/iTerm-argonaut)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e1019"
+foreground = "#fffaf4"
+
+cursor_bg = "#ff0018"
+cursor_fg = "#0e1019"
+cursor_border = "#ff0018"
+
+selection_bg = "#48484e"
+selection_fg = "#fffaf4"
+
+ansi = [
+  "#232323",
+  "#ff000f",
+  "#8ce10b",
+  "#ffb900",
+  "#008df8",
+  "#6d43a6",
+  "#00d8eb",
+  "#ffffff",
+]
+
+brights = [
+  "#444444",
+  "#ff2740",
+  "#abe15b",
+  "#ffd242",
+  "#0092ff",
+  "#9a5feb",
+  "#67fff0",
+  "#ffffff",
+]

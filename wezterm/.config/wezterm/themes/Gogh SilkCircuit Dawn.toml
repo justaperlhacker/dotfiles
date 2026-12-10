@@ -1,0 +1,41 @@
+# Color scheme: Gogh SilkCircuit Dawn
+# Generated from Gogh's 'SilkCircuit Dawn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SilkCircuit%20Dawn.yml
+
+[metadata]
+name = "Gogh SilkCircuit Dawn"
+author = "Stefanie Jane (https://github.com/hyperb1iss/silkcircuit)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#faf8ff"
+foreground = "#2b2540"
+
+cursor_bg = "#006e72"
+cursor_fg = "#faf8ff"
+cursor_border = "#006e72"
+
+selection_bg = "#dddae4"
+selection_fg = "#2b2540"
+
+ansi = [
+  "#2b2540",
+  "#c1272d",
+  "#1d6e46",
+  "#796100",
+  "#1454dc",
+  "#b40077",
+  "#006e72",
+  "#faf8ff",
+]
+
+brights = [
+  "#5a4d6e",
+  "#dc2626",
+  "#288855",
+  "#7f5f00",
+  "#2572ef",
+  "#d92a99",
+  "#048397",
+  "#ffffff",
+]

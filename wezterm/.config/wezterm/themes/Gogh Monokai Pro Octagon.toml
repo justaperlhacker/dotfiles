@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Pro Octagon
+# Generated from Gogh's 'Monokai Pro Octagon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Pro%20Octagon.yml
+
+[metadata]
+name = "Gogh Monokai Pro Octagon"
+author = "Monokai (https://monokai.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#282a3a"
+foreground = "#eaf2f1"
+
+cursor_bg = "#b2b9bd"
+cursor_fg = "#282a3a"
+cursor_border = "#b2b9bd"
+
+selection_bg = "#575a66"
+selection_fg = "#eaf2f1"
+
+ansi = [
+  "#282a3a",
+  "#ff657a",
+  "#bad761",
+  "#ffd76d",
+  "#ff9b5e",
+  "#c39ac9",
+  "#9cd1bb",
+  "#eaf2f1",
+]
+
+brights = [
+  "#696d77",
+  "#ff657a",
+  "#bad761",
+  "#ffd76d",
+  "#ff9b5e",
+  "#c39ac9",
+  "#9cd1bb",
+  "#eaf2f1",
+]

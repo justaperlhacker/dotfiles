@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ia Dark
+# Generated from Gogh's 'Ia Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ia%20Dark.yml
+
+[metadata]
+name = "Gogh Ia Dark"
+author = "iA Inc. (modified by aramisgithub)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a1a"
+foreground = "#cccccc"
+
+cursor_bg = "#cccccc"
+cursor_fg = "#1a1a1a"
+cursor_border = "#cccccc"
+
+selection_bg = "#454545"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#1a1a1a",
+  "#d88568",
+  "#83a471",
+  "#b99353",
+  "#8eccdd",
+  "#b98eb2",
+  "#7c9cae",
+  "#cccccc",
+]
+
+brights = [
+  "#767676",
+  "#d88568",
+  "#83a471",
+  "#b99353",
+  "#8eccdd",
+  "#b98eb2",
+  "#7c9cae",
+  "#f8f8f8",
+]

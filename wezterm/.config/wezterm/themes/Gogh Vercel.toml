@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vercel
+# Generated from Gogh's 'Vercel.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vercel.yml
+
+[metadata]
+name = "Gogh Vercel"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#101010"
+foreground = "#fafafa"
+
+cursor_bg = "#f32882"
+cursor_fg = "#101010"
+cursor_border = "#f32882"
+
+selection_bg = "#484848"
+selection_fg = "#fafafa"
+
+ansi = [
+  "#000000",
+  "#fc0036",
+  "#29a948",
+  "#ffae00",
+  "#006aff",
+  "#f32882",
+  "#00ac96",
+  "#feffff",
+]
+
+brights = [
+  "#a8a8a8",
+  "#ff8080",
+  "#4be15d",
+  "#ffae00",
+  "#49aeff",
+  "#f97ea8",
+  "#00e4c4",
+  "#fefefe",
+]

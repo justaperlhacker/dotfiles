@@ -1,0 +1,41 @@
+# Color scheme: Gogh Purpledream
+# Generated from Gogh's 'Purpledream.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Purpledream.yml
+
+[metadata]
+name = "Gogh Purpledream"
+author = "malet"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#100510"
+foreground = "#ddd0dd"
+
+cursor_bg = "#ddd0dd"
+cursor_fg = "#100510"
+cursor_border = "#ddd0dd"
+
+selection_bg = "#413641"
+selection_fg = "#ddd0dd"
+
+ansi = [
+  "#100510",
+  "#ff1d0d",
+  "#14cc64",
+  "#f000a0",
+  "#00a0f0",
+  "#b000d0",
+  "#0075b0",
+  "#ddd0dd",
+]
+
+brights = [
+  "#605060",
+  "#ff1d0d",
+  "#14cc64",
+  "#f000a0",
+  "#00a0f0",
+  "#b000d0",
+  "#0075b0",
+  "#fff0ff",
+]

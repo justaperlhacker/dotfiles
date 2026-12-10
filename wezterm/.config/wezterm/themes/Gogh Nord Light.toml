@@ -1,0 +1,41 @@
+# Color scheme: Gogh Nord Light
+# Generated from Gogh's 'Nord Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Nord%20Light.yml
+
+[metadata]
+name = "Gogh Nord Light"
+author = "Arctic Ice Studio (https://www.nordtheme.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e5e9f0"
+foreground = "#414858"
+
+cursor_bg = "#88c0d0"
+cursor_fg = "#3b4252"
+cursor_border = "#88c0d0"
+
+selection_bg = "#ced2db"
+selection_fg = "#414858"
+
+ansi = [
+  "#3b4252",
+  "#bf616a",
+  "#a3be8c",
+  "#ebcb8b",
+  "#81a1c1",
+  "#b48ead",
+  "#88c0d0",
+  "#d8dee9",
+]
+
+brights = [
+  "#4c566a",
+  "#bf616a",
+  "#a3be8c",
+  "#ebcb8b",
+  "#81a1c1",
+  "#b48ead",
+  "#8fbcbb",
+  "#eceff4",
+]

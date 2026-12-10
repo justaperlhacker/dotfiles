@@ -1,0 +1,41 @@
+# Color scheme: Gogh Shokunin
+# Generated from Gogh's 'Shokunin.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Shokunin.yml
+
+[metadata]
+name = "Gogh Shokunin"
+author = "Maksim Burtsev (https://github.com/Maksim-Burtsev)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fcfaf2"
+foreground = "#303841"
+
+cursor_bg = "#3a3e44"
+cursor_fg = "#fcfaf2"
+cursor_border = "#3a3e44"
+
+selection_bg = "#dfdfd9"
+selection_fg = "#303841"
+
+ansi = [
+  "#303841",
+  "#c84053",
+  "#157a5b",
+  "#9a6000",
+  "#006fae",
+  "#8f4155",
+  "#006c7f",
+  "#f5f1e7",
+]
+
+brights = [
+  "#777269",
+  "#d95a66",
+  "#1b8e6a",
+  "#b67608",
+  "#0084c7",
+  "#a75b73",
+  "#008396",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Wood
+# Generated from Gogh's 'Wood.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Wood.yml
+
+[metadata]
+name = "Gogh Wood"
+author = "ed9w2in6"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#331401"
+foreground = "#fffbca"
+
+cursor_bg = "#fffbca"
+cursor_fg = "#331401"
+cursor_border = "#fffbca"
+
+selection_bg = "#644b31"
+selection_fg = "#fffbca"
+
+ansi = [
+  "#161616",
+  "#d00016",
+  "#7bbb00",
+  "#f5ec00",
+  "#6644cc",
+  "#9d1650",
+  "#55aaff",
+  "#c8cccd",
+]
+
+brights = [
+  "#7a7a7a",
+  "#ff6481",
+  "#bde271",
+  "#eeee88",
+  "#bbaaff",
+  "#e372d9",
+  "#55eeff",
+  "#feffff",
+]

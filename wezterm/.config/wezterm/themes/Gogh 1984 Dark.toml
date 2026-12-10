@@ -1,0 +1,41 @@
+# Color scheme: Gogh 1984 Dark
+# Generated from Gogh's '1984 Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/1984%20Dark.yml
+
+[metadata]
+name = "Gogh 1984 Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d0f31"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#0d0f31"
+cursor_border = "#ffffff"
+
+selection_bg = "#474962"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#ff16b0",
+  "#b3f361",
+  "#ffea16",
+  "#46bdff",
+  "#f806fa",
+  "#59e1e3",
+  "#ffffff",
+]
+
+brights = [
+  "#555753",
+  "#ff16b0",
+  "#b3f361",
+  "#ffea16",
+  "#46bdff",
+  "#f806fa",
+  "#6be4e6",
+  "#ffffff",
+]

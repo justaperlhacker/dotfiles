@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vaughn
+# Generated from Gogh's 'Vaughn.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vaughn.yml
+
+[metadata]
+name = "Gogh Vaughn"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#25234f"
+foreground = "#dcdccc"
+
+cursor_bg = "#ff5555"
+cursor_fg = "#25234f"
+cursor_border = "#ff5555"
+
+selection_bg = "#514f6d"
+selection_fg = "#dcdccc"
+
+ansi = [
+  "#25234f",
+  "#705050",
+  "#60b48a",
+  "#dfaf8f",
+  "#5555ff",
+  "#f08cc3",
+  "#8cd0d3",
+  "#709080",
+]
+
+brights = [
+  "#709080",
+  "#dca3a3",
+  "#60b48a",
+  "#f0dfaf",
+  "#5555ff",
+  "#ec93d3",
+  "#93e0e3",
+  "#ffffff",
+]

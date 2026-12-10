@@ -1,0 +1,41 @@
+# Color scheme: Gogh Morada
+# Generated from Gogh's 'Morada.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Morada.yml
+
+[metadata]
+name = "Gogh Morada"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#211f46"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#211f46"
+cursor_border = "#ffffff"
+
+selection_bg = "#565572"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#040404",
+  "#0f49c4",
+  "#48b117",
+  "#e87324",
+  "#bc0116",
+  "#665b93",
+  "#70a699",
+  "#f5dcbe",
+]
+
+brights = [
+  "#4f7cbf",
+  "#1c96c7",
+  "#3bff6f",
+  "#efc31c",
+  "#fb605b",
+  "#975b5a",
+  "#1eff8e",
+  "#f6f5fb",
+]

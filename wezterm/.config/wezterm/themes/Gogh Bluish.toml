@@ -1,0 +1,41 @@
+# Color scheme: Gogh Bluish
+# Generated from Gogh's 'Bluish.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Bluish.yml
+
+[metadata]
+name = "Gogh Bluish"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2c3640"
+foreground = "#297dd3"
+
+cursor_bg = "#297dd3"
+cursor_fg = "#0b0b0c"
+cursor_border = "#297dd3"
+
+selection_bg = "#2b4763"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#0b0b0c",
+  "#377fc4",
+  "#2691e7",
+  "#2090c1",
+  "#2c5e87",
+  "#436280",
+  "#547aa2",
+  "#536679",
+]
+
+brights = [
+  "#23272c",
+  "#66a5cc",
+  "#59b0f2",
+  "#4bb0d3",
+  "#487092",
+  "#50829e",
+  "#658795",
+  "#4d676b",
+]

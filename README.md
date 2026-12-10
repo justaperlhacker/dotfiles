@@ -66,6 +66,7 @@ stow -D bash          # remove symlinks
 | `terminator`      | `.config/terminator/` (incl. `terminator-themes` plugin)  |
 | `tmux`            | `.config/tmux/`                                           |
 | `vscode`          | `.config/Code/User/`                                      |
+| `wezterm`         | `.config/wezterm/` (incl. imported Gogh themes), `.local/bin/gogh-wezterm-themes` |
 | `xresources`      | `.Xresources`, `.Xresources.d/`                           |
 
 ### Private config repositories
@@ -219,6 +220,29 @@ gogh-kitty-themes -v              # list each created/updated/removed file
 
 Selecting a custom theme writes `current-theme.conf`; while a session override
 exists in `theme-session.d/active.conf`, that still wins.
+
+### Gogh themes for WezTerm (`gogh-wezterm-themes`)
+
+`gogh-wezterm-themes` (in `wezterm`) imports each Gogh theme as a standalone
+WezTerm color scheme:
+
+- writes one file per theme as `~/.config/wezterm/themes/Gogh <name>.toml`
+- names each scheme `Gogh <name>` via TOML metadata, so it cannot collide with
+  WezTerm's built-in `… (Gogh)` schemes
+- refreshes generated files in place, picking up Gogh palette changes
+- derives selection and cursor text colors from each palette
+
+The themes are not wired into `wezterm.lua` yet. See the commented example in
+that file (or the script's usage text) for registering one with
+`wezterm.color.load_scheme` and selecting it through `config.color_schemes`.
+
+```sh
+gogh-wezterm-themes                 # add new themes and refresh changed palettes
+gogh-wezterm-themes --pull --prune  # update the Gogh checkout first, then sync
+gogh-wezterm-themes --dry-run       # see what would change
+gogh-wezterm-themes --check         # exit 1 if the generated files are stale
+gogh-wezterm-themes -v              # list each created/updated/removed file
+```
 
 ### niri tray icons (XEmbed → SNI bridge)
 

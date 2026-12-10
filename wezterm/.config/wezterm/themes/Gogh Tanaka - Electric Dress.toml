@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tanaka - Electric Dress
+# Generated from Gogh's 'Tanaka - Electric Dress.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tanaka%20-%20Electric%20Dress.yml
+
+[metadata]
+name = "Gogh Tanaka - Electric Dress"
+author = "Gallery Zero (https://bigcactuslabs.github.io/gallery-zero/#tanaka-electric-dress)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0e0f14"
+foreground = "#eeebdf"
+
+cursor_bg = "#fb4b19"
+cursor_fg = "#0e0f14"
+cursor_border = "#fb4b19"
+
+selection_bg = "#444445"
+selection_fg = "#eeebdf"
+
+ansi = [
+  "#050608",
+  "#ff2e30",
+  "#36b92b",
+  "#fca601",
+  "#4475f6",
+  "#fb3a7f",
+  "#03c3c3",
+  "#cdcac3",
+]
+
+brights = [
+  "#73747c",
+  "#fe7802",
+  "#6de850",
+  "#fdf708",
+  "#6d9ffe",
+  "#a670f3",
+  "#60eae2",
+  "#f7f5ec",
+]

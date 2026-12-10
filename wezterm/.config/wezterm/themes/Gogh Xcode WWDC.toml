@@ -1,0 +1,41 @@
+# Color scheme: Gogh Xcode WWDC
+# Generated from Gogh's 'Xcode WWDC.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Xcode%20WWDC.yml
+
+[metadata]
+name = "Gogh Xcode WWDC"
+author = "lunacookies (https://github.com/lunacookies/vim-colors-xcode)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292c36"
+foreground = "#e7e8eb"
+
+cursor_bg = "#e7e8eb"
+cursor_fg = "#292c36"
+cursor_border = "#e7e8eb"
+
+selection_bg = "#575961"
+selection_fg = "#e7e8eb"
+
+ansi = [
+  "#494d5c",
+  "#bb383a",
+  "#94c66e",
+  "#d28e5d",
+  "#8884c5",
+  "#b73999",
+  "#00aba4",
+  "#e7e8eb",
+]
+
+brights = [
+  "#7f869e",
+  "#bb383a",
+  "#94c66e",
+  "#d28e5d",
+  "#8884c5",
+  "#b73999",
+  "#00aba4",
+  "#e7e8eb",
+]

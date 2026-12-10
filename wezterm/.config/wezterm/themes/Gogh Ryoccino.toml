@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ryoccino
+# Generated from Gogh's 'Ryoccino.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ryoccino.yml
+
+[metadata]
+name = "Gogh Ryoccino"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#11131b"
+foreground = "#b4c2ed"
+
+cursor_bg = "#b4c2ed"
+cursor_fg = "#11131b"
+cursor_border = "#b4c2ed"
+
+selection_bg = "#383d4d"
+selection_fg = "#b4c2ed"
+
+ansi = [
+  "#313244",
+  "#f5a3c9",
+  "#9ee6b8",
+  "#f5e6a8",
+  "#89b4fa",
+  "#eec2f2",
+  "#94e2d5",
+  "#bcd2f5",
+]
+
+brights = [
+  "#45475a",
+  "#f5a3c9",
+  "#9ee6b8",
+  "#f5e6a8",
+  "#89b4fa",
+  "#eec2f2",
+  "#94e2d5",
+  "#bcd2f5",
+]

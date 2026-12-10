@@ -1,0 +1,41 @@
+# Color scheme: Gogh Midsummer Night
+# Generated from Gogh's 'Midsummer Night.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Midsummer%20Night.yml
+
+[metadata]
+name = "Gogh Midsummer Night"
+author = "abrielleing"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1e26"
+foreground = "#c6b8b1"
+
+cursor_bg = "#c6b8b1"
+cursor_fg = "#1c1e26"
+cursor_border = "#c6b8b1"
+
+selection_bg = "#454347"
+selection_fg = "#c6b8b1"
+
+ansi = [
+  "#000000",
+  "#d85069",
+  "#2dcbbe",
+  "#e5a382",
+  "#35a5bb",
+  "#d34c68",
+  "#2dcbbe",
+  "#b1c7c9",
+]
+
+brights = [
+  "#666666",
+  "#d85069",
+  "#2dcbbe",
+  "#e5a382",
+  "#35a5bb",
+  "#d34c68",
+  "#2dcbbe",
+  "#b1c7c9",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Neopolitan
+# Generated from Gogh's 'Neopolitan.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Neopolitan.yml
+
+[metadata]
+name = "Gogh Neopolitan"
+author = "daytonn (https://github.com/daytonn/iTerm2-Color-Schemes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#271f19"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#271f19"
+cursor_border = "#ffffff"
+
+selection_bg = "#5b5550"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#800000",
+  "#61ce3c",
+  "#fbde2d",
+  "#253b76",
+  "#ff0080",
+  "#8da6ce",
+  "#f8f8f8",
+]
+
+brights = [
+  "#000000",
+  "#800000",
+  "#61ce3c",
+  "#fbde2d",
+  "#253b76",
+  "#ff0080",
+  "#8da6ce",
+  "#f8f8f8",
+]

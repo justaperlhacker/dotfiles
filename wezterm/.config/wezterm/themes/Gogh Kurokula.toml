@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kurokula
+# Generated from Gogh's 'Kurokula.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kurokula.yml
+
+[metadata]
+name = "Gogh Kurokula"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141515"
+foreground = "#ddd0c4"
+
+cursor_bg = "#702420"
+cursor_fg = "#ddd0c4"
+cursor_border = "#702420"
+
+selection_bg = "#44423f"
+selection_fg = "#ddd0c4"
+
+ansi = [
+  "#333333",
+  "#b66056",
+  "#85b1a9",
+  "#dbbb43",
+  "#6890d7",
+  "#887aa3",
+  "#837369",
+  "#ddd0c4",
+]
+
+brights = [
+  "#515151",
+  "#ffc663",
+  "#c1ffae",
+  "#fff700",
+  "#a1d9ff",
+  "#a994ff",
+  "#f9cfb9",
+  "#ffffff",
+]

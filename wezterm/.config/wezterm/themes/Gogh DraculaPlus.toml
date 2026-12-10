@@ -1,0 +1,41 @@
+# Color scheme: Gogh DraculaPlus
+# Generated from Gogh's 'DraculaPlus.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/DraculaPlus.yml
+
+[metadata]
+name = "Gogh DraculaPlus"
+author = "zenorocha (https://github.com/zenorocha/dracula-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#f8f8f2"
+
+cursor_bg = "#eceff4"
+cursor_fg = "#212121"
+cursor_border = "#eceff4"
+
+selection_bg = "#555553"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#21222c",
+  "#ff5555",
+  "#50fa7b",
+  "#ffcb6b",
+  "#82aaff",
+  "#c792ea",
+  "#8be9fd",
+  "#f8f8f2",
+]
+
+brights = [
+  "#545454",
+  "#ff6e6e",
+  "#69ff94",
+  "#ffcb6b",
+  "#d6acff",
+  "#ff92df",
+  "#a4ffff",
+  "#f8f8f2",
+]

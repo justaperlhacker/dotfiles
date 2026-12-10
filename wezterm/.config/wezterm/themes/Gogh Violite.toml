@@ -1,0 +1,41 @@
+# Color scheme: Gogh Violite
+# Generated from Gogh's 'Violite.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Violite.yml
+
+[metadata]
+name = "Gogh Violite"
+author = "Link (https://github.com/4c696e6b)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#241c36"
+foreground = "#eef4f6"
+
+cursor_bg = "#eef4f6"
+cursor_fg = "#241c36"
+cursor_border = "#eef4f6"
+
+selection_bg = "#545064"
+selection_fg = "#eef4f6"
+
+ansi = [
+  "#241c36",
+  "#ec7979",
+  "#79ecb3",
+  "#ece279",
+  "#a979ec",
+  "#ec79ec",
+  "#79ecec",
+  "#eef4f6",
+]
+
+brights = [
+  "#56447a",
+  "#ef8f8f",
+  "#9fefbf",
+  "#efe78f",
+  "#b78fef",
+  "#ef8fcf",
+  "#9fefef",
+  "#f8fafc",
+]

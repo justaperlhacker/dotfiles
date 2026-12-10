@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hybrid Lost
+# Generated from Gogh's 'Hybrid Lost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hybrid%20Lost.yml
+
+[metadata]
+name = "Gogh Hybrid Lost"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#141414"
+foreground = "#94a3a5"
+
+cursor_bg = "#94a3a5"
+cursor_fg = "#141414"
+cursor_border = "#94a3a5"
+
+selection_bg = "#333637"
+selection_fg = "#94a3a5"
+
+ansi = [
+  "#282a2e",
+  "#a54242",
+  "#8c9440",
+  "#de935f",
+  "#5f819d",
+  "#85678f",
+  "#5e8d87",
+  "#969896",
+]
+
+brights = [
+  "#373b41",
+  "#cc6666",
+  "#b5bd68",
+  "#f0c674",
+  "#81a2be",
+  "#b294bb",
+  "#8abeb7",
+  "#c5c8c6",
+]

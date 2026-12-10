@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ayaka
+# Generated from Gogh's 'Ayaka.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ayaka.yml
+
+[metadata]
+name = "Gogh Ayaka"
+author = "Ruhannn (https://github.com/ruhannn)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#36283d"
+foreground = "#cedaeb"
+
+cursor_bg = "#cedaeb"
+cursor_fg = "#36283d"
+cursor_border = "#cedaeb"
+
+selection_bg = "#5a5367"
+selection_fg = "#cedaeb"
+
+ansi = [
+  "#36283d",
+  "#71ade9",
+  "#ab8cae",
+  "#9ea0d3",
+  "#8bb8e9",
+  "#e1b4ce",
+  "#cedaeb",
+  "#9098a4",
+]
+
+brights = [
+  "#71ade9",
+  "#ab8cae",
+  "#e59db1",
+  "#9ea0d3",
+  "#8bb8e9",
+  "#e1b4ce",
+  "#cedaeb",
+  "#fffefe",
+]

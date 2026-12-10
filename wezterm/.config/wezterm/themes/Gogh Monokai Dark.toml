@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Dark
+# Generated from Gogh's 'Monokai Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Dark.yml
+
+[metadata]
+name = "Gogh Monokai Dark"
+author = "Monokai (https://monokai.com/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#272822"
+foreground = "#f8f8f2"
+
+cursor_bg = "#f8f8f2"
+cursor_fg = "#272822"
+cursor_border = "#f8f8f2"
+
+selection_bg = "#595a54"
+selection_fg = "#f8f8f2"
+
+ansi = [
+  "#272822",
+  "#f92672",
+  "#a6e22e",
+  "#f4bf75",
+  "#66d9ef",
+  "#ae81ff",
+  "#2aa198",
+  "#f9f8f5",
+]
+
+brights = [
+  "#75715e",
+  "#f92672",
+  "#a6e22e",
+  "#f4bf75",
+  "#66d9ef",
+  "#ae81ff",
+  "#2aa198",
+  "#f8f8f2",
+]

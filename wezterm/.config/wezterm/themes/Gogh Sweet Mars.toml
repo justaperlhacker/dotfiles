@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sweet Mars
+# Generated from Gogh's 'Sweet Mars.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sweet%20Mars.yml
+
+[metadata]
+name = "Gogh Sweet Mars"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1e21"
+foreground = "#b6b7b9"
+
+cursor_bg = "#b6b7b9"
+cursor_fg = "#1a1e21"
+cursor_border = "#b6b7b9"
+
+selection_bg = "#3f4345"
+selection_fg = "#b6b7b9"
+
+ansi = [
+  "#2e3436",
+  "#f67e7d",
+  "#cae7b9",
+  "#e1dd8f",
+  "#729fcf",
+  "#d7bcc8",
+  "#a0c1b9",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#f67e7d",
+  "#cae7b9",
+  "#e1dd8f",
+  "#729fcf",
+  "#d7bcc8",
+  "#a0c1b9",
+  "#eeeeec",
+]

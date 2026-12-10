@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Earth
+# Generated from Gogh's 'Base2Tone Earth.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Earth.yml
+
+[metadata]
+name = "Gogh Base2Tone Earth"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#322d29"
+foreground = "#b5a9a1"
+
+cursor_bg = "#9c8349"
+cursor_fg = "#000000"
+cursor_border = "#9c8349"
+
+selection_bg = "#514b46"
+selection_fg = "#fff3eb"
+
+ansi = [
+  "#322d29",
+  "#816d5f",
+  "#d9b154",
+  "#fcc440",
+  "#88786d",
+  "#d9b154",
+  "#967e6e",
+  "#b5a9a1",
+]
+
+brights = [
+  "#6a5f58",
+  "#e6b84d",
+  "#3f3a37",
+  "#5b534d",
+  "#796b63",
+  "#dfb99f",
+  "#cda956",
+  "#fff3eb",
+]

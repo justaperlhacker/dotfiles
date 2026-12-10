@@ -1,0 +1,41 @@
+# Color scheme: Gogh Klein Void
+# Generated from Gogh's 'Klein Void.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Klein%20Void.yml
+
+[metadata]
+name = "Gogh Klein Void"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b0d14"
+foreground = "#ede6d3"
+
+cursor_bg = "#ede6d3"
+cursor_fg = "#0b0d14"
+cursor_border = "#ede6d3"
+
+selection_bg = "#414142"
+selection_fg = "#ede6d3"
+
+ansi = [
+  "#1a1c24",
+  "#f09890",
+  "#a6c080",
+  "#e8bc75",
+  "#002fa7",
+  "#d49bb5",
+  "#9fc0e5",
+  "#cdc7b8",
+]
+
+brights = [
+  "#92907a",
+  "#d97757",
+  "#bcc89c",
+  "#f0c880",
+  "#a8bef0",
+  "#c8b4d4",
+  "#b0d0ed",
+  "#f5efde",
+]

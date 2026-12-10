@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lunaria Dark
+# Generated from Gogh's 'Lunaria Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lunaria%20Dark.yml
+
+[metadata]
+name = "Gogh Lunaria Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#36464e"
+foreground = "#caced8"
+
+cursor_bg = "#caced8"
+cursor_fg = "#36464e"
+cursor_border = "#caced8"
+
+selection_bg = "#5a676f"
+selection_fg = "#dfe2ed"
+
+ansi = [
+  "#36464e",
+  "#846560",
+  "#809984",
+  "#a79a79",
+  "#555673",
+  "#866c83",
+  "#7e98b4",
+  "#caced8",
+]
+
+brights = [
+  "#404f56",
+  "#bb928b",
+  "#bfdcc2",
+  "#f1dfb6",
+  "#777798",
+  "#bf9db9",
+  "#bddcff",
+  "#dfe2ed",
+]

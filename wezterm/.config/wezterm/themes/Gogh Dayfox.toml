@@ -1,0 +1,41 @@
+# Color scheme: Gogh Dayfox
+# Generated from Gogh's 'Dayfox.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Dayfox.yml
+
+[metadata]
+name = "Gogh Dayfox"
+author = "EdenEast (https://github.com/edeneast/nightfox.nvim)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f6f2ee"
+foreground = "#3d2b5a"
+
+cursor_bg = "#3d2b5a"
+cursor_fg = "#f6f2ee"
+cursor_border = "#3d2b5a"
+
+selection_bg = "#dcd6d9"
+selection_fg = "#3d2b5a"
+
+ansi = [
+  "#352c24",
+  "#a5222f",
+  "#396847",
+  "#ac5402",
+  "#2848a9",
+  "#6e33ce",
+  "#287980",
+  "#f2e9e1",
+]
+
+brights = [
+  "#534c45",
+  "#b3434e",
+  "#577f63",
+  "#b86e28",
+  "#4863b6",
+  "#8452d5",
+  "#488d93",
+  "#f4ece6",
+]

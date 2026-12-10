@@ -1,0 +1,41 @@
+# Color scheme: Gogh Solarized Osaka Day
+# Generated from Gogh's 'Solarized Osaka Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Solarized%20Osaka%20Day.yml
+
+[metadata]
+name = "Gogh Solarized Osaka Day"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fdf5e0"
+foreground = "#586e74"
+
+cursor_bg = "#586e74"
+cursor_fg = "#fdf5e0"
+cursor_border = "#586e74"
+
+selection_bg = "#e6e2d1"
+selection_fg = "#073642"
+
+ansi = [
+  "#073642",
+  "#dc322f",
+  "#859900",
+  "#b58900",
+  "#268bd2",
+  "#d33682",
+  "#2aa198",
+  "#eee8d5",
+]
+
+brights = [
+  "#4c4c4c",
+  "#cb4b16",
+  "#586e75",
+  "#657b83",
+  "#839496",
+  "#6c71c4",
+  "#93a1a1",
+  "#fdf6e3",
+]

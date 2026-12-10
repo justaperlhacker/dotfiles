@@ -1,0 +1,41 @@
+# Color scheme: Gogh C64
+# Generated from Gogh's 'C64.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/C64.yml
+
+[metadata]
+name = "Gogh C64"
+author = "idleberg (https://github.com/idleberg)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#40318d"
+foreground = "#7869c4"
+
+cursor_bg = "#7869c4"
+cursor_fg = "#090300"
+cursor_border = "#7869c4"
+
+selection_bg = "#4d3e9a"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#090300",
+  "#883932",
+  "#55a049",
+  "#bfce72",
+  "#40318d",
+  "#8b3f96",
+  "#67b6bd",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#883932",
+  "#55a049",
+  "#bfce72",
+  "#40318d",
+  "#8b3f96",
+  "#67b6bd",
+  "#f7f7f7",
+]

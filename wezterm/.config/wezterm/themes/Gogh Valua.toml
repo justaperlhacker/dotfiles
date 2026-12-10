@@ -1,0 +1,41 @@
+# Color scheme: Gogh Valua
+# Generated from Gogh's 'Valua.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Valua.yml
+
+[metadata]
+name = "Gogh Valua"
+author = "Nonetrix (https://github.com/nonetrix)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#131f1f"
+foreground = "#98c1a3"
+
+cursor_bg = "#98c1a3"
+cursor_fg = "#131f1f"
+cursor_border = "#98c1a3"
+
+selection_bg = "#33463f"
+selection_fg = "#98c1a3"
+
+ansi = [
+  "#131f1f",
+  "#d7586e",
+  "#59d678",
+  "#dfe754",
+  "#4ed2d2",
+  "#a874e0",
+  "#76dbd2",
+  "#98c1a3",
+]
+
+brights = [
+  "#3e5c53",
+  "#d7586e",
+  "#59d678",
+  "#dfe754",
+  "#4ed2d2",
+  "#a874e0",
+  "#76dbd2",
+  "#aacbcb",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tomorrow
+# Generated from Gogh's 'Tomorrow.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tomorrow.yml
+
+[metadata]
+name = "Gogh Tomorrow"
+author = "Chris Kempson (http://chriskempson.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#4d4d4c"
+
+cursor_bg = "#4d4d4c"
+cursor_fg = "#ffffff"
+cursor_border = "#4d4d4c"
+
+selection_bg = "#e6e6e6"
+selection_fg = "#4d4d4c"
+
+ansi = [
+  "#000000",
+  "#c82829",
+  "#718c00",
+  "#eab700",
+  "#4271ae",
+  "#8959a8",
+  "#3e999f",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#c82829",
+  "#718c00",
+  "#eab700",
+  "#4271ae",
+  "#8959a8",
+  "#3e999f",
+  "#ffffff",
+]

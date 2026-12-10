@@ -1,0 +1,41 @@
+# Color scheme: Gogh 1984 Light
+# Generated from Gogh's '1984 Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/1984%20Light.yml
+
+[metadata]
+name = "Gogh 1984 Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#e4e5f5"
+foreground = "#19152c"
+
+cursor_bg = "#19152c"
+cursor_fg = "#e4e5f5"
+cursor_border = "#19152c"
+
+selection_bg = "#c8c8d9"
+selection_fg = "#19152c"
+
+ansi = [
+  "#000000",
+  "#ff16b0",
+  "#00af4f",
+  "#ff8d01",
+  "#0098fd",
+  "#f806fa",
+  "#00b2be",
+  "#feffff",
+]
+
+brights = [
+  "#000000",
+  "#ff16b0",
+  "#00af4f",
+  "#ff8d01",
+  "#0098fd",
+  "#f806fa",
+  "#00b2be",
+  "#feffff",
+]

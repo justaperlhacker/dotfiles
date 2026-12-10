@@ -1,0 +1,41 @@
+# Color scheme: Gogh Highway
+# Generated from Gogh's 'Highway.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Highway.yml
+
+[metadata]
+name = "Gogh Highway"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#222225"
+foreground = "#ededed"
+
+cursor_bg = "#e0d9b9"
+cursor_fg = "#222225"
+cursor_border = "#e0d9b9"
+
+selection_bg = "#535355"
+selection_fg = "#ededed"
+
+ansi = [
+  "#000000",
+  "#d00e18",
+  "#138034",
+  "#ffcb3e",
+  "#006bb3",
+  "#6b2775",
+  "#384564",
+  "#ededed",
+]
+
+brights = [
+  "#5d504a",
+  "#f07e18",
+  "#b1d130",
+  "#fff120",
+  "#4fc2fd",
+  "#de0071",
+  "#5d504a",
+  "#ffffff",
+]

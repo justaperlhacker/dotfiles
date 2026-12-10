@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atom One Dark
+# Generated from Gogh's 'Atom One Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atom%20One%20Dark.yml
+
+[metadata]
+name = "Gogh Atom One Dark"
+author = "zasdaym (https://github.com/zasdaym)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#21252b"
+foreground = "#abb2bf"
+
+cursor_bg = "#abb2bf"
+cursor_fg = "#21252b"
+cursor_border = "#abb2bf"
+
+selection_bg = "#42474f"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#21252b",
+  "#e06c75",
+  "#98c379",
+  "#e5c07b",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#abb2bf",
+]
+
+brights = [
+  "#767676",
+  "#e06c75",
+  "#98c379",
+  "#e5c07b",
+  "#61afef",
+  "#c678dd",
+  "#56b6c2",
+  "#abb2bf",
+]

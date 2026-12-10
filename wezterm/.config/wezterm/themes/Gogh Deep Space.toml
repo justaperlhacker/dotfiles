@@ -1,0 +1,41 @@
+# Color scheme: Gogh Deep Space
+# Generated from Gogh's 'Deep Space.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Deep%20Space.yml
+
+[metadata]
+name = "Gogh Deep Space"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b202a"
+foreground = "#9aa7bd"
+
+cursor_bg = "#9aa7bd"
+cursor_fg = "#1b202a"
+cursor_border = "#9aa7bd"
+
+selection_bg = "#39404d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#1b202a",
+  "#b15e7c",
+  "#709d6c",
+  "#b5a262",
+  "#608cc3",
+  "#8f72bf",
+  "#56adb7",
+  "#9aa7bd",
+]
+
+brights = [
+  "#232936",
+  "#b3785d",
+  "#709d6c",
+  "#d5b875",
+  "#608cc3",
+  "#c47ebd",
+  "#51617d",
+  "#9aa7bd",
+]

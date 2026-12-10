@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ferra
+# Generated from Gogh's 'Ferra.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ferra.yml
+
+[metadata]
+name = "Gogh Ferra"
+author = "eureka-cpu · (https://github.com/eureka-cpu)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#2b292d"
+foreground = "#fecdb2"
+
+cursor_bg = "#fecdb2"
+cursor_fg = "#2b292d"
+cursor_border = "#fecdb2"
+
+selection_bg = "#5e504d"
+selection_fg = "#fecdb2"
+
+ansi = [
+  "#1f1e20",
+  "#c05862",
+  "#8e9478",
+  "#ffa07a",
+  "#bfbfcf",
+  "#f6b6c9",
+  "#8eb5b0",
+  "#d8d4d6",
+]
+
+brights = [
+  "#6f5d63",
+  "#e06b75",
+  "#b1b695",
+  "#b8864e",
+  "#d1d1e0",
+  "#e8829c",
+  "#aacdc8",
+  "#e4e0e2",
+]

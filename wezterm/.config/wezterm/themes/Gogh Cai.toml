@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cai
+# Generated from Gogh's 'Cai.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cai.yml
+
+[metadata]
+name = "Gogh Cai"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#09111a"
+foreground = "#d9e6f2"
+
+cursor_bg = "#d9e6f2"
+cursor_fg = "#09111a"
+cursor_border = "#d9e6f2"
+
+selection_bg = "#3b444e"
+selection_fg = "#d9e6f2"
+
+ansi = [
+  "#000000",
+  "#ca274d",
+  "#4dca27",
+  "#caa427",
+  "#274dca",
+  "#a427ca",
+  "#27caa4",
+  "#808080",
+]
+
+brights = [
+  "#808080",
+  "#e98da3",
+  "#a3e98d",
+  "#e9d48d",
+  "#8da3e9",
+  "#d48de9",
+  "#8de9d4",
+  "#ffffff",
+]

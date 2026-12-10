@@ -1,0 +1,41 @@
+# Color scheme: Gogh High Contrast
+# Generated from Gogh's 'High Contrast.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/High%20Contrast.yml
+
+[metadata]
+name = "Gogh High Contrast"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#444444"
+foreground = "#dddddd"
+
+cursor_bg = "#dddddd"
+cursor_fg = "#444444"
+cursor_border = "#dddddd"
+
+selection_bg = "#696969"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#000000",
+  "#ff0000",
+  "#00ff00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00ffff",
+  "#ffffff",
+]
+
+brights = [
+  "#000000",
+  "#ff0000",
+  "#00ff00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00ffff",
+  "#ffffff",
+]

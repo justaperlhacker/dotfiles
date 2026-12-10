@@ -1,0 +1,41 @@
+# Color scheme: Gogh Caroline
+# Generated from Gogh's 'Caroline.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Caroline.yml
+
+[metadata]
+name = "Gogh Caroline"
+author = "ed (https://codeberg.org/ed)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1213"
+foreground = "#a87569"
+
+cursor_bg = "#a87569"
+cursor_fg = "#1c1213"
+cursor_border = "#a87569"
+
+selection_bg = "#3e2a28"
+selection_fg = "#e3a68c"
+
+ansi = [
+  "#1c1213",
+  "#c24f57",
+  "#806c61",
+  "#f28171",
+  "#684c59",
+  "#a63650",
+  "#6b6566",
+  "#a87569",
+]
+
+brights = [
+  "#6d4745",
+  "#c24f57",
+  "#806c61",
+  "#f28171",
+  "#684c59",
+  "#a63650",
+  "#6b6566",
+  "#e3a68c",
+]

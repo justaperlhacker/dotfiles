@@ -1,0 +1,41 @@
+# Color scheme: Gogh Galizur
+# Generated from Gogh's 'Galizur.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Galizur.yml
+
+[metadata]
+name = "Gogh Galizur"
+author = "Raziel Anarki (https://github.com/razielanarki)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#071317"
+foreground = "#ddeeff"
+
+cursor_bg = "#ddeeff"
+cursor_fg = "#071317"
+cursor_border = "#ddeeff"
+
+selection_bg = "#3a484f"
+selection_fg = "#ddeeff"
+
+ansi = [
+  "#223344",
+  "#aa1122",
+  "#33aa11",
+  "#ccaa22",
+  "#2255cc",
+  "#7755aa",
+  "#22bbdd",
+  "#8899aa",
+]
+
+brights = [
+  "#556677",
+  "#ff1133",
+  "#33ff11",
+  "#ffdd33",
+  "#3377ff",
+  "#aa77ff",
+  "#33ddff",
+  "#bbccdd",
+]

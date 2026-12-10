@@ -1,0 +1,41 @@
+# Color scheme: Gogh Horizon Terminal Dark
+# Generated from Gogh's 'Horizon Terminal Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Horizon%20Terminal%20Dark.yml
+
+[metadata]
+name = "Gogh Horizon Terminal Dark"
+author = "Michaël Ball (http://github.com/michael-ball/)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1e26"
+foreground = "#cbced0"
+
+cursor_bg = "#cbced0"
+cursor_fg = "#1c1e26"
+cursor_border = "#cbced0"
+
+selection_bg = "#46484f"
+selection_fg = "#cbced0"
+
+ansi = [
+  "#1c1e26",
+  "#e95678",
+  "#29d398",
+  "#fac29a",
+  "#26bbd9",
+  "#ee64ac",
+  "#59e1e3",
+  "#cbced0",
+]
+
+brights = [
+  "#6f6f70",
+  "#e95678",
+  "#29d398",
+  "#fac29a",
+  "#26bbd9",
+  "#ee64ac",
+  "#59e1e3",
+  "#e3e6ee",
+]

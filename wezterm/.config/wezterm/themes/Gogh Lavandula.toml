@@ -1,0 +1,41 @@
+# Color scheme: Gogh Lavandula
+# Generated from Gogh's 'Lavandula.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Lavandula.yml
+
+[metadata]
+name = "Gogh Lavandula"
+author = "zdj (https://github.com/zdj/themes/tree/master/iterm2)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#050014"
+foreground = "#736e7d"
+
+cursor_bg = "#8c91fa"
+cursor_fg = "#050014"
+cursor_border = "#8c91fa"
+
+selection_bg = "#1f1a2d"
+selection_fg = "#8c91fa"
+
+ansi = [
+  "#230046",
+  "#7d1625",
+  "#337e6f",
+  "#7f6f49",
+  "#4f4a7f",
+  "#5a3f7f",
+  "#58777f",
+  "#736e7d",
+]
+
+brights = [
+  "#372d46",
+  "#e05167",
+  "#52e0c4",
+  "#e0c386",
+  "#8e87e0",
+  "#a776e0",
+  "#9ad4e0",
+  "#8c91fa",
+]

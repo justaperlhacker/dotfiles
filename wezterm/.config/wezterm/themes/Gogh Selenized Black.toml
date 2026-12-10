@@ -1,0 +1,41 @@
+# Color scheme: Gogh Selenized Black
+# Generated from Gogh's 'Selenized Black.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Selenized%20Black.yml
+
+[metadata]
+name = "Gogh Selenized Black"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#181818"
+foreground = "#b9b9b9"
+
+cursor_bg = "#777777"
+cursor_fg = "#000000"
+cursor_border = "#777777"
+
+selection_bg = "#3f3f3f"
+selection_fg = "#b9b9b9"
+
+ansi = [
+  "#252525",
+  "#ed4a46",
+  "#70b433",
+  "#dbb32d",
+  "#368aeb",
+  "#eb6eb7",
+  "#3fc5b7",
+  "#b9b9b9",
+]
+
+brights = [
+  "#777777",
+  "#ff5e56",
+  "#83c746",
+  "#efc541",
+  "#4f9cfe",
+  "#ff81ca",
+  "#56d8c9",
+  "#dedede",
+]

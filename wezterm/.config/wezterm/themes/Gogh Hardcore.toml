@@ -1,0 +1,41 @@
+# Color scheme: Gogh Hardcore
+# Generated from Gogh's 'Hardcore.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Hardcore.yml
+
+[metadata]
+name = "Gogh Hardcore"
+author = "hardcore (https://github.com/hardcore/iTerm-colors)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#a0a0a0"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#121212"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#343434"
+selection_fg = "#a0a0a0"
+
+ansi = [
+  "#1b1d1e",
+  "#f92672",
+  "#a6e22e",
+  "#fd971f",
+  "#66d9ef",
+  "#9e6ffe",
+  "#5e7175",
+  "#ccccc6",
+]
+
+brights = [
+  "#505354",
+  "#ff669d",
+  "#beed5f",
+  "#e6db74",
+  "#66d9ef",
+  "#9e6ffe",
+  "#a3babf",
+  "#f8f8f2",
+]

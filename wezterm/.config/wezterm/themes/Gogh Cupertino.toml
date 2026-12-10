@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cupertino
+# Generated from Gogh's 'Cupertino.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cupertino.yml
+
+[metadata]
+name = "Gogh Cupertino"
+author = "Defman21"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#404040"
+
+cursor_bg = "#404040"
+cursor_fg = "#ffffff"
+cursor_border = "#404040"
+
+selection_bg = "#e4e4e4"
+selection_fg = "#404040"
+
+ansi = [
+  "#ffffff",
+  "#c41a15",
+  "#007400",
+  "#826b28",
+  "#0000ff",
+  "#a90d91",
+  "#318495",
+  "#404040",
+]
+
+brights = [
+  "#808080",
+  "#c41a15",
+  "#007400",
+  "#826b28",
+  "#0000ff",
+  "#a90d91",
+  "#318495",
+  "#5e5e5e",
+]

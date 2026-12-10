@@ -1,0 +1,41 @@
+# Color scheme: Gogh Citrus Ink
+# Generated from Gogh's 'Citrus Ink.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Citrus%20Ink.yml
+
+[metadata]
+name = "Gogh Citrus Ink"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b1413"
+foreground = "#eaf0e2"
+
+cursor_bg = "#b8e62e"
+cursor_fg = "#0b1413"
+cursor_border = "#b8e62e"
+
+selection_bg = "#414945"
+selection_fg = "#eaf0e2"
+
+ansi = [
+  "#14201e",
+  "#ff6b5b",
+  "#5fd3a0",
+  "#e6c84a",
+  "#c2ef45",
+  "#f2b441",
+  "#cfe89a",
+  "#eaf0e2",
+]
+
+brights = [
+  "#4f6b5e",
+  "#ff8174",
+  "#72d8ab",
+  "#f2a23e",
+  "#b8e62e",
+  "#b8e62e",
+  "#d5eba6",
+  "#ffffff",
+]

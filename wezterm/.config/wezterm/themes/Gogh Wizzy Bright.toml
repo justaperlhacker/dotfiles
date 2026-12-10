@@ -1,0 +1,41 @@
+# Color scheme: Gogh Wizzy Bright
+# Generated from Gogh's 'Wizzy Bright.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Wizzy%20Bright.yml
+
+[metadata]
+name = "Gogh Wizzy Bright"
+author = "erin"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#100814"
+foreground = "#b2b8c4"
+
+cursor_bg = "#b2b8c4"
+cursor_fg = "#100814"
+cursor_border = "#b2b8c4"
+
+selection_bg = "#37323e"
+selection_fg = "#b2b8c4"
+
+ansi = [
+  "#666666",
+  "#bf7998",
+  "#5ba6a6",
+  "#8d8daa",
+  "#6c88a6",
+  "#8f79bf",
+  "#6498bf",
+  "#abbec5",
+]
+
+brights = [
+  "#6f6f6f",
+  "#cf7fb3",
+  "#75c8c8",
+  "#afafdc",
+  "#7aade6",
+  "#af95e6",
+  "#82b8df",
+  "#bccfd4",
+]

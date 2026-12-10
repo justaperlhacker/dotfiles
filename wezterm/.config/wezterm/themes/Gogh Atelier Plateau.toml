@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atelier Plateau
+# Generated from Gogh's 'Atelier Plateau.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atelier%20Plateau.yml
+
+[metadata]
+name = "Gogh Atelier Plateau"
+author = "Bram de Haan (http://atelierbram.github.io/syntax-highlighting/atelier-schemes/plateau)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1818"
+foreground = "#7e7777"
+
+cursor_bg = "#7e7777"
+cursor_fg = "#000000"
+cursor_border = "#7e7777"
+
+selection_bg = "#332f2f"
+selection_fg = "#f4ecec"
+
+ansi = [
+  "#1b1818",
+  "#ca4949",
+  "#4b8b8b",
+  "#a06e3b",
+  "#7272ca",
+  "#8464c4",
+  "#5485b6",
+  "#8a8585",
+]
+
+brights = [
+  "#655d5d",
+  "#b45a3c",
+  "#4b8b8b",
+  "#a06e3b",
+  "#7272ca",
+  "#8464c4",
+  "#5485b6",
+  "#f4ecec",
+]

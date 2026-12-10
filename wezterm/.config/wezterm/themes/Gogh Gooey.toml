@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gooey
+# Generated from Gogh's 'Gooey.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gooey.yml
+
+[metadata]
+name = "Gogh Gooey"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d101b"
+foreground = "#ebeef9"
+
+cursor_bg = "#ebeef9"
+cursor_fg = "#0d101b"
+cursor_border = "#ebeef9"
+
+selection_bg = "#424550"
+selection_fg = "#ebeef9"
+
+ansi = [
+  "#000009",
+  "#bb4f6c",
+  "#72ccae",
+  "#c65e3d",
+  "#58b6ca",
+  "#6488c4",
+  "#8d84c6",
+  "#858893",
+]
+
+brights = [
+  "#1f222d",
+  "#ee829f",
+  "#a5ffe1",
+  "#f99170",
+  "#8be9fd",
+  "#97bbf7",
+  "#c0b7f9",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Matcha Zen
+# Generated from Gogh's 'Matcha Zen.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Matcha%20Zen.yml
+
+[metadata]
+name = "Gogh Matcha Zen"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f5f7ea"
+foreground = "#354029"
+
+cursor_bg = "#4e8c2e"
+cursor_fg = "#000000"
+cursor_border = "#4e8c2e"
+
+selection_bg = "#daddcf"
+selection_fg = "#354029"
+
+ansi = [
+  "#354029",
+  "#c2452a",
+  "#4e8c2e",
+  "#927000",
+  "#2e7c78",
+  "#7e5ba6",
+  "#2a8585",
+  "#56664a",
+]
+
+brights = [
+  "#97a887",
+  "#c2452a",
+  "#4e8c2e",
+  "#b05a1e",
+  "#2e7c78",
+  "#7e5ba6",
+  "#2a8585",
+  "#354029",
+]

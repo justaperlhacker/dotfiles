@@ -1,0 +1,41 @@
+# Color scheme: Gogh Poimandres White
+# Generated from Gogh's 'Poimandres White.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Poimandres%20White.yml
+
+[metadata]
+name = "Gogh Poimandres White"
+author = "drcmda (https://github.com/drcmda/poimandres-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fefeff"
+foreground = "#969cbd"
+
+cursor_bg = "#969cbd"
+cursor_fg = "#000000"
+cursor_border = "#969cbd"
+
+selection_bg = "#eff0f6"
+selection_fg = "#000000"
+
+ansi = [
+  "#fefeff",
+  "#ff2090",
+  "#01dab2",
+  "#e5ba4e",
+  "#8abacd",
+  "#eb8394",
+  "#8abacd",
+  "#000000",
+]
+
+brights = [
+  "#969cbd",
+  "#ff2090",
+  "#01dab2",
+  "#e5ba4e",
+  "#0ebfff",
+  "#eb8394",
+  "#0ebfff",
+  "#000000",
+]

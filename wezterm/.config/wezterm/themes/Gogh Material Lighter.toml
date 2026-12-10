@@ -1,0 +1,41 @@
+# Color scheme: Gogh Material Lighter
+# Generated from Gogh's 'Material Lighter.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Material%20Lighter.yml
+
+[metadata]
+name = "Gogh Material Lighter"
+author = "Nate Peterson"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafafa"
+foreground = "#80cbc4"
+
+cursor_bg = "#80cbc4"
+cursor_fg = "#000000"
+cursor_border = "#80cbc4"
+
+selection_bg = "#e9f3f2"
+selection_fg = "#000000"
+
+ansi = [
+  "#fafafa",
+  "#ff5370",
+  "#91b859",
+  "#ffb62c",
+  "#6182b8",
+  "#7c4dff",
+  "#39adb5",
+  "#80cbc4",
+]
+
+brights = [
+  "#ccd7da",
+  "#ff5370",
+  "#91b859",
+  "#ffb62c",
+  "#6182b8",
+  "#7c4dff",
+  "#39adb5",
+  "#000000",
+]

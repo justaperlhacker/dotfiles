@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aizen Light
+# Generated from Gogh's 'Aizen Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aizen%20Light.yml
+
+[metadata]
+name = "Gogh Aizen Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f0f2f6"
+foreground = "#4a4d66"
+
+cursor_bg = "#fc6008"
+cursor_fg = "#000000"
+cursor_border = "#fc6008"
+
+selection_bg = "#d9dbe2"
+selection_fg = "#4a4d66"
+
+ansi = [
+  "#f0f2f6",
+  "#d00c36",
+  "#3e9e28",
+  "#dd8c1a",
+  "#1c64f2",
+  "#8636ec",
+  "#159096",
+  "#4a4d66",
+]
+
+brights = [
+  "#adb2bc",
+  "#d00c36",
+  "#3e9e28",
+  "#dd8c1a",
+  "#1c64f2",
+  "#8636ec",
+  "#159096",
+  "#4a4d66",
+]

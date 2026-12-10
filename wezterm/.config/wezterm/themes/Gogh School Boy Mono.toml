@@ -1,0 +1,41 @@
+# Color scheme: Gogh School Boy Mono
+# Generated from Gogh's 'School Boy Mono.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/School%20Boy%20Mono.yml
+
+[metadata]
+name = "Gogh School Boy Mono"
+author = "BrokenSideViewMirror (https://github.com/BrokenSideViewMirror)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b230a"
+foreground = "#bfbfbf"
+
+cursor_bg = "#bfbfbf"
+cursor_fg = "#0b230a"
+cursor_border = "#bfbfbf"
+
+selection_bg = "#364835"
+selection_fg = "#bfbfbf"
+
+ansi = [
+  "#174715",
+  "#bfbfbf",
+  "#bfbfbf",
+  "#bfbfbf",
+  "#bfbfbf",
+  "#bfbfbf",
+  "#bfbfbf",
+  "#bfbfbf",
+]
+
+brights = [
+  "#21631e",
+  "#dddddd",
+  "#dddddd",
+  "#dddddd",
+  "#dddddd",
+  "#dddddd",
+  "#dddddd",
+  "#dddddd",
+]

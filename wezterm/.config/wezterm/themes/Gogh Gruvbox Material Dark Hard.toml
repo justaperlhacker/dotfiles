@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gruvbox Material Dark Hard
+# Generated from Gogh's 'Gruvbox Material Dark Hard.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gruvbox%20Material%20Dark%20Hard.yml
+
+[metadata]
+name = "Gogh Gruvbox Material Dark Hard"
+author = "Mayush Kumar, sainnhe (https://github.com/MayushKumar)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#202020"
+foreground = "#ddc7a1"
+
+cursor_bg = "#ddc7a1"
+cursor_fg = "#202020"
+cursor_border = "#ddc7a1"
+
+selection_bg = "#4d483f"
+selection_fg = "#ddc7a1"
+
+ansi = [
+  "#202020",
+  "#ea6962",
+  "#a9b665",
+  "#d8a657",
+  "#7daea3",
+  "#d3869b",
+  "#89b482",
+  "#ddc7a1",
+]
+
+brights = [
+  "#5a524c",
+  "#ea6962",
+  "#a9b665",
+  "#d8a657",
+  "#7daea3",
+  "#d3869b",
+  "#89b482",
+  "#fbf1c7",
+]

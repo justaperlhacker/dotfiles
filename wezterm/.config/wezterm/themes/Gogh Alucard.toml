@@ -1,0 +1,41 @@
+# Color scheme: Gogh Alucard
+# Generated from Gogh's 'Alucard.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Alucard.yml
+
+[metadata]
+name = "Gogh Alucard"
+author = "clach04 (https://github.com/clach04)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fffbeb"
+foreground = "#1f1f1f"
+
+cursor_bg = "#1f1f1f"
+cursor_fg = "#fffbeb"
+cursor_border = "#1f1f1f"
+
+selection_bg = "#e0dcce"
+selection_fg = "#1f1f1f"
+
+ansi = [
+  "#fffbeb",
+  "#cb3a2a",
+  "#14710a",
+  "#846e15",
+  "#644ac9",
+  "#a3144d",
+  "#036a96",
+  "#1f1f1f",
+]
+
+brights = [
+  "#6c664b",
+  "#d74c3d",
+  "#198d0c",
+  "#9e841a",
+  "#7862d0",
+  "#bf185a",
+  "#047fb4",
+  "#2c2b31",
+]

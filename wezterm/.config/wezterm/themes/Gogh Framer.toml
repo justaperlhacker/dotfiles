@@ -1,0 +1,41 @@
+# Color scheme: Gogh Framer
+# Generated from Gogh's 'Framer.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Framer.yml
+
+[metadata]
+name = "Gogh Framer"
+author = "markogresak (https://github.com/markogresak)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111111"
+foreground = "#777777"
+
+cursor_bg = "#fcdc08"
+cursor_fg = "#111111"
+cursor_border = "#fcdc08"
+
+selection_bg = "#292929"
+selection_fg = "#cccccc"
+
+ansi = [
+  "#141414",
+  "#ff5555",
+  "#98ec65",
+  "#ffcc33",
+  "#00aaff",
+  "#aa88ff",
+  "#88ddff",
+  "#cccccc",
+]
+
+brights = [
+  "#414141",
+  "#ff8888",
+  "#b6f292",
+  "#ffd966",
+  "#33bbff",
+  "#cebbff",
+  "#bbecff",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Belafonte Day
+# Generated from Gogh's 'Belafonte Day.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Belafonte%20Day.yml
+
+[metadata]
+name = "Gogh Belafonte Day"
+author = "idleberg (https://github.com/idleberg)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#d5ccba"
+foreground = "#45373c"
+
+cursor_bg = "#45373c"
+cursor_fg = "#d5ccba"
+cursor_border = "#45373c"
+
+selection_bg = "#c1b7a8"
+selection_fg = "#45373c"
+
+ansi = [
+  "#20111b",
+  "#be100e",
+  "#858162",
+  "#eaa549",
+  "#426a79",
+  "#97522c",
+  "#989a9c",
+  "#968c83",
+]
+
+brights = [
+  "#5e5252",
+  "#be100e",
+  "#858162",
+  "#eaa549",
+  "#426a79",
+  "#97522c",
+  "#989a9c",
+  "#d5ccba",
+]

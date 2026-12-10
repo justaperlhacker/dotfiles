@@ -1,0 +1,41 @@
+# Color scheme: Gogh Synthwave 84
+# Generated from Gogh's 'Synthwave 84.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Synthwave%2084.yml
+
+[metadata]
+name = "Gogh Synthwave 84"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262335"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#262335"
+cursor_border = "#ffffff"
+
+selection_bg = "#5a5865"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#262335",
+  "#fe4450",
+  "#72f1b8",
+  "#f3e70f",
+  "#03edf9",
+  "#ff7edb",
+  "#03edf9",
+  "#ffffff",
+]
+
+brights = [
+  "#614d85",
+  "#fe4450",
+  "#72f1b8",
+  "#fede5d",
+  "#03edf9",
+  "#ff7edb",
+  "#03edf9",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Tempus Dusk
+# Generated from Gogh's 'Tempus Dusk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Tempus%20Dusk.yml
+
+[metadata]
+name = "Gogh Tempus Dusk"
+author = "Protesilaos Stavrou (https://protesilaos.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f252d"
+foreground = "#a2a8ba"
+
+cursor_bg = "#a2a8ba"
+cursor_fg = "#1f252d"
+cursor_border = "#a2a8ba"
+
+selection_bg = "#3e444f"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#1f252d",
+  "#cb8d56",
+  "#8ba089",
+  "#a79c46",
+  "#8c9abe",
+  "#b190af",
+  "#8e9aba",
+  "#a29899",
+]
+
+brights = [
+  "#2c3150",
+  "#d39d74",
+  "#80b48f",
+  "#bda75a",
+  "#9ca5de",
+  "#c69ac6",
+  "#8caeb6",
+  "#a2a8ba",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Mellifluous
+# Generated from Gogh's 'Mellifluous.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Mellifluous.yml
+
+[metadata]
+name = "Gogh Mellifluous"
+author = "rektdeckard (https://github.com/rektdeckard)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a1a1a"
+foreground = "#dadada"
+
+cursor_bg = "#bfad9e"
+cursor_fg = "#1a1a1a"
+cursor_border = "#bfad9e"
+
+selection_bg = "#484848"
+selection_fg = "#dadada"
+
+ansi = [
+  "#1a1a1a",
+  "#d29393",
+  "#b3b393",
+  "#cbaa89",
+  "#a8a1be",
+  "#b39fb0",
+  "#c0af8c",
+  "#dadada",
+]
+
+brights = [
+  "#5b5b5b",
+  "#c95954",
+  "#828040",
+  "#a6794c",
+  "#5a6599",
+  "#9c6995",
+  "#74a39e",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Base2Tone Drawbridge
+# Generated from Gogh's 'Base2Tone Drawbridge.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Base2Tone%20Drawbridge.yml
+
+[metadata]
+name = "Gogh Base2Tone Drawbridge"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1f32"
+foreground = "#9094a7"
+
+cursor_bg = "#289dbd"
+cursor_fg = "#1b1f32"
+cursor_border = "#289dbd"
+
+selection_bg = "#373b4e"
+selection_fg = "#e1e6ff"
+
+ansi = [
+  "#1b1f32",
+  "#627af4",
+  "#67c9e4",
+  "#99e9ff",
+  "#7289fd",
+  "#67c9e4",
+  "#8b9efd",
+  "#9094a7",
+]
+
+brights = [
+  "#51587b",
+  "#75d5f0",
+  "#252a41",
+  "#444b6f",
+  "#5e6587",
+  "#c3cdfe",
+  "#5cbcd6",
+  "#e1e6ff",
+]

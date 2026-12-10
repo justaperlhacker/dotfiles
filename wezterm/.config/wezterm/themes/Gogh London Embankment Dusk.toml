@@ -1,0 +1,41 @@
+# Color scheme: Gogh London Embankment Dusk
+# Generated from Gogh's 'London Embankment Dusk.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/London%20Embankment%20Dusk.yml
+
+[metadata]
+name = "Gogh London Embankment Dusk"
+author = "Scott Matthews (https://github.com/scottmatthews7)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161f2c"
+foreground = "#e8eef2"
+
+cursor_bg = "#f2c455"
+cursor_fg = "#161f2c"
+cursor_border = "#f2c455"
+
+selection_bg = "#48515c"
+selection_fg = "#e8eef2"
+
+ansi = [
+  "#1c2533",
+  "#c5573f",
+  "#6a8e85",
+  "#e2bd5c",
+  "#5e87b3",
+  "#9b86a8",
+  "#82a8b8",
+  "#e8eef2",
+]
+
+brights = [
+  "#4a566a",
+  "#e07050",
+  "#88aaa3",
+  "#f0cd6c",
+  "#82a4cc",
+  "#b09bc0",
+  "#a0c2d0",
+  "#fafbfc",
+]

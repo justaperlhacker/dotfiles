@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gruvbox Material Dark Medium
+# Generated from Gogh's 'Gruvbox Material Dark Medium.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gruvbox%20Material%20Dark%20Medium.yml
+
+[metadata]
+name = "Gogh Gruvbox Material Dark Medium"
+author = "Mayush Kumar, sainnhe (https://github.com/MayushKumar)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#292828"
+foreground = "#ddc7a1"
+
+cursor_bg = "#ddc7a1"
+cursor_fg = "#292828"
+cursor_border = "#ddc7a1"
+
+selection_bg = "#544e45"
+selection_fg = "#ddc7a1"
+
+ansi = [
+  "#292828",
+  "#ea6962",
+  "#a9b665",
+  "#d8a657",
+  "#7daea3",
+  "#d3869b",
+  "#89b482",
+  "#ddc7a1",
+]
+
+brights = [
+  "#665c54",
+  "#ea6962",
+  "#a9b665",
+  "#d8a657",
+  "#7daea3",
+  "#d3869b",
+  "#89b482",
+  "#fbf1c7",
+]

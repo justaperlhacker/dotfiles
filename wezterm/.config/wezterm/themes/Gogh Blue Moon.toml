@@ -1,0 +1,41 @@
+# Color scheme: Gogh Blue Moon
+# Generated from Gogh's 'Blue Moon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Blue%20Moon.yml
+
+[metadata]
+name = "Gogh Blue Moon"
+author = "kyazdani42 (https://github.com/kyazdani42/blue-moon)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1b1e2b"
+foreground = "#676e96"
+
+cursor_bg = "#676e96"
+cursor_fg = "#ffffff"
+cursor_border = "#676e96"
+
+selection_bg = "#2d3145"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#353b52",
+  "#d06178",
+  "#b4c4b4",
+  "#cfcfbf",
+  "#959dcb",
+  "#b9a3eb",
+  "#89bbdd",
+  "#ffffff",
+]
+
+brights = [
+  "#8796b0",
+  "#e61f44",
+  "#acfab4",
+  "#dfdf9f",
+  "#b8bcf3",
+  "#b9a3eb",
+  "#89ddff",
+  "#ffffff",
+]

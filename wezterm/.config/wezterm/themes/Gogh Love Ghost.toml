@@ -1,0 +1,41 @@
+# Color scheme: Gogh Love Ghost
+# Generated from Gogh's 'Love Ghost.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Love%20Ghost.yml
+
+[metadata]
+name = "Gogh Love Ghost"
+author = "Chuck"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ebe5e6"
+foreground = "#3a2830"
+
+cursor_bg = "#3a2830"
+cursor_fg = "#ebe5e6"
+cursor_border = "#3a2830"
+
+selection_bg = "#d2cbcd"
+selection_fg = "#3a2830"
+
+ansi = [
+  "#c0b4b8",
+  "#806068",
+  "#485848",
+  "#604838",
+  "#484058",
+  "#603848",
+  "#385050",
+  "#b0a8a4",
+]
+
+brights = [
+  "#3a2830",
+  "#987078",
+  "#586858",
+  "#705848",
+  "#585068",
+  "#704858",
+  "#486060",
+  "#c8c0bc",
+]

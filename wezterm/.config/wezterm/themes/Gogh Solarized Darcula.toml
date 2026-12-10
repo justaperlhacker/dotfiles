@@ -1,0 +1,41 @@
+# Color scheme: Gogh Solarized Darcula
+# Generated from Gogh's 'Solarized Darcula.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Solarized%20Darcula.yml
+
+[metadata]
+name = "Gogh Solarized Darcula"
+author = "@rickhanlonii (https://github.com/rickhanlonii)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#3d3f41"
+foreground = "#d2d8d9"
+
+cursor_bg = "#708284"
+cursor_fg = "#000000"
+cursor_border = "#708284"
+
+selection_bg = "#616465"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#25292a",
+  "#f24840",
+  "#629655",
+  "#b68800",
+  "#2075c7",
+  "#797fd4",
+  "#15968d",
+  "#d2d8d9",
+]
+
+brights = [
+  "#25292a",
+  "#f24840",
+  "#629655",
+  "#b68800",
+  "#2075c7",
+  "#797fd4",
+  "#15968d",
+  "#d2d8d9",
+]

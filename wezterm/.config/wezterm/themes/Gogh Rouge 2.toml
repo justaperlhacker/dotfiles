@@ -1,0 +1,41 @@
+# Color scheme: Gogh Rouge 2
+# Generated from Gogh's 'Rouge 2.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Rouge%202.yml
+
+[metadata]
+name = "Gogh Rouge 2"
+author = "Josef Aidt (https://github.com/josefaidt/rouge-theme)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#17182b"
+foreground = "#a2a3aa"
+
+cursor_bg = "#969e92"
+cursor_fg = "#17182b"
+cursor_border = "#969e92"
+
+selection_bg = "#383949"
+selection_fg = "#a2a3aa"
+
+ansi = [
+  "#5d5d6b",
+  "#c6797e",
+  "#969e92",
+  "#dbcdab",
+  "#6e94b9",
+  "#4c4e78",
+  "#8ab6c1",
+  "#e8e8ea",
+]
+
+brights = [
+  "#616274",
+  "#c6797e",
+  "#e6dcc4",
+  "#e6dcc4",
+  "#98b3cd",
+  "#8283a1",
+  "#abcbd3",
+  "#e8e8ea",
+]

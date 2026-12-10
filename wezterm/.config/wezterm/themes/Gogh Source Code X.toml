@@ -1,0 +1,41 @@
+# Color scheme: Gogh Source Code X
+# Generated from Gogh's 'Source Code X.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Source%20Code%20X.yml
+
+[metadata]
+name = "Gogh Source Code X"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1f1f24"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#91a0b1"
+cursor_border = "#000000"
+
+selection_bg = "#18181b"
+selection_fg = "#bfbfbf"
+
+ansi = [
+  "#4e596b",
+  "#fb695d",
+  "#74b391",
+  "#fc8e3e",
+  "#9586f4",
+  "#fb5ea3",
+  "#79c8b6",
+  "#bfbfbf",
+]
+
+brights = [
+  "#91a0b1",
+  "#fb695d",
+  "#aef37c",
+  "#fc8e3e",
+  "#53a4fb",
+  "#fb5ea3",
+  "#83d2c0",
+  "#91a0b1",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Everforest Dark Med
+# Generated from Gogh's 'Everforest Dark Med.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Everforest%20Dark%20Med.yml
+
+[metadata]
+name = "Gogh Everforest Dark Med"
+author = "eskultety (https://github.com/eskultety)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232a2e"
+foreground = "#d3c6aa"
+
+cursor_bg = "#e69875"
+cursor_fg = "#232a2e"
+cursor_border = "#e69875"
+
+selection_bg = "#4d4f4c"
+selection_fg = "#d3c6aa"
+
+ansi = [
+  "#7a8478",
+  "#e67e80",
+  "#a7c080",
+  "#dbbc7f",
+  "#7fbbb3",
+  "#d699b6",
+  "#83c092",
+  "#f2efdf",
+]
+
+brights = [
+  "#a6b0a0",
+  "#f85552",
+  "#8da101",
+  "#dfa000",
+  "#3a94c5",
+  "#df69ba",
+  "#35a77c",
+  "#fffbef",
+]

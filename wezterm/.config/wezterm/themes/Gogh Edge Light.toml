@@ -1,0 +1,41 @@
+# Color scheme: Gogh Edge Light
+# Generated from Gogh's 'Edge Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Edge%20Light.yml
+
+[metadata]
+name = "Gogh Edge Light"
+author = "cjayross, Tinted Theming (https://github.com/cjayross)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafafa"
+foreground = "#474752"
+
+cursor_bg = "#474752"
+cursor_fg = "#fafafa"
+cursor_border = "#474752"
+
+selection_bg = "#e1e1e2"
+selection_fg = "#474752"
+
+ansi = [
+  "#fafafa",
+  "#db7070",
+  "#7c9f4b",
+  "#ebcc1a",
+  "#6587bf",
+  "#b870ce",
+  "#509c93",
+  "#474752",
+]
+
+brights = [
+  "#9197a1",
+  "#db7070",
+  "#7c9f4b",
+  "#ebcc1a",
+  "#6587bf",
+  "#b870ce",
+  "#509c93",
+  "#2e2e38",
+]

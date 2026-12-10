@@ -1,0 +1,41 @@
+# Color scheme: Gogh Precious Dark Eleven
+# Generated from Gogh's 'Precious Dark Eleven.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Precious%20Dark%20Eleven.yml
+
+[metadata]
+name = "Gogh Precious Dark Eleven"
+author = "4lex4"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1c1e20"
+foreground = "#b8b7b6"
+
+cursor_bg = "#b8b7b6"
+cursor_fg = "#1c1e20"
+cursor_border = "#b8b7b6"
+
+selection_bg = "#414344"
+selection_fg = "#b8b7b6"
+
+ansi = [
+  "#1c1e20",
+  "#ff8782",
+  "#95b658",
+  "#d0a543",
+  "#68b0ee",
+  "#b799fe",
+  "#42bda7",
+  "#b8b7b6",
+]
+
+brights = [
+  "#858585",
+  "#ff8782",
+  "#95b658",
+  "#d0a543",
+  "#68b0ee",
+  "#b799fe",
+  "#42bda7",
+  "#b8b7b6",
+]

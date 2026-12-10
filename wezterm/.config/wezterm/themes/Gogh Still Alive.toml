@@ -1,0 +1,41 @@
+# Color scheme: Gogh Still Alive
+# Generated from Gogh's 'Still Alive.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Still%20Alive.yml
+
+[metadata]
+name = "Gogh Still Alive"
+author = "Derrick McKee (derrick.mckee@gmail.com), Tinted Theming (https://github.com/tinted-theming)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f0f0f0"
+foreground = "#4c383b"
+
+cursor_bg = "#4c383b"
+cursor_fg = "#f0f0f0"
+cursor_border = "#4c383b"
+
+selection_bg = "#d9d6d7"
+selection_fg = "#4c383b"
+
+ansi = [
+  "#f0f0f0",
+  "#d80000",
+  "#30a860",
+  "#fff018",
+  "#365eff",
+  "#9036ff",
+  "#36d3ff",
+  "#4c383b",
+]
+
+brights = [
+  "#a3a3a3",
+  "#d80000",
+  "#30a860",
+  "#fff018",
+  "#365eff",
+  "#9036ff",
+  "#36d3ff",
+  "#140c0d",
+]

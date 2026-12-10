@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Ultraviolet
+# Generated from Gogh's 'SeedFlip Ultraviolet.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Ultraviolet.yml
+
+[metadata]
+name = "Gogh SeedFlip Ultraviolet"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b0014"
+foreground = "#e8e0f5"
+
+cursor_bg = "#c77dff"
+cursor_fg = "#0b0014"
+cursor_border = "#c77dff"
+
+selection_bg = "#40364a"
+selection_fg = "#e8e0f5"
+
+ansi = [
+  "#05000a",
+  "#f04242",
+  "#42f07c",
+  "#f0d342",
+  "#428bf0",
+  "#f042f0",
+  "#42f0f0",
+  "#f6f3fb",
+]
+
+brights = [
+  "#5b2687",
+  "#f58989",
+  "#89f5ad",
+  "#f5e389",
+  "#89b6f5",
+  "#f589f5",
+  "#89f5f5",
+  "#ffffff",
+]

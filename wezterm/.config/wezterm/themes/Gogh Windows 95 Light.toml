@@ -1,0 +1,41 @@
+# Color scheme: Gogh Windows 95 Light
+# Generated from Gogh's 'Windows 95 Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Windows%2095%20Light.yml
+
+[metadata]
+name = "Gogh Windows 95 Light"
+author = "Fergus Collins (https://github.com/ferguscollins)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fcfcfc"
+foreground = "#545454"
+
+cursor_bg = "#545454"
+cursor_fg = "#fcfcfc"
+cursor_border = "#545454"
+
+selection_bg = "#e4e4e4"
+selection_fg = "#545454"
+
+ansi = [
+  "#fcfcfc",
+  "#a80000",
+  "#00a800",
+  "#a85400",
+  "#0000a8",
+  "#a800a8",
+  "#00a8a8",
+  "#545454",
+]
+
+brights = [
+  "#a8a8a8",
+  "#a80000",
+  "#00a800",
+  "#a85400",
+  "#0000a8",
+  "#a800a8",
+  "#00a8a8",
+  "#000000",
+]

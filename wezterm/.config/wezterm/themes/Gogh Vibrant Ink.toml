@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vibrant Ink
+# Generated from Gogh's 'Vibrant Ink.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vibrant%20Ink.yml
+
+[metadata]
+name = "Gogh Vibrant Ink"
+author = "asanghi (https://github.com/asanghi/vibrantinklion)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#ffffff"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#000000"
+cursor_border = "#ffffff"
+
+selection_bg = "#3d3d3d"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#878787",
+  "#ff6600",
+  "#ccff04",
+  "#ffcc00",
+  "#44b4cc",
+  "#9933cc",
+  "#44b4cc",
+  "#f5f5f5",
+]
+
+brights = [
+  "#555555",
+  "#ff0000",
+  "#00ff00",
+  "#ffff00",
+  "#0000ff",
+  "#ff00ff",
+  "#00ffff",
+  "#e5e5e5",
+]

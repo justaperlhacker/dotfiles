@@ -1,0 +1,41 @@
+# Color scheme: Gogh Opaline
+# Generated from Gogh's 'Opaline.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Opaline.yml
+
+[metadata]
+name = "Gogh Opaline"
+author = "PoshPalette (https://github.com/livlign/posh-palette)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#131121"
+foreground = "#ece9f7"
+
+cursor_bg = "#ffb3d6"
+cursor_fg = "#131121"
+cursor_border = "#ffb3d6"
+
+selection_bg = "#474554"
+selection_fg = "#ece9f7"
+
+ansi = [
+  "#201b33",
+  "#ff6b92",
+  "#86e6b4",
+  "#ffc2ae",
+  "#8fb4ff",
+  "#be9bff",
+  "#5fe3d8",
+  "#ece9f7",
+]
+
+brights = [
+  "#6b678f",
+  "#ff81a2",
+  "#95e9bd",
+  "#f4d27e",
+  "#b79bff",
+  "#ff9ed2",
+  "#72e6dd",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Pico
+# Generated from Gogh's 'Pico.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Pico.yml
+
+[metadata]
+name = "Gogh Pico"
+author = "PICO-8 (http://www.lexaloffle.com/pico-8.php)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#5f574f"
+
+cursor_bg = "#5f574f"
+cursor_fg = "#fff1e8"
+cursor_border = "#5f574f"
+
+selection_bg = "#171513"
+selection_fg = "#fff1e8"
+
+ansi = [
+  "#000000",
+  "#ff004d",
+  "#00e756",
+  "#fff024",
+  "#83769c",
+  "#ff77a8",
+  "#29adff",
+  "#5f574f",
+]
+
+brights = [
+  "#008751",
+  "#ff004d",
+  "#00e756",
+  "#fff024",
+  "#83769c",
+  "#ff77a8",
+  "#29adff",
+  "#fff1e8",
+]

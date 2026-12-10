@@ -1,0 +1,41 @@
+# Color scheme: Gogh Retrowave
+# Generated from Gogh's 'Retrowave.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Retrowave.yml
+
+[metadata]
+name = "Gogh Retrowave"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#070825"
+foreground = "#46bdff"
+
+cursor_bg = "#46bdff"
+cursor_fg = "#070825"
+cursor_border = "#46bdff"
+
+selection_bg = "#163359"
+selection_fg = "#46bdff"
+
+ansi = [
+  "#181a1f",
+  "#ff16b0",
+  "#929292",
+  "#fcee54",
+  "#46bdff",
+  "#ff92df",
+  "#df81fc",
+  "#ffffff",
+]
+
+brights = [
+  "#ff16b0",
+  "#f85353",
+  "#fcee54",
+  "#ffffff",
+  "#46bdff",
+  "#ff92df",
+  "#ff901f",
+  "#ffffff",
+]

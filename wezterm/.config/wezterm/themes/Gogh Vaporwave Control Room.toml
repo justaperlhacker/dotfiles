@@ -1,0 +1,41 @@
+# Color scheme: Gogh Vaporwave Control Room
+# Generated from Gogh's 'Vaporwave Control Room.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Vaporwave%20Control%20Room.yml
+
+[metadata]
+name = "Gogh Vaporwave Control Room"
+author = "Alex Bachlej (https://alexbachlej.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#eb64b9"
+foreground = "#f5f4fd"
+
+cursor_bg = "#e0def4"
+cursor_fg = "#393552"
+cursor_border = "#e0def4"
+
+selection_bg = "#ec78c3"
+selection_fg = "#000000"
+
+ansi = [
+  "#393552",
+  "#b50134",
+  "#70eaff",
+  "#000000",
+  "#3a8eb1",
+  "#c4a7e7",
+  "#9e4242",
+  "#8f85f1",
+]
+
+brights = [
+  "#6e6a86",
+  "#743c3c",
+  "#50fa7b",
+  "#000000",
+  "#73eaff",
+  "#c4a7e7",
+  "#8b2f2f",
+  "#9990fb",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Oxocarbon
+# Generated from Gogh's 'Oxocarbon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Oxocarbon.yml
+
+[metadata]
+name = "Gogh Oxocarbon"
+author = "Nyoom Engineering (https://github.com/nyoom-engineering)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161616"
+foreground = "#f2f4f8"
+
+cursor_bg = "#ffffff"
+cursor_fg = "#161616"
+cursor_border = "#ffffff"
+
+selection_bg = "#4b4b4c"
+selection_fg = "#f2f4f8"
+
+ansi = [
+  "#161616",
+  "#3ddbd9",
+  "#33b1ff",
+  "#ee5396",
+  "#42be65",
+  "#be95ff",
+  "#ff7eb6",
+  "#f2f4f8",
+]
+
+brights = [
+  "#585858",
+  "#3ddbd9",
+  "#33b1ff",
+  "#ee5396",
+  "#42be65",
+  "#be95ff",
+  "#ff7eb6",
+  "#f2f4f8",
+]

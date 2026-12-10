@@ -1,0 +1,41 @@
+# Color scheme: Gogh Juicy
+# Generated from Gogh's 'Juicy.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Juicy.yml
+
+[metadata]
+name = "Gogh Juicy"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#212121"
+foreground = "#fcfcfc"
+
+cursor_bg = "#fcfcfc"
+cursor_fg = "#212121"
+cursor_border = "#fcfcfc"
+
+selection_bg = "#565656"
+selection_fg = "#fcfcfc"
+
+ansi = [
+  "#2e3436",
+  "#ff0945",
+  "#1aff81",
+  "#fff64a",
+  "#2bf1ff",
+  "#7b68ee",
+  "#98f4ff",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#ff0945",
+  "#1aff81",
+  "#fff64a",
+  "#2bf1ff",
+  "#7b68ee",
+  "#98f4ff",
+  "#eeeeec",
+]

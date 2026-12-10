@@ -1,0 +1,41 @@
+# Color scheme: Gogh Cyberpunk Neon
+# Generated from Gogh's 'Cyberpunk Neon.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Cyberpunk%20Neon.yml
+
+[metadata]
+name = "Gogh Cyberpunk Neon"
+author = "Theo (theo-grivel)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000b1e"
+foreground = "#0abdc6"
+
+cursor_bg = "#0abdc6"
+cursor_fg = "#000b1e"
+cursor_border = "#0abdc6"
+
+selection_bg = "#023646"
+selection_fg = "#0abdc6"
+
+ansi = [
+  "#000b1e",
+  "#ff0000",
+  "#d300c4",
+  "#f57800",
+  "#133e7c",
+  "#711c91",
+  "#0abdc6",
+  "#0abdc6",
+]
+
+brights = [
+  "#1c61c2",
+  "#ff0000",
+  "#d300c4",
+  "#ff5780",
+  "#00ff00",
+  "#711c91",
+  "#0abdc6",
+  "#0abdc6",
+]

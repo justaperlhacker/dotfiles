@@ -1,0 +1,41 @@
+# Color scheme: Gogh Google Light
+# Generated from Gogh's 'Google Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Google%20Light.yml
+
+[metadata]
+name = "Gogh Google Light"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ffffff"
+foreground = "#5f6368"
+
+cursor_bg = "#5f6368"
+cursor_fg = "#ffffff"
+cursor_border = "#5f6368"
+
+selection_bg = "#e9e9ea"
+selection_fg = "#5f6368"
+
+ansi = [
+  "#202124",
+  "#ea4335",
+  "#34a853",
+  "#fbbc04",
+  "#4285f4",
+  "#a142f4",
+  "#24c1e0",
+  "#e8eaed",
+]
+
+brights = [
+  "#5f6368",
+  "#ea4335",
+  "#34a853",
+  "#fbbc05",
+  "#4285f4",
+  "#a142f4",
+  "#24c1e0",
+  "#ffffff",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh SeedFlip Glacier
+# Generated from Gogh's 'SeedFlip Glacier.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/SeedFlip%20Glacier.yml
+
+[metadata]
+name = "Gogh SeedFlip Glacier"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f8fafc"
+foreground = "#0f172a"
+
+cursor_bg = "#0ea5e9"
+cursor_fg = "#080d17"
+cursor_border = "#0ea5e9"
+
+selection_bg = "#d7dadf"
+selection_fg = "#0f172a"
+
+ansi = [
+  "#c2d4e5",
+  "#bd0f0f",
+  "#0fbd49",
+  "#bda00f",
+  "#0f58bd",
+  "#bd0fbd",
+  "#0fbdbd",
+  "#080d17",
+]
+
+brights = [
+  "#8dadce",
+  "#ee2b2b",
+  "#12d452",
+  "#d4b312",
+  "#2b7cee",
+  "#ee2bee",
+  "#12d4d4",
+  "#0f172a",
+]

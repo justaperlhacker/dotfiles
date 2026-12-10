@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kaolin Breeze
+# Generated from Gogh's 'Kaolin Breeze.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kaolin%20Breeze.yml
+
+[metadata]
+name = "Gogh Kaolin Breeze"
+author = "Ogden Webb"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#ebe8e4"
+foreground = "#383e3f"
+
+cursor_bg = "#383e3f"
+cursor_fg = "#ebe8e4"
+cursor_border = "#383e3f"
+
+selection_bg = "#d2d0cd"
+selection_fg = "#383e3f"
+
+ansi = [
+  "#383e3f",
+  "#cd5c60",
+  "#39855f",
+  "#b87e3c",
+  "#2683b5",
+  "#845a84",
+  "#48a9a9",
+  "#c9c2bd",
+]
+
+brights = [
+  "#7d8468",
+  "#ef6787",
+  "#3e594e",
+  "#d1832e",
+  "#4f9cb8",
+  "#605db3",
+  "#008b8b",
+  "#60696b",
+]

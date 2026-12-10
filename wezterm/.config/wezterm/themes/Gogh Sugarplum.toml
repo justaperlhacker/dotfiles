@@ -1,0 +1,41 @@
+# Color scheme: Gogh Sugarplum
+# Generated from Gogh's 'Sugarplum.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Sugarplum.yml
+
+[metadata]
+name = "Gogh Sugarplum"
+author = "lemonlime0x3C33 (https://github.com/lemonlime0x3C33/iTerm2-Color-Schemes-Sugarplum)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111147"
+foreground = "#db7ddd"
+
+cursor_bg = "#53b397"
+cursor_fg = "#111147"
+cursor_border = "#53b397"
+
+selection_bg = "#412b6b"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#111147",
+  "#5ca8dc",
+  "#53b397",
+  "#249a84",
+  "#db7ddd",
+  "#d0beee",
+  "#f9f3f9",
+  "#a175d4",
+]
+
+brights = [
+  "#111147",
+  "#5cb5dc",
+  "#52deb5",
+  "#01f5c7",
+  "#fa5dfd",
+  "#c6a5fd",
+  "#ffffff",
+  "#b577fd",
+]

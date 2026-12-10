@@ -1,0 +1,41 @@
+# Color scheme: Gogh Kimbie Dark
+# Generated from Gogh's 'Kimbie Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Kimbie%20Dark.yml
+
+[metadata]
+name = "Gogh Kimbie Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#221a0f"
+foreground = "#d3af86"
+
+cursor_bg = "#d3af86"
+cursor_fg = "#221a0f"
+cursor_border = "#d3af86"
+
+selection_bg = "#4c3e2c"
+selection_fg = "#d3af86"
+
+ansi = [
+  "#221a0f",
+  "#c87e5a",
+  "#879a6b",
+  "#e4b581",
+  "#5d90cd",
+  "#c792ea",
+  "#6bbab2",
+  "#d3af86",
+]
+
+brights = [
+  "#7d6f48",
+  "#c87e5a",
+  "#879a6b",
+  "#e4b581",
+  "#5d90cd",
+  "#c792ea",
+  "#6bbab2",
+  "#f2cca8",
+]

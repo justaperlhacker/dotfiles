@@ -1,0 +1,41 @@
+# Color scheme: Gogh Ayu
+# Generated from Gogh's 'Ayu.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Ayu.yml
+
+[metadata]
+name = "Gogh Ayu"
+author = "alebcay (https://github.com/alebcay)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0b0e14"
+foreground = "#bfbdb6"
+
+cursor_bg = "#e6b450"
+cursor_fg = "#0b0e14"
+cursor_border = "#e6b450"
+
+selection_bg = "#36383b"
+selection_fg = "#bfbdb6"
+
+ansi = [
+  "#11151c",
+  "#ea6c73",
+  "#7fd962",
+  "#f9af4f",
+  "#53bdfa",
+  "#cda1fa",
+  "#90e1c6",
+  "#c7c7c7",
+]
+
+brights = [
+  "#686868",
+  "#f07178",
+  "#aad94c",
+  "#ffb454",
+  "#59c2ff",
+  "#d2a6ff",
+  "#95e6cb",
+  "#ffffff",
+]

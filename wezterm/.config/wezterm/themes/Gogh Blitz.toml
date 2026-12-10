@@ -1,0 +1,41 @@
+# Color scheme: Gogh Blitz
+# Generated from Gogh's 'Blitz.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Blitz.yml
+
+[metadata]
+name = "Gogh Blitz"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#16141e"
+foreground = "#00ecc8"
+
+cursor_bg = "#00ecc8"
+cursor_fg = "#16141e"
+cursor_border = "#00ecc8"
+
+selection_bg = "#114847"
+selection_fg = "#00ecc8"
+
+ansi = [
+  "#2e3436",
+  "#f70047",
+  "#00ff7d",
+  "#fcdd42",
+  "#26b3d2",
+  "#b055f4",
+  "#ff8db4",
+  "#d3d7cf",
+]
+
+brights = [
+  "#555753",
+  "#ff5555",
+  "#55ff55",
+  "#ffff55",
+  "#729fcf",
+  "#ff55ff",
+  "#34e2e2",
+  "#eeeeec",
+]

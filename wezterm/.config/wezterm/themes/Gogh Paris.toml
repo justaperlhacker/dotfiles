@@ -1,0 +1,41 @@
+# Color scheme: Gogh Paris
+# Generated from Gogh's 'Paris.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Paris.yml
+
+[metadata]
+name = "Gogh Paris"
+author = "xscriptor (https://github.com/xscriptor)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1a0a30"
+foreground = "#f7f1ff"
+
+cursor_bg = "#f7f1ff"
+cursor_fg = "#1a0a30"
+cursor_border = "#f7f1ff"
+
+selection_bg = "#4f4162"
+selection_fg = "#f7f1ff"
+
+ansi = [
+  "#1a0a30",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#a3f3ff",
+  "#c4bdff",
+  "#a3f3ff",
+  "#1a0a30",
+]
+
+brights = [
+  "#c4bdff",
+  "#fc618d",
+  "#7bd88f",
+  "#fce566",
+  "#a3f3ff",
+  "#c4bdff",
+  "#a3f3ff",
+  "#f7f1ff",
+]

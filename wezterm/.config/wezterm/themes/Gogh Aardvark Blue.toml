@@ -1,0 +1,41 @@
+# Color scheme: Gogh Aardvark Blue
+# Generated from Gogh's 'Aardvark Blue.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Aardvark%20Blue.yml
+
+[metadata]
+name = "Gogh Aardvark Blue"
+author = "joshka (https://github.com/joshka)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#102040"
+foreground = "#dddddd"
+
+cursor_bg = "#007acc"
+cursor_fg = "#000000"
+cursor_border = "#007acc"
+
+selection_bg = "#414d66"
+selection_fg = "#dddddd"
+
+ansi = [
+  "#191919",
+  "#aa342e",
+  "#4b8c0f",
+  "#dbba00",
+  "#1370d3",
+  "#c43ac3",
+  "#008eb0",
+  "#bebebe",
+]
+
+brights = [
+  "#454545",
+  "#f05b50",
+  "#95dc55",
+  "#ffe763",
+  "#60a4ec",
+  "#e26be2",
+  "#60b6cb",
+  "#f7f7f7",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Monokai Vivid
+# Generated from Gogh's 'Monokai Vivid.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Monokai%20Vivid.yml
+
+[metadata]
+name = "Gogh Monokai Vivid"
+author = "vitalymak (https://github.com/vitalymak/iTerm2-Color-Schemes)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#121212"
+foreground = "#f9f9f9"
+
+cursor_bg = "#fb0007"
+cursor_fg = "#121212"
+cursor_border = "#fb0007"
+
+selection_bg = "#494949"
+selection_fg = "#f9f9f9"
+
+ansi = [
+  "#121212",
+  "#fa2934",
+  "#98e123",
+  "#fff30a",
+  "#0443ff",
+  "#f800f8",
+  "#01b6ed",
+  "#ffffff",
+]
+
+brights = [
+  "#838383",
+  "#f6669d",
+  "#b1e05f",
+  "#fff26d",
+  "#0443ff",
+  "#f200f6",
+  "#51ceff",
+  "#ffffff",
+]

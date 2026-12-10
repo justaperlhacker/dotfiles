@@ -1,0 +1,41 @@
+# Color scheme: Gogh Light Owl
+# Generated from Gogh's 'Light Owl.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Light%20Owl.yml
+
+[metadata]
+name = "Gogh Light Owl"
+author = "zasdaym (https://github.com/zasdaym)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fbfbfb"
+foreground = "#403f53"
+
+cursor_bg = "#403f53"
+cursor_fg = "#fbfbfb"
+cursor_border = "#403f53"
+
+selection_bg = "#e1e1e3"
+selection_fg = "#403f53"
+
+ansi = [
+  "#403f53",
+  "#de3d3b",
+  "#08916a",
+  "#e0af02",
+  "#288ed7",
+  "#d6438a",
+  "#2aa298",
+  "#f0f0f0",
+]
+
+brights = [
+  "#989fb1",
+  "#de3d3b",
+  "#08916a",
+  "#daaa01",
+  "#288ed7",
+  "#d6438a",
+  "#2aa298",
+  "#f0f0f0",
+]

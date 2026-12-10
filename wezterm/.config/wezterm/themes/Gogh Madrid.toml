@@ -1,0 +1,41 @@
+# Color scheme: Gogh Madrid
+# Generated from Gogh's 'Madrid.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Madrid.yml
+
+[metadata]
+name = "Gogh Madrid"
+author = "xscriptor (https://github.com/xscriptor)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fafafa"
+foreground = "#1a1a1a"
+
+cursor_bg = "#1a1a1a"
+cursor_fg = "#fafafa"
+cursor_border = "#1a1a1a"
+
+selection_bg = "#dbdbdb"
+selection_fg = "#1a1a1a"
+
+ansi = [
+  "#fafafa",
+  "#990026",
+  "#007a28",
+  "#8a6408",
+  "#007a9e",
+  "#4d2699",
+  "#007a9e",
+  "#1a1a1a",
+]
+
+brights = [
+  "#4d4d4d",
+  "#990026",
+  "#007a28",
+  "#8a6408",
+  "#007a9e",
+  "#4d2699",
+  "#007a9e",
+  "#1a1a1a",
+]

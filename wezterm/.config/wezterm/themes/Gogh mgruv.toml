@@ -1,0 +1,41 @@
+# Color scheme: Gogh mgruv
+# Generated from Gogh's 'mgruv.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/mgruv.yml
+
+[metadata]
+name = "Gogh mgruv"
+author = "monointerferenz"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e2021"
+foreground = "#d4c2a0"
+
+cursor_bg = "#b8a98a"
+cursor_fg = "#1e2021"
+cursor_border = "#b8a98a"
+
+selection_bg = "#4a473f"
+selection_fg = "#d4c2a0"
+
+ansi = [
+  "#282828",
+  "#c58b8b",
+  "#86a987",
+  "#c6a15b",
+  "#7e9fc0",
+  "#9b829b",
+  "#7ba6a3",
+  "#d4c2a0",
+]
+
+brights = [
+  "#6c6c6c",
+  "#e0a5a0",
+  "#aac49d",
+  "#dec17a",
+  "#a9bed2",
+  "#c0a6b9",
+  "#a8c5b7",
+  "#e8dcb6",
+]

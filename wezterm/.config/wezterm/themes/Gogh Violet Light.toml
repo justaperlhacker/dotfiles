@@ -1,0 +1,41 @@
+# Color scheme: Gogh Violet Light
+# Generated from Gogh's 'Violet Light.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Violet%20Light.yml
+
+[metadata]
+name = "Gogh Violet Light"
+author = "ashfinal (https://github.com/ashfinal/vim-colors-violet)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#fcf4dc"
+foreground = "#536870"
+
+cursor_bg = "#536870"
+cursor_fg = "#fcf4dc"
+cursor_border = "#536870"
+
+selection_bg = "#e4e0cd"
+selection_fg = "#56595c"
+
+ansi = [
+  "#56595c",
+  "#c94c22",
+  "#85981c",
+  "#b4881d",
+  "#2e8bce",
+  "#d13a82",
+  "#32a198",
+  "#d3d0c9",
+]
+
+brights = [
+  "#45484b",
+  "#bd3613",
+  "#738a04",
+  "#a57705",
+  "#2176c7",
+  "#c61c6f",
+  "#259286",
+  "#c9c6bd",
+]

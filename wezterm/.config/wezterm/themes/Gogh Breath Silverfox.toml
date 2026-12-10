@@ -1,0 +1,41 @@
+# Color scheme: Gogh Breath Silverfox
+# Generated from Gogh's 'Breath Silverfox.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Breath%20Silverfox.yml
+
+[metadata]
+name = "Gogh Breath Silverfox"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1e2229"
+foreground = "#bbbbbb"
+
+cursor_bg = "#bbbbbb"
+cursor_fg = "#1e2229"
+cursor_border = "#bbbbbb"
+
+selection_bg = "#44474c"
+selection_fg = "#bbbbbb"
+
+ansi = [
+  "#1e2229",
+  "#ed1515",
+  "#44853a",
+  "#f67400",
+  "#1d99f3",
+  "#9b59b6",
+  "#1abc9c",
+  "#fcfcfc",
+]
+
+brights = [
+  "#7f8c8d",
+  "#c0392b",
+  "#55a649",
+  "#fdbc4b",
+  "#3daee9",
+  "#8e44ad",
+  "#16a085",
+  "#ffffff",
+]

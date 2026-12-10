@@ -1,0 +1,41 @@
+# Color scheme: Gogh Black Metal (Bathory)
+# Generated from Gogh's 'Black Metal (Bathory).yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Black%20Metal%20%28Bathory%29.yml
+
+[metadata]
+name = "Gogh Black Metal (Bathory)"
+author = "nooneknows (https://github.com/nooneknowspeter)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#000000"
+foreground = "#c1c1c1"
+
+cursor_bg = "#c1c1c1"
+cursor_fg = "#000000"
+cursor_border = "#c1c1c1"
+
+selection_bg = "#2e2e2e"
+selection_fg = "#c1c1c1"
+
+ansi = [
+  "#000000",
+  "#5f8787",
+  "#fbcb97",
+  "#e78a53",
+  "#888888",
+  "#999999",
+  "#aaaaaa",
+  "#c1c1c1",
+]
+
+brights = [
+  "#404040",
+  "#5f8787",
+  "#fbcb97",
+  "#e78a53",
+  "#888888",
+  "#999999",
+  "#aaaaaa",
+  "#c1c1c1",
+]

@@ -1,0 +1,41 @@
+# Color scheme: Gogh Atom
+# Generated from Gogh's 'Atom.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Atom.yml
+
+[metadata]
+name = "Gogh Atom"
+author = "bahlo (https://github.com/bahlo/iterm-colors)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#161719"
+foreground = "#c5c8c6"
+
+cursor_bg = "#d0d0d0"
+cursor_fg = "#161719"
+cursor_border = "#d0d0d0"
+
+selection_bg = "#404143"
+selection_fg = "#c5c8c6"
+
+ansi = [
+  "#000000",
+  "#fd5ff1",
+  "#87c38a",
+  "#ffd7b1",
+  "#85befd",
+  "#b9b6fc",
+  "#85befd",
+  "#e0e0e0",
+]
+
+brights = [
+  "#000000",
+  "#fd5ff1",
+  "#94fa36",
+  "#f5ffa8",
+  "#96cbfe",
+  "#b9b6fc",
+  "#85befd",
+  "#e0e0e0",
+]

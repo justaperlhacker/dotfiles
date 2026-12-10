@@ -1,0 +1,41 @@
+# Color scheme: Gogh Doom Vibrant
+# Generated from Gogh's 'Doom Vibrant.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Doom%20Vibrant.yml
+
+[metadata]
+name = "Gogh Doom Vibrant"
+author = "Henrik Lissner (https://github.com/hlissner)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#242730"
+foreground = "#bbc2cf"
+
+cursor_bg = "#bbc2cf"
+cursor_fg = "#242730"
+cursor_border = "#bbc2cf"
+
+selection_bg = "#484c56"
+selection_fg = "#bbc2cf"
+
+ansi = [
+  "#2a2e38",
+  "#ff665c",
+  "#7bc275",
+  "#fcce7b",
+  "#51afef",
+  "#c57bdb",
+  "#5cefff",
+  "#dfdfdf",
+]
+
+brights = [
+  "#484854",
+  "#ff665c",
+  "#99bb66",
+  "#ecbe7b",
+  "#51afef",
+  "#c678dd",
+  "#46d9ff",
+  "#bbc2cf",
+]

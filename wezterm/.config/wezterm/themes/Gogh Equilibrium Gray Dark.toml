@@ -1,0 +1,41 @@
+# Color scheme: Gogh Equilibrium Gray Dark
+# Generated from Gogh's 'Equilibrium Gray Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Equilibrium%20Gray%20Dark.yml
+
+[metadata]
+name = "Gogh Equilibrium Gray Dark"
+author = "Carlo Abelli"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#111111"
+foreground = "#ababab"
+
+cursor_bg = "#ababab"
+cursor_fg = "#111111"
+cursor_border = "#ababab"
+
+selection_bg = "#363636"
+selection_fg = "#ababab"
+
+ansi = [
+  "#111111",
+  "#f04339",
+  "#7f8b00",
+  "#bb8801",
+  "#008dd1",
+  "#6a7fd2",
+  "#00948b",
+  "#ababab",
+]
+
+brights = [
+  "#777777",
+  "#f04339",
+  "#7f8b00",
+  "#bb8801",
+  "#008dd1",
+  "#6a7fd2",
+  "#00948b",
+  "#e2e2e2",
+]

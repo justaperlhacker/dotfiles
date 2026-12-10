@@ -1,0 +1,41 @@
+# Color scheme: Gogh Chinoiserie Morandi
+# Generated from Gogh's 'Chinoiserie Morandi.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Chinoiserie%20Morandi.yml
+
+[metadata]
+name = "Gogh Chinoiserie Morandi"
+author = "Di Wang (https://cs.cmu.edu/~diw3)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1d1d"
+foreground = "#c4cbcf"
+
+cursor_bg = "#c4cbcf"
+cursor_fg = "#1d1d1d"
+cursor_border = "#c4cbcf"
+
+selection_bg = "#454748"
+selection_fg = "#c4cbcf"
+
+ansi = [
+  "#1d1d1d",
+  "#c06061",
+  "#8ca07b",
+  "#e5bc84",
+  "#839ec9",
+  "#98a1d8",
+  "#5e8c9b",
+  "#c4cbcf",
+]
+
+brights = [
+  "#918072",
+  "#c06061",
+  "#8ca07b",
+  "#e5bc84",
+  "#839ec9",
+  "#98a1d8",
+  "#5e8c9b",
+  "#fffef9",
+]

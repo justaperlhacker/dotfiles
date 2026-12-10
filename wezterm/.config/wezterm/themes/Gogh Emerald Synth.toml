@@ -1,0 +1,41 @@
+# Color scheme: Gogh Emerald Synth
+# Generated from Gogh's 'Emerald Synth.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Emerald%20Synth.yml
+
+[metadata]
+name = "Gogh Emerald Synth"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#0d0221"
+foreground = "#00ffcc"
+
+cursor_bg = "#ff79c6"
+cursor_fg = "#0d0221"
+cursor_border = "#ff79c6"
+
+selection_bg = "#0a3f4a"
+selection_fg = "#00ffcc"
+
+ansi = [
+  "#0a0118",
+  "#ff2a6d",
+  "#00e67e",
+  "#ffcc66",
+  "#8b9cf7",
+  "#ff79c6",
+  "#4dd0e1",
+  "#f0e6ff",
+]
+
+brights = [
+  "#6a5585",
+  "#ff5c8a",
+  "#40ffdd",
+  "#ffe099",
+  "#b0b8fc",
+  "#ff9ed0",
+  "#7ee0ec",
+  "#ffffff",
+]

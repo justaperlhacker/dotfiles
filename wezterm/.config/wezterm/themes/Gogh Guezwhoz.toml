@@ -1,0 +1,41 @@
+# Color scheme: Gogh Guezwhoz
+# Generated from Gogh's 'Guezwhoz.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Guezwhoz.yml
+
+[metadata]
+name = "Gogh Guezwhoz"
+author = "Egor Lem (http://egorlem.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#1d1d1d"
+foreground = "#d9d9d9"
+
+cursor_bg = "#99d4b1"
+cursor_fg = "#1d1d1d"
+cursor_border = "#99d4b1"
+
+selection_bg = "#4a4a4a"
+selection_fg = "#d9d9d9"
+
+ansi = [
+  "#333333",
+  "#e85181",
+  "#7ad694",
+  "#b7d074",
+  "#5aa0d6",
+  "#9a90e0",
+  "#58d6ce",
+  "#d9d9d9",
+]
+
+brights = [
+  "#808080",
+  "#e85181",
+  "#afd7af",
+  "#d1ed85",
+  "#64b2ed",
+  "#a398ed",
+  "#61ede4",
+  "#ededed",
+]

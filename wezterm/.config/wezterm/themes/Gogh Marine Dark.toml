@@ -1,0 +1,41 @@
+# Color scheme: Gogh Marine Dark
+# Generated from Gogh's 'Marine Dark.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Marine%20Dark.yml
+
+[metadata]
+name = "Gogh Marine Dark"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#002221"
+foreground = "#e6f8f8"
+
+cursor_bg = "#e6f8f8"
+cursor_fg = "#002221"
+cursor_border = "#e6f8f8"
+
+selection_bg = "#375555"
+selection_fg = "#e6f8f8"
+
+ansi = [
+  "#002221",
+  "#ea3431",
+  "#00b6b6",
+  "#f8b017",
+  "#4894fd",
+  "#e01dca",
+  "#1ab2ad",
+  "#99dddb",
+]
+
+brights = [
+  "#006562",
+  "#ea3431",
+  "#00b6b6",
+  "#f8b017",
+  "#4894fd",
+  "#e01dca",
+  "#1ab2ad",
+  "#e6f6f6",
+]

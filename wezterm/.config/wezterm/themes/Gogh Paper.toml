@@ -1,0 +1,41 @@
+# Color scheme: Gogh Paper
+# Generated from Gogh's 'Paper.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Paper.yml
+
+[metadata]
+name = "Gogh Paper"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f2eede"
+foreground = "#000000"
+
+cursor_bg = "#000000"
+cursor_fg = "#f2eede"
+cursor_border = "#000000"
+
+selection_bg = "#d0cdbf"
+selection_fg = "#000000"
+
+ansi = [
+  "#000000",
+  "#cc3e28",
+  "#216609",
+  "#b58900",
+  "#1e6fcc",
+  "#5c21a5",
+  "#158c86",
+  "#aaaaaa",
+]
+
+brights = [
+  "#555555",
+  "#cc3e28",
+  "#216609",
+  "#b58900",
+  "#1e6fcc",
+  "#5c21a5",
+  "#158c86",
+  "#aaaaaa",
+]

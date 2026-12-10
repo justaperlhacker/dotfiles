@@ -1,0 +1,41 @@
+# Color scheme: Gogh Gruvbox Dark Pale
+# Generated from Gogh's 'Gruvbox Dark Pale.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Gruvbox%20Dark%20Pale.yml
+
+[metadata]
+name = "Gogh Gruvbox Dark Pale"
+author = "Dawid Kurek (dawikur@gmail.com), morhetz (https://github.com/morhetz/gruvbox)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#262626"
+foreground = "#dab997"
+
+cursor_bg = "#dab997"
+cursor_fg = "#262626"
+cursor_border = "#dab997"
+
+selection_bg = "#514941"
+selection_fg = "#dab997"
+
+ansi = [
+  "#262626",
+  "#d75f5f",
+  "#afaf00",
+  "#ffaf00",
+  "#83adad",
+  "#d485ad",
+  "#85ad85",
+  "#dab997",
+]
+
+brights = [
+  "#8a8a8a",
+  "#d75f5f",
+  "#afaf00",
+  "#ffaf00",
+  "#83adad",
+  "#d485ad",
+  "#85ad85",
+  "#ebdbb2",
+]

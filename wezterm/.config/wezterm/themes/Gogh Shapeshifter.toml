@@ -1,0 +1,41 @@
+# Color scheme: Gogh Shapeshifter
+# Generated from Gogh's 'Shapeshifter.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Shapeshifter.yml
+
+[metadata]
+name = "Gogh Shapeshifter"
+author = "Tyler Benziger (http://tybenz.com)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#f9f9f9"
+foreground = "#102015"
+
+cursor_bg = "#102015"
+cursor_fg = "#f9f9f9"
+cursor_border = "#102015"
+
+selection_bg = "#d8dbd9"
+selection_fg = "#102015"
+
+ansi = [
+  "#f9f9f9",
+  "#e92f2f",
+  "#0ed839",
+  "#dddd13",
+  "#3b48e3",
+  "#f996e2",
+  "#23edda",
+  "#102015",
+]
+
+brights = [
+  "#555555",
+  "#e92f2f",
+  "#0ed839",
+  "#dddd13",
+  "#3b48e3",
+  "#f996e2",
+  "#23edda",
+  "#000000",
+]

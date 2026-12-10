@@ -1,0 +1,41 @@
+# Color scheme: Gogh Linh
+# Generated from Gogh's 'Linh.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/Linh.yml
+
+[metadata]
+name = "Gogh Linh"
+author = "cungun (https://github.com/cungun)"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#232323"
+foreground = "#6ebefe"
+
+cursor_bg = "#6ebefe"
+cursor_fg = "#232323"
+cursor_border = "#6ebefe"
+
+selection_bg = "#354858"
+selection_fg = "#6ebefe"
+
+ansi = [
+  "#555555",
+  "#c56360",
+  "#599b5c",
+  "#b2b05b",
+  "#b26cb7",
+  "#7d7eb3",
+  "#50bbbc",
+  "#d6d6d6",
+]
+
+brights = [
+  "#717171",
+  "#e95752",
+  "#49ae4d",
+  "#d8d54f",
+  "#ce70d4",
+  "#7374ca",
+  "#57dcdd",
+  "#f3f4f4",
+]

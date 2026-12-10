@@ -1,0 +1,41 @@
+# Color scheme: Gogh City Lights
+# Generated from Gogh's 'City Lights.yml' by gogh-wezterm-themes; do not edit by hand.
+# Source: https://github.com/Gogh-Co/Gogh/blob/master/themes/City%20Lights.yml
+
+[metadata]
+name = "Gogh City Lights"
+author = "Gogh project"
+origin_url = "https://github.com/Gogh-Co/Gogh"
+
+[colors]
+background = "#171d23"
+foreground = "#ffffff"
+
+cursor_bg = "#008b94"
+cursor_fg = "#000000"
+cursor_border = "#008b94"
+
+selection_bg = "#4f5358"
+selection_fg = "#ffffff"
+
+ansi = [
+  "#41505e",
+  "#d95468",
+  "#8bd49c",
+  "#ebbf83",
+  "#539afc",
+  "#b62d65",
+  "#70e1e8",
+  "#ffffff",
+]
+
+brights = [
+  "#41505e",
+  "#d95468",
+  "#8bd49c",
+  "#ebbf83",
+  "#539afc",
+  "#b62d65",
+  "#70e1e8",
+  "#ffffff",
+]

@@ -2,7 +2,7 @@
 # Default fallback: auto-detect monitor count and configure accordingly
 #   1 monitor  -> primary at preferred mode
 #   2 monitors -> side by side, primary on the left
-#   3 monitors -> HDMI on the left in portrait, two DisplayPorts to its right
+#   3 monitors -> HDMI portrait on the left, two DisplayPorts stacked to its right
 #   4+         -> first monitor primary, rest off
 
 XRANDR=/usr/bin/xrandr
@@ -34,23 +34,27 @@ elif [ "$COUNT" -eq 2 ]; then
         --output "$SECOND" --mode "$SMODE" --pos "${MODE%%x*}x0" --rotate normal
 elif [ "$COUNT" -eq 3 ]; then
     HDMI=$(printf '%s\n' "$CONNECTED" | grep -E '^HDMI' | head -n1)
-    DP1=$(printf '%s\n' "$CONNECTED" | grep -E '^(DP|DisplayPort)' | sed -n 1p)
-    DP2=$(printf '%s\n' "$CONNECTED" | grep -E '^(DP|DisplayPort)' | sed -n 2p)
+    # Higher-numbered DisplayPort is the top panel (matches the niri layout)
+    DPS=$(printf '%s\n' "$CONNECTED" | grep -E '^(DP|DisplayPort)' | sort -rV)
+    DP_TOP=$(printf '%s\n' "$DPS" | sed -n 1p)
+    DP_BOT=$(printf '%s\n' "$DPS" | sed -n 2p)
 
-    if [ -n "$HDMI" ] && [ -n "$DP1" ] && [ -n "$DP2" ]; then
+    if [ -n "$HDMI" ] && [ -n "$DP_TOP" ] && [ -n "$DP_BOT" ]; then
         HMODE=$(first_mode "$HDMI"); [ -z "$HMODE" ] && HMODE=1920x1080
-        M1=$(first_mode "$DP1"); [ -z "$M1" ] && M1=1920x1080
-        M2=$(first_mode "$DP2"); [ -z "$M2" ] && M2=1920x1080
+        TMODE=$(first_mode "$DP_TOP"); [ -z "$TMODE" ] && TMODE=1920x1080
+        BMODE=$(first_mode "$DP_BOT"); [ -z "$BMODE" ] && BMODE=1920x1080
         # Rotating the HDMI output swaps its logical width and height
         PORTRAIT_W=${HMODE#*x}
-        MID_W=${M1%%x*}
-        MID_H=${M1#*x}
-        Y=$(( (PORTRAIT_W - MID_H) / 2 ))
+        PORTRAIT_H=${HMODE%%x*}
+        TOP_H=${TMODE#*x}
+        BOT_H=${BMODE#*x}
+        # Bottom-align the portrait panel with the stacked pair
+        Y=$(( TOP_H + BOT_H - PORTRAIT_H ))
         [ "$Y" -lt 0 ] && Y=0
         $XRANDR \
-            --output "$HDMI" --mode "$HMODE" --pos 0x0 --rotate right \
-            --output "$DP1" --mode "$M1" --pos "${PORTRAIT_W}x${Y}" --rotate normal --primary \
-            --output "$DP2" --mode "$M2" --pos "$((PORTRAIT_W + MID_W))x${Y}" --rotate normal
+            --output "$HDMI" --mode "$HMODE" --pos "0x${Y}" --rotate right \
+            --output "$DP_TOP" --mode "$TMODE" --pos "${PORTRAIT_W}x0" --rotate normal \
+            --output "$DP_BOT" --mode "$BMODE" --pos "${PORTRAIT_W}x${TOP_H}" --rotate normal --primary
     else
         PRIMARY=$(printf '%s\n' "$CONNECTED" | head -n1)
         $XRANDR --output "$PRIMARY" --auto --primary

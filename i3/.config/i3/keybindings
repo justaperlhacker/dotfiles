@@ -62,17 +62,17 @@ SYSTEM
   $mod+Shift+r          restart i3
 
 WORKSPACES (per-monitor, niri-style via i3-multimonitor)
-  Each monitor has its own 1-8 workspace set, suffixed left-to-right (a, b,
-  c, d...). Keys are handled by the i3-multimonitor daemon and map to the
-  focused monitor's workspace set.
-  $mod+1-8              switch to workspace N on focused monitor
-  $mod+Shift+1-8        move focused window to workspace N and switch
-  $mod+Ctrl+Shift+1-8   move focused window to same-index workspace on other monitor
+  Each monitor has its own a-h workspace set, prefixed with its monitor
+  number: 1a-1h (left), 2a-2h (top right), 3a-3h (bottom right). Keys are
+  handled by the i3-multimonitor daemon and map to the focused monitor.
+  $mod+1-8              switch to workspace a-h on focused monitor
+  $mod+Shift+1-8        move focused window to workspace a-h and switch
+  $mod+Ctrl+Shift+1-8   move focused window to same slot on the next monitor
   $mod+Page_Down         next workspace on focused monitor
   $mod+Page_Up           previous workspace on focused monitor
   $mod+Shift+Page_Down   move window to next workspace and switch
   $mod+Shift+Page_Up     move window to previous workspace and switch
-  $mod+Shift+b          move focused window to other monitor (same-index workspace)
+  $mod+Shift+b          move focused window to next monitor (same slot)
 
 APPEARANCE
   $mod+y                border toggle (none → pixel 1 → normal)

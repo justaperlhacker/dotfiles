@@ -1,10 +1,64 @@
 #!/bin/sh
-# Set wallpaper with fallback support
-# Tries: cached wallpaper -> hostname-specific -> default -> system wallpaper -> skip
+# Set wallpaper with fallback support.
+#
+# Preferred: one wallpaper per monitor, each image matching that monitor's
+# native aspect ratio.  feh assigns multiple --bg-fill arguments to monitors
+# in `xrandr --listmonitors` order, so this stays independent per monitor
+# (no spanning / --no-xinerama, no distortion).
+#
+# Per-host images live in:
+#   ~/.config/i3/wallpapers/<hostname>/{portrait,landscape}.jpg
+#
+# The portrait image is a native crop for the vertical monitor (filled, no
+# distortion).  The landscape image is the full wallpaper scaled to the
+# horizontal monitors' 1920x1080 resolution.
+#
+# Fallback order:
+#   cached wallpaper -> hostname-specific -> default -> system wallpaper
 
 STATE="${XDG_CACHE_HOME:-$HOME/.cache}/wallpaper"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 HOST="$(hostname)"
+MON_DIR="$SCRIPT_DIR/../wallpapers/$HOST"
+
+# Build the feh argument list in Xinerama monitor-ID order.
+set --
+pm_portrait=0
+pm_landscape=0
+
+if [ -f "$MON_DIR/portrait.jpg" ] && [ -f "$MON_DIR/landscape.jpg" ] \
+   && command -v feh >/dev/null 2>&1; then
+    while IFS= read -r line; do
+        case "$line" in
+            Monitors:*|'') continue ;;
+        esac
+        geom=$(printf '%s\n' "$line" | awk '{print $3}')
+        [ -n "$geom" ] || continue
+
+        # geom looks like 1920/527x1080/296+1080+1080
+        w=${geom%%/*}
+        rest=${geom#*/}
+        hpart=${rest#*x}
+        h=${hpart%%/*}
+
+        if [ "$w" -lt "$h" ]; then
+            file="$MON_DIR/portrait.jpg"
+            pm_portrait=$((pm_portrait + 1))
+        else
+            file="$MON_DIR/landscape.jpg"
+            pm_landscape=$((pm_landscape + 1))
+        fi
+        set -- "$@" "$file"
+    done <<EOF
+$(xrandr --listmonitors)
+EOF
+
+    # Only use the per-monitor set when the live layout matches it.
+    if [ "$#" -eq 3 ] && [ "$pm_portrait" -eq 1 ] && [ "$pm_landscape" -eq 2 ]; then
+        feh --no-fehbg --bg-fill "$@"
+        exit 0
+    fi
+fi
 
 # Possible wallpaper locations in order of preference
 CANDIDATES=""

@@ -63,7 +63,7 @@ stow -D bash          # remove symlinks
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`)    |
 | `starship`        | `.config/starship.toml`                                   |
-| `terminator`      | `.config/terminator/` (incl. `terminator-themes` plugin)  |
+| `terminator`      | `.config/terminator/` (incl. `terminator-themes` and `DankTheme` DMS palette plugins) |
 | `tmux`            | `.config/tmux/`                                           |
 | `vscode`          | `.config/Code/User/`                                      |
 | `wezterm`         | `.config/wezterm/` (incl. imported Gogh themes), `.local/bin/gogh-wezterm-themes` |
@@ -358,7 +358,7 @@ minimal without disabling programs for every host:
 Add new per-host programs to the matching fragment. Keep the shared config for
 things every machine needs.
 
-### DMS light/dark sync (niri + GTK + KDE + Ghostty + Heroic)
+### DMS light/dark sync (niri + GTK + KDE + terminals + Heroic)
 
 The `niri` package ships `dms-theme-sync.service`. It is enabled through
 `niri.service.wants` (a local `systemctl --user enable` symlink, not stowed),
@@ -388,6 +388,12 @@ and keeps the rest of the session in step with DMS's location/sunset mode:
   `customCSS`; its `prefers-color-scheme` rules repaint the Nord palette live,
   so a running launcher follows DMS without a restart. User-authored
   `customCSS` is never replaced.
+- lets Terminator follow the same palette through its `DankTheme` plugin.
+  The plugin reads DMS's `~/.cache/dms/dms-colors.json`, updates the
+  `DankMatugenDark`/`DankMatugenLight` profiles in memory, and reconfigures
+  running terminals. AutoTheme selects the profile on mode changes, so no
+  restart is needed. The tracked profiles are fallbacks for sessions without
+  DMS.
 
 After stowing on a new machine:
 
@@ -427,6 +433,28 @@ rm ~/.config/ghostty        # removes only the directory symlink
 ```
 
 Repeat for `kitty`, `wezterm`, and `zed` as needed.
+
+### Terminator DMS palette (`DankTheme`)
+
+Terminator has no include or drop-in mechanism for colour files, so the
+`DankTheme` plugin (in the `terminator` package) patches the two managed
+profiles in memory:
+
+- reads `~/.cache/dms/dms-colors.json`, which DMS regenerates on wallpaper,
+  theme, and light/dark changes
+- maps `dank16` plus the Material roles onto `DankMatugenDark` and
+  `DankMatugenLight`
+- calls `Terminator.reconfigure()` when the palette changes, recolouring open
+  terminals without a restart
+- only recolours terminals already on a `DankMatugen*` profile between mode
+  changes; AutoTheme still performs its usual profile switch when the mode
+  flips
+
+AutoTheme is still enabled and points at the same two profiles, so it handles
+the immediate light/dark profile switch when the GTK theme name changes. The
+`DankMatugen*` blocks in `terminator/.config/terminator/config` are static
+fallbacks for sessions where DMS is not running (for example i3). Restart a
+running Terminator once after installing or updating the plugin.
 
 ### i3 automatic light/dark mode
 

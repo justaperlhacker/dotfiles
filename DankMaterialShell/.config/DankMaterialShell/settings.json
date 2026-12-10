@@ -1,6 +1,6 @@
 {
-  "currentThemeName": "green",
-  "currentThemeCategory": "generic",
+  "currentThemeName": "dynamic",
+  "currentThemeCategory": "dynamic",
   "customThemeFile": "/home/johnm/.config/dms/themes/catppuccin/theme.json",
   "registryThemeVariants": {
     "rosePine": "rosePine",

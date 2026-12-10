@@ -2,7 +2,7 @@
 AntiAliasFonts=true
 BoldIntense=true
 BorderWhenActive=true
-ColorScheme=Neovim Dark
+ColorScheme=Nvim Dark
 DimmValue=29
 FocusBorderColor=108,108,111
 Font=BerkeleyMono Nerd Font,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0

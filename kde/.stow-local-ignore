@@ -1,0 +1,10 @@
+# Package-local Stow ignore list.
+#
+# GNU Stow matches these against paths relative to this package root, prefixed
+# with "/". The repo-root .stow-local-ignore is only a reference.
+
+# DMS owns the live file; the tracked copy is a base template only.
+^/\.config/kdeglobals$
+
+# Generated Python bytecode from the helper scripts.
+^/\.local/bin/__pycache__(/|$)

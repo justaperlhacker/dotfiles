@@ -1,0 +1,455 @@
+#!/usr/bin/env python3
+"""Import or refresh Gogh themes as Konsole colorschemes.
+
+Writes one ``<name>.colorscheme`` per Gogh theme into Konsole's data directory.
+Profiles are deliberately not created: Konsole scans every top-level
+``*.profile`` at startup, and the hundreds of one-line Gogh stubs were adding
+seconds to launch time. Use ``--prune-profiles`` to remove those generated
+stubs (the ``_Default*`` profiles are always kept).
+
+  gogh-konsole-themes                    add new and refresh changed schemes
+  gogh-konsole-themes --pull             git pull --ff-only first
+  gogh-konsole-themes --prune            remove generated schemes no longer in Gogh
+                                         (schemes used by _Default* are kept)
+  gogh-konsole-themes --prune-profiles   remove colorscheme-stub profiles
+  gogh-konsole-themes --dry-run          show what would change
+  gogh-konsole-themes --check            exit 1 if any file is out of date
+  gogh-konsole-themes -v                 list every created/updated/removed file
+"""
+
+from __future__ import annotations
+
+import argparse
+import configparser
+import os
+import re
+import subprocess
+import sys
+import unicodedata
+from pathlib import Path
+from urllib.parse import quote
+
+try:
+    import yaml
+except ImportError:
+    raise SystemExit(
+        "gogh-konsole-themes: PyYAML is required (install python-yaml or pyyaml)"
+    )
+
+DEFAULT_GOGH_DIR = Path.home() / "Repos/Themes/Gogh-Co.Gogh"
+MARKER = "by gogh-konsole-themes"
+KEEP_PROFILES = ("_Default",)
+STUB_SECTIONS = {
+    "Appearance": {"ColorScheme"},
+    "General": {"Name", "Parent"},
+}
+
+
+def default_data_dir() -> Path:
+    data_home = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share")
+    return data_home / "konsole"
+
+
+def clean_text(value: object) -> str:
+    return " ".join(str(value or "").split())
+
+
+def file_name(name: str) -> str:
+    name = unicodedata.normalize("NFKC", name)
+    name = re.sub(r"[/\\\0]", "_", name).strip(" .")
+    return (name or "theme") + ".colorscheme"
+
+
+def hex_to_rgb(value: str) -> tuple[int, int, int]:
+    value = value.lstrip("#")
+    return tuple(int(value[i : i + 2], 16) for i in (0, 2, 4))
+
+
+def entry(section: str, color: str) -> str:
+    red, green, blue = hex_to_rgb(color)
+    return f"[{section}]\nColor={red},{green},{blue}\n"
+
+
+def triple(section: str, normal: str, intense: str) -> str:
+    return (
+        entry(section, normal)
+        + entry(section + "Faint", normal)
+        + entry(section + "Intense", intense)
+    )
+
+
+def render(theme: dict, source_name: str) -> str:
+    name = clean_text(theme.get("name")) or Path(source_name).stem
+    background = theme["background"].lower()
+    foreground = theme["foreground"].lower()
+    colors = [theme[f"color_{i:02d}"].lower() for i in range(1, 17)]
+    upstream = "https://github.com/Gogh-Co/Gogh/blob/master/themes/" + quote(
+        source_name
+    )
+
+    body = triple("Background", background, background)
+    for index in range(8):
+        body += triple(f"Color{index}", colors[index], colors[index + 8])
+    body += triple("Foreground", foreground, foreground)
+    body += (
+        "[General]\n"
+        "Blur=false\n"
+        "ColorRandomization=false\n"
+        f"Description={name}\n"
+        "Opacity=1\n"
+        "Wallpaper=\n"
+    )
+
+    header = (
+        f"# Gogh {name} for Konsole.\n"
+        f"# Generated from Gogh's {source_name!r} {MARKER}; do not edit by hand.\n"
+        f"# Source: {upstream}\n\n"
+    )
+    return header + body
+
+
+def parse_ini(text: str) -> dict[str, dict[str, str]]:
+    parser = configparser.ConfigParser(interpolation=None, strict=False)
+    parser.optionxform = str
+    try:
+        parser.read_string(text)
+    except configparser.Error:
+        return {}
+    return {section: dict(parser.items(section)) for section in parser.sections()}
+
+
+def palette_matches(text: str, expected: str) -> bool:
+    """True when an existing scheme has the same colour sections as expected."""
+    actual = parse_ini(text)
+    wanted = parse_ini(expected)
+    if not actual:
+        return False
+    for section, values in wanted.items():
+        if section == "General":
+            continue
+        if actual.get(section, {}).get("Color") != values.get("Color"):
+            return False
+    return True
+
+
+def is_generated(path: Path) -> bool:
+    if path.suffix != ".colorscheme":
+        return False
+    try:
+        return MARKER in path.read_text(errors="replace")[:4096]
+    except OSError:
+        return False
+
+
+def protected_schemes(output_dir: Path) -> set[str]:
+    """Colorschemes referenced by the profiles we always keep."""
+    names: set[str] = set()
+    if not output_dir.is_dir():
+        return names
+    for path in output_dir.glob("*.profile"):
+        if not path.name.startswith(KEEP_PROFILES):
+            continue
+        try:
+            data = parse_ini(path.read_text(errors="replace"))
+        except OSError:
+            continue
+        name = data.get("Appearance", {}).get("ColorScheme", "").strip()
+        if name:
+            names.add(name)
+    return names
+
+
+def is_stub_profile(path: Path) -> bool:
+    """Recognise the one-line profiles Gogh/theme installers leave behind."""
+    if path.name.startswith(KEEP_PROFILES):
+        return False
+    try:
+        text = path.read_text(errors="replace")
+    except OSError:
+        return False
+    data = parse_ini(text)
+    if not data:
+        return False
+    sections = {section: set(values) for section, values in data.items()}
+    if sections != STUB_SECTIONS:
+        return False
+    return data["General"].get("Name") == path.stem
+
+
+def pull_gogh(path: Path) -> None:
+    if not (path / ".git").exists():
+        raise SystemExit(f"gogh-konsole-themes: {path} is not a git checkout")
+    try:
+        dirty = subprocess.run(
+            ["git", "-C", str(path), "status", "--porcelain"],
+            capture_output=True,
+            check=False,
+            text=True,
+        )
+    except FileNotFoundError:
+        raise SystemExit("gogh-konsole-themes: git is not installed")
+    if dirty.returncode != 0:
+        detail = dirty.stderr.strip() or "git status failed"
+        raise SystemExit(f"gogh-konsole-themes: {detail}")
+    if dirty.stdout.strip():
+        raise SystemExit(
+            f"gogh-konsole-themes: {path} has local changes; commit or stash them "
+            "before using --pull"
+        )
+
+    print(f"Updating Gogh checkout at {path} ...")
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(path), "pull", "--ff-only"], check=False
+        )
+    except FileNotFoundError:
+        raise SystemExit("gogh-konsole-themes: git is not installed")
+    if result.returncode != 0:
+        raise SystemExit(
+            "gogh-konsole-themes: git pull failed; fix the checkout or omit --pull"
+        )
+
+
+def validate(theme: dict, source: Path) -> list[str]:
+    errors = []
+    for i in range(1, 17):
+        value = str(theme.get(f"color_{i:02d}") or "")
+        if not re.fullmatch(r"#[0-9a-fA-F]{6}", value):
+            errors.append(f"{source.name}: bad color_{i:02d}: {value!r}")
+    for field in ("background", "foreground"):
+        value = str(theme.get(field) or "")
+        if not re.fullmatch(r"#[0-9a-fA-F]{6}", value):
+            errors.append(f"{source.name}: bad {field}: {value!r}")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Import Gogh themes as Konsole colorschemes without creating "
+            "startup-slowing profiles."
+        )
+    )
+    parser.add_argument(
+        "--gogh-dir",
+        type=Path,
+        default=DEFAULT_GOGH_DIR,
+        help=f"Gogh checkout (default: {DEFAULT_GOGH_DIR})",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=default_data_dir(),
+        help=f"Konsole data directory (default: {default_data_dir()})",
+    )
+    parser.add_argument(
+        "--pull",
+        action="store_true",
+        help="run git pull --ff-only in the Gogh checkout first",
+    )
+    parser.add_argument(
+        "--prune",
+        action="store_true",
+        help="remove generated colorschemes no longer in the Gogh catalog",
+    )
+    parser.add_argument(
+        "--prune-profiles",
+        action="store_true",
+        help="remove minimal colorscheme-stub profiles (keeps _Default*)",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="overwrite existing colorschemes that differ from Gogh's palette",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="show what would change without writing or deleting anything",
+    )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="like --dry-run, but exit 1 when files are out of date",
+    )
+    parser.add_argument(
+        "-v",
+        "--verbose",
+        action="store_true",
+        help="list every created, updated, or removed file",
+    )
+    args = parser.parse_args()
+
+    if args.pull:
+        pull_gogh(args.gogh_dir)
+    if not args.gogh_dir.is_dir():
+        raise SystemExit(
+            f"gogh-konsole-themes: Gogh checkout not found at {args.gogh_dir}"
+        )
+
+    sources = sorted((args.gogh_dir / "themes").glob("*.yml"))
+    if not sources:
+        raise SystemExit(
+            f"gogh-konsole-themes: no Gogh themes found in {args.gogh_dir / 'themes'}"
+        )
+
+    no_write = args.dry_run or args.check
+    created = 0
+    updated = 0
+    unchanged = 0
+    skipped = 0
+    pruned = 0
+    pruned_profiles = 0
+    errors: list[str] = []
+    expected: set[Path] = set()
+    seen: dict[Path, str] = {}
+
+    for source in sources:
+        try:
+            theme = yaml.safe_load(source.read_text())
+        except yaml.YAMLError as exc:
+            errors.append(f"{source.name}: invalid YAML: {exc}")
+            continue
+        if not isinstance(theme, dict):
+            errors.append(f"{source.name}: not a theme mapping")
+            continue
+
+        name = clean_text(theme.get("name")) or source.stem
+        target = args.output_dir / file_name(name)
+        if target in seen:
+            errors.append(
+                f"{source.name}: duplicates {seen[target]} as {target.name!r}"
+            )
+            continue
+        seen[target] = source.name
+
+        problems = validate(theme, source)
+        if problems:
+            errors.extend(problems)
+            continue
+
+        content = render(theme, source.name)
+        expected.add(target)
+        if target.is_file():
+            try:
+                old = target.read_text(errors="replace")
+            except OSError as exc:
+                errors.append(f"{target}: cannot read: {exc}")
+                continue
+            if old == content:
+                unchanged += 1
+                continue
+            if (
+                not args.force
+                and not is_generated(target)
+                and not palette_matches(old, content)
+            ):
+                skipped += 1
+                if args.verbose:
+                    print(f"skip (different palette): {target}")
+                continue
+            action = "update"
+            updated += 1
+        else:
+            action = "create"
+            created += 1
+
+        if not no_write:
+            try:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(content, encoding="utf-8")
+            except OSError as exc:
+                errors.append(f"{target}: cannot write: {exc}")
+                continue
+
+        if args.verbose:
+            verb = "would " + action if no_write else action + "d"
+            print(f"{verb}: {target}")
+
+    stale: list[Path] = []
+    if args.output_dir.is_dir():
+        protected = protected_schemes(args.output_dir)
+        stale = [
+            path
+            for path in sorted(args.output_dir.glob("*.colorscheme"))
+            if path not in expected
+            and path.stem not in protected
+            and is_generated(path)
+        ]
+
+    if args.prune:
+        for path in stale:
+            if not no_write:
+                try:
+                    path.unlink()
+                except OSError as exc:
+                    errors.append(f"{path}: cannot remove: {exc}")
+                    continue
+            pruned += 1
+            if args.verbose:
+                verb = "would remove" if no_write else "removed"
+                print(f"{verb}: {path}")
+
+    stub_profiles: list[Path] = []
+    if args.output_dir.is_dir():
+        stub_profiles = [
+            path
+            for path in sorted(args.output_dir.glob("*.profile"))
+            if is_stub_profile(path)
+        ]
+
+    if args.prune_profiles:
+        for path in stub_profiles:
+            if not no_write:
+                try:
+                    path.unlink()
+                except OSError as exc:
+                    errors.append(f"{path}: cannot remove: {exc}")
+                    continue
+            pruned_profiles += 1
+            if args.verbose:
+                verb = "would remove" if no_write else "removed"
+                print(f"{verb}: {path}")
+
+    note = " (would)" if no_write else ""
+
+    def report(label: str, value: object) -> None:
+        print(f"{label:<24}{value}")
+
+    report("Gogh themes:", len(sources))
+    report("created:", f"{created}{note}")
+    report("updated:", f"{updated}{note}")
+    report("unchanged:", unchanged)
+    if skipped:
+        report("skipped existing:", skipped)
+        print("  existing non-Gogh palettes; use --force to replace them")
+    if args.prune:
+        report("pruned schemes:", f"{pruned}{note}")
+    else:
+        report("stale generated schemes:", len(stale))
+        if stale:
+            print("  run with --prune to remove them")
+    if args.prune_profiles:
+        report("pruned profiles:", f"{pruned_profiles}{note}")
+    else:
+        report("stub profiles:", len(stub_profiles))
+        if stub_profiles:
+            print("  run with --prune-profiles to remove them")
+    report("errors:", len(errors))
+    for error in errors:
+        print(f"  {error}", file=sys.stderr)
+
+    if errors:
+        return 2
+    if args.check and (
+        created
+        or updated
+        or (args.prune and stale)
+        or (args.prune_profiles and stub_profiles)
+    ):
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -124,14 +124,48 @@ sub has_stowed_ancestor {
     return 0;
 }
 
+# Read the package's Stow ignore list so generated files that Stow will not
+# deploy are not backed up (and removed from $HOME) by this wrapper.
+sub load_ignores {
+    my ($pkgdir) = @_;
+    my @patterns;
+    my $file = "$pkgdir/.stow-local-ignore";
+    open my $fh, '<', $file or return @patterns;
+    while ( my $line = <$fh> ) {
+        chomp $line;
+        $line =~ s/\s+#.*$//;
+        $line =~ s/^\s+|\s+$//g;
+        next if $line eq '' || $line =~ /^#/;
+        my $re = eval { qr/$line/ };
+        push @patterns, $re if $re;
+    }
+    close $fh;
+    return @patterns;
+}
+
 sub collect_conflicts {
     my ($pkg)  = @_;
     my $pkgdir = "$DOTFILES/$pkg";
     my $prefix = "$pkgdir/";
+    my @ignores = load_ignores($pkgdir);
+    my $ignored = sub {
+        my ($rel) = @_;
+        return 0 if $rel eq '.stow-local-ignore';
+        my $path = "/$rel";
+        for my $re (@ignores) {
+            return 1 if $path =~ $re;
+        }
+        return 0;
+    };
     my $wanted = sub {
         my $full = $File::Find::name;
         return if $full eq $pkgdir;
         my $rel    = substr( $full, length($prefix) );
+        if ( -d $full && $ignored->("$rel/") ) {
+            $File::Find::prune = 1;
+            return;
+        }
+        return if $ignored->($rel);
         my $target = "$TARGET/$rel";
         return if has_stowed_ancestor($target);
         if ( -l $target ) {

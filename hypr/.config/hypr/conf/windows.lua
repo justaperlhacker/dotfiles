@@ -20,7 +20,7 @@ hl.window_rule({ name = "wfica", match = { class = "^(wfica|icaclient)$" }, floa
 hl.window_rule({ name = "bitwarden", match = { class = "(?i)bitwarden" }, float = true })
 hl.window_rule({ name = "system-monitor", match = { title = "^System Monitor$" }, float = true })
 hl.window_rule({ name = "variety", match = { class = "(?i)variety" }, float = true })
-hl.window_rule({ name = "onedrive-gui", match = { title = "(?i)^onedrivegui$" }, float = true })
+hl.window_rule({ name = "onedrive-gui", match = { class = "^(OneDriveGUI)$" }, float = true })
 hl.window_rule({ name = "steam-toasts", match = { class = "steam", title = "^notificationtoasts_" }, float = true, pin = true, no_focus = true })
 hl.window_rule({ name = "firefox-pip", match = { class = "firefox", title = "^Picture-in-Picture$" }, float = true })
 hl.window_rule({ name = "zoom", match = { class = "zoom" }, float = true })

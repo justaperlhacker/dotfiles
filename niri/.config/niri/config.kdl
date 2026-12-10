@@ -304,9 +304,10 @@ window-rule {
     match title=r#"^Hosted Workstation \(SSL/TLS Secured, 256 bit\)$"#
     open-floating true
 }
-// OneDrive GUI — always floating
+// OneDrive GUI — always floating. Match the app-id: the window title now
+// carries the version ("OneDriveGUI v2.4.0"), so the old title match broke.
 window-rule {
-    match title=r#"(?i)^onedrivegui$"#
+    match app-id=r#"^OneDriveGUI$"#
     open-floating true
 }
 // Bitwarden — always floating

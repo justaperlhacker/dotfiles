@@ -63,7 +63,7 @@ SYSTEM
 
 WORKSPACES (per-monitor, niri-style via i3-multimonitor)
   Each monitor has its own 1-8 workspace set, prefixed with a letter:
-  primary = a, then b, c, ... (a1-a8, b1-b8, c1-c8). The letter identifies
+  primary = A, then B, C, ... (A:1-A:8, B:1-B:8, C:1-C:8). The letter identifies
   the monitor; the number matches the key.
   $mod+1-8              switch to workspace N on focused monitor
   $mod+Shift+1-8        move focused window to workspace N and switch

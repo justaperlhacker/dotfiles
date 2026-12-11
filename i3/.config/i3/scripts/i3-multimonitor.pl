@@ -5,16 +5,16 @@
 #
 # Format:
 #   [destro]
-#   DisplayPort-3 = a
-#   DisplayPort-5 = b
-#   HDMI-A-1 = c
+#   DisplayPort-3 = A
+#   DisplayPort-5 = B
+#   HDMI-A-1 = C
 #
-# The value is the monitor prefix (primary = a, then b, c, ...).  A monitor's
-# workspaces are named <prefix><number>, where the number is $mod+1..8.  For
-# example: a1-a8 on the primary monitor, b1-b8 on the next, and so on.
+# The value is the monitor prefix (primary = A, then B, C, ...).  A monitor's
+# workspaces are named <prefix>:<number>, where the number is $mod+1..8.  For
+# example: A:1-A:8 on the primary monitor, B:1-B:8 on the next, and so on.
 #
 # The current hostname section is used; falls back to [default].  For
-# [default], unmapped connected outputs are auto-assigned a, b, c... in
+# [default], unmapped connected outputs are auto-assigned A, B, C... in
 # xrandr order, with the primary output first.
 
 use v5.36;
@@ -27,7 +27,7 @@ use Sys::Hostname;
 
 my $CONFIG = "$ENV{HOME}/.config/i3/monitors/monitors.conf";
 
-my @PREFIXES = ( 'a' .. 'z' );
+my @PREFIXES = ( 'A' .. 'Z' );
 
 my %MONITOR_PREFIX;
 
@@ -162,17 +162,17 @@ sub on_binding($msg) {
                 return unless has_modifier( $mask, 'shift' );
                 my $other_prefix = $NEXT_PREFIX{$prefix} // $prefix;
                 my $other_output = $PREFIX_OUTPUT{$other_prefix} // $focused->{output};
-                my $target       = "$other_prefix$current_index";
+                my $target       = "$other_prefix:$current_index";
                 $command = "move container to workspace $target; workspace $target; "
                     . "move workspace to output $other_output";
             }
             else {
-                my $target = "$prefix$local_index";
+                my $target = "$prefix:$local_index";
 
                 if ( has_modifier( $mask, 'ctrl' ) && has_modifier( $mask, 'shift' ) ) {
                     my $other_prefix = $NEXT_PREFIX{$prefix} // $prefix;
                     my $other_output = $PREFIX_OUTPUT{$other_prefix} // $focused->{output};
-                    my $target       = "$other_prefix$local_index";
+                    my $target       = "$other_prefix:$local_index";
                     $command = "move container to workspace $target; workspace $target; "
                         . "move workspace to output $other_output";
                 }

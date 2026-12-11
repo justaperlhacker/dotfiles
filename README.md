@@ -64,7 +64,7 @@ stow -D bash          # remove symlinks
 | `perl`            | `.perltidyrc`                                             |
 | `plasma`          | `.local/bin/plasma-toggle-tmux` (helper), `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/plasma-toggle-tmux@.service` |
 | `redshift`        | `.config/redshift/`                                       |
-| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`)    |
+| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `tmux-copy`) |
 | `starship`        | `.config/starship.toml`                                   |
 | `terminator`      | `.config/terminator/` (incl. `terminator-themes`, `DankTheme` DMS palette, and `CursorMotion` animation plugins) |
 | `tmux`            | `.config/tmux/`                                           |

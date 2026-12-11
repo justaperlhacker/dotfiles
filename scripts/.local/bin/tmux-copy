@@ -1,0 +1,39 @@
+#!/bin/sh
+# Copy stdin to the desktop clipboard, choosing Wayland or X11.
+# Used by tmux's copy-command so copy-mode yanks reach other applications.
+
+have() {
+    command -v "$1" >/dev/null 2>&1
+}
+
+# Read the selection once so it can be retried if the preferred clipboard
+# tool is unavailable, for example after switching from niri to i3 while a
+# tmux server still carries the old WAYLAND_DISPLAY. Prefer a private tmpfs.
+dir=${XDG_RUNTIME_DIR:-/dev/shm}
+tmp=$(mktemp "$dir/tmux-copy.XXXXXX" 2>/dev/null) || tmp=$(mktemp) || exit 1
+trap 'rm -f "$tmp"' EXIT HUP INT TERM
+cat > "$tmp" || exit 1
+
+wayland=0
+x11=0
+[ -n "${WAYLAND_DISPLAY:-}" ] && wayland=1
+[ "${XDG_SESSION_TYPE:-}" = "wayland" ] && wayland=1
+[ -n "${DISPLAY:-}" ] && x11=1
+[ "${XDG_SESSION_TYPE:-}" = "x11" ] && x11=1
+
+if [ "$wayland" = 1 ] && have wl-copy; then
+    wl-copy < "$tmp" 2>/dev/null && exit 0
+fi
+if [ "$x11" = 1 ] && have xclip; then
+    xclip -selection clipboard -i < "$tmp" 2>/dev/null && exit 0
+fi
+
+# Stale or missing display variables: try whichever tool exists.
+if have wl-copy; then
+    wl-copy < "$tmp" 2>/dev/null && exit 0
+fi
+if have xclip; then
+    xclip -selection clipboard -i < "$tmp" 2>/dev/null && exit 0
+fi
+
+exit 1

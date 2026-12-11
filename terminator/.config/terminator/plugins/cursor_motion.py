@@ -13,9 +13,14 @@ Configure in ~/.config/terminator/config:
         style = smooth    # or: trail
 """
 
+import math
+import os
+import subprocess
 import time
+from pathlib import Path
 from typing import ClassVar
 
+import cairo
 import gi
 
 gi.require_version("Gtk", "3.0")
@@ -28,7 +33,7 @@ from terminatorlib.config import Config
 from terminatorlib.util import dbg
 
 AVAILABLE = ["CursorMotion"]
-VERSION = "cursor-motion-11"
+VERSION = "cursor-motion-13"
 
 STYLES = ("smooth", "trail")
 FRAME_MS = 15
@@ -38,6 +43,10 @@ STREAK_SECONDS = 0.75
 STREAK_MAX = 32
 TRAIL_MAX = 16
 WATCH_MS = 500
+TMUX_POLL_SECONDS = 0.10
+TMUX_CACHE_SECONDS = 0.50
+TMUX_STALE_SECONDS = 2.0
+TMUX_SESSION_SECONDS = 1.0
 DEFAULT_COLOR = "#c0c0c0"
 
 
@@ -144,6 +153,19 @@ class CursorMotion(plugin.Plugin):
                     "focused": None,
                     "trail": [],
                     "override": None,
+                    "painted": False,
+                    "tmux": None,
+                    "tmux_native": False,
+                    "tmux_pane": None,
+                    "pane_switch": False,
+                    "tmux_pos": None,
+                    "tmux_key": None,
+                    "tmux_time": 0.0,
+                    "tmux_try": 0.0,
+                    "tmux_log": 0.0,
+                    "tmux_session": None,
+                    "tmux_session_key": None,
+                    "tmux_session_time": 0.0,
                 }
                 state["draw_id"] = vte.connect_after("draw", self.on_draw, term)
                 state["size_id"] = vte.connect(
@@ -157,7 +179,7 @@ class CursorMotion(plugin.Plugin):
                 )
                 self.states[vte] = state
                 self.reset_position(state)
-                self.ensure_override(state, force=True)
+                self.refresh_cursor(state)
         except Exception as exc:  # noqa: BLE001 - a plugin must never kill Terminator
             dbg(f"CursorMotion sync: {exc}")
         return False
@@ -168,7 +190,7 @@ class CursorMotion(plugin.Plugin):
         self.sync_terminals()
         for state in self.states.values():
             if self.style == "smooth":
-                self.ensure_override(state, force=True)
+                self.refresh_cursor(state)
             else:
                 self.ensure_override(state, force=False)
             if state["animating"] or state["trail"]:
@@ -185,18 +207,31 @@ class CursorMotion(plugin.Plugin):
         except Exception:  # noqa: BLE001 - widget may be mid-teardown
             return False
 
+    def show_native_cursor(self, state):
+        vte = state["vte"]
+        if state["override"] is None:
+            return
+        try:
+            vte.override_cursor(None, None)
+            state["term"].set_cursor_color()
+            # VTE does not always repaint a cursor it just made visible
+            # again; force it so no stale block is left behind.
+            vte.queue_draw()
+        except Exception as exc:  # noqa: BLE001 - widget may be closing
+            dbg(f"CursorMotion restore cursor: {exc}")
+        state["override"] = None
+
     def ensure_override(self, state, force=False):
         vte = state["vte"]
         if self.style != "smooth":
-            if state["override"] is not None:
-                vte.override_cursor(None, None)
-                state["override"] = None
+            self.show_native_cursor(state)
             return
         term = state["term"]
         background = term.config["background_color"]
         foreground = term.config["foreground_color"]
         key = (background, foreground)
         if force or state["override"] != key:
+            changed = state["override"] != key
             try:
                 bg = _rgba(background, "#000000")
                 fg = _rgba(foreground)
@@ -207,11 +242,239 @@ class CursorMotion(plugin.Plugin):
                 vte.set_color_cursor(bg)
                 vte.set_color_cursor_foreground(fg)
                 state["override"] = key
+                if changed:
+                    # Erase the native cursor cell when it is first hidden.
+                    vte.queue_draw()
             except Exception as exc:  # noqa: BLE001 - deprecated VTE API
                 dbg(f"CursorMotion override: {exc}")
 
-    def rect_for(self, term):
-        vte = term.get_vte()
+    def refresh_cursor(self, state):
+        """Show or hide the native cursor according to the current mode."""
+        if self.style != "smooth":
+            self.show_native_cursor(state)
+            return
+        if self.rect_for(state):
+            self.ensure_override(state, force=True)
+        elif state.get("tmux_native") or not state.get("tmux"):
+            # Copy mode and the tmux command prompt use the native cursor.
+            # Under tmux VTE's own cursor otherwise sits on an invisible
+            # scrollback row; showing it would only flash a stale block.
+            self.show_native_cursor(state)
+
+    def foreground_tmux(self, vte):
+        """Return (pgid, tty, is_tmux) for the terminal foreground process."""
+        try:
+            fd = vte.get_pty().get_fd()
+            pgid = os.tcgetpgrp(fd)
+            try:
+                tty = os.readlink(f"/proc/{pgid}/fd/0")
+            except OSError:
+                tty = os.ttyname(fd)
+            comm = Path(f"/proc/{pgid}/comm").read_text().strip()
+            return pgid, tty, comm.startswith("tmux")
+        except (OSError, AttributeError):
+            return None
+
+    @staticmethod
+    def proc_env(pgid, name):
+        prefix = name.encode() + b"="
+        try:
+            for item in Path(f"/proc/{pgid}/environ").read_bytes().split(b"\0"):
+                if item.startswith(prefix):
+                    return item[len(prefix) :].decode(errors="replace")
+        except OSError:
+            pass
+        return None
+
+    @classmethod
+    def tmux_socket(cls, pgid):
+        # Prefer the actual client socket: the inherited TMUX environment can
+        # point at a different server than the one this client attached to
+        # (for example tmux -L used from inside another tmux session).
+        tmpdir = cls.proc_env(pgid, "TMUX_TMPDIR") or "/tmp"
+        try:
+            args = [
+                item.decode(errors="replace")
+                for item in Path(f"/proc/{pgid}/cmdline").read_bytes().split(b"\0")
+                if item
+            ]
+            for index, arg in enumerate(args):
+                if arg == "-L" and index + 1 < len(args):
+                    return f"{tmpdir}/tmux-{os.getuid()}/{args[index + 1]}"
+                if arg == "-S" and index + 1 < len(args):
+                    return args[index + 1]
+        except OSError:
+            pass
+        uid_path = f"/tmux-{os.getuid()}/"
+        candidates = []
+        try:
+            for fd in Path(f"/proc/{pgid}/fd").iterdir():
+                try:
+                    target = os.readlink(fd)
+                except OSError:
+                    continue
+                if uid_path in target:
+                    candidates.append(target)
+        except OSError:
+            pass
+        env_socket = cls.proc_env(pgid, "TMUX")
+        if env_socket:
+            candidates.append(env_socket.split(",")[0])
+        if not candidates:
+            return None
+        # Nested tmux clients can inherit a socket fd for another server; the
+        # active connection is normally the most recently created socket.
+        unique = list(dict.fromkeys(candidates))
+
+        def mtime(path):
+            try:
+                return os.stat(path).st_mtime
+            except OSError:
+                return 0.0
+
+        return max(unique, key=mtime, default=None)
+
+    def tmux_cursor(self, state, column, row):
+        """Return tmux's visible cursor position as (column, row)."""
+        info = self.foreground_tmux(state["vte"])
+        if info is None:
+            state["tmux"] = False
+            state["tmux_native"] = False
+            state["tmux_pane"] = None
+            state["pane_switch"] = False
+            return None
+        pgid, tty, is_tmux = info
+        state["tmux"] = is_tmux
+        if not is_tmux:
+            state["tmux_native"] = False
+            state["tmux_pane"] = None
+            state["pane_switch"] = False
+            return None
+
+        now = time.monotonic()
+        key = (pgid, column, row)
+        if (
+            state["tmux_key"] == key
+            and state["tmux_pos"] is not None
+            and now - state["tmux_time"] < TMUX_CACHE_SECONDS
+        ):
+            return state["tmux_pos"]
+        # Do not spawn tmux on every animation frame while the cursor moves;
+        # reuse the last position briefly.
+        if (
+            state["tmux_pos"] is not None
+            and now - state["tmux_try"] < TMUX_POLL_SECONDS
+        ):
+            return state["tmux_pos"]
+        state["tmux_try"] = now
+
+        command = ["tmux"]
+        socket = self.tmux_socket(pgid)
+        if socket:
+            command += ["-S", socket]
+        try:
+            session = state["tmux_session"]
+            session_key = (pgid, tty)
+            if (
+                not session
+                or state["tmux_session_key"] != session_key
+                or now - state["tmux_session_time"] > TMUX_SESSION_SECONDS
+            ):
+                clients = subprocess.run(
+                    command
+                    + ["list-clients", "-F", "#{client_tty}\t#{client_session}"],
+                    capture_output=True,
+                    text=True,
+                    timeout=0.25,
+                    check=False,
+                )
+                if clients.returncode != 0:
+                    raise ValueError(
+                        clients.stderr.strip() or "tmux client query failed"
+                    )
+                session = None
+                for line in clients.stdout.splitlines():
+                    client_tty, _, client_session = line.partition("\t")
+                    if client_tty == tty and client_session:
+                        session = client_session
+                        break
+                if not session:
+                    raise ValueError(f"tmux client for {tty} not found")
+                state["tmux_session"] = session
+                state["tmux_session_key"] = session_key
+                state["tmux_session_time"] = now
+
+            result = subprocess.run(
+                command
+                + [
+                    "display-message",
+                    "-p",
+                    "-t",
+                    session,
+                    (
+                        "#{pane_in_mode},#{pane_id},#{cursor_x},#{cursor_y},"
+                        "#{pane_left},#{pane_top}"
+                    ),
+                ],
+                capture_output=True,
+                text=True,
+                timeout=0.25,
+                check=False,
+            )
+            if result.returncode != 0:
+                raise ValueError(result.stderr.strip() or "tmux query failed")
+            parts = result.stdout.strip().split(",")
+            if len(parts) != 6:
+                raise ValueError("bad tmux cursor response")
+            pane_id = parts[1]
+            try:
+                cursor_x, cursor_y, pane_left, pane_top = (
+                    int(part) for part in parts[2:]
+                )
+            except ValueError:
+                raise ValueError("bad tmux cursor response") from None
+            pos = (pane_left + cursor_x, pane_top + cursor_y)
+            pane_moved = state["tmux_pos"] is not None and pos != state["tmux_pos"]
+            pane_changed = (
+                state["tmux_pane"] is not None and pane_id != state["tmux_pane"]
+            )
+            vte_moved = state["tmux_key"] is not None and key != state["tmux_key"]
+            if parts[0] not in ("", "0"):
+                # Copy mode and other pane modes use the native cursor.
+                state["tmux_native"] = True
+            elif pane_moved:
+                # The pane cursor moved: animate it.
+                state["tmux_native"] = False
+                if pane_changed:
+                    state["pane_switch"] = True
+            elif vte_moved:
+                # The outer cursor moved without the pane cursor (the tmux
+                # command prompt, a copy-mode cursor or scrolling): leave
+                # the native cursor visible instead of covering it.
+                state["tmux_native"] = True
+            state["tmux_pane"] = pane_id
+            state["tmux_pos"] = pos
+            state["tmux_key"] = key
+            state["tmux_time"] = now
+            return state["tmux_pos"]
+        except (OSError, ValueError, subprocess.SubprocessError) as exc:
+            # Re-resolve the client session next time in case it changed.
+            state["tmux_session"] = None
+            # A transient failure (server starting, client not registered
+            # yet) should not make the cursor vanish; keep the last known
+            # position for a moment.
+            if (
+                state["tmux_pos"] is not None
+                and now - state["tmux_time"] < TMUX_STALE_SECONDS
+            ):
+                return state["tmux_pos"]
+            if now - state["tmux_log"] > 5.0:
+                state["tmux_log"] = now
+                dbg(f"CursorMotion tmux: {exc}")
+            return None
+
+    def rect_for(self, state):
+        vte = state["term"].get_vte()
         try:
             column, row = vte.get_cursor_position()
             width = vte.get_char_width()
@@ -220,24 +483,35 @@ class CursorMotion(plugin.Plugin):
             return None
         if column < 0 or row < 1 or width <= 0 or height <= 0:
             return None
+
+        # tmux puts the outer terminal in its alternate screen, leaving VTE's
+        # cursor row as a scrollback-absolute value that is offscreen. Ask
+        # tmux for the active pane's visible cursor instead.
+        tmux_pos = self.tmux_cursor(state, column, row)
+        if state.get("tmux"):
+            if state.get("tmux_native") or tmux_pos is None:
+                return None
+            column, visible_row = tmux_pos
+        else:
+            # Native terminals: VTE's row is absolute; subtract the first
+            # visible scrollback row.
+            scroll = 0.0
+            adjustment = vte.get_vadjustment()
+            if adjustment is not None:
+                scroll = adjustment.get_value()
+                if vte.get_scroll_unit_is_pixels():
+                    scroll /= height
+            visible_row = row - scroll
+
         origin_x, origin_y = _origin(vte)
-        # get_cursor_position() returns an absolute row in the scrollback,
-        # not the visible row. The vertical adjustment value is the first
-        # visible row, so subtract it (VTE does the same internally).
-        scroll = 0.0
-        adjustment = vte.get_vadjustment()
-        if adjustment is not None:
-            scroll = adjustment.get_value()
-            if vte.get_scroll_unit_is_pixels():
-                scroll /= height
         x = origin_x + column * width
-        y = origin_y + (row - scroll) * height
+        y = origin_y + visible_row * height
         if y + height <= 0 or y >= vte.get_allocated_height():
             return None
-        return x, y, width, height, (column, row)
+        return x, y, width, height, (column, round(visible_row))
 
     def reset_position(self, state):
-        rect = self.rect_for(state["term"])
+        rect = self.rect_for(state)
         if rect:
             x, y, _width, _height, position = rect
             state["current"] = (x, y)
@@ -246,6 +520,7 @@ class CursorMotion(plugin.Plugin):
         state["velocity"] = (0.0, 0.0)
         state["last_step"] = time.monotonic()
         state["animating"] = False
+        state["pane_switch"] = False
         state["trail"] = []
 
     def on_size_changed(self, _vte, _width, _height, vte):
@@ -256,7 +531,7 @@ class CursorMotion(plugin.Plugin):
 
     def on_focus_change(self, vte, _event, state):
         self.reset_position(state)
-        self.ensure_override(state, force=True)
+        self.refresh_cursor(state)
         vte.queue_draw()
         return False
 
@@ -270,16 +545,25 @@ class CursorMotion(plugin.Plugin):
             dbg(f"CursorMotion draw: {exc}")
 
     def draw_state(self, state, cr):
+        focused = self.is_focused(state)
+        state["focused"] = focused
+
+        rect = self.rect_for(state)
+        if not rect:
+            if state["painted"]:
+                # Losing the position must not leave the last overlay
+                # behind; repaint once without it.
+                state["painted"] = False
+                state["vte"].queue_draw()
+            if self.style == "smooth" and (
+                state.get("tmux_native") or not state.get("tmux")
+            ):
+                self.show_native_cursor(state)
+            return
         if self.style == "smooth":
             # VTE clears the cursor override on some state changes; keep it
             # applied so the real cursor cannot sit next to the animated one.
             self.ensure_override(state, force=True)
-        focused = self.is_focused(state)
-        state["focused"] = focused
-
-        rect = self.rect_for(state["term"])
-        if not rect:
-            return
         x, y, _width, _height, position = rect
         target = (x, y)
         now = time.monotonic()
@@ -287,6 +571,8 @@ class CursorMotion(plugin.Plugin):
         if self.style == "smooth":
             if state["last"] != position:
                 previous = state["last"]
+                pane_switch = state["pane_switch"]
+                state["pane_switch"] = False
                 if state["current"] is None or previous is None:
                     state["current"] = target
                     state["target"] = target
@@ -295,9 +581,22 @@ class CursorMotion(plugin.Plugin):
                     state["animating"] = False
                     state["last"] = position
                     state["trail"].clear()
+                elif position[1] != previous[1] and pane_switch:
+                    # A pane switch can land anywhere on screen. Keep the
+                    # spring running vertically and start a fresh trail so
+                    # the streak follows the jump rather than the old row.
+                    state["trail"].clear()
+                    if self.streak:
+                        state["trail"].append(
+                            (state["current"][0], state["current"][1], now)
+                        )
+                    state["target"] = target
+                    state["last"] = position
+                    state["animating"] = True
+                    self.ensure_frame_timer()
                 elif position[1] != previous[1]:
-                    # Do not slide between lines: a prompt/newline move
-                    # would otherwise leave the custom cursor on the old row
+                    # Do not slide between lines for prompt/newline moves:
+                    # that would leave the custom cursor on the old row
                     # while VTE has already moved the real cursor.
                     state["current"] = target
                     state["target"] = target
@@ -334,6 +633,7 @@ class CursorMotion(plugin.Plugin):
                         direction * self.slant * state["vte"].get_char_height() * amount
                     )
             self.paint_cursor(cr, state, current, 1.0 if focused else 0.45, shear)
+            state["painted"] = True
 
         else:
             if state["last"] != position:
@@ -370,6 +670,8 @@ class CursorMotion(plugin.Plugin):
                     continue
                 amount = max(0.0, 1.0 - (now - when) / TRAIL_SECONDS)
                 self.paint_cursor(cr, state, (tx, ty), amount * 0.35)
+            if state["trail"]:
+                state["painted"] = True
 
     def prune_trail(self, state, now, lifetime=TRAIL_SECONDS):
         state["trail"] = [
@@ -380,37 +682,53 @@ class CursorMotion(plugin.Plugin):
         """Paint a continuous fading smear behind the smooth cursor."""
         if not state["trail"] or current is None:
             return
-        current_y = current[1]
-        points = [point for point in state["trail"] if point[1] == current_y]
-        if not points:
-            return
-        head = target if target and target[1] == current_y else current
-        xs = [point[0] for point in points] + [current[0], head[0]]
-        left = min(xs)
-        right = max(xs)
-        span = right - left
-        if span < 1:
-            return
 
         vte = state["vte"]
         height = vte.get_char_height()
         width = vte.get_char_width()
         if height <= 0 or width <= 0:
             return
+
         term = state["term"]
         color = _rgba(term.config["cursor_bg_color"] or term.config["foreground_color"])
         shape = vte.get_cursor_shape()
+
+        newest = max(point[2] for point in state["trail"])
+        age = max(0.0, time.monotonic() - newest)
+        age_alpha = max(0.0, 1.0 - age / STREAK_SECONDS) ** 0.6
+        if age_alpha <= 0.0:
+            return
+
+        head = target or current
+        rows = {round(point[1]) for point in state["trail"]}
+        rows.add(round(current[1]))
+        rows.add(round(head[1]))
+        if len(rows) <= 1:
+            self.paint_horizontal_streak(
+                cr, state, current, head, color, shape, height, age_alpha
+            )
+        else:
+            self.paint_path_streak(
+                cr, state, current, head, color, width, height, age_alpha
+            )
+
+    def paint_horizontal_streak(
+        self, cr, state, current, head, color, shape, height, age_alpha
+    ):
+        """Paint the familiar horizontal smear used for same-row moves."""
+        current_y = current[1]
+        xs = [point[0] for point in state["trail"]] + [current[0], head[0]]
+        left = min(xs)
+        right = max(xs)
+        span = right - left
+        if span < 1:
+            return
+
         top = current_y
         bar_height = height
         if shape == Vte.CursorShape.UNDERLINE:
             top = current_y + height - 2
             bar_height = 2
-
-        newest = max(point[2] for point in points)
-        age = max(0.0, time.monotonic() - newest)
-        age_alpha = max(0.0, 1.0 - age / STREAK_SECONDS) ** 0.6
-        if age_alpha <= 0.0:
-            return
 
         cr.save()
         for x in range(int(left), int(right) + 1):
@@ -421,6 +739,47 @@ class CursorMotion(plugin.Plugin):
             cr.set_source_rgba(color.red, color.green, color.blue, alpha)
             cr.rectangle(x, top, 1, bar_height)
             cr.fill()
+        cr.restore()
+
+    @staticmethod
+    def paint_path_streak(cr, state, current, head, color, width, height, age_alpha):
+        """Paint a fading ribbon along a multi-row cursor path."""
+        points = [(point[0], point[1]) for point in state["trail"]]
+        points.append((current[0], current[1]))
+        points.append((head[0], head[1]))
+
+        path = []
+        for point in points:
+            centered = (point[0] + width / 2, point[1] + height / 2)
+            if not path or (
+                abs(centered[0] - path[-1][0]) + abs(centered[1] - path[-1][1]) > 0.5
+            ):
+                path.append(centered)
+        if len(path) < 2:
+            return
+
+        tail = path[0]
+        end = path[-1]
+        if abs(end[0] - tail[0]) < 0.5 and abs(end[1] - tail[1]) < 0.5:
+            return
+
+        gradient = cairo.LinearGradient(tail[0], tail[1], end[0], end[1])
+        gradient.add_color_stop_rgba(0.0, color.red, color.green, color.blue, 0.0)
+        gradient.add_color_stop_rgba(
+            1.0, color.red, color.green, color.blue, age_alpha * 0.50
+        )
+
+        cr.save()
+        cr.set_source(gradient)
+        # One cell wide: the vertical streak reads like the horizontal one
+        # without covering the destination line.
+        cr.set_line_width(max(2.0, width))
+        cr.set_line_cap(cairo.LINE_CAP_BUTT)
+        cr.set_line_join(cairo.LINE_JOIN_ROUND)
+        cr.move_to(tail[0], tail[1])
+        for point in path[1:]:
+            cr.line_to(point[0], point[1])
+        cr.stroke()
         cr.restore()
 
     @staticmethod
@@ -479,15 +838,22 @@ class CursorMotion(plugin.Plugin):
             return False
         dt = max(0.001, min(0.05, now - state["last_step"]))
         state["last_step"] = now
-        stiffness = SPRING_OMEGA * SPRING_OMEGA
-        damping = 2.0 * SPRING_OMEGA
+
+        # Closed-form integration of the critically damped spring:
+        # x(t) = (x0 + (v0 + omega*x0)*t) * exp(-omega*t)
+        # This stays stable on large jumps (for example a pane switch
+        # across the screen) where a coarse Euler step would explode.
+        omega = SPRING_OMEGA
+        decay = math.exp(-omega * dt)
         vx, vy = state["velocity"]
-        ax = (target[0] - current[0]) * stiffness - vx * damping
-        ay = (target[1] - current[1]) * stiffness - vy * damping
-        vx += ax * dt
-        vy += ay * dt
-        x = current[0] + vx * dt
-        y = current[1] + vy * dt
+        dx = current[0] - target[0]
+        dy = current[1] - target[1]
+        nx = (dx + (vx + omega * dx) * dt) * decay
+        ny = (dy + (vy + omega * dy) * dt) * decay
+        vx = (vx - omega * (vx + omega * dx) * dt) * decay
+        vy = (vy - omega * (vy + omega * dy) * dt) * decay
+        x = target[0] + nx
+        y = target[1] + ny
         if abs(target[0] - x) < 0.25 and abs(vx) < 2.0:
             x = target[0]
             vx = 0.0

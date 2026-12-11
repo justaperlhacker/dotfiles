@@ -499,15 +499,19 @@ on each focused terminal. Two styles are available:
 
 - `smooth` hides VTE's real cursor with `override_cursor()` and follows the
   real cursor with a critically damped spring, keeping velocity across key
-  repeat instead of restarting a fixed-duration slide. Vertical moves (new
-  prompts/newlines) snap to the target so the cursor never lags a row; it is
-  dimmed in unfocused panes. `streak = true` adds a continuous streak behind
-  the slide, reaching the real cursor target and keeping up to 32 history
-  points, so fast key repeat shows the cursor falling behind. The streak starts
-  decaying immediately and fades over ~0.75 s, tail first. `slant` keeps the
-  bottom of the lagging animated cursor anchored and leans its top backward
-  toward the old position, so the ghost reads as a soft cursor being pulled
-  from below; `0` disables the lean. The streak itself stays a straight band.
+  repeat instead of restarting a fixed-duration slide. Vertical moves such as
+  a new prompt or newline snap to the target so the cursor never lags a row.
+  Switching tmux panes is animated in any direction: the cursor springs to
+  the new pane's cursor, and the streak follows the path as a fading ribbon
+  (horizontal, vertical, or diagonal). The cursor is dimmed in unfocused
+  panes. `streak = true` adds a continuous streak behind the slide, reaching
+  the real cursor target and keeping up to 32 history points, so fast key
+  repeat shows the cursor falling behind. The streak starts decaying
+  immediately and fades over ~0.75 s, tail first. Same-row slides keep the
+  straight full-height band; pane-switch jumps use a one-cell-wide ribbon
+  along the path. `slant` keeps the bottom of the lagging animated cursor
+  anchored and leans its top backward toward the old position, so the ghost
+  reads as a soft cursor being pulled from below; `0` disables the lean.
   Set `streak` to `false` for a clean slide.
 - `trail` keeps VTE's cursor visible and draws a short fading trail behind
   horizontal movement (max 16 points). Ghosts are only painted on the current
@@ -515,6 +519,12 @@ on each focused terminal. Two styles are available:
   trail one row above the cursor. The trail style is unchanged.
 - Cursor rows are converted from VTE's absolute scrollback coordinates with
   the terminal's vertical adjustment, so scrollback cannot shift the overlay.
+  Under tmux the outer terminal is in its alternate screen and VTE reports a
+  row that is offscreen, so the plugin reads the active pane's visible cursor
+  from the tmux client instead (using the client's own socket and tty). When
+  tmux itself owns the cursor (copy mode, scrolling, or the command prompt),
+  the native cursor is left visible. This keeps the animation aligned with
+  tmux panes and controls without changing the tmux configuration.
 - The plugin follows the active profile's cursor shape (block, I-beam,
   underline) and cursor colour.
 

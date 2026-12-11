@@ -66,7 +66,7 @@ stow -D bash          # remove symlinks
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`)    |
 | `starship`        | `.config/starship.toml`                                   |
-| `terminator`      | `.config/terminator/` (incl. `terminator-themes` and `DankTheme` DMS palette plugins) |
+| `terminator`      | `.config/terminator/` (incl. `terminator-themes`, `DankTheme` DMS palette, and `CursorMotion` animation plugins) |
 | `tmux`            | `.config/tmux/`                                           |
 | `vscode`          | `.config/Code/User/`                                      |
 | `wezterm`         | `.config/wezterm/` (incl. imported Gogh themes), `.local/bin/gogh-wezterm-themes` |
@@ -483,6 +483,44 @@ the immediate light/dark profile switch when the GTK theme name changes. The
 `DankMatugen*` blocks in `terminator/.config/terminator/config` are static
 fallbacks for sessions where DMS is not running (for example i3). Restart a
 running Terminator once after installing or updating the plugin.
+
+### Terminator cursor animation (`CursorMotion`)
+
+VTE has no cursor animation API, so the `CursorMotion` plugin draws an overlay
+on each focused terminal. Two styles are available:
+
+```ini
+[plugins]
+  [[CursorMotion]]
+    style = smooth    # spring follow; or: trail (kitty-like ghosts)
+    streak = true     # smooth only: add a fading streak behind the cursor
+    slant = 0.55      # smooth only: lean the cursor's top backward
+```
+
+- `smooth` hides VTE's real cursor with `override_cursor()` and follows the
+  real cursor with a critically damped spring, keeping velocity across key
+  repeat instead of restarting a fixed-duration slide. Vertical moves (new
+  prompts/newlines) snap to the target so the cursor never lags a row; it is
+  dimmed in unfocused panes. `streak = true` adds a continuous streak behind
+  the slide, reaching the real cursor target and keeping up to 32 history
+  points, so fast key repeat shows the cursor falling behind. The streak starts
+  decaying immediately and fades over ~0.75 s, tail first. `slant` keeps the
+  bottom of the lagging animated cursor anchored and leans its top backward
+  toward the old position, so the ghost reads as a soft cursor being pulled
+  from below; `0` disables the lean. The streak itself stays a straight band.
+  Set `streak` to `false` for a clean slide.
+- `trail` keeps VTE's cursor visible and draws a short fading trail behind
+  horizontal movement (max 16 points). Ghosts are only painted on the current
+  cursor row and are cleared on vertical moves, so a new prompt never leaves a
+  trail one row above the cursor. The trail style is unchanged.
+- Cursor rows are converted from VTE's absolute scrollback coordinates with
+  the terminal's vertical adjustment, so scrollback cannot shift the overlay.
+- The plugin follows the active profile's cursor shape (block, I-beam,
+  underline) and cursor colour.
+
+The plugin is enabled at `terminator/.config/terminator/config`; change
+`style` and restart Terminator to switch modes. It does not alter the tracked
+profiles or require DMS.
 
 ### i3 automatic light/dark mode
 

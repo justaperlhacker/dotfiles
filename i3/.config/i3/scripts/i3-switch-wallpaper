@@ -1,0 +1,248 @@
+#!/bin/sh
+# i3-switch-wallpaper — choose a source wallpaper and regenerate the
+# per-monitor images for the current host and light/dark mode.
+#
+# Usage:
+#   i3-switch-wallpaper [dark|light] [--file PATH] [--rofi]
+#
+# Without a mode argument, the current i3-theme-sync mode is used.
+# Without --file, fzf is used to pick an image; --rofi uses rofi instead.
+#
+# Source lookup order:
+#   ~/.config/i3/wallpapers/<hostname>/sources/
+#   ~/.config/i3/wallpapers/sources/
+#   ~/.config/i3/wallpapers/                 (default)
+#
+# Outputs:
+#   ~/.config/i3/wallpapers/<hostname>/<mode>/landscape.jpg
+#   ~/.config/i3/wallpapers/<hostname>/<mode>/portrait.jpg
+#   ~/.config/i3/wallpapers/<hostname>/<mode>/source
+#
+# The previous outputs are kept as *.bak.  If the selected mode is the
+# current mode, the wallpaper is applied immediately with scripts/fehbg.
+
+set -eu
+
+WALL_DIR="$HOME/.config/i3/wallpapers"
+SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+HOST="$(hostname)"
+MODE_STATE="${XDG_STATE_HOME:-$HOME/.local/state}/i3-theme-sync/mode"
+
+usage() {
+    cat <<EOF
+usage: $(basename "$0") [dark|light] [--file PATH] [--rofi]
+
+Choose a wallpaper source with fzf (or --rofi, or --file) and regenerate
+this host's landscape/portrait images for the selected mode.
+
+Source lookup:
+  $WALL_DIR/$HOST/sources/
+  $WALL_DIR/sources/
+  $WALL_DIR/
+
+Examples:
+  $(basename "$0") dark
+  $(basename "$0") light --file "$WALL_DIR/mountain-lake.jpg"
+  $(basename "$0") --rofi
+EOF
+}
+
+find_images() {
+    find "$1" -maxdepth 1 -type f \( \
+        -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \
+    \) -print
+}
+
+has_images() {
+    [ -d "$1" ] && find_images "$1" | grep -q .
+}
+
+MODE=""
+MODE_ARG=""
+SRC_FILE=""
+USE_ROFI=0
+
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        dark|light)
+            MODE="$1"
+            MODE_ARG="$1"
+            ;;
+        -f|--file)
+            [ "$#" -ge 2 ] || { echo "missing value for $1" >&2; exit 2; }
+            SRC_FILE="$2"
+            shift
+            ;;
+        --rofi)
+            USE_ROFI=1
+            ;;
+        -h|--help)
+            usage
+            exit 0
+            ;;
+        *)
+            echo "unknown argument: $1" >&2
+            usage >&2
+            exit 2
+            ;;
+    esac
+    shift
+done
+
+CURRENT=$(cat "$MODE_STATE" 2>/dev/null || true)
+case "$CURRENT" in
+    dark|light) ;;
+    *) CURRENT=$("$SCRIPT_DIR/i3-theme-sync" --get-mode 2>/dev/null || true) ;;
+esac
+case "$CURRENT" in
+    dark|light) ;;
+    *) CURRENT=dark ;;
+esac
+
+if [ -z "$MODE" ]; then
+    MODE="$CURRENT"
+fi
+case "$MODE" in
+    dark|light) ;;
+    *) MODE=dark ;;
+esac
+
+# With --rofi and no explicit mode, ask for the mode first.
+if [ "$USE_ROFI" -eq 1 ] && [ -z "$MODE_ARG" ] && [ -z "$SRC_FILE" ]; then
+    command -v rofi >/dev/null 2>&1 || {
+        echo "rofi is required (or use --file PATH)" >&2
+        exit 1
+    }
+    choice=$(printf 'dark\nlight\n' | rofi -dmenu -i \
+        -p 'Wallpaper mode' \
+        -mesg "Current mode: $CURRENT" \
+        -no-custom) || exit 0
+    [ -n "$choice" ] || exit 0
+    MODE=$choice
+    case "$MODE" in
+        dark|light) ;;
+        *) echo "invalid mode: $MODE" >&2; exit 2 ;;
+    esac
+fi
+
+if [ -n "$SRC_FILE" ]; then
+    [ -f "$SRC_FILE" ] || { echo "not a file: $SRC_FILE" >&2; exit 2; }
+    SRC_FILE=$(readlink -f -- "$SRC_FILE")
+else
+    HOST_SRC="$WALL_DIR/$HOST/sources"
+    GLOBAL_SRC="$WALL_DIR/sources"
+
+    if has_images "$HOST_SRC"; then
+        SRC_DIR="$HOST_SRC"
+    elif has_images "$GLOBAL_SRC"; then
+        SRC_DIR="$GLOBAL_SRC"
+    elif has_images "$WALL_DIR"; then
+        SRC_DIR="$WALL_DIR"
+    else
+        echo "no wallpaper images found in:" >&2
+        echo "  $HOST_SRC" >&2
+        echo "  $GLOBAL_SRC" >&2
+        echo "  $WALL_DIR" >&2
+        exit 1
+    fi
+
+    if [ "$USE_ROFI" -eq 1 ]; then
+        command -v rofi >/dev/null 2>&1 || {
+            echo "rofi is required (or use --file PATH)" >&2
+            exit 1
+        }
+
+        selection=$(
+            find_images "$SRC_DIR" | LC_ALL=C sort |
+                while IFS= read -r path; do
+                    printf '%s\0icon\037%s\n' "${path##*/}" "$path"
+                done |
+                rofi -dmenu -i -p "Wallpaper ($MODE)" -show-icons -no-custom \
+                    -mesg "Source: $SRC_DIR"
+        ) || exit 0
+
+        [ -n "$selection" ] || exit 0
+        SRC_FILE="$SRC_DIR/$selection"
+    else
+        command -v fzf >/dev/null 2>&1 || {
+            echo "fzf is required (or use --file PATH)" >&2
+            exit 1
+        }
+
+        preview='if command -v chafa >/dev/null 2>&1; then chafa -f symbols --size 60x30 -- {}; elif command -v identify >/dev/null 2>&1; then identify -format "%f\n%wx%h\n" {}; else echo {}; fi'
+
+        selection=$(
+            cd "$SRC_DIR" || exit 1
+            find_images . | sed 's|^\./||' | LC_ALL=C sort |
+                fzf --height=80% --reverse \
+                    --prompt="Wallpaper ($MODE)> " \
+                    --header="Select a $MODE wallpaper source from $SRC_DIR" \
+                    --preview="$preview" \
+                    --preview-window='right,60%,border-left'
+        ) || exit 0
+
+        [ -n "$selection" ] || exit 0
+        SRC_FILE="$SRC_DIR/$selection"
+    fi
+fi
+
+# Pick the live logical sizes when available so other hosts get their own
+# resolutions; fall back to the usual 1080p layout.
+LANDSCAPE=1920x1080
+PORTRAIT=1080x1920
+
+if [ -n "${DISPLAY:-}" ] && command -v xrandr >/dev/null 2>&1; then
+    L=$(xrandr --listmonitors 2>/dev/null | awk '
+        NR > 1 {
+            split($3, a, "[/x+]")
+            w = a[1]; h = a[3]
+            if (w >= h && w * h > area) { area = w * h; r = w "x" h }
+        }
+        END { if (r) print r }
+    ')
+    P=$(xrandr --listmonitors 2>/dev/null | awk '
+        NR > 1 {
+            split($3, a, "[/x+]")
+            w = a[1]; h = a[3]
+            if (w < h && w * h > area) { area = w * h; r = w "x" h }
+        }
+        END { if (r) print r }
+    ')
+    [ -n "$L" ] && LANDSCAPE="$L"
+    [ -n "$P" ] && PORTRAIT="$P"
+fi
+
+MODE_DIR="$WALL_DIR/$HOST/$MODE"
+mkdir -p "$MODE_DIR"
+
+for f in landscape.jpg portrait.jpg source; do
+    [ -f "$MODE_DIR/$f" ] && cp -a "$MODE_DIR/$f" "$MODE_DIR/$f.bak"
+done
+
+IM=$(command -v magick || command -v convert) || {
+    echo "ImageMagick (magick/convert) is required" >&2
+    exit 1
+}
+
+"$IM" "$SRC_FILE" -auto-orient \
+    -resize "${LANDSCAPE}^" -gravity center -crop "${LANDSCAPE}+0+0" \
+    +repage -quality 99 "$MODE_DIR/landscape.jpg"
+
+"$IM" "$SRC_FILE" -auto-orient \
+    -resize "${PORTRAIT}^" -gravity center -crop "${PORTRAIT}+0+0" \
+    +repage -quality 99 "$MODE_DIR/portrait.jpg"
+
+printf '%s\n' "$SRC_FILE" > "$MODE_DIR/source"
+
+printf 'Selected: %s\n' "$SRC_FILE"
+printf 'Wrote:    %s (%s)\n' "$MODE_DIR/landscape.jpg" "$LANDSCAPE"
+printf '          %s (%s)\n' "$MODE_DIR/portrait.jpg" "$PORTRAIT"
+
+if [ "$MODE" = "$CURRENT" ] && [ -n "${DISPLAY:-}" ] \
+   && command -v i3-msg >/dev/null 2>&1 \
+   && i3-msg -t get_version >/dev/null 2>&1; then
+    "$SCRIPT_DIR/fehbg" "$MODE"
+    echo "Applied $MODE wallpaper."
+else
+    echo "Saved for $MODE mode; it will apply at the next $MODE switch."
+fi

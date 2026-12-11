@@ -20,10 +20,11 @@ not rewritten on every switch.
 ## Automatic light/dark mode
 
 `i3-theme-sync` reads KDE NightTime's sunrise/sunset schedule over D-Bus and
-applies it to i3, i3bar, rofi, dunst, GTK, KDE/Qt, kitty and Ghostty. It is
-started only from i3's autostart. There is no systemd user unit or XDG
-autostart entry for it; the daemon also exits if `i3-msg -t get_version` fails,
-so it cannot start itself in a niri or Plasma session.
+applies it to i3, i3bar, rofi, dunst, GTK, KDE/Qt, kitty, Ghostty and the
+wallpaper. It is started only from i3's autostart. There is no systemd user
+unit or XDG autostart entry for it; the daemon also exits if
+`i3-msg -t get_version` fails, so it cannot start itself in a niri or Plasma
+session.
 
 The automatic theme pair is configured in `theme-sync.conf`:
 
@@ -31,6 +32,15 @@ The automatic theme pair is configured in `theme-sync.conf`:
 DARK=github-dark
 LIGHT=github-light
 ```
+
+Wallpapers follow the same mode. `scripts/fehbg <dark|light>` selects the
+per-host images in `wallpapers/<hostname>/<mode>/`:
+`26342.jpg` is the dark source and `mountain-lake.jpg` is the light source
+(see `wallpapers/README.md`). The initial wallpaper is set by
+`monitors/select-monitor.sh` after the monitor layout is applied. Run
+`scripts/i3-switch-wallpaper [dark|light]` to choose a new source with fzf
+and regenerate that host's images; **$mod+Shift+w** opens the same picker in
+rofi.
 
 Environment variables `I3_DARK_THEME` and `I3_LIGHT_THEME` override those
 values (useful for testing). If the KDE daemon cannot provide a schedule, the

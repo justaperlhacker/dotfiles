@@ -1,32 +1,49 @@
 #!/bin/sh
 # Set wallpaper with fallback support.
 #
-# Preferred: one wallpaper per monitor, each image matching that monitor's
-# native aspect ratio.  feh assigns multiple --bg-fill arguments to monitors
-# in `xrandr --listmonitors` order, so this stays independent per monitor
-# (no spanning / --no-xinerama, no distortion).
+# Preferred: one wallpaper per monitor and per light/dark mode.  feh assigns
+# multiple --bg-fill arguments to monitors in `xrandr --listmonitors` order,
+# so each monitor gets its own image (no spanning / --no-xinerama, no
+# distortion).
 #
-# Per-host images live in:
-#   ~/.config/i3/wallpapers/<hostname>/{portrait,landscape}.jpg
+# Per-host, per-mode images live in:
+#   ~/.config/i3/wallpapers/<hostname>/<dark|light>/{portrait,landscape}.jpg
 #
-# The portrait image is a native crop for the vertical monitor (filled, no
-# distortion).  The landscape image is the full wallpaper scaled to the
-# horizontal monitors' 1920x1080 resolution.
+# The portrait image is a native crop for the vertical monitor; the landscape
+# image is the full wallpaper scaled to the horizontal monitors' resolution.
+#
+# The mode is the first argument (i3-theme-sync passes it when switching), or
+# the last applied mode from ~/.local/state/i3-theme-sync/mode.
 #
 # Fallback order:
-#   cached wallpaper -> hostname-specific -> default -> system wallpaper
+#   cached wallpaper -> mode wallpaper -> hostname-specific -> default
 
 STATE="${XDG_CACHE_HOME:-$HOME/.cache}/wallpaper"
+MODE_STATE="${XDG_STATE_HOME:-$HOME/.local/state}/i3-theme-sync/mode"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 HOST="$(hostname)"
 MON_DIR="$SCRIPT_DIR/../wallpapers/$HOST"
 
+MODE="${1:-}"
+case "$MODE" in
+    dark|light) ;;
+    *) MODE=$(cat "$MODE_STATE" 2>/dev/null) ;;
+esac
+case "$MODE" in
+    dark|light) ;;
+    *) MODE=dark ;;
+esac
+
+MODE_DIR="$MON_DIR/$MODE"
+case "$MODE" in
+    light) MODE_WALLPAPER="$SCRIPT_DIR/../wallpapers/mountain-lake.jpg" ;;
+    *)     MODE_WALLPAPER="$SCRIPT_DIR/../wallpapers/26342.jpg" ;;
+esac
+
 # Build the feh argument list in Xinerama monitor-ID order.
 set --
-pm_portrait=0
-pm_landscape=0
 
-if [ -f "$MON_DIR/portrait.jpg" ] && [ -f "$MON_DIR/landscape.jpg" ] \
+if [ -f "$MODE_DIR/portrait.jpg" ] && [ -f "$MODE_DIR/landscape.jpg" ] \
    && command -v feh >/dev/null 2>&1; then
     while IFS= read -r line; do
         case "$line" in
@@ -42,19 +59,17 @@ if [ -f "$MON_DIR/portrait.jpg" ] && [ -f "$MON_DIR/landscape.jpg" ] \
         h=${hpart%%/*}
 
         if [ "$w" -lt "$h" ]; then
-            file="$MON_DIR/portrait.jpg"
-            pm_portrait=$((pm_portrait + 1))
+            file="$MODE_DIR/portrait.jpg"
         else
-            file="$MON_DIR/landscape.jpg"
-            pm_landscape=$((pm_landscape + 1))
+            file="$MODE_DIR/landscape.jpg"
         fi
         set -- "$@" "$file"
     done <<EOF
 $(xrandr --listmonitors)
 EOF
 
-    # Only use the per-monitor set when the live layout matches it.
-    if [ "$#" -eq 3 ] && [ "$pm_portrait" -eq 1 ] && [ "$pm_landscape" -eq 2 ]; then
+    # Use the per-monitor set whenever fzf generated both orientation images.
+    if [ "$#" -ge 1 ]; then
         feh --no-fehbg --bg-fill "$@"
         exit 0
     fi
@@ -63,9 +78,9 @@ fi
 # Possible wallpaper locations in order of preference
 CANDIDATES=""
 [ -s "$STATE" ] && CANDIDATES="$CANDIDATES $(cat "$STATE")"
+[ -f "$MODE_WALLPAPER" ] && CANDIDATES="$CANDIDATES $MODE_WALLPAPER"
 [ -f "$SCRIPT_DIR/../monitors/wallpaper-$HOST.jpg" ] && CANDIDATES="$CANDIDATES $SCRIPT_DIR/../monitors/wallpaper-$HOST.jpg"
 [ -f "$SCRIPT_DIR/../monitors/wallpaper.jpg" ] && CANDIDATES="$CANDIDATES $SCRIPT_DIR/../monitors/wallpaper.jpg"
-[ -f "$HOME/.config/i3/wallpapers/26342.jpg" ] && CANDIDATES="$CANDIDATES $HOME/.config/i3/wallpapers/26342.jpg"
 [ -f "$HOME/Pictures/Wallpapers/26342.jpg" ] && CANDIDATES="$CANDIDATES $HOME/Pictures/Wallpapers/26342.jpg"
 [ -f "/usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg" ] && CANDIDATES="$CANDIDATES /usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg"
 [ -f "/usr/share/endeavouros/backgrounds/endeavouros-wallpaper.png" ] && CANDIDATES="$CANDIDATES /usr/share/endeavouros/backgrounds/endeavouros-wallpaper.png"

@@ -23,6 +23,7 @@ my $HOME = $ENV{HOME} // die "i3-theme-sync: HOME is not set\n";
 
 my $I3_DIR       = "$HOME/.config/i3";
 my $SWITCH_THEME = "$I3_DIR/scripts/switch-theme";
+my $WALLPAPER    = "$I3_DIR/scripts/fehbg";
 my $THEME_CONFIG = "$I3_DIR/theme-sync.conf";
 my $STATE_DIR    = ( $ENV{XDG_STATE_HOME} // "$HOME/.local/state" ) . '/i3-theme-sync';
 my $STATE_FILE   = "$STATE_DIR/mode";
@@ -471,6 +472,23 @@ sub set_terminal_theme {
     system( 'pkill', '-USR2', '-x', 'ghostty' );
 }
 
+sub set_wallpaper {
+    my ($mode) = @_;
+    return unless defined $mode && $mode =~ /^(dark|light)$/;
+
+    unless ( -x $WALLPAPER ) {
+        logmsg("missing $WALLPAPER");
+        return;
+    }
+
+    if ( system( $WALLPAPER, $mode ) == 0 ) {
+        logmsg("set $mode wallpaper");
+    }
+    else {
+        logmsg("fehbg $mode failed");
+    }
+}
+
 sub read_theme_mode {
     my ($theme) = @_;
     my $file = "$I3_DIR/themes/$theme/mode";
@@ -510,6 +528,7 @@ sub apply_theme_only {
         my $dark = $theme_mode eq 'dark';
         set_gtk_theme($dark);
         set_kde_theme($dark);
+        set_wallpaper($theme_mode);
         system( 'systemctl', '--user', 'try-restart', 'xdg-desktop-portal-gtk.service' );
         system( 'systemctl', '--user', 'try-restart', 'plasma-xdg-desktop-portal-kde.service' );
         logmsg("manually applied theme $theme (apps: $theme_mode)");
@@ -541,6 +560,7 @@ sub apply_mode {
     system( 'systemctl', '--user', 'try-restart', 'xdg-desktop-portal-gtk.service' );
     system( 'systemctl', '--user', 'try-restart', 'plasma-xdg-desktop-portal-kde.service' );
     set_terminal_theme($theme);
+    set_wallpaper($mode);
 
     write_state($mode);
     logmsg("applied $mode mode");

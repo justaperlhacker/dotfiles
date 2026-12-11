@@ -19,4 +19,8 @@ case "$HOST" in
         ;;
 esac
 
-exec "$SCRIPT_DIR/../scripts/fehbg"
+# Set the wallpaper after the outputs have been rearranged.  Pass the
+# scheduled mode so the initial wallpaper matches the theme even if the
+# i3-theme-sync daemon has not applied it yet.
+MODE=$("$SCRIPT_DIR/../scripts/i3-theme-sync" --get-mode 2>/dev/null) || MODE=
+exec "$SCRIPT_DIR/../scripts/fehbg" "$MODE"

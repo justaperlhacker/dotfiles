@@ -5,17 +5,17 @@
 #
 # Format:
 #   [destro]
-#   HDMI-A-1 = 1
-#   DisplayPort-5 = 2
-#   DisplayPort-3 = 3
+#   DisplayPort-3 = a
+#   DisplayPort-5 = b
+#   HDMI-A-1 = c
 #
-# The value is the monitor prefix.  A monitor's workspaces are named
-# <prefix><slot>, where slot is a..h for $mod+1..8.  With three monitors the
-# first workspace on each reads 1a, 2a, 3a.
+# The value is the monitor prefix (primary = a, then b, c, ...).  A monitor's
+# workspaces are named <prefix><number>, where the number is $mod+1..8.  For
+# example: a1-a8 on the primary monitor, b1-b8 on the next, and so on.
 #
 # The current hostname section is used; falls back to [default].  For
-# [default], unmapped connected outputs are auto-assigned 1, 2, 3... in
-# xrandr order.
+# [default], unmapped connected outputs are auto-assigned a, b, c... in
+# xrandr order, with the primary output first.
 
 use v5.36;
 use warnings;
@@ -27,8 +27,7 @@ use Sys::Hostname;
 
 my $CONFIG = "$ENV{HOME}/.config/i3/monitors/monitors.conf";
 
-my @SLOTS    = ('a' .. 'h');
-my %KEY_SLOT = map { $_ => $SLOTS[ $_ - 1 ] } 1 .. 8;
+my @PREFIXES = ( 'a' .. 'z' );
 
 my %MONITOR_PREFIX;
 
@@ -70,14 +69,20 @@ sub auto_assign_prefixes( $config, $host ) {
     }
 
     # If we're falling back to default and have unmapped outputs,
-    # auto-assign prefixes 1, 2, 3... to connected outputs
+    # auto-assign a, b, c... to connected outputs, primary first
     if ( !exists $config->{$host} && exists $config->{default} ) {
-        my $prefix = 1;
         my @connected = `xrandr --query 2>/dev/null | awk '/ connected/ {print \$1}'`;
         chomp @connected;
-        for my $output (@connected) {
+        my $primary = `xrandr --query 2>/dev/null | awk '/ connected primary/ {print \$1; exit}'`;
+        chomp $primary;
+
+        my @order = grep { $_ ne $primary } @connected;
+        unshift @order, $primary if $primary;
+
+        my $i = 0;
+        for my $output (@order) {
             next if exists $prefixes{$output};
-            $prefixes{$output} = $prefix++;
+            $prefixes{$output} = $PREFIXES[ $i++ ] // $PREFIXES[-1];
         }
     }
 
@@ -109,9 +114,9 @@ my $prefixes = auto_assign_prefixes( $cfg, $host );
 %MONITOR_PREFIX = %$prefixes;
 my %PREFIX_OUTPUT = reverse %MONITOR_PREFIX;
 
-# Monitor cycle order for "move to other monitor": prefixes follow the
-# physical order in monitors.conf.  Sort numerically and wrap around.
-my @monitor_order = sort { $a <=> $b }
+# Monitor cycle order for "move to other monitor": primary first (a), then
+# the rest alphabetically; wraps around.
+my @monitor_order = sort { $a cmp $b }
     keys %{ { map { $_ => 1 } values %MONITOR_PREFIX } };
 my %NEXT_PREFIX;
 for my $i ( 0 .. $#monitor_order ) {
@@ -144,31 +149,30 @@ sub on_binding($msg) {
             my $prefix = $MONITOR_PREFIX{ $focused->{output} };
             return unless defined $prefix;
 
-            my ($current_slot) = $focused->{name} =~ /([a-h])$/;
-            $current_slot //= 'a';
+            my ($current_index) = $focused->{name} =~ /(\d+)$/;
+            $current_index //= 1;
 
             my $mask = $binding->{event_state_mask};
             my $command;
 
             if ( $binding->{symbol} eq 'b' ) {
 
-                # $mod+Shift+b: move the focused window to the same slot on
-                # the next monitor
+                # $mod+Shift+b: move the focused window to the same number
+                # on the next monitor
                 return unless has_modifier( $mask, 'shift' );
                 my $other_prefix = $NEXT_PREFIX{$prefix} // $prefix;
                 my $other_output = $PREFIX_OUTPUT{$other_prefix} // $focused->{output};
-                my $target       = "$other_prefix$current_slot";
+                my $target       = "$other_prefix$current_index";
                 $command = "move container to workspace $target; workspace $target; "
                     . "move workspace to output $other_output";
             }
             else {
-                my $slot   = $KEY_SLOT{$local_index};
-                my $target = "$prefix$slot";
+                my $target = "$prefix$local_index";
 
                 if ( has_modifier( $mask, 'ctrl' ) && has_modifier( $mask, 'shift' ) ) {
                     my $other_prefix = $NEXT_PREFIX{$prefix} // $prefix;
                     my $other_output = $PREFIX_OUTPUT{$other_prefix} // $focused->{output};
-                    my $target       = "$other_prefix$slot";
+                    my $target       = "$other_prefix$local_index";
                     $command = "move container to workspace $target; workspace $target; "
                         . "move workspace to output $other_output";
                 }

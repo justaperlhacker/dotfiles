@@ -33,7 +33,7 @@ from terminatorlib.config import Config
 from terminatorlib.util import dbg
 
 AVAILABLE = ["CursorMotion"]
-VERSION = "cursor-motion-13"
+VERSION = "cursor-motion-19"
 
 STYLES = ("smooth", "trail")
 FRAME_MS = 15
@@ -48,6 +48,24 @@ TMUX_CACHE_SECONDS = 0.50
 TMUX_STALE_SECONDS = 2.0
 TMUX_SESSION_SECONDS = 1.0
 DEFAULT_COLOR = "#c0c0c0"
+SHELLS = frozenset(
+    {
+        "ash",
+        "bash",
+        "csh",
+        "dash",
+        "elvish",
+        "fish",
+        "ksh",
+        "mksh",
+        "nu",
+        "pdksh",
+        "sh",
+        "tcsh",
+        "xonsh",
+        "zsh",
+    }
+)
 
 
 def _rgba(value, fallback=DEFAULT_COLOR):
@@ -191,6 +209,10 @@ class CursorMotion(plugin.Plugin):
         for state in self.states.values():
             if self.style == "smooth":
                 self.refresh_cursor(state)
+                if state.get("tmux"):
+                    # tmux cursor changes can arrive between VTE repaints;
+                    # apply the refreshed position even if the widget is idle.
+                    state["vte"].queue_draw()
             else:
                 self.ensure_override(state, force=False)
             if state["animating"] or state["trail"]:
@@ -260,6 +282,16 @@ class CursorMotion(plugin.Plugin):
             # Under tmux VTE's own cursor otherwise sits on an invisible
             # scrollback row; showing it would only flash a stale block.
             self.show_native_cursor(state)
+
+    @staticmethod
+    def foreground_comm(vte):
+        """Return the command name of the terminal's foreground process."""
+        try:
+            fd = vte.get_pty().get_fd()
+            pgid = os.tcgetpgrp(fd)
+            return Path(f"/proc/{pgid}/comm").read_text().strip()
+        except (OSError, AttributeError):
+            return None
 
     def foreground_tmux(self, vte):
         """Return (pgid, tty, is_tmux) for the terminal foreground process."""
@@ -473,6 +505,38 @@ class CursorMotion(plugin.Plugin):
                 dbg(f"CursorMotion tmux: {exc}")
             return None
 
+    @staticmethod
+    def visible_lines(vte):
+        """Return the visible screen as a list of lines, or None."""
+        try:
+            text = vte.get_text_format(Vte.Format.TEXT)
+        except Exception:  # noqa: BLE001 - older VTE or mid-teardown
+            return None
+        if not text:
+            return []
+        return text.splitlines()
+
+    @staticmethod
+    def last_text_row(lines):
+        """Index of the last non-empty visible row, or None."""
+        for index in range(len(lines) - 1, -1, -1):
+            if lines[index].strip():
+                return index
+        return None
+
+    @staticmethod
+    def absolute_row_text(vte, row):
+        """Return the text VTE stores at an absolute row, right-stripped."""
+        try:
+            text = vte.get_text_range_format(
+                Vte.Format.TEXT, int(row), 0, int(row), vte.get_column_count()
+            )
+        except Exception:  # noqa: BLE001 - older VTE or mid-teardown
+            return None
+        if isinstance(text, tuple):
+            text = text[0]
+        return (text or "").rstrip()
+
     def rect_for(self, state):
         vte = state["term"].get_vte()
         try:
@@ -481,7 +545,7 @@ class CursorMotion(plugin.Plugin):
             height = vte.get_char_height()
         except Exception:  # noqa: BLE001 - widget may be mid-teardown
             return None
-        if column < 0 or row < 1 or width <= 0 or height <= 0:
+        if column < 0 or row < 0 or width <= 0 or height <= 0:
             return None
 
         # tmux puts the outer terminal in its alternate screen, leaving VTE's
@@ -502,6 +566,46 @@ class CursorMotion(plugin.Plugin):
                 if vte.get_scroll_unit_is_pixels():
                     scroll /= height
             visible_row = row - scroll
+            rows = vte.get_row_count()
+            columns = vte.get_column_count()
+            lines = self.visible_lines(vte) or []
+            text_row = self.last_text_row(lines)
+            row_text = self.absolute_row_text(vte, row)
+            # A wrapped line occupies several screen rows but only one entry
+            # in get_text_format(), so line numbers become unreliable.
+            wrapped = any(len(line) > columns for line in lines)
+            # VTE's absolute cursor row can lag behind after scrollback
+            # changes (notably the ED2/ED3 pair sent by `clear`). At a shell
+            # prompt the cursor sits at the end of a non-empty prompt line, so
+            # walk back to the row that actually holds text.
+            if not row_text and column > 0 and self.foreground_comm(vte) in SHELLS:
+                for candidate in range(int(row) - 1, int(row) - rows, -1):
+                    if self.absolute_row_text(vte, candidate):
+                        visible_row = candidate - scroll
+                        break
+            elif (
+                not wrapped
+                and text_row is not None
+                and visible_row > text_row
+                and row_text == lines[text_row].rstrip()
+            ):
+                # ED2 archives the viewport and ED3 drops it again, leaving
+                # VTE's absolute cursor base shifted while the adjustment
+                # reports no scrollback. Without wrapped lines the text row is
+                # a reliable screen row; the cursor can be anywhere on that
+                # line, not just at its end.
+                visible_row = text_row
+            if visible_row < 0 or visible_row >= rows:
+                # clear/reset can erase the scrollback while leaving VTE's
+                # absolute cursor row behind. With no scrollback left, the
+                # cursor must be on the visible screen; find the prompt row
+                # from the screen text.
+                no_scrollback = (
+                    adjustment is None
+                    or adjustment.get_upper() <= adjustment.get_page_size()
+                )
+                if no_scrollback and text_row is not None:
+                    visible_row = text_row
 
         origin_x, origin_y = _origin(vte)
         x = origin_x + column * width
@@ -550,6 +654,16 @@ class CursorMotion(plugin.Plugin):
 
         rect = self.rect_for(state)
         if not rect:
+            # A clear/reset can briefly leave no usable cursor position.
+            # Drop the old motion state so a stale cursor or streak cannot
+            # survive until the next real position arrives.
+            state["trail"].clear()
+            state["current"] = None
+            state["target"] = None
+            state["velocity"] = (0.0, 0.0)
+            state["animating"] = False
+            state["last"] = None
+            state["pane_switch"] = False
             if state["painted"]:
                 # Losing the position must not leave the last overlay
                 # behind; repaint once without it.

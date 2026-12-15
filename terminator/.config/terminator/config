@@ -7,6 +7,7 @@
     background_color = "#282c34"
     background_darkness = 0.85
     background_type = transparent
+    cursor_shape = ibeam
     cursor_fg_color = "#282c34"
     cursor_bg_color = "#a3b3cc"
     cursor_color_default = False
@@ -407,14 +408,17 @@
     [[[child1]]]
       type = Terminal
       parent = window0
-      profile = DankMatugenDark
+      profile = default
 [plugins]
   [[AutoTheme]]
-    light = DankMatugenLight
-    dark = DankMatugenDark
+    light = OneHalfLight
+    dark = OneHalfDark
     mode = Auto
     variant = auto
   [[CursorMotion]]
     style = smooth
     streak = true
     slant = 0.55
+    streak_cells = 0
+    streak_seconds = 0.50
+    spring = 120

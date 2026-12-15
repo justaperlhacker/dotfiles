@@ -33,18 +33,19 @@ from terminatorlib.config import Config
 from terminatorlib.util import dbg
 
 AVAILABLE = ["CursorMotion"]
-VERSION = "cursor-motion-19"
+VERSION = "cursor-motion-29"
 
 STYLES = ("smooth", "trail")
 FRAME_MS = 15
 SPRING_OMEGA = 30.0
 TRAIL_SECONDS = 0.30
 STREAK_SECONDS = 0.75
+STREAK_CELLS = 3.0
 STREAK_MAX = 32
 TRAIL_MAX = 16
 WATCH_MS = 500
-TMUX_POLL_SECONDS = 0.10
-TMUX_CACHE_SECONDS = 0.50
+TMUX_POLL_SECONDS = 0.0
+TMUX_CACHE_SECONDS = 0.02
 TMUX_STALE_SECONDS = 2.0
 TMUX_SESSION_SECONDS = 1.0
 DEFAULT_COLOR = "#c0c0c0"
@@ -113,9 +114,28 @@ class CursorMotion(plugin.Plugin):
             self.slant = max(0.0, min(1.5, float(config.get("slant", "0.55"))))
         except (TypeError, ValueError):
             self.slant = 0.55
+        try:
+            cells = float(config.get("streak_cells", STREAK_CELLS))
+            self.streak_cells = None if cells <= 0 else max(0.5, min(20.0, cells))
+        except (TypeError, ValueError):
+            self.streak_cells = STREAK_CELLS
+        try:
+            self.streak_seconds = max(
+                0.05, min(10.0, float(config.get("streak_seconds", STREAK_SECONDS)))
+            )
+        except (TypeError, ValueError):
+            self.streak_seconds = STREAK_SECONDS
+        try:
+            self.spring = max(
+                5.0, min(200.0, float(config.get("spring", SPRING_OMEGA)))
+            )
+        except (TypeError, ValueError):
+            self.spring = SPRING_OMEGA
         dbg(
             f"CursorMotion {VERSION} style={self.style} "
-            f"streak={self.streak} slant={self.slant}"
+            f"streak={self.streak} cells={self.streak_cells} "
+            f"seconds={self.streak_seconds} spring={self.spring} "
+            f"slant={self.slant}"
         )
         GLib.idle_add(self.sync_terminals)
         self.sync_terminals()
@@ -695,6 +715,21 @@ class CursorMotion(plugin.Plugin):
                     state["animating"] = False
                     state["last"] = position
                     state["trail"].clear()
+                elif position[1] != previous[1] and position[0] != previous[0]:
+                    # Diagonal jump: snap the cursor, then leave the streak
+                    # as a fading connector from the old position to the new.
+                    state["trail"].clear()
+                    if self.streak and state["current"] is not None:
+                        state["trail"].append(
+                            (state["current"][0], state["current"][1], now)
+                        )
+                    state["current"] = target
+                    state["target"] = target
+                    state["velocity"] = (0.0, 0.0)
+                    state["last_step"] = now
+                    state["animating"] = False
+                    state["last"] = position
+                    self.ensure_frame_timer()
                 elif position[1] != previous[1] and pane_switch:
                     # A pane switch can land anywhere on screen. Keep the
                     # spring running vertically and start a fresh trail so
@@ -733,7 +768,7 @@ class CursorMotion(plugin.Plugin):
 
             current = state["current"] or target
             if self.streak:
-                self.prune_trail(state, now, STREAK_SECONDS)
+                self.prune_trail(state, now, self.streak_seconds)
                 self.paint_streak(cr, state, current, state["target"])
             shear = 0.0
             if self.slant and state["target"]:
@@ -809,7 +844,7 @@ class CursorMotion(plugin.Plugin):
 
         newest = max(point[2] for point in state["trail"])
         age = max(0.0, time.monotonic() - newest)
-        age_alpha = max(0.0, 1.0 - age / STREAK_SECONDS) ** 0.6
+        age_alpha = max(0.0, 1.0 - age / self.streak_seconds) ** 0.6
         if age_alpha <= 0.0:
             return
 
@@ -819,7 +854,7 @@ class CursorMotion(plugin.Plugin):
         rows.add(round(head[1]))
         if len(rows) <= 1:
             self.paint_horizontal_streak(
-                cr, state, current, head, color, shape, height, age_alpha
+                cr, state, current, head, color, shape, width, height, age_alpha
             )
         else:
             self.paint_path_streak(
@@ -827,13 +862,17 @@ class CursorMotion(plugin.Plugin):
             )
 
     def paint_horizontal_streak(
-        self, cr, state, current, head, color, shape, height, age_alpha
+        self, cr, state, current, head, color, shape, width, height, age_alpha
     ):
         """Paint the familiar horizontal smear used for same-row moves."""
         current_y = current[1]
         xs = [point[0] for point in state["trail"]] + [current[0], head[0]]
         left = min(xs)
         right = max(xs)
+        if self.streak_cells is not None:
+            max_span = self.streak_cells * width
+            left = max(left, head[0] - max_span)
+            right = min(right, head[0] + max_span)
         span = right - left
         if span < 1:
             return
@@ -957,7 +996,7 @@ class CursorMotion(plugin.Plugin):
         # x(t) = (x0 + (v0 + omega*x0)*t) * exp(-omega*t)
         # This stays stable on large jumps (for example a pane switch
         # across the screen) where a coarse Euler step would explode.
-        omega = SPRING_OMEGA
+        omega = self.spring
         decay = math.exp(-omega * dt)
         vx, vy = state["velocity"]
         dx = current[0] - target[0]
@@ -1000,7 +1039,7 @@ class CursorMotion(plugin.Plugin):
                 if self.step_smooth(state, now):
                     busy = True
                 if self.streak:
-                    self.prune_trail(state, now, STREAK_SECONDS)
+                    self.prune_trail(state, now, self.streak_seconds)
                     if state["trail"]:
                         busy = True
             else:

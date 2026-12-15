@@ -332,6 +332,11 @@ window-rule {
     match title=r#"^Guake Preferences$"#
     open-floating true
 }
+// OpenCode desktop app — start maximized
+window-rule {
+    match app-id=r#"^ai\.opencode\.desktop$"#
+    open-maximized true
+}
 debug {
     honor-xdg-activation-with-invalid-serial
 }
@@ -384,6 +389,11 @@ window-rule {
 window-rule {
     match app-id=r#"^md\.obsidian\.Obsidian$"#
     match app-id=r#"^obsidian$"#
+    open-maximized true
+}
+// Terminator — open maximized on startup.
+window-rule {
+    match app-id=r#"^terminator$"#
     open-maximized true
 }
 

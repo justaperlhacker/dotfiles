@@ -524,7 +524,10 @@ on each focused terminal. Two styles are available:
   from the tmux client instead (using the client's own socket and tty). When
   tmux itself owns the cursor (copy mode, scrolling, or the command prompt),
   the native cursor is left visible. This keeps the animation aligned with
-  tmux panes and controls without changing the tmux configuration.
+  tmux panes and controls without changing the tmux configuration. If
+  `clear`/`reset` erases the scrollback and leaves VTE's absolute cursor row
+  stale, the plugin recovers the prompt row from the visible screen instead
+  of leaving the old cursor and streak behind.
 - The plugin follows the active profile's cursor shape (block, I-beam,
   underline) and cursor colour.
 
@@ -616,8 +619,9 @@ VA-API path.
 
 All three sessions use the same remap:
 
-- **Caps Lock** acts as an additional Left Ctrl, with no Caps Lock toggling
-  (`caps:ctrl_modifier`, a stock xkeyboard-config option).
+- **Caps Lock** acts as an additional Left Ctrl (`Control_L`), with no Caps
+  Lock toggling. The physical left Ctrl stays `Control_L` and the right Ctrl
+  stays `Control_R`.
 - **Right Alt** acts as an additional Left Super (`Super_L`), via the local
   option `custom:ralt_super`. This keyboard has no Right Win key, so no
   swap option is involved.
@@ -627,7 +631,12 @@ The shared pieces live under `kde/.config/`:
 
 - `kxkbrc` sets `Options=caps:ctrl_modifier,custom:ralt_super` and
   `ResetOldOptions=true` (KWin ignores `Options` without it).
-- `xkb/symbols/custom` defines `ralt_super`, which maps `<RALT>` to `Super_L`.
+- `xkb/symbols/custom` defines `caps_ctrl`, which maps `<CAPS>` to
+  `Control_L` and pins `<LCTL>` to `Control_L`, plus `ralt_super`, which maps
+  `<RALT>` to `Super_L`. The stock `caps:ctrl_modifier` option is not used by
+  i3 because current xkeyboard-config leaves the `Caps_Lock` keysym in place
+  and only adds a Control action, which keysym-based clients do not see as
+  Ctrl.
 - `xkb/rules/evdev` is a per-user overlay of the system rules, including
   `evdev-system` (a symlink to `/usr/share/X11/xkb/rules/evdev`).
 
@@ -639,7 +648,7 @@ with `setxkbmap -print` and loads it with the local include path:
 
 ```sh
 setxkbmap -model pc105 -layout us \
-  -symbols "pc+us+inet(evdev)+capslock(ctrl_modifier)+custom(ralt_super)" \
+  -symbols "pc+us+inet(evdev)+custom(caps_ctrl)+custom(ralt_super)" \
   -print >"$tmp"
 xkbcomp -w 0 -I"$HOME/.config/xkb" "$tmp" "$DISPLAY"
 ```

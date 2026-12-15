@@ -1,4 +1,18 @@
 // Local XKB additions.
+
+// Caps Lock produces a Left Control keysym, so it acts as an additional
+// Ctrl. The physical left Ctrl is pinned to Control_L as well; Caps Lock
+// must never take its place.
+hidden partial modifier_keys
+xkb_symbols "caps_ctrl" {
+    key <LCTL> { [ Control_L ] };
+    key <CAPS> {
+        type[Group1] = "ONE_LEVEL",
+        symbols[Group1] = [ Control_L ]
+    };
+    modifier_map Control { <CAPS> };
+};
+
 // Right Alt produces a Left Super (Mod4) keysym instead of Alt_R.
 // The stock `pc` layout puts any key producing Super_L on Mod4 and any key
 // producing Alt_R on Mod1, so overriding the keysym is enough to move the

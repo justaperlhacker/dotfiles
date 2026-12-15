@@ -81,16 +81,23 @@
       "auto_discover": false,
       "available_models": [
         {
-          "name": "qwen38",
-          "display_name": "Qwen 3.8 27B (no-think, 90k ctx)",
-          "max_tokens": 90112,
+          "name": "qwen4-q4",
+          "display_name": "Qwen4 35B-A3B (no-think, 128k ctx)",
+          "max_tokens": 131072,
           "supports_tools": true,
           "supports_images": false
         },
         {
-          "name": "qwen38:think",
-          "display_name": "Qwen 3.8 27B (thinking, 90k ctx)",
-          "max_tokens": 90112,
+          "name": "qwen4-q4:think",
+          "display_name": "Qwen4 35B-A3B (thinking, 128k ctx)",
+          "max_tokens": 131072,
+          "supports_tools": true,
+          "supports_images": false
+        },
+        {
+          "name": "inkling-2-mini",
+          "display_name": "Inkling 2 Mini (Q2_K_XL, 192k ctx)",
+          "max_tokens": 196608,
           "supports_tools": true,
           "supports_images": false
         },

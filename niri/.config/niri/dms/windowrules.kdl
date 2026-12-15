@@ -84,6 +84,11 @@ window-rule {
     open-maximized true
 }
 
+// @id=wr_1797098501091369798 @name=md.obsidian.Obsidian
+window-rule {
+    match app-id="^md.obsidian.Obsidian$"
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"

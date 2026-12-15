@@ -31,7 +31,7 @@
     // <|fim_prefix|>/<|fim_suffix|>/<|fim_middle|> markers itself.
     // Server is loopback-only and has no API key. Chat/agents in VS Code come
     // from the OpenCode and Pi ("Pendant") extensions, which read their own
-    // configs and already list qwen38.
+    // configs and already list qwen4-q4 and inkling-2-mini.
     "llama-vscode.enabled": true,
     "llama-vscode.endpoint": "http://127.0.0.1:8082",
     "llama-vscode.ask_install_llamacpp": false,
@@ -149,6 +149,27 @@
             "titleBar.border": "#4C566A",
             "statusBar.background": "#242A36",
             "statusBar.border": "#4C566A",
+        },
+        // Suboptimal Engineer's black-background Gruvbox overrides
+        // https://github.com/SuboptimalEng/dotfiles/blob/master/vscode/settings.json
+        "[Gruvbox Dark Hard]": {
+            "terminal.foreground": "#ebdbb2",
+            "panel.background": "#000000",
+            "terminal.background": "#000000",
+            "editor.background": "#000000",
+            "sideBar.background": "#000000",
+            "tab.activeBackground": "#000000",
+            "tab.activeBorderTop": "#3c3836",
+            "tab.activeBorder": "#000000",
+            "tab.border": "#3c3836",
+            "tab.hoverBackground": "#000000",
+            "statusBar.background": "#000000",
+            "activityBar.background": "#000000",
+            "titleBar.activeBackground": "#000000",
+            "titleBar.inactiveBackground": "#000000",
+            "quickInputList.focusBackground": "#000000",
+            "editorGroupHeader.tabsBackground": "#000000",
+            "editorLineNumber.activeForeground": "#ebdbb2",
         },
     },
 
@@ -315,12 +336,11 @@
         "editor.formatOnSave": true
     },
 
-    "workbench.colorTheme": "Nightjar",
+    "workbench.colorTheme": "Gruvbox Dark Hard",
     // Follow the desktop's light/dark scheme. KDE Plasma exposes its
     // day/night switch through the XDG desktop portal, so this tracks it.
     "window.autoDetectColorScheme": true,
     "workbench.preferredDarkColorTheme": "Gruvbox Dark Hard",
-    "window.density.layout": "compact",
     "pendant.subagents.delegation": "automatic",
     "pendant.sessionRailPosition": "right",
     "llama-vscode.tool_run_terminal_command_enabled": true,
@@ -354,5 +374,6 @@
     "chat.viewSessions.orientation": "stacked",
     "chat.agentsWindowBanner.enabled": false,
     "chat.planAgent.defaultModel": "DeepSeek V4.1 Flash (customendpoint)",
+    "window.density.layout": "compact",
 
 }

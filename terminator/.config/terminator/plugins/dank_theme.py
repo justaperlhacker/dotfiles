@@ -5,9 +5,9 @@ whenever the wallpaper, theme, or light/dark mode changes.  This plugin maps
 that palette onto the ``DankMatugenDark`` and ``DankMatugenLight`` profiles,
 then reconfigures Terminator so the change is applied live.
 
-AutoTheme still owns the dark/light profile switch; this plugin only keeps the
-two DankMatugen profiles' colours current and makes sure terminals already on
-one of them follow the mode reported by DMS.  The profiles in the tracked
+SystemTheme still owns the dark/light profile switch; this plugin only keeps
+the two DankMatugen profiles' colours current and makes sure terminals already
+on one of them follow the mode reported by DMS.  The profiles in the tracked
 config are a fallback for sessions without DMS (for example i3).
 """
 
@@ -115,18 +115,34 @@ class DankTheme(plugin.Plugin):
         return True
 
     def profile_names(self):
-        auto = Config().plugin_get_config("AutoTheme") or {}
+        config = Config()
+        auto = (
+            config.plugin_get_config("SystemTheme")
+            or config.plugin_get_config("AutoTheme")
+            or {}
+        )
         names = {
             "dark": auto.get("dark") or DARK_PROFILE,
             "light": auto.get("light") or LIGHT_PROFILE,
         }
         # Only touch profiles owned by this plugin; if the user pointed
-        # AutoTheme at something else, leave that profile alone.
+        # SystemTheme at something else, leave that profile alone.
         return {
             mode: name
             for mode, name in names.items()
             if isinstance(name, str) and name.startswith(PALETTE_PREFIX)
         }
+
+    @staticmethod
+    def target_name():
+        config = Config()
+        auto = (
+            config.plugin_get_config("SystemTheme")
+            or config.plugin_get_config("AutoTheme")
+            or {}
+        )
+        target = str(auto.get("target") or "").strip()
+        return target or None
 
     def apply_once(self):
         if not self.active:
@@ -168,20 +184,25 @@ class DankTheme(plugin.Plugin):
             if changed:
                 terminator.reconfigure()
 
+            target = self.target_name()
+            managed = {item["name"] for item in state.values()}
+            if target:
+                managed.add(target)
+
             # New terminals are created from the default layout; keep its
             # profile aligned with the current DMS mode.
             if wanted:
                 layout = getattr(config.base, "layouts", {}).get("default") or {}
                 child = layout.get("child1")
-                if child is not None and child.get("profile") != wanted["name"]:
-                    child["profile"] = wanted["name"]
+                layout_profile = target or wanted["name"]
+                if child is not None and child.get("profile") != layout_profile:
+                    child["profile"] = layout_profile
 
-            managed = {item["name"] for item in state.values()}
             for terminal in terminator.terminals:
                 current = terminal.get_profile()
                 if current not in managed:
                     continue
-                if wanted and current != wanted["name"]:
+                if target is None and wanted and current != wanted["name"]:
                     terminal.force_set_profile(terminal.get_vte(), wanted["name"])
                 self.apply_selection(terminal, wanted or state[current])
         except Exception as exc:  # noqa: BLE001 - theme errors must not kill Terminator

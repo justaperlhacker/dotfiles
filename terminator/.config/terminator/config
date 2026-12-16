@@ -1,5 +1,6 @@
 [global_config]
-  enabled_plugins = AutoTheme, LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, CursorMotion, DankTheme
+  enabled_plugins = SystemTheme, LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, CursorMotion, DankTheme
+  window_decoration_style = light
 [keybindings]
 [profiles]
   [[default]]
@@ -19,6 +20,20 @@
     palette = "#282c34:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#dcdfe4:#282c34:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#dcdfe4"
     use_system_font = False
     bold_is_bright = True
+  [[_Default_SystemTheme]]
+    icon_bell = False
+    background_color = "#fafafa"
+    background_darkness = 0.85
+    background_type = transparent
+    cursor_shape = ibeam
+    cursor_bg_color = "#bfceff"
+    font = JetBrainsMono Nerd Font 11
+    foreground_color = "#383a42"
+    show_titlebar = False
+    scrollbar_position = hidden
+    scrollback_lines = 10000
+    palette = "#383a42:#e45649:#50a14f:#c18401:#0184bc:#a626a4:#0997b3:#fafafa:#4f525e:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#ffffff"
+    use_system_font = False
   [[DankMatugenDark]]
     icon_bell = False
     background_color = "#0b0f0c"
@@ -408,13 +423,13 @@
     [[[child1]]]
       type = Terminal
       parent = window0
-      profile = default
+      profile = _Default_SystemTheme
 [plugins]
-  [[AutoTheme]]
+  [[SystemTheme]]
     light = OneHalfLight
     dark = OneHalfDark
+    target = _Default_SystemTheme
     mode = Auto
-    variant = auto
   [[CursorMotion]]
     style = smooth
     streak = true

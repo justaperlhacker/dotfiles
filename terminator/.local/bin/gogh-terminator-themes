@@ -1,0 +1,333 @@
+#!/usr/bin/env python3
+"""Import or refresh Gogh themes as Terminator custom colorschemes.
+
+Terminator has no per-colorscheme include files; its built-in Colors panel only
+edits one profile at a time. This script writes the complete Gogh catalog as a
+small JSON data file that the local Terminator Preferences integration exposes
+as a "Gogh colorscheme" selector (without creating one profile per theme).
+
+  gogh-terminator-themes                    add/refresh the Gogh catalog
+  gogh-terminator-themes --pull             git pull --ff-only first
+  gogh-terminator-themes --prune-profiles   remove legacy Gogh * profiles
+  gogh-terminator-themes --dry-run          show what would change
+  gogh-terminator-themes --check            exit 1 if the catalog is stale
+  gogh-terminator-themes -v                 list generated file path
+"""
+
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+try:
+    import configobj
+except ImportError:
+    raise SystemExit(
+        "gogh-terminator-themes: configobj is required (installed with Terminator)"
+    )
+
+try:
+    import yaml
+except ImportError:
+    raise SystemExit(
+        "gogh-terminator-themes: PyYAML is required (install python-yaml or pyyaml)"
+    )
+
+DEFAULT_GOGH_DIR = Path.home() / "Repos/Themes/Gogh"
+MARKER = "gogh-terminator-themes"
+LEGACY_PREFIX = "Gogh "
+HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def default_output_path() -> Path:
+    config_home = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config")
+    return config_home / "terminator/gogh-themes.json"
+
+
+def default_config_path() -> Path:
+    config_home = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config")
+    return config_home / "terminator/config"
+
+
+def clean_text(value: object) -> str:
+    return " ".join(str(value or "").split())
+
+
+def validate(theme: dict, source: Path) -> list[str]:
+    errors = []
+    for i in range(1, 17):
+        value = str(theme.get(f"color_{i:02d}") or "")
+        if not HEX.fullmatch(value):
+            errors.append(f"{source.name}: bad color_{i:02d}: {value!r}")
+    for field in ("background", "foreground", "cursor"):
+        value = str(theme.get(field) or "")
+        if not HEX.fullmatch(value):
+            errors.append(f"{source.name}: bad {field}: {value!r}")
+    return errors
+
+
+def pull_gogh(path: Path) -> None:
+    if not (path / ".git").exists():
+        raise SystemExit(f"gogh-terminator-themes: {path} is not a git checkout")
+    try:
+        dirty = subprocess.run(
+            ["git", "-C", str(path), "status", "--porcelain"],
+            capture_output=True,
+            check=False,
+            text=True,
+        )
+    except FileNotFoundError:
+        raise SystemExit("gogh-terminator-themes: git is not installed")
+    if dirty.returncode != 0:
+        detail = dirty.stderr.strip() or "git status failed"
+        raise SystemExit(f"gogh-terminator-themes: {detail}")
+    if dirty.stdout.strip():
+        raise SystemExit(
+            f"gogh-terminator-themes: {path} has local changes; commit or stash them "
+            "before using --pull"
+        )
+
+    print(f"Updating Gogh checkout at {path} ...")
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(path), "pull", "--ff-only"], check=False
+        )
+    except FileNotFoundError:
+        raise SystemExit("gogh-terminator-themes: git is not installed")
+    if result.returncode != 0:
+        raise SystemExit(
+            "gogh-terminator-themes: git pull failed; fix the checkout or omit --pull"
+        )
+
+
+def write_atomic(path: Path, data: bytes) -> None:
+    resolved = path.resolve() if path.exists() else path
+    resolved.parent.mkdir(parents=True, exist_ok=True)
+    mode = resolved.stat().st_mode & 0o7777 if resolved.exists() else 0o644
+    fd, temp_name = tempfile.mkstemp(
+        prefix=resolved.name + ".", suffix=".tmp", dir=resolved.parent
+    )
+    temp = Path(temp_name)
+    try:
+        with os.fdopen(fd, "wb") as handle:
+            handle.write(data)
+        if mode is not None:
+            os.chmod(temp, mode)
+        os.replace(temp, resolved)
+    except Exception:
+        try:
+            temp.unlink()
+        except OSError:
+            pass
+        raise
+
+
+def load_catalog(sources: list[Path], errors: list[str]) -> dict:
+    themes: dict[str, dict[str, str]] = {}
+    sources_by_name: dict[str, str] = {}
+    for source in sources:
+        try:
+            theme = yaml.safe_load(source.read_text())
+        except yaml.YAMLError as exc:
+            errors.append(f"{source.name}: invalid YAML: {exc}")
+            continue
+        if not isinstance(theme, dict):
+            errors.append(f"{source.name}: not a theme mapping")
+            continue
+
+        name = clean_text(theme.get("name")) or source.stem
+        if name in sources_by_name:
+            errors.append(
+                f"{source.name}: duplicates {sources_by_name[name]} as theme {name!r}"
+            )
+            continue
+        sources_by_name[name] = source.name
+
+        problems = validate(theme, source)
+        if problems:
+            errors.extend(problems)
+            continue
+
+        themes[name] = {
+            "name": name,
+            "author": clean_text(theme.get("author_name") or theme.get("author")),
+            "variant": clean_text(theme.get("variant")).lower(),
+            "background": str(theme["background"]).lower(),
+            "foreground": str(theme["foreground"]).lower(),
+            "cursor": str(theme["cursor"]).lower(),
+            "palette": ":".join(
+                str(theme[f"color_{i:02d}"]).lower() for i in range(1, 17)
+            ),
+        }
+    return {
+        "generator": MARKER,
+        "themes": {name: themes[name] for name in sorted(themes, key=str.casefold)},
+    }
+
+
+def prune_legacy_profiles(config_path: Path, no_write: bool, errors: list[str]) -> int:
+    if not config_path.is_file():
+        return 0
+    try:
+        config = configobj.ConfigObj(
+            str(config_path), encoding="utf-8", interpolation=False
+        )
+    except configobj.ParseError as exc:
+        errors.append(f"{config_path}: cannot parse: {exc}")
+        return 0
+    profiles = config.get("profiles")
+    if not isinstance(profiles, dict):
+        return 0
+    legacy = [
+        name
+        for name in list(profiles.keys())
+        if isinstance(name, str) and name.startswith(LEGACY_PREFIX)
+    ]
+    if not legacy:
+        return 0
+    if not no_write:
+        config.indent_type = "  "
+        for name in legacy:
+            del profiles[name]
+            comments = getattr(profiles, "comments", None)
+            if isinstance(comments, dict):
+                comments.pop(name, None)
+            inline = getattr(profiles, "inline_comments", None)
+            if isinstance(inline, dict):
+                inline.pop(name, None)
+        try:
+            buffer = io.BytesIO()
+            config.write(buffer)
+            write_atomic(config_path, buffer.getvalue())
+        except (OSError, configobj.ConfigObjError) as exc:
+            errors.append(f"{config_path}: cannot write: {exc}")
+            return 0
+    return len(legacy)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description=(
+            "Import Gogh themes as a Terminator custom-colorscheme catalog "
+            "(no per-theme profiles)."
+        )
+    )
+    parser.add_argument(
+        "--gogh-dir",
+        type=Path,
+        default=DEFAULT_GOGH_DIR,
+        help=f"Gogh checkout (default: {DEFAULT_GOGH_DIR})",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=default_output_path(),
+        help=f"catalog file (default: {default_output_path()})",
+    )
+    parser.add_argument(
+        "--config",
+        type=Path,
+        default=default_config_path(),
+        help=f"Terminator config for --prune-profiles (default: {default_config_path()})",
+    )
+    parser.add_argument(
+        "--pull",
+        action="store_true",
+        help="run git pull --ff-only in the Gogh checkout first",
+    )
+    parser.add_argument(
+        "--prune-profiles",
+        action="store_true",
+        help="remove legacy Gogh * profiles created by the old per-theme importer",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="show what would change without writing anything",
+    )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="like --dry-run, but exit 1 when the catalog is out of date",
+    )
+    parser.add_argument(
+        "-v",
+        "--verbose",
+        action="store_true",
+        help="list generated file path",
+    )
+    args = parser.parse_args()
+
+    if args.pull:
+        pull_gogh(args.gogh_dir)
+    if not args.gogh_dir.is_dir():
+        raise SystemExit(
+            f"gogh-terminator-themes: Gogh checkout not found at {args.gogh_dir}"
+        )
+
+    sources = sorted((args.gogh_dir / "themes").glob("*.yml"))
+    if not sources:
+        raise SystemExit(
+            f"gogh-terminator-themes: no Gogh themes found in {args.gogh_dir / 'themes'}"
+        )
+
+    errors: list[str] = []
+    catalog = load_catalog(sources, errors)
+    content = json.dumps(catalog, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
+    data = content.encode("utf-8")
+
+    no_write = args.dry_run or args.check
+    existing = ""
+    if args.output.is_file():
+        try:
+            existing = args.output.read_text(encoding="utf-8")
+        except OSError as exc:
+            errors.append(f"{args.output}: cannot read: {exc}")
+
+    if existing == content:
+        action = "unchanged"
+    elif existing:
+        action = "update"
+    else:
+        action = "create"
+
+    if action != "unchanged" and not no_write and not errors:
+        try:
+            write_atomic(args.output, data)
+        except OSError as exc:
+            errors.append(f"{args.output}: cannot write: {exc}")
+
+    pruned = 0
+    if args.prune_profiles:
+        pruned = prune_legacy_profiles(args.config, no_write, errors)
+
+    note = " (would)" if no_write else ""
+
+    def report(label: str, value: object) -> None:
+        print(f"{label:<24}{value}")
+
+    report("Gogh themes:", len(catalog["themes"]))
+    report("catalog:", f"{action}{note}")
+    report("output:", args.output)
+    if args.prune_profiles:
+        report("pruned profiles:", f"{pruned}{note}")
+    report("errors:", len(errors))
+    for error in errors:
+        print(f"  {error}", file=sys.stderr)
+
+    if errors:
+        return 2
+    if args.check and (action != "unchanged" or (args.prune_profiles and pruned)):
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -4,19 +4,21 @@
 Terminator keeps no record of the profile an individual terminal was opened
 with, so this mirrors what it does at startup:
 
-  1. If the AutoTheme plugin is enabled, resolve its Light/Dark setting, and
-     in "Auto" mode follow the desktop colour scheme.
+  1. If the SystemTheme (or legacy AutoTheme) plugin is enabled, resolve its
+     Light/Dark setting, and in "Auto" mode follow the desktop colour scheme.
+     If the plugin has an auto-managed target profile, report that profile.
   2. Otherwise use the profile pinned to the first terminal of the default
      layout.
   3. Otherwise use the profile named "default".
 
 The output is the profile name from ~/.config/terminator/config - the same
-name the Preferences dialog shows, e.g. "OneHalfDark".
+profile name the Preferences dialog shows, e.g. "OneHalfDark".
 
 This runs from fastfetch, so it must never hang and never raise: anything
 unexpected degrades to a single line on stdout.
 """
 
+import json
 import os
 import subprocess
 import sys
@@ -55,8 +57,40 @@ def parse_config(text):
     return data
 
 
-def scheme_is_dark():
-    """Follow the desktop colour scheme the way libhandy/GTK do."""
+def dms_running():
+    try:
+        entries = os.listdir("/proc")
+    except OSError:
+        return False
+    for entry in entries:
+        if not entry.isdigit():
+            continue
+        try:
+            with open(f"/proc/{entry}/cmdline", "rb") as handle:
+                raw = handle.read()
+        except OSError:
+            continue
+        args = [part.decode("utf-8", "replace") for part in raw.split(b"\0") if part]
+        if args and os.path.basename(args[0]) == "dms" and "run" in args[1:]:
+            return True
+    return False
+
+
+def dms_mode():
+    runtime = os.environ.get("XDG_RUNTIME_DIR") or f"/run/user/{os.getuid()}"
+    if not os.path.isdir(os.path.join(runtime, "dms-shell")) or not dms_running():
+        return None
+    cache = os.environ.get("XDG_CACHE_HOME") or os.path.expanduser("~/.cache")
+    try:
+        with open(os.path.join(cache, "dms", "dms-colors.json"), encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return None
+    mode = data.get("mode") if isinstance(data, dict) else None
+    return mode if mode in ("dark", "light") else None
+
+
+def portal_mode():
     try:
         out = subprocess.run(
             [
@@ -70,25 +104,104 @@ def scheme_is_dark():
         ).stdout
         # 0 = no preference, 1 = prefer dark, 2 = prefer light
         if "uint32 1" in out:
-            return True
+            return "dark"
         if "uint32 2" in out:
-            return False
-        if "uint32 0" in out:
-            return True
+            return "light"
     except Exception:
         pass
+    return None
+
+
+def gsettings_mode():
     try:
         out = subprocess.run(
             ["gsettings", "get", "org.gnome.desktop.interface", "color-scheme"],
             capture_output=True, text=True, timeout=2,
         ).stdout.strip().strip("'\"")
-        if out == "prefer-light":
-            return False
         if out == "prefer-dark":
-            return True
+            return "dark"
+        if out == "prefer-light":
+            return "light"
     except Exception:
         pass
-    # Same default as the AutoTheme plugin's fallback look.
+    return None
+
+
+def kdeglobals_mode():
+    base = os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+    color_scheme = ""
+    look_and_feel = ""
+    try:
+        with open(os.path.join(base, "kdeglobals"), encoding="utf-8", errors="replace") as handle:
+            section = ""
+            for raw in handle:
+                line = raw.strip()
+                if not line or line.startswith("#"):
+                    continue
+                if line.startswith("[") and line.endswith("]"):
+                    section = line[1:-1].strip()
+                    continue
+                if "=" not in line:
+                    continue
+                key, value = line.split("=", 1)
+                key = key.strip()
+                value = value.strip()
+                if section == "General" and key == "ColorScheme":
+                    color_scheme = value
+                elif section == "KDE" and key == "LookAndFeelPackage":
+                    look_and_feel = value
+    except OSError:
+        pass
+    for value in (color_scheme, look_and_feel):
+        name = value.lower()
+        if "dark" in name:
+            return "dark"
+        if "light" in name:
+            return "light"
+    if look_and_feel.lower().endswith("breeze.desktop"):
+        return "light"
+    return None
+
+
+def gtk_theme_mode():
+    base = os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+    try:
+        with open(
+            os.path.join(base, "gtk-3.0", "settings.ini"),
+            encoding="utf-8",
+            errors="replace",
+        ) as handle:
+            for raw in handle:
+                line = raw.strip()
+                if not line.startswith("gtk-theme-name="):
+                    continue
+                name = line.split("=", 1)[1].strip().lower()
+                if "dark" in name:
+                    return "dark"
+                if "light" in name:
+                    return "light"
+    except OSError:
+        pass
+    return None
+
+
+def scheme_is_dark():
+    for provider in (
+        dms_mode,
+        portal_mode,
+        gsettings_mode,
+        kdeglobals_mode,
+        gtk_theme_mode,
+    ):
+        try:
+            mode = provider()
+        except Exception:
+            continue
+        if mode == "dark":
+            return True
+        if mode == "light":
+            return False
+    # Same default as the SystemTheme plugin's fallback.
     return True
 
 
@@ -98,21 +211,30 @@ def enabled_plugins(data):
 
 
 def theme_name(data):
-    if "AutoTheme" in enabled_plugins(data):
-        auto = data.get(("plugins", "AutoTheme"), {})
-        mode = auto.get("mode", "Auto")
-        light = auto.get("light") or None
-        dark = auto.get("dark") or None
-        if mode == "Light" and light:
-            return light
-        if mode == "Dark" and dark:
-            return dark
-        if mode == "Auto":
+    plugins = enabled_plugins(data)
+    section = None
+    if "SystemTheme" in plugins:
+        section = data.get(("plugins", "SystemTheme"), {})
+    elif "AutoTheme" in plugins:
+        section = data.get(("plugins", "AutoTheme"), {})
+    if section is not None:
+        mode = str(section.get("mode") or "Auto").strip().lower()
+        light = section.get("light") or None
+        dark = section.get("dark") or None
+        chosen = None
+        if mode == "light" and light:
+            chosen = light
+        elif mode == "dark" and dark:
+            chosen = dark
+        elif mode == "auto":
             chosen = dark if scheme_is_dark() else light
-            if chosen:
-                return chosen
         elif light or dark:
-            return light or dark
+            chosen = light or dark
+        if chosen:
+            target = str(section.get("target") or "").strip()
+            if target and ("profiles", target) in data:
+                return target
+            return chosen
 
     for path, values in data.items():
         if len(path) == 3 and path[0] == "layouts" and path[1] == "default":

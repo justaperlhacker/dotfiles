@@ -66,7 +66,7 @@ stow -D bash          # remove symlinks
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `tmux-copy`) |
 | `starship`        | `.config/starship.toml`                                   |
-| `terminator`      | `.config/terminator/` (incl. `terminator-themes`, `DankTheme` DMS palette, and `CursorMotion` animation plugins) |
+| `terminator`      | `.config/terminator/` (incl. `terminator-themes`, Gogh colorscheme catalog, `SystemTheme` light/dark, `DankTheme` DMS palette, and `CursorMotion` animation plugins), `.local/bin/gogh-terminator-themes`, `.local/bin/terminator-theme-name` |
 | `tmux`            | `.config/tmux/`                                           |
 | `vscode`          | `.config/Code/User/`                                      |
 | `wezterm`         | `.config/wezterm/` (incl. imported Gogh themes), `.local/bin/gogh-wezterm-themes` |
@@ -416,12 +416,11 @@ and keeps the rest of the session in step with DMS's location/sunset mode:
   `customCSS`; its `prefers-color-scheme` rules repaint the Nord palette live,
   so a running launcher follows DMS without a restart. User-authored
   `customCSS` is never replaced.
-- lets Terminator follow the same palette through its `DankTheme` plugin.
-  The plugin reads DMS's `~/.cache/dms/dms-colors.json`, updates the
-  `DankMatugenDark`/`DankMatugenLight` profiles in memory, and reconfigures
-  running terminals. AutoTheme selects the profile on mode changes, so no
-  restart is needed. The tracked profiles are fallbacks for sessions without
-  DMS.
+- lets Terminator follow DMS's light/dark mode through its `SystemTheme`
+  plugin. `DankTheme` can also keep the `DankMatugenDark`/`DankMatugenLight`
+  profiles in sync with DMS's generated palette when those profiles are
+  selected in `SystemTheme`; the tracked profiles are fallbacks for sessions
+  without DMS.
 
 After stowing on a new machine:
 
@@ -462,6 +461,72 @@ rm ~/.config/ghostty        # removes only the directory symlink
 
 Repeat for `kitty`, `wezterm`, and `zed` as needed.
 
+### Gogh themes for Terminator (`gogh-terminator-themes`)
+
+Terminator 2.1.6 has no named external colorscheme files; its Colors tab only
+edits per-profile colours. `gogh-terminator-themes` (in `terminator`) writes
+all Gogh themes to one generated catalog, `~/.config/terminator/gogh-themes.json`,
+instead of creating one profile per theme:
+
+- the local Preferences integration appends every Gogh theme as
+  `Gogh: <name>` to the **Preferences → Profiles → Colors** "Color schemes"
+  and "Palette schemes" dropdowns; choosing one applies its background,
+  foreground and 16-colour palette to the selected profile
+- the **Preferences → Plugins → SystemTheme** panel also lists all Gogh
+  themes as `Gogh: <name>` sources, so light/dark mode can use different
+  Gogh palettes without any per-theme profiles
+- `--prune-profiles` removes legacy `Gogh *` profiles created by the old
+  importer
+- re-running refreshes the catalog when Gogh's palettes change
+
+```sh
+gogh-terminator-themes                    # add/refresh the Gogh catalog
+gogh-terminator-themes --pull             # update the Gogh checkout first
+gogh-terminator-themes --prune-profiles   # remove old Gogh * profiles
+gogh-terminator-themes --dry-run          # see what would change
+gogh-terminator-themes --check            # exit 1 if the catalog is stale
+```
+
+### Terminator automatic light/dark (`SystemTheme`)
+
+The packaged `AutoTheme` plugin is not used. It only looks at
+`Gtk.Settings`, which Terminator itself mutates from
+`window_decoration_style = auto`, so a fresh window on the dark `default`
+profile makes it choose the dark profile even when Plasma/niri/i3 are light.
+It also does not apply a profile at startup.
+
+The local `SystemTheme` plugin detects the session mode in this order:
+
+1. DMS's `~/.cache/dms/dms-colors.json` while the DMS shell runtime directory
+   exists (niri)
+2. the XDG portal `org.freedesktop.appearance` colour scheme (Plasma, i3)
+3. `org.gnome.desktop.interface` `color-scheme` (i3 and niri sync scripts)
+4. KDE's `~/.config/kdeglobals` `[General] ColorScheme`
+5. the GTK theme name as a last resort
+
+It uses `OneHalfLight` and `OneHalfDark` as colour templates (or any `Gogh:
+<theme>` catalog entry) and keeps the single managed profile
+`_Default_SystemTheme` (`target = _Default_SystemTheme`) in sync with whichever
+template matches the detected mode. The default layout
+is pinned to `_Default_SystemTheme`, so the active profile name makes it clear
+the palette is auto-managed; at startup, on mode changes, and for new
+terminals that still start on `default`, terminals are moved to that profile.
+Only the colour keys (`background_color`, `foreground_color`, `palette`,
+cursor colours, `use_theme_colors`) are copied, leaving the target profile's
+font and other settings intact. `terminator-theme-name` mirrors the same
+detection for fastfetch and reports `_Default_SystemTheme`.
+
+`[global_config] window_decoration_style = light` keeps Terminator from
+changing `gtk-application-prefer-dark-theme` from the active terminal palette;
+GTK chrome still follows the desktop's `gtk-theme-name` (`Breeze` or
+`Breeze-Dark`). `SystemTheme` is configured at
+`terminator/.config/terminator/config` under `[plugins] [[SystemTheme]]`, or
+interactively in Terminator's Preferences → Plugins → `SystemTheme` panel
+(mode, light/dark sources, and managed target profile). Selecting that plugin
+in Preferences writes the settings through Terminator's config API and
+applies them immediately. The plugin also re-checks managed/source profiles
+each poll and logs persistent errors instead of failing silently.
+
 ### Terminator DMS palette (`DankTheme`)
 
 Terminator has no include or drop-in mechanism for colour files, so the
@@ -478,11 +543,14 @@ profiles in memory:
   changes; AutoTheme still performs its usual profile switch when the mode
   flips
 
-AutoTheme is still enabled and points at the same two profiles, so it handles
-the immediate light/dark profile switch when the GTK theme name changes. The
-`DankMatugen*` blocks in `terminator/.config/terminator/config` are static
-fallbacks for sessions where DMS is not running (for example i3). Restart a
-running Terminator once after installing or updating the plugin.
+`SystemTheme` currently uses `OneHalfLight`/`OneHalfDark` as its light/dark
+templates, so `DankTheme` stays dormant unless those templates are changed to
+the `DankMatugen*` profiles. The `DankMatugen*` blocks in
+`terminator/.config/terminator/config` are static fallbacks for sessions
+where DMS is not running (for example i3). Restart a running Terminator once
+after installing or updating a plugin. Gogh themes can also be picked from the
+`gogh-themes.json` catalog in Preferences or used directly as
+`Gogh: <theme>` `SystemTheme` sources.
 
 ### Terminator cursor animation (`CursorMotion`)
 

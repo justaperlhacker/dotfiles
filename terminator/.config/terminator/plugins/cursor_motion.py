@@ -33,7 +33,7 @@ from terminatorlib.config import Config
 from terminatorlib.util import dbg
 
 AVAILABLE = ["CursorMotion"]
-VERSION = "cursor-motion-29"
+VERSION = "cursor-motion-31"
 
 STYLES = ("smooth", "trail")
 FRAME_MS = 15
@@ -196,6 +196,7 @@ class CursorMotion(plugin.Plugin):
                     "tmux_native": False,
                     "tmux_pane": None,
                     "pane_switch": False,
+                    "move_dir": 0,
                     "tmux_pos": None,
                     "tmux_key": None,
                     "tmux_time": 0.0,
@@ -645,6 +646,7 @@ class CursorMotion(plugin.Plugin):
         state["last_step"] = time.monotonic()
         state["animating"] = False
         state["pane_switch"] = False
+        state["move_dir"] = 0
         state["trail"] = []
 
     def on_size_changed(self, _vte, _width, _height, vte):
@@ -714,11 +716,13 @@ class CursorMotion(plugin.Plugin):
                     state["last_step"] = now
                     state["animating"] = False
                     state["last"] = position
+                    state["move_dir"] = 0
                     state["trail"].clear()
                 elif position[1] != previous[1] and position[0] != previous[0]:
                     # Diagonal jump: snap the cursor, then leave the streak
                     # as a fading connector from the old position to the new.
                     state["trail"].clear()
+                    state["move_dir"] = 1 if position[0] > previous[0] else -1
                     if self.streak and state["current"] is not None:
                         state["trail"].append(
                             (state["current"][0], state["current"][1], now)
@@ -735,6 +739,11 @@ class CursorMotion(plugin.Plugin):
                     # spring running vertically and start a fresh trail so
                     # the streak follows the jump rather than the old row.
                     state["trail"].clear()
+                    state["move_dir"] = (
+                        (1 if position[0] > previous[0] else -1)
+                        if position[0] != previous[0]
+                        else 0
+                    )
                     if self.streak:
                         state["trail"].append(
                             (state["current"][0], state["current"][1], now)
@@ -753,9 +762,17 @@ class CursorMotion(plugin.Plugin):
                     state["last_step"] = now
                     state["animating"] = False
                     state["last"] = position
+                    state["move_dir"] = 0
                     state["trail"].clear()
                     state["vte"].queue_draw()
                 else:
+                    direction = 1 if position[0] > previous[0] else -1
+                    if state["move_dir"] and direction != state["move_dir"]:
+                        # Reversing direction: drop the streak left on the
+                        # other side so it never reads as being ahead of the
+                        # cursor (most obvious when moving left).
+                        state["trail"].clear()
+                    state["move_dir"] = direction
                     if self.streak and state["current"] is not None:
                         state["trail"].append(
                             (state["current"][0], state["current"][1], now)
@@ -766,6 +783,10 @@ class CursorMotion(plugin.Plugin):
                     state["animating"] = True
                     self.ensure_frame_timer()
 
+            # Step the spring now too, so the draw triggered by the key
+            # already shows the cursor moving toward the new target rather
+            # than lingering on the previous cell (visible when moving left).
+            self.step_smooth(state, now)
             current = state["current"] or target
             if self.streak:
                 self.prune_trail(state, now, self.streak_seconds)

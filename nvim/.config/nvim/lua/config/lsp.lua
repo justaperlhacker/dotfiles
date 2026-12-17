@@ -30,6 +30,79 @@ end
 -- zls is installed through Mason (see plugins/lsp.lua) so its version tracks
 -- a release that matches the system Zig compiler; distro zls packages often
 -- lag behind Zig and refuse to serve the newer std library.
+-- Bython LSP proxy support. Ordinary Python projects use the normal
+-- basedpyright-langserver directly; projects containing .by files route Python
+-- through the proxy so mixed .py/.by imports resolve without stub files.
+local bython_lsp_script = vim.fn.expand("~/shared/dev/bython-lsp/bython_lsp.py")
+local basedpyright_root_markers = {
+  "pyrightconfig.json",
+  "pyproject.toml",
+  "setup.py",
+  "setup.cfg",
+  "requirements.txt",
+  "Pipfile",
+  ".git",
+}
+
+local function project_has_bython(root)
+  if not root or root == "" then
+    return false
+  end
+  local skip = {
+    [".git"] = true,
+    ["node_modules"] = true,
+    ["__pycache__"] = true,
+    [".venv"] = true,
+    ["venv"] = true,
+    [".tox"] = true,
+    [".mypy_cache"] = true,
+    [".pytest_cache"] = true,
+    [".ruff_cache"] = true,
+  }
+  local queue = { root }
+  local seen = 0
+  while #queue > 0 and seen < 2000 do
+    local dir = table.remove(queue)
+    local handle = vim.uv.fs_scandir(dir)
+    if handle then
+      while true do
+        local name, typ = vim.uv.fs_scandir_next(handle)
+        if not name then
+          break
+        end
+        seen = seen + 1
+        if not skip[name] then
+          if typ == "directory" then
+            queue[#queue + 1] = dir .. "/" .. name
+          elseif name:sub(-3) == ".by" then
+            return true
+          end
+        end
+        if seen >= 2000 then
+          break
+        end
+      end
+    end
+  end
+  return false
+end
+
+local function basedpyright_cmd(dispatchers)
+  local root = vim.fs.root(0, basedpyright_root_markers) or vim.fn.getcwd()
+  if vim.uv.fs_stat(bython_lsp_script) and project_has_bython(root) then
+    return vim.lsp.rpc.start({ "python3", bython_lsp_script, "--stdio" }, dispatchers)
+  end
+  local server = vim.fn.exepath("basedpyright-langserver")
+  if server == "" then
+    server = vim.fn.expand("~/.local/share/nvim/mason/bin/basedpyright-langserver")
+  end
+  return vim.lsp.rpc.start({ server, "--stdio" }, dispatchers)
+end
+
+vim.lsp.config("basedpyright", {
+  cmd = basedpyright_cmd,
+})
+
 local servers = { "lua_ls", "ts_ls", "basedpyright", "zls" }
 for _, server in ipairs(servers) do
   vim.lsp.config(server, {
@@ -110,6 +183,30 @@ vim.lsp.config("perllsp", {
   },
 })
 vim.lsp.enable("perllsp")
+
+-- Bython (.by files): the LSP proxy for brace-syntax filetype bython. Only
+-- enabled when the proxy script exists so dotfiles users without the project
+-- still get normal Python/Lua/etc support.
+if vim.uv.fs_stat(bython_lsp_script) then
+  vim.lsp.config("bython_basedpyright", {
+    on_attach = on_attach,
+    capabilities = capabilities,
+    cmd = { "python3", bython_lsp_script, "--stdio" },
+    filetypes = { "bython" },
+    root_markers = basedpyright_root_markers,
+    settings = {
+      basedpyright = {
+        analysis = {
+          autoSearchPaths = true,
+          diagnosticMode = "openFilesOnly",
+          typeCheckingMode = "standard",
+        },
+        disableTaggedHints = true,
+      },
+    },
+  })
+  vim.lsp.enable("bython_basedpyright")
+end
 
 -- Work around perllsp emitting one broad function/method semantic token for an
 -- entire single-line call (e.g. `has 'target' => ( is => 'ro', isa => Str );`).

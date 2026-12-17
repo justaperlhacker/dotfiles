@@ -60,7 +60,7 @@ stow -D bash          # remove symlinks
 | `niri`            | `.config/niri/`, `.config/xdg-desktop-portal/`, `.config/autostart/onedrivegui-dotfiles.desktop`, `.local/bin/onedrivegui-launch`, `.config/environment.d/`, `.config/systemd/user/{xembedsniproxy,dms-theme-sync}.service`, `niri.service.d/`, `dms.service.d/` |
 | `noctalia`        | `.config/noctalia/`                                       |
 | `NvChad`          | `.config/NvChad/`                                         |
-| `nvim`            | `.config/nvim/`                                           |
+| `nvim`            | `.config/nvim/` (incl. Bython `.by` filetype/syntax and LSP proxy config) |
 | `perl`            | `.perltidyrc`                                             |
 | `plasma`          | `.local/bin/plasma-toggle-tmux`, `.local/bin/niri-kitty-dropdown-autostart`, `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/{plasma-toggle-tmux@,niri-kitty-dropdown-toggle}.service`, `.config/autostart/niri-kitty-dropdown.desktop` |
 | `redshift`        | `.config/redshift/`                                       |

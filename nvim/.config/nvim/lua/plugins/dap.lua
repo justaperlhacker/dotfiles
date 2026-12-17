@@ -71,6 +71,32 @@ return {
     "mfussenegger/nvim-dap-python",
     config = function()
       require("dap-python").setup("python3")
+
+      -- Bython (.by): debugpy via the shared adapter wrapper (uses system
+      -- debugpy or falls back to VS Code's bundled debugpy). The runner
+      -- translates line-preservingly, so breakpoints bind to .by lines.
+      local dap = require("dap")
+      local bython_dir = vim.fn.expand("~/shared/dev/bython-lsp")
+      dap.adapters.bython = function(cb, _)
+        cb({
+          type = "executable",
+          command = "python3",
+          args = { bython_dir .. "/bython_debug_adapter.py" },
+          options = { source_filetype = "bython" },
+        })
+      end
+      dap.configurations.bython = {
+        {
+          type = "bython",
+          request = "launch",
+          name = "Debug current Bython file",
+          program = bython_dir .. "/bython_run.py",
+          args = { "${file}" },
+          cwd = "${workspaceFolder}",
+          console = "integratedTerminal",
+          justMyCode = true,
+        },
+      }
     end,
   },
 }

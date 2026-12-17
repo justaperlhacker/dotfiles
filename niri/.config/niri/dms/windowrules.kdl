@@ -89,6 +89,11 @@ window-rule {
     match app-id="^md.obsidian.Obsidian$"
 }
 
+// @id=wr_1797476984810273978 @name=com.usebottles.bottles
+window-rule {
+    match app-id="^com.usebottles.bottles$"
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"

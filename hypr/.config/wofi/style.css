@@ -1,0 +1,48 @@
+/* CachyOS Wofi theme. */
+
+* {
+    font-family: "Hack", monospace;
+}
+
+window {
+    background-color: #007d6f; /* CachyOS dark green */
+}
+
+#input {
+    margin: 5px;
+    border-radius: 0;
+    border: none;
+    background-color: #111826; /* CachyOS dark blue */
+    color: #ffffff;
+}
+
+#inner-box {
+    background-color: #111826;
+}
+
+#outer-box {
+    margin: 2px;
+    padding: 10px;
+    background-color: #111826;
+}
+
+#scroll {
+    margin: 5px;
+}
+
+#text {
+    padding: 4px;
+    color: #ffffff;
+}
+
+#entry:nth-child(even) {
+    background-color: #182545; /* CachyOS medium blue */
+}
+
+#entry:selected {
+    background-color: #00aa84; /* CachyOS medium green */
+}
+
+#text:selected {
+    background: transparent;
+}

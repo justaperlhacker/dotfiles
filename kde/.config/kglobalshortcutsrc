@@ -8,6 +8,12 @@ Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,Switch to Last-Used Ke
 Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,Switch to Next Keyboard Layout
 _k_friendly_name=Keyboard Layout Switcher
 
+[anomaly.hex]
+_k_friendly_name=Hex
+capture-ALT-F9=Alt+F9,Alt+F9,Annotate
+dictation-CTRL-ALT-space=Ctrl+Alt+Space,Ctrl+Alt+Space,Dictation
+paste-last-CTRL-ALT-v=Ctrl+Alt+V,Ctrl+Alt+V,Paste last dictation
+
 [com.anthropic.Claude]
 CE096CA54D218BE2D45217863EECF180-Ctrl+Alt+Space=Ctrl+Alt+Space,Ctrl+Alt+Space,Claude shortcut: Ctrl+Alt+Space
 _k_friendly_name=Claude
@@ -55,6 +61,7 @@ MoveZoomDown=none,none,Move Zoomed Area Downwards
 MoveZoomLeft=none,none,Move Zoomed Area to Left
 MoveZoomRight=none,none,Move Zoomed Area to Right
 MoveZoomUp=none,none,Move Zoomed Area Upwards
+Niri Kitty Dropdown: Toggle=Meta+F12,none,Toggle the kitty dropdown terminal
 Overview=Meta+W,Meta+W,Toggle Overview
 Plasma Toggle Tmux: btop=Meta+F11,none,Toggle btop scratchpad
 Plasma Toggle Tmux: opencode=Meta+F9,none,Toggle opencode scratchpad
@@ -213,34 +220,34 @@ view_zoom_in=Meta++\tMeta+=,Meta++\tMeta+=,Zoom In
 view_zoom_out=Meta+-,Meta+-,Zoom Out
 
 [kwin][$InverseAction]
-Cycle Overview Opposite=Cycle Overview
+Cycle Overview=Cycle Overview Opposite
 Increase Opacity=Decrease Opacity
 MoveZoomDown=MoveZoomUp
 MoveZoomRight=MoveZoomLeft
-Switch One Desktop Up=Switch One Desktop Down
-Switch One Desktop to the Left=Switch One Desktop to the Right
-Switch Window Down=Switch Window Up
-Switch Window Left=Switch Window Right
-Switch to Next Screen=Switch to Previous Screen
+Switch One Desktop Down=Switch One Desktop Up
+Switch One Desktop to the Right=Switch One Desktop to the Left
+Switch Window Right=Switch Window Left
+Switch Window Up=Switch Window Down
 Switch to Previous Desktop=Switch to Next Desktop
+Switch to Previous Screen=Switch to Next Screen
 Switch to Screen Below=Switch to Screen Above
-Switch to Screen to the Left=Switch to Screen to the Right
-Walk Through Windows=Walk Through Windows (Reverse)
+Switch to Screen to the Right=Switch to Screen to the Left
+Walk Through Windows (Reverse)=Walk Through Windows
 Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
 Walk Through Windows of Current Application (Reverse)=Walk Through Windows of Current Application
 Walk Through Windows of Current Application Alternative=Walk Through Windows of Current Application Alternative (Reverse)
-Window Grow Horizontal=Window Shrink Horizontal
-Window Grow Vertical=Window Shrink Vertical
 Window Lower=Window Raise
 Window One Desktop Up=Window One Desktop Down
-Window One Desktop to the Left=Window One Desktop to the Right
+Window One Desktop to the Right=Window One Desktop to the Left
 Window One Screen Down=Window One Screen Up
-Window One Screen to the Left=Window One Screen to the Right
-Window Pack Down=Window Pack Up
+Window One Screen to the Right=Window One Screen to the Left
 Window Pack Left=Window Pack Right
+Window Pack Up=Window Pack Down
+Window Shrink Horizontal=Window Grow Horizontal
+Window Shrink Vertical=Window Grow Vertical
 Window to Next Desktop=Window to Previous Desktop
 Window to Next Screen=Window to Previous Screen
-view_zoom_out=view_zoom_in
+view_zoom_in=view_zoom_out
 
 [mediacontrol]
 _k_friendly_name=Media Controller
@@ -314,4 +321,4 @@ _launch=Search\tAlt+F2\tMeta+Space
 
 [yakuake]
 _k_friendly_name=Yakuake
-toggle-window-state=Meta+F12,F12,Open/Retract Yakuake
+toggle-window-state=Meta+Shift+F12,F12,Open/Retract Yakuake

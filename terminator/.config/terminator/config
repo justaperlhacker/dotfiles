@@ -8,10 +8,8 @@
     background_color = "#282c34"
     background_darkness = 0.85
     background_type = transparent
-    cursor_shape = ibeam
     cursor_fg_color = "#282c34"
     cursor_bg_color = "#a3b3cc"
-    cursor_color_default = False
     font = JetBrainsMono Nerd Font 11
     foreground_color = "#dcdfe4"
     show_titlebar = False
@@ -22,43 +20,25 @@
     bold_is_bright = True
   [[_Default_SystemTheme]]
     icon_bell = False
-    background_color = "#fafafa"
+    background_color = "#282c34"
     background_darkness = 0.85
     background_type = transparent
     cursor_shape = ibeam
-    cursor_bg_color = "#bfceff"
+    cursor_bg_color = "#a3b3cc"
     font = JetBrainsMono Nerd Font 11
-    foreground_color = "#383a42"
+    foreground_color = "#dcdfe4"
     show_titlebar = False
     scrollbar_position = hidden
     scrollback_lines = 10000
-    palette = "#383a42:#e45649:#50a14f:#c18401:#0184bc:#a626a4:#0997b3:#fafafa:#4f525e:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#ffffff"
+    palette = "#282c34:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#dcdfe4:#282c34:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#dcdfe4"
     use_system_font = False
-  [[DankMatugenDark]]
-    icon_bell = False
-    background_color = "#0b0f0c"
-    background_darkness = 0.85
-    background_type = transparent
-    cursor_shape = ibeam
-    cursor_fg_color = "#0b0f0c"
-    cursor_bg_color = "#b2ffcb"
-    cursor_color_default = False
-    font = JetBrainsMono Nerd Font 11
-    foreground_color = "#f7faf4"
-    show_titlebar = False
-    scrollbar_position = hidden
-    scrollback_lines = 10000
-    palette = "#0b0f0c:#ff9972:#7fff81:#fff072:#9af2b6:#67b081:#b2ffcb:#effff5:#37403a:#ffba9f:#a5ffa7:#fff6a5:#bdffd2:#c9ffda:#dcffe7:#f8fffa"
-    use_system_font = False
-    bold_is_bright = True
   [[DankMatugenLight]]
     icon_bell = False
     background_color = "#f4f7f1"
     background_darkness = 0.85
     background_type = transparent
-    cursor_shape = ibeam
-    cursor_fg_color = "#f4f7f1"
-    cursor_bg_color = "#1c6840"
+    cursor_fg_color = "#282c34"
+    cursor_bg_color = "#a3b3cc"
     cursor_color_default = False
     font = JetBrainsMono Nerd Font 11
     foreground_color = "#2c302c"
@@ -66,20 +46,6 @@
     scrollbar_position = hidden
     scrollback_lines = 10000
     palette = "#f4f7f1:#792e0e:#045f07:#796d00:#196d41:#317a51:#1c6840:#212322:#b5bab6:#994a29:#1b8c1e:#958800:#177745:#428762:#55876d:#b9bfbb"
-    use_system_font = False
-  [[Batman]]
-    icon_bell = False
-    background_color = "#1b1d1e"
-    background_darkness = 0.85
-    background_type = transparent
-    cursor_shape = ibeam
-    cursor_bg_color = "#fcef0c"
-    font = JetBrainsMono Nerd Font 11
-    foreground_color = "#6f6f6f"
-    show_titlebar = False
-    scrollbar_position = hidden
-    scrollback_lines = 10000
-    palette = "#1b1d1e:#e6dc44:#c8be46:#f4fd22:#737174:#747271:#62605f:#c6c5bf:#505354:#fff78e:#fff27d:#feed6c:#919495:#9a9a9d:#a3a3a6:#dadbd6"
     use_system_font = False
   [[Nord]]
     icon_bell = False
@@ -415,6 +381,7 @@
     scrollback_lines = 10000
     palette = "#383a42:#e45649:#50a14f:#c18401:#0184bc:#a626a4:#0997b3:#fafafa:#4f525e:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#ffffff"
     use_system_font = False
+  [[DankMatugenDark]]
 [layouts]
   [[default]]
     [[[window0]]]

@@ -1,0 +1,7 @@
+# Package-local Stow ignore list.
+#
+# GNU Stow matches these against paths relative to this package root, prefixed
+# with "/". The repo-root .stow-local-ignore is only a reference.
+
+# Per-host Hyprland overrides stay untracked and unstowed.
+^/\.config/hypr/local\.lua$

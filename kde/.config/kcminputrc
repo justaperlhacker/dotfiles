@@ -5,3 +5,4 @@ RepeatRate=50
 [Mouse]
 X11LibInputXAccelProfileFlat=true
 cursorSize=24
+cursorTheme=Qogir-Recolored-Gruvbox-Orange

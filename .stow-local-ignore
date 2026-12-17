@@ -57,9 +57,8 @@ _darcs
 # pi and opencode configs are standalone private repos at ~/.pi and
 # ~/.config/opencode; they are not part of this stow directory.
 
-# Hyprland: DMS-generated fragments and per-host monitor overrides (never stow)
-^hypr/.config/hypr/dms/
-^hypr/.config/hypr/local\.lua
+# Hyprland: per-host overrides (never stow)
+^hypr/.config/hypr/local\.lua$
 
 # KDE: device pairing secrets (never stow)
 ^kde/.config/kdeconnect/

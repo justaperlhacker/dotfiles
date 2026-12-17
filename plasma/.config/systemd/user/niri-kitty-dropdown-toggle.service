@@ -1,0 +1,13 @@
+[Unit]
+Description=Toggle niri kitty dropdown terminal
+
+[Service]
+Type=oneshot
+# The helper starts/keeps the hidden kitty server in the background; do not
+# let systemd reap it when the toggle command exits.
+KillMode=process
+ExecStart=%h/.local/bin/niri-kitty-dropdown --toggle
+
+# Deliberately no [Install] section. This is a toggle action started on
+# demand by the KWin shortcut script via systemd1.Manager.StartUnit. Enabling
+# it would run a toggle at every login. Do not add WantedBy=default.target.

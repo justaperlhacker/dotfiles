@@ -1,0 +1,9 @@
+#!/bin/sh
+# Start wob reading volume percentages from a per-session FIFO.
+set -eu
+
+sock="${XDG_RUNTIME_DIR:-/tmp}/hyprland-wob.sock"
+rm -f "$sock"
+mkfifo -m 600 "$sock"
+
+tail -f "$sock" | wob

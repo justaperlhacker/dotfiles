@@ -1,0 +1,25 @@
+#!/bin/sh
+# Report root-filesystem usage as Waybar custom-module JSON.
+
+mount="/"
+warning=20
+critical=10
+
+df -h -P -l "$mount" | awk -v warning="$warning" -v critical="$critical" '
+/\/.*/ {
+    text = $4
+    tooltip = "Filesystem: " $1 "\\nSize: " $2 "\\nUsed: " $3 "\\nAvailable: " $4 "\\nUse%: " $5 "\\nMounted on: " $6
+    use = $5
+    exit 0
+}
+END {
+    class = ""
+    gsub(/%$/, "", use)
+    if ((100 - use) < critical) {
+        class = "critical"
+    } else if ((100 - use) < warning) {
+        class = "warning"
+    }
+    print "{\"text\":\"" text "\",\"percentage\":" use ",\"tooltip\":\"" tooltip "\",\"class\":\"" class "\"}"
+}
+'

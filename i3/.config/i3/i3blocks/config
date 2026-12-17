@@ -80,8 +80,10 @@ command=i3-msg -q exec code
 #full_text= 
 #full_text= 
 #full_text= 
-full_text= 
-color=#ff7f81
+#full_text= 
+#full_text=  (Brave lion, Brave Glyph font)
+full_text= 
+color=#fb542b
 #command=i3-msg -q exec firefox
 command=i3-msg -q exec brave
 

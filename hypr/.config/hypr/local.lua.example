@@ -1,0 +1,9 @@
+-- Optional per-host Hyprland overrides.
+--
+-- Copy this file to ~/.config/hypr/local.lua (untracked, ignored by Stow).
+-- It is loaded after all config/ modules, so values here win.
+--
+-- Example: pin outputs instead of using the portable preferred/auto defaults.
+--
+-- hl.monitor({ output = "DP-1", mode = "2560x1440@165", position = "0x0", scale = "1" })
+-- hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "2560x0", scale = "1" })

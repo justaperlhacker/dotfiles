@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "niri-kitty-dropdown",
+        "Name": "Niri Kitty Dropdown",
+        "Description": "Toggle the kitty dropdown terminal (SUPER+F12) like niri",
+        "Version": "1.0",
+        "License": "MIT",
+        "EnabledByDefault": true,
+        "Authors": [
+            {
+                "Name": "johnm"
+            }
+        ]
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "contents/code/main.js"
+}

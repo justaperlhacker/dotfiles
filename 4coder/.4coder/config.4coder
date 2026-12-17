@@ -1,4 +1,3 @@
-// Command Mapping
 // ""                - Leave the bindings unaltered - use this when writing your own customization!
 // "choose"          - Ask 4coder to choose based on platform.
 // "default"         - Use the default keybindings 4coder has always had.
@@ -17,7 +16,6 @@ use_file_bars = true;
 hide_file_bar_in_ui = true;
 use_error_highlight = true;
 use_jump_highlight = true;
-use_scope_highlight = true;
 use_paren_helper = true;
 use_comment_keyword = true;
 lister_whole_word_backspace_when_modified = true;

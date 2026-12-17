@@ -1,0 +1,26 @@
+#!/bin/sh
+# Adjust the default PipeWire sink and show the new level in wob.
+# Usage: volume up|down|mute
+set -u
+
+case "${1:-}" in
+    up)   wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+ ;;
+    down) wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%- ;;
+    mute) wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle ;;
+    *)
+        echo "usage: ${0##*/} up|down|mute" >&2
+        exit 2
+        ;;
+esac
+
+status=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ 2>/dev/null) || exit 0
+case "$status" in
+    *MUTED*) vol=0 ;;
+    *) vol=$(printf '%s\n' "$status" | awk '{printf "%d", $2 * 100}') ;;
+esac
+
+sock="${XDG_RUNTIME_DIR:-/tmp}/hyprland-wob.sock"
+if [ -p "$sock" ]; then
+    # Never block a keybind if wob is not currently reading the FIFO.
+    timeout 0.2 sh -c 'printf "%s\n" "$1" > "$2"' sh "$vol" "$sock" 2>/dev/null &
+fi

@@ -1,0 +1,10 @@
+#!/bin/sh
+# Plasma XDG autostart wrapper for the niri-kitty-dropdown tray.
+#
+# niri exports XDG_CURRENT_DESKTOP=niri:KDE:gnome for Qt theming, so
+# OnlyShowIn=KDE alone would also match there. Skip niri: its own autostart
+# script starts the tray after the StatusNotifierWatcher host exists.
+case ":${XDG_CURRENT_DESKTOP:-}:" in
+    *:niri:*) exit 0 ;;
+esac
+exec niri-kitty-dropdown "$@"

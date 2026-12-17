@@ -33,7 +33,7 @@ from terminatorlib.config import Config
 from terminatorlib.util import dbg
 
 AVAILABLE = ["CursorMotion"]
-VERSION = "cursor-motion-31"
+VERSION = "cursor-motion-33"
 
 STYLES = ("smooth", "trail")
 FRAME_MS = 15
@@ -131,11 +131,36 @@ class CursorMotion(plugin.Plugin):
             )
         except (TypeError, ValueError):
             self.spring = SPRING_OMEGA
+        exclude = config.get("exclude", "")
+        if isinstance(exclude, str):
+            exclude = exclude.replace(",", " ").split()
+        self.exclude = frozenset(
+            str(name).strip().lower() for name in exclude if str(name).strip()
+        )
+        try:
+            self.only_shells = str(
+                config.get("only_shells", "false")
+            ).strip().lower() in (
+                "1",
+                "true",
+                "yes",
+                "on",
+            )
+        except Exception:  # noqa: BLE001
+            self.only_shells = False
+        allow = config.get("allow", "")
+        if isinstance(allow, str):
+            allow = allow.replace(",", " ").split()
+        self.allow = frozenset(
+            str(name).strip().lower() for name in allow if str(name).strip()
+        )
+        self.shells = SHELLS | self.allow
         dbg(
             f"CursorMotion {VERSION} style={self.style} "
             f"streak={self.streak} cells={self.streak_cells} "
             f"seconds={self.streak_seconds} spring={self.spring} "
-            f"slant={self.slant}"
+            f"only_shells={self.only_shells} allow={sorted(self.allow)} "
+            f"exclude={sorted(self.exclude)} slant={self.slant}"
         )
         GLib.idle_add(self.sync_terminals)
         self.sync_terminals()
@@ -195,6 +220,9 @@ class CursorMotion(plugin.Plugin):
                     "tmux": None,
                     "tmux_native": False,
                     "tmux_pane": None,
+                    "tmux_cmd": None,
+                    "fg_comm": None,
+                    "fg_time": 0.0,
                     "pane_switch": False,
                     "move_dir": 0,
                     "tmux_pos": None,
@@ -291,9 +319,33 @@ class CursorMotion(plugin.Plugin):
             except Exception as exc:  # noqa: BLE001 - deprecated VTE API
                 dbg(f"CursorMotion override: {exc}")
 
+    def foreground_cmd(self, state):
+        """Return the lowercased command owning the active pane/PTY."""
+        if state.get("tmux"):
+            return (state.get("tmux_cmd") or "").strip().lower()
+        now = time.monotonic()
+        if now - state.get("fg_time", 0.0) > 0.2:
+            state["fg_time"] = now
+            state["fg_comm"] = (
+                (self.foreground_comm(state["vte"]) or "").strip().lower()
+            )
+        return state.get("fg_comm") or ""
+
+    def is_excluded(self, state):
+        """True when the foreground app should use the native cursor."""
+        cmd = self.foreground_cmd(state)
+        if self.only_shells:
+            return cmd not in self.shells
+        if not self.exclude:
+            return False
+        return cmd in self.exclude
+
     def refresh_cursor(self, state):
         """Show or hide the native cursor according to the current mode."""
         if self.style != "smooth":
+            self.show_native_cursor(state)
+            return
+        if self.is_excluded(state):
             self.show_native_cursor(state)
             return
         if self.rect_for(state):
@@ -466,7 +518,7 @@ class CursorMotion(plugin.Plugin):
                     session,
                     (
                         "#{pane_in_mode},#{pane_id},#{cursor_x},#{cursor_y},"
-                        "#{pane_left},#{pane_top}"
+                        "#{pane_left},#{pane_top},#{pane_current_command}"
                     ),
                 ],
                 capture_output=True,
@@ -477,12 +529,13 @@ class CursorMotion(plugin.Plugin):
             if result.returncode != 0:
                 raise ValueError(result.stderr.strip() or "tmux query failed")
             parts = result.stdout.strip().split(",")
-            if len(parts) != 6:
+            if len(parts) != 7:
                 raise ValueError("bad tmux cursor response")
             pane_id = parts[1]
+            state["tmux_cmd"] = parts[6].strip().lower()
             try:
                 cursor_x, cursor_y, pane_left, pane_top = (
-                    int(part) for part in parts[2:]
+                    int(part) for part in parts[2:6]
                 )
             except ValueError:
                 raise ValueError("bad tmux cursor response") from None
@@ -675,6 +728,20 @@ class CursorMotion(plugin.Plugin):
         state["focused"] = focused
 
         rect = self.rect_for(state)
+        if self.is_excluded(state):
+            # Full-screen apps such as editors get the plain native cursor.
+            state["trail"].clear()
+            state["current"] = None
+            state["target"] = None
+            state["velocity"] = (0.0, 0.0)
+            state["animating"] = False
+            state["last"] = None
+            state["pane_switch"] = False
+            self.show_native_cursor(state)
+            if state["painted"]:
+                state["painted"] = False
+                state["vte"].queue_draw()
+            return
         if not rect:
             # A clear/reset can briefly leave no usable cursor position.
             # Drop the old motion state so a stale cursor or streak cannot

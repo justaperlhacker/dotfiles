@@ -1,5 +1,5 @@
 [global_config]
-  enabled_plugins = SystemTheme, LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, CursorMotion, DankTheme
+  enabled_plugins = LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, CursorNeovide, SystemTheme, DankTheme
   window_decoration_style = light
 [keybindings]
 [profiles]
@@ -437,3 +437,12 @@
     streak_cells = 0
     streak_seconds = 0.50
     spring = 120
+    only_shells = true
+  [[CursorNeovide]]
+    animation_length = 0.150
+    short_animation_length = 0.04
+    trail_size = 1.0
+    only_shells = true
+    cell_percentage = 0.125
+    fill_alpha = 0.35
+    outline_width = 2

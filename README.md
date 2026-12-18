@@ -65,6 +65,7 @@ stow -D bash          # remove symlinks
 | `plasma`          | `.local/bin/plasma-toggle-tmux`, `.local/bin/niri-kitty-dropdown-autostart`, `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/{plasma-toggle-tmux@,niri-kitty-dropdown-toggle}.service`, `.config/autostart/niri-kitty-dropdown.desktop` |
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `tmux-copy`) |
+| `ssh`             | `.config/systemd/user/ssh-agent.service`, `.local/bin/ssh-agent-keys` |
 | `starship`        | `.config/starship.toml`                                   |
 | `terminator`      | `.config/terminator/` (incl. `terminator-themes`, Gogh colorscheme catalog, `SystemTheme` light/dark, `DankTheme` DMS palette, and `CursorMotion` animation plugins), `.local/bin/gogh-terminator-themes`, `.local/bin/terminator-theme-name` |
 | `tmux`            | `.config/tmux/`                                           |
@@ -87,6 +88,35 @@ sessions, and caches) stay local and are ignored by each repo.
 Stow ignore lists are package-local: GNU Stow does **not** read the
 repo-root `.stow-local-ignore`. Add a `.stow-local-ignore` inside a package
 directory when it needs to keep generated or secret files out of `$HOME`.
+
+### SSH agent (`ssh`)
+
+`ssh-agent.service` runs a per-user agent listening on
+`$XDG_RUNTIME_DIR/ssh-agent.socket`. It is enabled per host (currently on
+`destro`) rather than gated by `ConditionHost`, so stowing the package does
+not start it until `systemctl --user enable` is run. Its `ExecStartPost` runs
+`ssh-agent-keys`, which loads every key pair matching `~/.ssh/<name>` +
+`~/.ssh/<name>.pub` and skips keys whose fingerprint is already in the agent.
+To add or remove an identity, just manage the key files in `~/.ssh` (they are
+never committed).
+
+Already installed and enabled on `destro`. On `blackslate` (or any other
+host), deploy and enable it the same way — make sure the host has the SSH key
+files it needs in `~/.ssh`:
+
+```bash
+./install.pl --package bash --package ssh
+systemctl --user daemon-reload
+systemctl --user enable --now ssh-agent.service
+ssh-agent-keys        # re-run manually if keys change or the agent restarts
+systemctl --user status ssh-agent.service
+SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket" ssh-add -l
+```
+
+`bash/.config/bash/env` prefers the systemd socket when its agent answers. On
+other hosts, or if the service is not running, it falls back to the older
+`~/.ssh/agent.env` per-user agent and still runs `ssh-agent-keys` to populate
+it.
 
 ### Default terminal (`xdg-terminal-exec`)
 

@@ -1,0 +1,38 @@
+#!/bin/sh
+# Add every key pair in ~/.ssh (<name> and <name>.pub) to the running agent.
+# Idempotent: keys whose fingerprint is already loaded are skipped, so adding
+# or removing a key pair is all that is needed to maintain this list.
+set -eu
+
+agent_sock=${SSH_AUTH_SOCK:-${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/ssh-agent.socket}
+export SSH_AUTH_SOCK="$agent_sock"
+export SSH_ASKPASS="${SSH_ASKPASS:-/usr/bin/ksshaskpass}"
+export SSH_ASKPASS_REQUIRE="${SSH_ASKPASS_REQUIRE:-prefer}"
+
+# ExecStartPost can race the socket creation; wait briefly for it.
+i=0
+while [ ! -S "$SSH_AUTH_SOCK" ] && [ "$i" -lt 20 ]; do
+    sleep 0.1
+    i=$((i + 1))
+done
+
+loaded=$(ssh-add -l 2>/dev/null || true)
+rc=0
+for pub in "$HOME"/.ssh/*.pub; do
+    [ -f "$pub" ] || continue
+    key=${pub%.pub}
+    [ -f "$key" ] || continue
+    fp=$(ssh-keygen -lf "$pub" 2>/dev/null | awk '{print $2}') || continue
+    [ -n "$fp" ] || continue
+    if printf '%s\n' "$loaded" | grep -qF -- "$fp"; then
+        continue
+    fi
+    if ssh-add -q "$key" </dev/null; then
+        loaded="$loaded
+$fp"
+    else
+        printf 'ssh-agent-keys: failed to add %s\n' "$key" >&2
+        rc=1
+    fi
+done
+exit "$rc"

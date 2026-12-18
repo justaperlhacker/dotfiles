@@ -52,22 +52,31 @@ export SSH_ASKPASS="/usr/bin/ksshaskpass"
 # libgit2 (gitui) doesn't read ~/.ssh/config by default
 export GIT_SSH_COMMAND="ssh"
 
-# start ssh-agent if not already running
-if [[ -z "$SSH_AUTH_SOCK" ]]; then
-    if [[ -f "$HOME/.ssh/agent.env" ]]; then
-        source "$HOME/.ssh/agent.env" 2>/dev/null
-    fi
+# ssh-agent: prefer the systemd user service socket, otherwise fall back to a
+# per-user agent tracked in ~/.ssh/agent.env.
+_ssh_agent_alive() {
     ssh-add -l >/dev/null 2>&1
-    if [[ $? -ge 2 ]]; then
+    [[ $? -lt 2 ]]
+}
+_ssh_sock="${XDG_RUNTIME_DIR:-/run/user/$UID}/ssh-agent.socket"
+if [[ -S "$_ssh_sock" ]] && SSH_AUTH_SOCK="$_ssh_sock" _ssh_agent_alive; then
+    export SSH_AUTH_SOCK="$_ssh_sock"
+    unset SSH_AGENT_PID
+elif [[ -z "${SSH_AUTH_SOCK:-}" ]] || ! _ssh_agent_alive; then
+    if [[ -f "$HOME/.ssh/agent.env" ]]; then
+        source "$HOME/.ssh/agent.env" >/dev/null 2>&1
+    fi
+    if ! _ssh_agent_alive; then
         ssh-agent > "$HOME/.ssh/agent.env"
-        source "$HOME/.ssh/agent.env"
+        source "$HOME/.ssh/agent.env" >/dev/null 2>&1
     fi
 fi
+unset -f _ssh_agent_alive
+unset _ssh_sock
 
-# load codeberg key into the agent
-if ! ssh-add -l 2>/dev/null | grep -q ed25519_satrac_codeberg; then
-    [[ -f "$HOME/.ssh/ed25519_satrac_codeberg" ]] \
-        && ssh-add "$HOME/.ssh/ed25519_satrac_codeberg" 2>/dev/null
+# load every key pair in ~/.ssh into the agent (same helper as the service)
+if [[ -x "$HOME/.local/bin/ssh-agent-keys" ]]; then
+    "$HOME/.local/bin/ssh-agent-keys" || true
 fi
 
 # man pages

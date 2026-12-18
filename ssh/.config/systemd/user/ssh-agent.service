@@ -1,0 +1,16 @@
+[Unit]
+Description=SSH key agent
+Documentation=man:ssh-agent(1) man:ssh-add(1)
+
+[Service]
+Type=simple
+Environment=SSH_AUTH_SOCK=%t/ssh-agent.socket
+Environment=SSH_ASKPASS=/usr/bin/ksshaskpass
+Environment=SSH_ASKPASS_REQUIRE=prefer
+ExecStartPre=-/usr/bin/rm -f %t/ssh-agent.socket
+ExecStart=/usr/bin/ssh-agent -D -a ${SSH_AUTH_SOCK}
+ExecStartPost=-%h/.local/bin/ssh-agent-keys
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

@@ -345,7 +345,7 @@
     // Follow the desktop's light/dark scheme. KDE Plasma exposes its
     // day/night switch through the XDG desktop portal, so this tracks it.
     "window.autoDetectColorScheme": true,
-    "workbench.preferredDarkColorTheme": "Gruvbox Dark Hard",
+    "workbench.preferredDarkColorTheme": "Miniwinter Dark",
     "pendant.subagents.delegation": "automatic",
     "pendant.sessionRailPosition": "right",
     "llama-vscode.tool_run_terminal_command_enabled": true,

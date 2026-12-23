@@ -314,7 +314,8 @@ restarted automatically instead of a one-shot `spawn-at-startup`.
 
 The unit is scoped with `ConditionEnvironment=XDG_SESSION_DESKTOP=niri`, so
 Plasma uses its own `plasma-xembedsniproxy.service` instead of starting a
-duplicate.
+duplicate. Hyprland's standalone session starts its own `xembedsniproxy` from
+`hyprland-autostart.sh` (its Xwayland stays up for the whole session).
 
 ```bash
 sudo pacman -S --needed plasma-workspace   # provides /usr/bin/xembedsniproxy
@@ -378,6 +379,24 @@ decorations, variables, window rules, keybinds and autostart. Highlights:
 The Hyprland session sets the KDE/Qt theme environment and uses the shared
 `hyprland-portals.conf` (shipped in the `niri` package's
 `.config/xdg-desktop-portal/`) for its portal backends.
+
+Startup is handled by `~/.config/hypr/scripts/hyprland-autostart.sh` (spawned
+by `config/autostart.lua`), which mirrors the niri session's KDE services and
+logs to `~/.local/state/hypr/autostart.log`:
+
+- Exports the full session environment to systemd/D-Bus activation before any
+  service starts, so portal backends see `XDG_CURRENT_DESKTOP=Hyprland:KDE:gnome`.
+- Unlocks KWallet from SDDM's `pam_kwallet5.so` by running
+  `/usr/lib/pam_kwallet_init` once and waiting for the PAM `ksecretd` instance
+  to claim `org.freedesktop.impl.portal.desktop.kwallet`. It does **not** start
+  `kwalletd6`; that is only the D-Bus compatibility shim (D-Bus activates it
+  later) and has no access to the PAM key. This lets Brave
+  (`--password-store=kwallet`) and other KDE apps use the saved passwords
+  without re-entering the wallet password.
+- Starts `xdg-desktop-portal` after the wallet handshake so it loads the shared
+  portal configs and KDE backend with the right desktop identity.
+- Starts KDE Connect through the same generated XDG autostart systemd unit
+  niri uses, plus `xembedsniproxy` for legacy X11 tray icons in Waybar.
 
 For host-specific monitor layouts or other overrides, copy
 `~/.config/hypr/local.lua.example` to `~/.config/hypr/local.lua` (untracked and

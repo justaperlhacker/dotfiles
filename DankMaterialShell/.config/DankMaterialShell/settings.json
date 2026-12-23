@@ -1,7 +1,7 @@
 {
-  "currentThemeName": "dynamic",
-  "currentThemeCategory": "dynamic",
-  "customThemeFile": "/home/johnm/.config/dms/themes/catppuccin/theme.json",
+  "currentThemeName": "custom",
+  "currentThemeCategory": "registry",
+  "customThemeFile": "/home/johnm/.config/dms/themes/deepmono/theme.json",
   "registryThemeVariants": {
     "rosePine": "rosePine",
     "catppuccin": {
@@ -122,9 +122,9 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": false,
           "focusedWindowSize": 1,
-          "focusedWindowShowIcon": true
+          "focusedWindowShowIcon": true,
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -138,12 +138,45 @@
           "id": "clipboard",
           "enabled": false
         },
-        "cpuUsage",
         {
-          "id": "cpuTemp",
-          "enabled": false
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
-        "memUsage",
+        {
+          "id": "sysmon",
+          "enabled": false,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
+        },
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
+        },
         "notificationButton",
         {
           "id": "battery",
@@ -214,7 +247,53 @@
       "islandFloating": false,
       "islandPlacement": "edge",
       "islandOuterGap": 4,
-      "islandRouteNotificationCenter": "follow"
+      "islandRouteNotificationCenter": "follow",
+      "islandHomeLayout": [
+        {
+          "id": "workspaces",
+          "enabled": false
+        },
+        {
+          "id": "media",
+          "enabled": true
+        },
+        {
+          "id": "clock",
+          "enabled": true
+        },
+        {
+          "id": "weather",
+          "enabled": true
+        },
+        {
+          "id": "status",
+          "enabled": false
+        },
+        {
+          "id": "volume",
+          "enabled": false
+        },
+        {
+          "id": "brightness",
+          "enabled": false
+        },
+        {
+          "id": "notifications",
+          "enabled": true
+        },
+        {
+          "id": "privacy",
+          "enabled": true
+        },
+        {
+          "id": "keyboardLayout",
+          "enabled": false
+        },
+        {
+          "id": "tray",
+          "enabled": false
+        }
+      ]
     },
     {
       "id": "dot1793460496072",
@@ -250,8 +329,32 @@
           "id": "clipboard",
           "enabled": false
         },
-        "cpuUsage",
-        "memUsage",
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
+        },
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
+        },
         "notificationButton",
         {
           "id": "battery",
@@ -329,7 +432,7 @@
       "trigger": "qrg"
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 25,
   "dockConfigs": [
     {
@@ -349,6 +452,7 @@
       "spacing": 4,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -356,10 +460,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -656,5 +762,8 @@
   "acSuspendTimeout": 10800,
   "acPostLockMonitorTimeout": 5400,
   "acMonitorTimeout": 5400,
-  "batteryAutoPowerSaver": true
+  "batteryAutoPowerSaver": true,
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "reduceMotion": false
 }

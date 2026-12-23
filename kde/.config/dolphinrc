@@ -3,6 +3,8 @@ MenuBar=Disabled
 [ExtractDialog]
 2 screens: Height=540
 2 screens: Width=1256
+3 screens: Height=1042
+3 screens: Width=954
 
 [General]
 GlobalViewProps=false

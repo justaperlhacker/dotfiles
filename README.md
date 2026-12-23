@@ -62,9 +62,9 @@ stow -D bash          # remove symlinks
 | `NvChad`          | `.config/NvChad/`                                         |
 | `nvim`            | `.config/nvim/` (incl. Bython `.by` filetype/syntax and LSP proxy config) |
 | `perl`            | `.perltidyrc`                                             |
-| `plasma`          | `.local/bin/plasma-toggle-tmux`, `.local/bin/niri-kitty-dropdown-autostart`, `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/{plasma-toggle-tmux@,niri-kitty-dropdown-toggle}.service`, `.config/autostart/niri-kitty-dropdown.desktop` |
+| `plasma`          | `.local/bin/plasma-toggle-tmux`, `.local/bin/niri-kitty-dropdown-autostart`, `.local/bin/opencode-service-tray-autostart`, `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/{plasma-toggle-tmux@,niri-kitty-dropdown-toggle}.service`, `.config/autostart/{niri-kitty-dropdown,opencode-service-tray}.desktop` |
 | `redshift`        | `.config/redshift/`                                       |
-| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `tmux-copy`) |
+| `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `tmux-copy`, `opencode-service-tray`) |
 | `ssh`             | `.config/systemd/user/ssh-agent.service`, `.local/bin/ssh-agent-keys` |
 | `starship`        | `.config/starship.toml`                                   |
 | `terminator`      | `.config/terminator/` (incl. `terminator-themes`, Gogh colorscheme catalog, `SystemTheme` light/dark, `DankTheme` DMS palette, and `CursorMotion` animation plugins), `.local/bin/gogh-terminator-themes`, `.local/bin/terminator-theme-name` |
@@ -432,6 +432,9 @@ minimal without disabling programs for every host:
 - **niri**: `niri-autostart.sh` sources
   `~/.config/niri/scripts/autostart/<hostname>.sh`. Discord's block is in
   `destro.sh`, currently commented out; uncomment it there to start it again.
+  `destro.sh` also starts the local OpenCode service tray indicator
+  (`~/.local/bin/opencode-service-tray`) through `exec-after-sni`, so its Qt
+  tray icon waits for the bar's StatusNotifierWatcher.
   Yakuake is started by its XDG autostart entry, so that systemd unit is gated
   to destro with
   `~/.config/systemd/user/app-org.kde.yakuake@autostart.service.d/10-host.conf`
@@ -798,6 +801,16 @@ Plasma. The `plasma` package adds:
 - `.config/systemd/user/niri-kitty-dropdown-toggle.service`, an on-demand
   one-shot unit that runs `niri-kitty-dropdown --toggle` (KWin scripts cannot
   spawn processes or run commands directly).
+
+The `plasma` package also starts the OpenCode background-service tray indicator
+at Plasma login:
+
+- `.config/autostart/opencode-service-tray.desktop` runs
+  `opencode-service-tray-autostart`, which skips niri sessions (niri starts the
+  tray from `destro.sh` via `exec-after-sni`). The tray itself waits for
+  Plasma's StatusNotifierWatcher host before showing its icon, since Qt can
+  miss the host when started early from XDG autostart. The tray program itself
+  is `~/.local/bin/opencode-service-tray` from the `scripts` package.
 
 Enable the KWin script once (KWin auto-loads it on later logins):
 

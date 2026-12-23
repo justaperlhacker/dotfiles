@@ -37,6 +37,15 @@
 #     start_bg "$script_dir/exec-after-sni" discord
 # fi
 
+# OpenCode service tray indicator shows whether the shared OpenCode background
+# service is running. Like other Qt tray apps it must wait for the bar's
+# StatusNotifierWatcher before launching; the tray's own lock makes re-runs
+# idempotent.
+if [ -x "$HOME/.local/bin/opencode-service-tray" ]; then
+    log "launching OpenCode service tray via exec-after-sni"
+    start_bg "$script_dir/exec-after-sni" "$HOME/.local/bin/opencode-service-tray"
+fi
+
 # Other host-specific extras (examples, keep as needed):
 # swaybg -i ~/Pictures/wallpaper.png &
 # kanshi >/dev/null 2>&1 &

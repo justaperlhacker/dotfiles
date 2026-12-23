@@ -1,0 +1,270 @@
+#!/usr/bin/env python3
+"""Tray indicator for the OpenCode V2 background service.
+
+Shows whether the shared OpenCode background service (the one started on
+demand by OpenCode Desktop, the TUI, or any other OpenCode client) is
+running. It reads the service endpoint from $XDG_STATE_HOME/opencode/service.json
+and probes /api/info, so it does not start or stop anything itself.
+"""
+
+import base64
+import fcntl
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from PyQt6.QtCore import QRectF, QTimer, QUrl, Qt
+from PyQt6.QtGui import QColor, QDesktopServices, QIcon, QPainter, QPen, QPixmap
+from PyQt6.QtNetwork import QNetworkAccessManager, QNetworkRequest
+from PyQt6.QtWidgets import QApplication, QMenu, QSystemTrayIcon
+
+POLL_MS = 2000
+TIMEOUT_MS = 1500
+
+
+def service_state_file() -> Path:
+    base = os.environ.get("XDG_STATE_HOME") or os.path.expanduser("~/.local/state")
+    return Path(base) / "opencode" / "service.json"
+
+
+def read_service():
+    try:
+        data = json.loads(service_state_file().read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    url = data.get("url")
+    password = data.get("password")
+    if not isinstance(url, str) or not url.startswith(("http://", "https://")):
+        return None
+    if not isinstance(password, str):
+        password = ""
+    return url.rstrip("/"), password
+
+
+def wait_for_sni_host(timeout=10.0):
+    """Wait for the desktop's StatusNotifierWatcher host before showing the tray.
+
+    Qt's Linux tray backend can miss the host when started before the watcher
+    is registered (typical for XDG autostart at login) and does not reliably
+    retry. Give up after `timeout` seconds and show the tray anyway.
+    """
+    if not shutil.which("busctl"):
+        return
+    deadline = time.monotonic() + timeout
+    while time.monotonic() < deadline:
+        try:
+            result = subprocess.run(
+                [
+                    "busctl",
+                    "--user",
+                    "--no-pager",
+                    "get-property",
+                    "org.kde.StatusNotifierWatcher",
+                    "/StatusNotifierWatcher",
+                    "org.kde.StatusNotifierWatcher",
+                    "IsStatusNotifierHostRegistered",
+                ],
+                capture_output=True,
+                text=True,
+                timeout=1.0,
+                check=False,
+            )
+        except (OSError, subprocess.SubprocessError):
+            return
+        if result.returncode == 0 and result.stdout.strip().endswith("true"):
+            return
+        time.sleep(0.25)
+
+
+def make_icon(running: bool) -> QIcon:
+    pixmap = QPixmap(64, 64)
+    pixmap.fill(Qt.GlobalColor.transparent)
+    painter = QPainter(pixmap)
+    painter.setRenderHint(QPainter.RenderHint.Antialiasing, True)
+
+    painter.setPen(Qt.PenStyle.NoPen)
+    painter.setBrush(QColor("#0b0b0b"))
+    painter.drawRoundedRect(QRectF(2, 2, 60, 60), 12, 12)
+
+    painter.setBrush(QColor("#ffffff"))
+    painter.drawRoundedRect(QRectF(13, 11, 28, 38), 4, 4)
+    painter.setBrush(QColor("#151515"))
+    painter.drawRect(QRectF(19, 18, 16, 8))
+    painter.setBrush(QColor("#777777"))
+    painter.drawRect(QRectF(19, 29, 16, 12))
+
+    painter.setPen(QPen(QColor("#0b0b0b"), 4))
+    painter.setBrush(QColor("#2ecc71") if running else QColor("#8b949e"))
+    painter.drawEllipse(QRectF(34, 34, 28, 28))
+
+    painter.setPen(
+        QPen(
+            QColor("#ffffff"),
+            4,
+            Qt.PenStyle.SolidLine,
+            Qt.PenCapStyle.RoundCap,
+            Qt.PenJoinStyle.RoundJoin,
+        )
+    )
+    if running:
+        painter.drawLine(42, 48, 47, 53)
+        painter.drawLine(47, 53, 55, 43)
+    else:
+        painter.drawLine(42, 48, 54, 48)
+    painter.end()
+    return QIcon(pixmap)
+
+
+class OpenCodeServiceTray(QSystemTrayIcon):
+    def __init__(self):
+        super().__init__()
+        self.icons = {True: make_icon(True), False: make_icon(False)}
+        self.network = QNetworkAccessManager(self)
+        self.in_flight = False
+        self.running = False
+        self.url = ""
+        self.version = ""
+        self._last_key = None
+
+        self.menu = QMenu()
+        self.status_action = self.menu.addAction("OpenCode service: checking…")
+        self.status_action.setEnabled(False)
+        self.url_action = self.menu.addAction("")
+        self.url_action.setEnabled(False)
+        self.url_action.setVisible(False)
+        self.menu.addSeparator()
+        self.open_action = self.menu.addAction("Open Web UI")
+        self.open_action.triggered.connect(self.open_web)
+        self.menu.addSeparator()
+        self.quit_action = self.menu.addAction("Quit tray")
+        self.quit_action.triggered.connect(QApplication.instance().quit)
+        self.setContextMenu(self.menu)
+
+        self.activated.connect(self._on_activated)
+        self._apply_state(False, "", "", force=True)
+
+        self.timer = QTimer(self)
+        self.timer.timeout.connect(self.check)
+        self.timer.start(POLL_MS)
+        self.check()
+
+    def check(self):
+        if self.in_flight:
+            return
+        service = read_service()
+        if service is None:
+            self._apply_state(False, "", "")
+            return
+        url, password = service
+        self.in_flight = True
+        request = QNetworkRequest(QUrl(url + "/api/info"))
+        request.setTransferTimeout(TIMEOUT_MS)
+        token = base64.b64encode(f"opencode:{password}".encode()).decode()
+        request.setRawHeader(b"Authorization", b"Basic " + token.encode())
+        reply = self.network.get(request)
+        reply.finished.connect(lambda r=reply, u=url: self._on_reply(r, u))
+
+    def _on_reply(self, reply, url):
+        self.in_flight = False
+        http_status = reply.attribute(
+            QNetworkRequest.Attribute.HttpStatusCodeAttribute
+        )
+        body = bytes(reply.readAll()).decode("utf-8", "replace")
+        reply.deleteLater()
+
+        if http_status is None:
+            self._apply_state(False, "", "")
+            return
+
+        version = ""
+        if http_status == 200:
+            try:
+                info = json.loads(body)
+                if isinstance(info, dict) and isinstance(info.get("version"), str):
+                    version = info["version"]
+            except ValueError:
+                pass
+        self._apply_state(True, url, version)
+
+    def _apply_state(self, running, url, version, force=False):
+        key = (running, url, version)
+        if not force and key == self._last_key:
+            return
+        self._last_key = key
+        self.running = running
+        self.url = url
+        self.version = version
+        self.setIcon(self.icons[running])
+        if running:
+            tip = f"OpenCode background service: running\n{url}"
+            if version:
+                tip += f"\nv{version}"
+            self.setToolTip(tip)
+            self.status_action.setText("OpenCode service: running")
+            self.url_action.setText(url)
+            self.url_action.setVisible(True)
+            self.open_action.setEnabled(True)
+        else:
+            self.setToolTip("OpenCode background service: stopped")
+            self.status_action.setText("OpenCode service: stopped")
+            self.url_action.setVisible(False)
+            self.open_action.setEnabled(False)
+
+    def _on_activated(self, reason):
+        if reason == QSystemTrayIcon.ActivationReason.Trigger:
+            self.open_web()
+
+    def open_web(self):
+        if not self.running:
+            return
+        link = self._pair_link()
+        QDesktopServices.openUrl(QUrl(link or self.url))
+
+    def _pair_link(self):
+        cli = shutil.which("opencode") or os.path.expanduser("~/.local/bin/opencode")
+        try:
+            result = subprocess.run(
+                [cli, "pair"],
+                capture_output=True,
+                text=True,
+                timeout=8,
+                check=False,
+            )
+        except (OSError, subprocess.SubprocessError):
+            return None
+        match = re.search(
+            r"https?://(?:127\.0\.0\.1|localhost):\d+/auth/connect/\S+",
+            result.stdout,
+        )
+        return match.group(0) if match else None
+
+
+def main():
+    runtime = os.environ.get("XDG_RUNTIME_DIR") or "/tmp"
+    lock_path = os.path.join(runtime, f"opencode-service-tray-{os.getuid()}.lock")
+    lock_file = open(lock_path, "w")
+    try:
+        fcntl.lockf(lock_file, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        return 0
+
+    wait_for_sni_host()
+    app = QApplication(sys.argv)
+    app.setApplicationName("opencode-service-tray")
+    app.setDesktopFileName("opencode-service-tray")
+    app.setQuitOnLastWindowClosed(False)
+
+    tray = OpenCodeServiceTray()
+    tray.show()
+    code = app.exec()
+    lock_file.close()
+    return code
+
+
+if __name__ == "__main__":
+    sys.exit(main())

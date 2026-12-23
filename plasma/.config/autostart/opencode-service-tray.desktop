@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OpenCode Service Tray
+Comment=Show whether the OpenCode background service is running
+Exec=/usr/bin/env opencode-service-tray-autostart
+Terminal=false
+StartupNotify=false
+OnlyShowIn=KDE;
+X-GNOME-Autostart-enabled=true

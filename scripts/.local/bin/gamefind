@@ -7,6 +7,7 @@
   gamefind -l witcher         pick a game and launch it
   gamefind --source gog -q doom
   gamefind --installed        only installed games
+  gamefind --update-cache     rebuild local caches and fetch missing genres
   gamefind -g rpg -q witcher  only games tagged RPG
   gamefind --any -q gog       match store / app id / genre too, not just the name
   gamefind --fetch-genres -s epic   prefetch missing Epic genres (network)
@@ -505,14 +506,14 @@ def _save_steam_appinfo_cache(fingerprint, apps):
     )
 
 
-def load_steam_appinfo():
+def load_steam_appinfo(force=False):
     """Return {appid: {"name", "type", "genres"}} from local Steam data."""
     paths = _steam_appinfo_sources()
     if not paths:
         return {}
 
     fingerprint = _steam_appinfo_fingerprint(paths)
-    apps = _load_steam_appinfo_cache(fingerprint)
+    apps = None if force else _load_steam_appinfo_cache(fingerprint)
     if apps is None:
         apps = {}
         for path in paths:
@@ -598,8 +599,8 @@ def _steam_library_paths():
     return paths
 
 
-def collect_steam(include_tools=False):
-    apps = load_steam_appinfo()
+def collect_steam(include_tools=False, force_refresh=False):
+    apps = load_steam_appinfo(force=force_refresh)
     genres_by_id, genres_by_title = _steam_genre_maps(apps)
     games = []
     installed_ids = set()
@@ -742,6 +743,55 @@ def _save_gamesdb_genres(cache):
             "genres": {key: list(genres) for key, genres in cache.items()},
         },
     )
+
+
+def _library_source_mtime():
+    """Newest mtime among the local Steam/Heroic library source files."""
+    paths = []
+    for root in STEAM_ROOTS:
+        paths.extend(
+            [
+                root / "appcache" / "appinfo",
+                root / "appcache" / "librarycache",
+                root / "steamapps",
+                root / "steamapps" / "libraryfolders.vdf",
+                root / "config" / "libraryfolders.vdf",
+            ]
+        )
+        userdata = root / "userdata"
+        if userdata.is_dir():
+            paths.extend(userdata.glob("*/config/librarycache"))
+    paths.extend(_steam_appinfo_sources())
+    for base in HEROIC_DIRS:
+        cache = base / "store_cache"
+        if cache.is_dir():
+            paths.extend(cache.glob("*_library.json"))
+        paths.extend(
+            [
+                base / "gog_store" / "installed.json",
+                base / "legendaryConfig" / "legendary" / "installed.json",
+                base / "nile_config" / "nile" / "installed.json",
+                base / "sideload_apps" / "library.json",
+            ]
+        )
+    newest = 0
+    for path in paths:
+        try:
+            mtime = path.stat().st_mtime_ns
+        except OSError:
+            continue
+        if mtime > newest:
+            newest = mtime
+    return newest
+
+
+def _genre_cache_is_stale():
+    """True when library files are newer than the GOG genre cache."""
+    try:
+        cache_mtime = GAMESDB_GENRE_CACHE.stat().st_mtime_ns
+    except OSError:
+        return True
+    return _library_source_mtime() > cache_mtime
 
 
 def apply_cached_genres(games):
@@ -1189,13 +1239,19 @@ def main():
                     help="with -l, print the launch command instead of running it")
     ap.add_argument("--fetch-genres", action="store_true",
                     help="fetch missing genres from GOG GamesDB and exit (network)")
+    ap.add_argument("--update-cache", action="store_true",
+                    help="rebuild local caches; fetch missing genres if library changed, then exit")
     ap.add_argument("--fetch-limit", type=int, default=0, metavar="N",
-                    help="with --fetch-genres, stop after N games (default all)")
+                    help="with --fetch-genres / --update-cache, stop after N games (default all)")
     args = ap.parse_args()
 
-    steam_games, steam_titles = collect_steam(include_tools=args.all)
+    steam_games, steam_titles = collect_steam(
+        include_tools=args.all, force_refresh=args.update_cache
+    )
+    if args.update_cache:
+        print("gamefind: rebuilt Steam appinfo cache")
     games = apply_cached_genres(steam_games + collect_heroic())
-    if not args.fetch_genres:
+    if not args.fetch_genres and not args.update_cache:
         games = fill_missing_genres(games, steam_titles)
 
     if args.source:
@@ -1217,12 +1273,22 @@ def main():
         unique.append(g)
     games = unique
 
-    if args.fetch_genres:
+    if args.fetch_genres or args.update_cache:
         if not games:
             sys.exit("gamefind: no games match the given filters")
         if args.query:
             games = rank(games, args.query, args.any)
+        if (
+            args.update_cache
+            and not args.fetch_genres
+            and args.fetch_limit == 0
+            and not _genre_cache_is_stale()
+        ):
+            print("gamefind: genre cache is already up to date")
+            return
         fetch_missing_genres(games, args.fetch_limit)
+        if args.update_cache:
+            _save_gamesdb_genres(load_gamesdb_genres())
         return
 
     if args.genre:

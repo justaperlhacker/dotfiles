@@ -47,7 +47,7 @@ HEROIC_DIRS = [
 
 CACHE_DIR = Path(os.environ.get("XDG_CACHE_HOME") or HOME / ".cache") / "gamefind"
 STEAM_GENRE_CACHE = CACHE_DIR / "steam_genres.json"
-STEAM_GENRE_CACHE_VERSION = 2
+STEAM_GENRE_CACHE_VERSION = 3
 GAMESDB_GENRE_CACHE = CACHE_DIR / "gamesdb_genres.json"
 GAMESDB_GENRE_CACHE_VERSION = 1
 GAMESDB_URL = (
@@ -309,11 +309,12 @@ def _steam_app_record(appid, record):
     """Extract the interesting bits from one parsed appinfo record."""
     app = _first_dict(record.get("appinfo"))
     common = _first_dict(app.get("common"))
-    genres = _steam_genres_from_common(common)
-    if not genres:
+    name = _first_str(common.get("name"))
+    if not name:
         return None
+    genres = _steam_genres_from_common(common)
     return str(appid), {
-        "name": _first_str(common.get("name")),
+        "name": name,
         "type": _first_str(common.get("type")),
         "genres": list(genres),
     }
@@ -504,11 +505,11 @@ def _save_steam_appinfo_cache(fingerprint, apps):
     )
 
 
-def load_steam_genres():
-    """Return (genres_by_appid, genres_by_normalized_title) from local Steam data."""
+def load_steam_appinfo():
+    """Return {appid: {"name", "type", "genres"}} from local Steam data."""
     paths = _steam_appinfo_sources()
     if not paths:
-        return {}, {}
+        return {}
 
     fingerprint = _steam_appinfo_fingerprint(paths)
     apps = _load_steam_appinfo_cache(fingerprint)
@@ -517,7 +518,10 @@ def load_steam_genres():
         for path in paths:
             apps.update(_parse_steam_appinfo(path))
         _save_steam_appinfo_cache(fingerprint, apps)
+    return apps
 
+
+def _steam_genre_maps(apps):
     by_id = {}
     by_title = {}
     for key, app in apps.items():
@@ -545,6 +549,38 @@ def load_steam_genres():
     }
 
 
+def load_steam_genres():
+    """Return (genres_by_appid, genres_by_normalized_title) from local Steam data."""
+    return _steam_genre_maps(load_steam_appinfo())
+
+
+def _steam_owned_appids():
+    """App ids from Steam's library asset cache and per-user detail cache."""
+    ids = set()
+    for root in STEAM_ROOTS:
+        assets = root / "appcache" / "librarycache"
+        if assets.is_dir():
+            try:
+                entries = list(assets.iterdir())
+            except OSError:
+                entries = []
+            for path in entries:
+                if path.is_dir() and path.name.isdigit():
+                    ids.add(path.name)
+        userdata = root / "userdata"
+        if not userdata.is_dir():
+            continue
+        for cache in userdata.glob("*/config/librarycache"):
+            try:
+                entries = list(cache.iterdir())
+            except OSError:
+                continue
+            for path in entries:
+                if path.suffix == ".json" and path.stem.isdigit():
+                    ids.add(path.stem)
+    return ids
+
+
 def _steam_library_paths():
     paths = set()
     for root in STEAM_ROOTS:
@@ -563,8 +599,10 @@ def _steam_library_paths():
 
 
 def collect_steam(include_tools=False):
-    genres_by_id, genres_by_title = load_steam_genres()
+    apps = load_steam_appinfo()
+    genres_by_id, genres_by_title = _steam_genre_maps(apps)
     games = []
+    installed_ids = set()
     for lib in sorted(_steam_library_paths()):
         for acf in (lib / "steamapps").glob("appmanifest_*.acf"):
             try:
@@ -578,6 +616,7 @@ def collect_steam(include_tools=False):
             if not include_tools and STEAM_NOISE.match(name.group(1)):
                 continue
             appid_str = appid.group(1)
+            installed_ids.add(appid_str)
             games.append(
                 Game(
                     name.group(1).strip(),
@@ -587,6 +626,27 @@ def collect_steam(include_tools=False):
                     genres_by_id.get(int(appid_str), ()),
                 )
             )
+    # Also list owned-but-uninstalled games from Steam's local library caches.
+    for appid in sorted(_steam_owned_appids() - installed_ids):
+        app = apps.get(appid)
+        if not isinstance(app, dict):
+            continue
+        if str(app.get("type") or "").lower() not in ("game", "demo"):
+            continue
+        name = app.get("name")
+        if not isinstance(name, str) or not name.strip():
+            continue
+        if not include_tools and STEAM_NOISE.match(name):
+            continue
+        games.append(
+            Game(
+                name.strip(),
+                "steam",
+                appid,
+                False,
+                genres_by_id.get(int(appid), ()),
+            )
+        )
     return games, genres_by_title
 
 
@@ -805,44 +865,115 @@ def _heroic_genres(entry):
     return ()
 
 
+def _heroic_installed_ids(base):
+    """Return {store: set(app_ids)} from Heroic's per-store installed lists."""
+    installed = {"gog": set(), "legendary": set(), "nile": set()}
+    try:
+        data = json.loads(
+            (base / "gog_store" / "installed.json").read_text(errors="replace")
+        )
+        entries = data.get("installed", []) if isinstance(data, dict) else []
+        for entry in entries:
+            if isinstance(entry, dict) and isinstance(entry.get("appName"), str):
+                installed["gog"].add(entry["appName"])
+    except (OSError, ValueError, AttributeError):
+        pass
+    try:
+        data = json.loads(
+            (base / "legendaryConfig" / "legendary" / "installed.json")
+            .read_text(errors="replace")
+        )
+        if isinstance(data, dict):
+            for key, entry in data.items():
+                app = entry.get("app_name") if isinstance(entry, dict) else None
+                if isinstance(app, str):
+                    installed["legendary"].add(app)
+                elif isinstance(key, str):
+                    installed["legendary"].add(key)
+    except (OSError, ValueError, AttributeError):
+        pass
+    try:
+        data = json.loads(
+            (base / "nile_config" / "nile" / "installed.json")
+            .read_text(errors="replace")
+        )
+        if isinstance(data, list):
+            for entry in data:
+                if isinstance(entry, dict) and isinstance(entry.get("id"), str):
+                    installed["nile"].add(entry["id"])
+    except (OSError, ValueError, AttributeError):
+        pass
+    return installed
+
+
 def collect_heroic():
     api_genres = load_heroic_api_genres()
     games = []
     for base in HEROIC_DIRS:
         cache = base / "store_cache"
-        if not cache.is_dir():
-            continue
-        for path in sorted(cache.glob("*_library.json")):
-            runner = path.name[: -len("_library.json")]
-            try:
-                data = json.loads(path.read_text(errors="replace"))
-            except (OSError, ValueError):
-                continue
-            for entry in _iter_entries(data):
-                name = entry.get("title") or entry.get("app_name")
-                app = entry.get("app_name")
-                if not isinstance(name, str) or not isinstance(app, str):
+        installed = _heroic_installed_ids(base)
+        if cache.is_dir():
+            for path in sorted(cache.glob("*_library.json")):
+                runner = path.name[: -len("_library.json")]
+                try:
+                    data = json.loads(path.read_text(errors="replace"))
+                except (OSError, ValueError):
                     continue
-                # Skip redistributables / DLC stubs.
-                install = entry.get("install")
-                if isinstance(install, dict) and install.get("is_dlc"):
-                    continue
-                if app in ("gog-redist",) or "Redistributable" in name:
-                    continue
-                store = entry.get("runner") or runner
-                genres = _heroic_genres(entry)
-                if not genres:
-                    prefix = HEROIC_API_PREFIX.get(store, store)
-                    genres = api_genres.get(f"{prefix}_{app}", ())
-                games.append(
-                    Game(
-                        name.strip(),
-                        store,
-                        app,
-                        bool(entry.get("is_installed")),
-                        genres,
+                for entry in _iter_entries(data):
+                    name = entry.get("title") or entry.get("app_name")
+                    app = entry.get("app_name")
+                    if not isinstance(name, str) or not isinstance(app, str):
+                        continue
+                    # Skip redistributables / DLC stubs.
+                    install = entry.get("install")
+                    if isinstance(install, dict) and install.get("is_dlc"):
+                        continue
+                    if app in ("gog-redist",) or "Redistributable" in name:
+                        continue
+                    store = entry.get("runner") or runner
+                    genres = _heroic_genres(entry)
+                    if not genres:
+                        prefix = HEROIC_API_PREFIX.get(store, store)
+                        genres = api_genres.get(f"{prefix}_{app}", ())
+                    games.append(
+                        Game(
+                            name.strip(),
+                            store,
+                            app,
+                            bool(entry.get("is_installed"))
+                            or app in installed.get(store, ()),
+                            genres,
+                        )
                     )
+        sideload = base / "sideload_apps" / "library.json"
+        try:
+            data = json.loads(sideload.read_text(errors="replace"))
+        except (OSError, ValueError):
+            continue
+        for entry in _iter_entries(data):
+            name = entry.get("title")
+            app = entry.get("app_name")
+            if not isinstance(name, str) or not isinstance(app, str):
+                continue
+            install = entry.get("install")
+            if isinstance(install, dict) and install.get("is_dlc"):
+                continue
+            if app in ("gog-redist",) or "Redistributable" in name:
+                continue
+            store = entry.get("runner") or "sideload"
+            genres = _heroic_genres(entry)
+            if not genres:
+                prefix = HEROIC_API_PREFIX.get(store, store)
+                genres = api_genres.get(f"{prefix}_{app}", ())
+            games.append(
+                Game(
+                    name.strip(),
+                    store,
+                    app,
+                    bool(entry.get("is_installed", True)),
+                    genres,
                 )
+            )
     return games
 
 

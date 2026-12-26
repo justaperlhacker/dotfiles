@@ -49,6 +49,7 @@ stow -D bash          # remove symlinks
 | `fastfetch`       | `.config/fastfetch/`, `.local/bin/terminal-theme-name`, `.local/bin/terminal-font-name` |
 | `games`           | `.local/bin/stalker-anomaly`, `.local/share/applications/stalker-anomaly.desktop` |
 | `ghostty`         | `.config/ghostty/` (incl. cursor-trail shaders)           |
+| `heroic`          | `.config/heroic/themes/` (Catppuccin custom themes for Heroic Games Launcher; the generator stays in the repo) |
 | `hypr`            | `.config/hypr/`, `.config/{waybar,wofi,mako,swaylock,wlogout}/` (standalone CachyOS-style Hyprland session) |
 | `i3`              | `.config/i3/`, `.xprofile`                                |
 | `kanata`          | `.config/kanata/`, `.config/systemd/user/kanata.service`  |
@@ -484,14 +485,17 @@ and keeps the rest of the session in step with DMS's location/sunset mode:
   portal's dialogs repaint.
 - sends `SIGUSR2` to running Ghostty instances when DMS regenerates
   `~/.config/ghostty/themes/dankcolors` (Ghostty does not watch theme files).
-- switches Heroic's built-in `nord-light`/`nord-dark` theme in its
-  electron-store file (`~/.config/heroic/store/config.json`). Heroic only
-  reads that selection at startup, so the service rewrites it only while the
-  launcher is closed and leaves non-Nord themes untouched. A generated
-  `~/.config/niri/scripts/heroic-nord-auto.css` is installed as Heroic's
-  `customCSS`; its `prefers-color-scheme` rules repaint the Nord palette live,
-  so a running launcher follows DMS without a restart. User-authored
-  `customCSS` is never replaced.
+- points Heroic at the `heroic` package's `catppuccin-auto.css` custom theme
+  by setting `customThemesPath` in `~/.config/heroic/config.json` and the
+  selected theme in Heroic's electron-store file
+  (`~/.config/heroic/store/config.json`). Heroic only reads these settings at
+  startup, so the service writes them only while the launcher is closed. It
+  migrates the previously managed `nord-light`/`nord-dark` selections, clears
+  its old managed `customCSS`, and leaves any other theme, custom themes folder
+  or user-authored `customCSS` untouched. Catppuccin Auto uses
+  `prefers-color-scheme` (Latte for light, Mocha for dark), so a running
+  launcher follows DMS without a restart. See
+  [Heroic Catppuccin themes](#heroic-catppuccin-themes).
 - lets Terminator follow DMS's light/dark mode through its `SystemTheme`
   plugin. `DankTheme` can also keep the `DankMatugenDark`/`DankMatugenLight`
   profiles in sync with DMS's generated palette when those profiles are
@@ -536,6 +540,47 @@ rm ~/.config/ghostty        # removes only the directory symlink
 ```
 
 Repeat for `kitty`, `wezterm`, and `zed` as needed.
+
+### Heroic Catppuccin themes
+
+The `heroic` package installs Catppuccin custom themes into
+`~/.config/heroic/themes/` (Heroic's **Accessibility → Custom Themes Path**):
+
+- `catppuccin-auto.css` — follows `prefers-color-scheme` live: **Latte** for
+  light mode and **Mocha** for dark mode, with a Mauve accent.
+- `catppuccin-latte.css`, `catppuccin-frappe.css`,
+  `catppuccin-macchiato.css`, `catppuccin-mocha.css` — fixed flavours, also
+  with a Mauve accent.
+
+Pick any of them under **Accessibility → Select Theme** in Heroic.
+`catppuccin-auto.css` is what `dms-theme-sync` selects when migrating from the
+old Nord setup. Every file is self-contained and scoped to the body class
+Heroic derives from its filename (for example `body.catppuccin-mocha`).
+
+`generate-themes.py` in the package regenerates the CSS from the Catppuccin
+palette; Stow ignores it so only the `.css` files are linked into the live
+themes folder. Run it with `--help` for options (`--all-accents` emits every
+flavour/accent combination, including auto variants).
+
+The light (Latte) theme is tuned for readable text. Catppuccin's raw pastels
+are too pale for text on Latte's light surfaces, so the theme derives deeper
+ink shades for accent text/buttons, success, warning, danger and disabled
+labels while keeping their Catppuccin hue. On Latte's base and mantle:
+
+| Text / control | Contrast |
+|----------------|----------|
+| `text` #4c4f69 on base / mantle | 7.06:1 / 6.57:1 |
+| `text-secondary` #5c5f77 on base / mantle | 5.53:1 / 5.14:1 |
+| input text (`text` on surface0) | 5.17:1 |
+| placeholder text on surface0 | 4.71:1 |
+| accent ink on surface0 (active sidebar, links) | 4.58:1 |
+| base text on accent buttons | 5.34:1 |
+| success #47734d on base / mantle | 4.85:1 / 4.51:1 |
+| warning #975842 on base / mantle | 4.90:1 / 4.56:1 |
+| danger #b51d44 on base / mantle | 5.76:1 / 5.36:1 |
+
+Dark variants use the published Catppuccin colours directly. Their lowest
+normal-text pairing on base (Mocha Mauve accent) is 7.08:1.
 
 ### Gogh themes for Terminator (`gogh-terminator-themes`)
 

@@ -238,25 +238,21 @@ apply_kde_scheme() {
     fi
 }
 
-# Heroic keeps its selected theme in its own electron-store file and only
-# reads it at startup.  A small custom CSS stylesheet overrides the built-in
-# Nord palettes through prefers-color-scheme, so a running launcher still
-# follows the system.  Both files are written only while Heroic is closed:
-# the running app keeps its store in memory and would overwrite external
-# changes on exit.  Leave non-Nord themes alone so an explicitly chosen theme
-# is not replaced on every mode change.
+# Heroic keeps its selected theme in its own electron-store file and reads
+# custom themes from the folder configured in its global config.  The heroic
+# Stow package ships Catppuccin Auto, a custom theme whose prefers-color-scheme
+# rules repaint Heroic live (Latte for light mode, Mocha for dark), so both
+# files only need to point at it once.  They are written only while Heroic is
+# closed: the running app keeps its store in memory and would overwrite
+# external changes on exit.  Only the previously managed Nord selections and
+# Catppuccin Auto itself are handled here; any other chosen theme, theme folder
+# or user-authored customCSS is left alone.
 heroic_store=${XDG_CONFIG_HOME:-$HOME/.config}/heroic/store/config.json
 heroic_config=${XDG_CONFIG_HOME:-$HOME/.config}/heroic/config.json
-heroic_css=$HOME/.config/niri/scripts/heroic-nord-auto.css
-heroic_applied=
-heroic_css_checked=
-heroic_theme() {
-    case $mode in
-        dark)  printf '%s\n' nord-dark ;;
-        light) printf '%s\n' nord-light ;;
-        *)     return 1 ;;
-    esac
-}
+heroic_themes_dir=$HOME/.config/heroic/themes
+heroic_theme_file=catppuccin-auto.css
+heroic_checked=
+heroic_css_marker='/* Managed by dms-theme-sync:'
 
 heroic_running() {
     pgrep -f '/usr/lib/heroic-games-launcher/app.asar' >/dev/null 2>&1
@@ -277,59 +273,86 @@ heroic_write_json() {
     return 1
 }
 
-# customCSS lives in Heroic's global config, not the theme store.  Keep an
-# empty value or a previous copy generated here in sync; never replace a
-# stylesheet the user wrote.
-ensure_heroic_custom_css() {
-    [ "$heroic_css_checked" = 1 ] && return 0
-    [ -r "$heroic_css" ] && [ -r "$heroic_config" ] || return 0
-
-    heroic_want_css=$(cat "$heroic_css" 2>/dev/null)
-    [ -n "$heroic_want_css" ] || return 0
-    heroic_have_css=$(jq -r '.defaultSettings.customCSS // empty' "$heroic_config" 2>/dev/null)
-    if [ "$heroic_have_css" = "$heroic_want_css" ]; then
-        heroic_css_checked=1
-        return 0
-    fi
-    case $heroic_have_css in
-        ''|'/* Managed by dms-theme-sync:'*) ;;
-        *)
-            echo "heroic: custom CSS is user-managed, not replacing it"
-            heroic_css_checked=1
-            return 0
-            ;;
-    esac
-
-    if heroic_write_json "$heroic_config" --arg css "$heroic_want_css" \
-        '.defaultSettings.customCSS = $css'; then
-        echo "heroic: custom CSS sync (next start)"
-        heroic_css_checked=1
-    fi
-}
-
-apply_heroic_theme() {
-    [ -r "$heroic_store" ] || return 0
-    heroic_target=$(heroic_theme) || return 0
-    [ "$heroic_applied" = "$heroic_target" ] && return 0
+# Point Heroic at the Catppuccin Auto custom theme.  Runs from the main loop
+# and writes only while Heroic is closed.  A theme, theme folder or custom CSS
+# chosen by the user is never replaced.
+ensure_heroic_theme() {
+    [ "$heroic_checked" = 1 ] && return 0
+    [ -r "$heroic_store" ] && [ -r "$heroic_config" ] || return 0
+    [ -r "$heroic_themes_dir/$heroic_theme_file" ] || return 0
     heroic_running && return 0
 
     heroic_current=$(jq -r '.theme // empty' "$heroic_store" 2>/dev/null)
     case $heroic_current in
-        nord-light|nord-dark) ;;
+        nord-light|nord-dark|"$heroic_theme_file") ;;
         *) return 0 ;;
     esac
 
-    if [ "$heroic_current" != "$heroic_target" ]; then
-        if heroic_write_json "$heroic_store" --arg theme "$heroic_target" \
-            '.theme = $theme'; then
-            echo "heroic: theme $heroic_current -> $heroic_target (next start)"
-        else
+    heroic_path=$(jq -r '.defaultSettings.customThemesPath // empty' "$heroic_config" 2>/dev/null)
+    case $heroic_path in
+        ''|"$heroic_themes_dir"|"$heroic_themes_dir/") ;;
+        *)
+            echo "heroic: customThemesPath is user-managed, leaving it alone"
+            heroic_checked=1
+            return 0
+            ;;
+    esac
+
+    heroic_css=$(jq -r '.defaultSettings.customCSS // empty' "$heroic_config" 2>/dev/null)
+    heroic_store_path=$(jq -r '.settings.customThemesPath // empty' "$heroic_store" 2>/dev/null)
+    heroic_store_css=$(jq -r '.settings.customCSS // empty' "$heroic_store" 2>/dev/null)
+
+    heroic_need_config=
+    if [ "$heroic_path" != "$heroic_themes_dir" ]; then
+        heroic_need_config=1
+    fi
+    case $heroic_css in
+        "$heroic_css_marker"*) heroic_need_config=1 ;;
+    esac
+
+    heroic_need_store=
+    if [ "$heroic_current" != "$heroic_theme_file" ] || [ "$heroic_store_path" != "$heroic_themes_dir" ]; then
+        heroic_need_store=1
+    fi
+    case $heroic_store_css in
+        "$heroic_css_marker"*) heroic_need_store=1 ;;
+    esac
+
+    if [ -n "$heroic_need_config" ]; then
+        if ! heroic_write_json "$heroic_config" \
+            --arg path "$heroic_themes_dir" --arg marker "$heroic_css_marker" '
+                .defaultSettings.customThemesPath = $path
+                | if ((.defaultSettings.customCSS // "") | startswith($marker))
+                  then .defaultSettings.customCSS = "" else . end
+            '; then
+            return 0
+        fi
+        echo "heroic: custom themes path -> $heroic_themes_dir (next start)"
+        if [ "$heroic_current" = "$heroic_theme_file" ] && [ -z "$heroic_need_store" ]; then
+            heroic_checked=1
             return 0
         fi
     fi
 
-    ensure_heroic_custom_css
-    heroic_applied=$heroic_target
+    if [ -n "$heroic_need_store" ]; then
+        if ! heroic_write_json "$heroic_store" \
+            --arg theme "$heroic_theme_file" --arg path "$heroic_themes_dir" \
+            --arg marker "$heroic_css_marker" '
+                .theme = $theme
+                | .settings.customThemesPath = $path
+                | if ((.settings.customCSS // "") | startswith($marker))
+                  then .settings.customCSS = "" else . end
+            '; then
+            return 0
+        fi
+        if [ "$heroic_current" != "$heroic_theme_file" ]; then
+            echo "heroic: theme $heroic_current -> $heroic_theme_file (next start)"
+        else
+            echo "heroic: custom theme settings refreshed (next start)"
+        fi
+    fi
+
+    heroic_checked=1
 }
 
 while :; do
@@ -352,7 +375,7 @@ while :; do
         set_gtk_dark "$gtk_dark"
         restart_gtk_portal
         apply_kde_scheme
-        apply_heroic_theme
+        ensure_heroic_theme
     fi
 
     set_gtk_css

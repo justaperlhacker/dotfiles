@@ -1,0 +1,5 @@
+# Package-local Stow ignore list.
+#
+# The generator lives beside the themes in the repo for maintenance, but only
+# the CSS files belong in Heroic's live Custom Themes Path.
+^/\.config/heroic/themes/generate-themes\.py$

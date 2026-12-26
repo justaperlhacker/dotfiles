@@ -48,6 +48,7 @@ stow -D bash          # remove symlinks
 | `doom`            | `.config/doom/`                                           |
 | `fastfetch`       | `.config/fastfetch/`, `.local/bin/terminal-theme-name`, `.local/bin/terminal-font-name` |
 | `games`           | `.local/bin/stalker-anomaly`, `.local/share/applications/stalker-anomaly.desktop` |
+| `git`             | `.gitconfig` (aliases/defaults), `.config/git/ignore` (global ignores) |
 | `ghostty`         | `.config/ghostty/` (incl. cursor-trail shaders)           |
 | `heroic`          | `.config/heroic/themes/` (Catppuccin custom themes for Heroic Games Launcher; the generator stays in the repo) |
 | `hypr`            | `.config/hypr/`, `.config/{waybar,wofi,mako,swaylock,wlogout}/` (standalone CachyOS-style Hyprland session) |

@@ -69,6 +69,12 @@ return {
             key = 'q',
           },
         },
+        project = {
+          action = function(path)
+            vim.cmd("cd " .. vim.fn.fnameescape(path))
+            vim.cmd("Telescope find_files")
+          end,
+        },
         footer = {
           '',
           '🚀 Dashboard loaded successfully',

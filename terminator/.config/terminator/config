@@ -23,8 +23,9 @@
     background_darkness = 0.85
     background_type = transparent
     cursor_shape = ibeam
+    cursor_fg_color = "#282c34"
     cursor_bg_color = "#a3b3cc"
-    font = HE_TERMINAL 10
+    font = BerkeleyMono Nerd Font 11
     foreground_color = "#dcdfe4"
     show_titlebar = False
     scrollbar_position = hidden
@@ -36,8 +37,8 @@
     background_color = "#f4f7f1"
     background_darkness = 0.85
     background_type = transparent
-    cursor_fg_color = "#282c34"
-    cursor_bg_color = "#a3b3cc"
+    cursor_fg_color = "#000000"
+    cursor_bg_color = "#aaaaaa"
     cursor_color_default = False
     font = JetBrainsMono Nerd Font 11
     foreground_color = "#2c302c"
@@ -340,10 +341,10 @@
     use_system_font = False
   [[OneHalfDark]]
     icon_bell = False
-    background_color = "#282c34"
-    background_darkness = 0.85
+    background_darkness = 0.8
     background_type = transparent
     cursor_shape = ibeam
+    cursor_fg_color = "#282c34"
     cursor_bg_color = "#a3b3cc"
     font = JetBrainsMono Nerd Font 11
     foreground_color = "#dcdfe4"
@@ -381,6 +382,9 @@
     palette = "#383a42:#e45649:#50a14f:#c18401:#0184bc:#a626a4:#0997b3:#fafafa:#4f525e:#e06c75:#98c379:#e5c07b:#61afef:#c678dd:#56b6c2:#ffffff"
     use_system_font = False
   [[DankMatugenDark]]
+    font = JetBrainsMono Nerd Font 11
+    show_titlebar = False
+    use_system_font = False
 [layouts]
   [[default]]
     [[[window0]]]

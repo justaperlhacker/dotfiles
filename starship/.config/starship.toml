@@ -1,6 +1,11 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-scan_timeout=1000
+# Keep prompt snappy on slow/NFS filesystems.
+scan_timeout = 100
+command_timeout = 300
+# ~/shared is a symlink to the NFS mount; don't stat through symlinks while
+# scanning the home directory.
+follow_symlinks = false
 format = """
 $username$hostname\
 $all\
@@ -137,6 +142,8 @@ format = '\[[$state ($progress_current/$progress_total)]($style)\]'
 
 [git_status]
 format = '([\[$all_status$ahead_behind\]]($style))'
+# Use the git executable so command_timeout kills slow NFS status checks.
+use_git_executable = true
 
 [gleam]
 #format = '\[[$symbol($version)]($style)\]'

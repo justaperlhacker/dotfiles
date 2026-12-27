@@ -203,10 +203,13 @@
     // Editor
     //"editor.fontFamily": "BerkeleyMono Nerd Font",
     "editor.fontFamily": "HE_TERMINAL Nerd Font",
-    // "editor.fontFamily": "Terminess Nerd Font",
+    //"editor.fontFamily": "OpenMono Nerd",
+    //"editor.fontFamily": "OpenMono",
+    //"editor.fontFamily": "OpenMono Kinky",
+    //"editor.fontFamily": "Terminess Nerd Font",
     // "editor.fontFamily": "'Droid Sans Mono', monospace",
     //"editor.fontFamily": "JetBrainsMono Nerd Font",
-    // "editor.fontFamily": "Liberation Mono",
+    //"editor.fontFamily": "Liberation Mono",
     // "editor.fontFamily": "IoskeleyMono Nerd Font",
     // "editor.fontFamily": "IoskeleyMonoTerm Nerd Font",
     // "editor.fontFamily": "Iosevka Nerd Font",
@@ -229,19 +232,22 @@
     //"editor.fontWeight": "300",
     //"editor.fontWeight": "100",
     // HE_TERMINAL's default face is heavy; "300" selects its lighter "Roman" face
-    //"editor.fontWeight": "300",
+    "editor.fontWeight": "300",
     //at zoom -1 fontsize 17 approx matches 14 (default)
-    "editor.fontSize": 15,
-    // HE_TERMINAL lineheight is too spacious set to 1.3
+    "editor.fontSize": 16,
+    // if HE_TERMINAL lineheight is too spacious set to 1.3
     //"editor.lineHeight": 1.3,
     //"editor.fontSize": 18,
     //"editor.lineHeight": 1.3,
     //"editor.lineHeight": 1.4,
-    "editor.fontLigatures": true,
+    "editor.fontLigatures": false,
+    "editor.fontVariations": false,
     "editor.glyphMargin": true,
     "editor.lineNumbers": "on",
     "editor.renderLineHighlight": "line",
     "editor.minimap.enabled": false,
+
+
 
     // Terminal
     "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
@@ -345,7 +351,7 @@
     // Follow the desktop's light/dark scheme. KDE Plasma exposes its
     // day/night switch through the XDG desktop portal, so this tracks it.
     "window.autoDetectColorScheme": true,
-    "workbench.preferredDarkColorTheme": "Miniwinter Dark",
+    "workbench.preferredDarkColorTheme": "Kanso",
     "pendant.subagents.delegation": "automatic",
     "pendant.sessionRailPosition": "right",
     "llama-vscode.tool_run_terminal_command_enabled": true,

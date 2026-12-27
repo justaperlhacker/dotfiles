@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/johnm/.config/dms/themes/deepmono/theme.json",
+  "customThemeFile": "/home/johnm/.config/dms/themes/catppuccin/theme.json",
   "registryThemeVariants": {
     "rosePine": "rosePine",
     "catppuccin": {
@@ -43,6 +43,10 @@
       "dark": {
         "flavor": "noir",
         "accent": "violet"
+      },
+      "light": {
+        "flavor": "paper",
+        "accent": "violet"
       }
     },
     "deepmono": {
@@ -51,7 +55,7 @@
         "accent": "graphite"
       }
     },
-    "gnomeAdwaita": "yellow",
+    "gnomeAdwaita": "slate",
     "cyberdream": {
       "light": {
         "flavor": "cyberdream-light",
@@ -765,5 +769,8 @@
   "batteryAutoPowerSaver": true,
   "motionDuration": 0,
   "controlCenterColumns": 8,
-  "reduceMotion": false
+  "reduceMotion": false,
+  "iconThemeLight": "breeze",
+  "iconThemeDark": "breeze-dark",
+  "matugenSurfaceTint": "default"
 }

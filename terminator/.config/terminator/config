@@ -1,6 +1,5 @@
 [global_config]
   enabled_plugins = LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, CursorNeovide, SystemTheme, DankTheme
-  window_decoration_style = light
 [keybindings]
 [profiles]
   [[default]]
@@ -25,7 +24,7 @@
     background_type = transparent
     cursor_shape = ibeam
     cursor_bg_color = "#a3b3cc"
-    font = JetBrainsMono Nerd Font 11
+    font = HE_TERMINAL 10
     foreground_color = "#dcdfe4"
     show_titlebar = False
     scrollbar_position = hidden

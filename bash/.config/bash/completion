@@ -19,8 +19,10 @@ fi
 [[ -f "$HOME/.config/bash/niri-completion.bash" ]] && \
     source "$HOME/.config/bash/niri-completion.bash"
 
-source /usr/share/fzf/key-bindings.bash
-source /usr/share/fzf/completion.bash
+if command -v fzf >/dev/null 2>&1; then
+    source /usr/share/fzf/key-bindings.bash
+    source /usr/share/fzf/completion.bash
+fi
 
 #if command -v rakupp >/dev/null 2>&1; then
 #    source <(rakupp --completions=bash)

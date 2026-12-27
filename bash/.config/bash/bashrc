@@ -78,9 +78,13 @@ stty start ''
 stty -ixon
 stty -ixoff
 
-# fzf history on Ctrl+R (override default reverse search)
-#bind -x '"\C-r": fh'
-bind -x '"\C-r": _fzf_history'
+# atuin (shell history; binds Ctrl-R; loads bash-preexec automatically),
+# falling back to fzf history search, then Bash's default Ctrl-R.
+if command -v atuin >/dev/null 2>&1; then
+    eval "$(atuin init bash)"
+elif command -v fzf >/dev/null 2>&1; then
+    bind -x '"\C-r": _fzf_history'
+fi
 
 # source perlbrew
 [[ -f "$HOME/perl5/perlbrew/etc/bashrc" ]] && source $HOME/perl5/perlbrew/etc/bashrc
@@ -100,6 +104,9 @@ bind -x '"\C-r": _fzf_history'
 #   echo "State Tool is operating on project $ACTIVESTATE_ACTIVATED_NAMESPACE, located at $ACTIVESTATE_ACTIVATED"
 # fi
 # # -- STOP ACTIVESTATE DEFAULT RUNTIME ENVIRONMENT
+
+# zoxide
+command -v zoxide >/dev/null && eval "$(zoxide init --cmd cd bash)"
 
 # kimi-code
 export PATH="/home/johnm/.kimi-code/bin:$PATH"

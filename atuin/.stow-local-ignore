@@ -1,0 +1,6 @@
+# Package-local Stow ignore list.
+#
+# GNU Stow matches these against paths relative to this package root, prefixed
+# with "/". Atuin's history DB, keys, logs and other runtime state stay local.
+^/\.atuin/data(/|$)
+^/\.atuin/logs(/|$)

@@ -42,6 +42,7 @@ stow -D bash          # remove symlinks
 
 | Package           | What it links                                             |
 |-------------------|-----------------------------------------------------------|
+| `atuin`           | `.atuin/config.toml` (runtime `data/` and `logs/` stay local) |
 | `bash`            | `.bashrc`, `.bash_profile`, `.bash_logout`, `.inputrc`, `.config/bash/` |
 | `brave`           | `.config/brave-flags.conf`, `.config/brave-flags.d/`, `.local/bin/brave`, `.local/share/icons/brave-brands-solid.png`, `.local/share/fonts/BraveGlyph.ttf` |
 | `DankMaterialShell`| `.config/DankMaterialShell/`                              |

@@ -101,3 +101,7 @@ i3/.config/i3/scripts/.env
 api_key
 api_key.*
 **/llama-swap/api_key
+
+# Atuin runtime state (history DB, encryption key, logs) — never commit
+atuin/.atuin/data/
+atuin/.atuin/logs/

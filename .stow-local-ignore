@@ -62,3 +62,6 @@ _darcs
 
 # KDE: device pairing secrets (never stow)
 ^kde/.config/kdeconnect/
+
+# Atuin: runtime state (history DB, keys, logs) — never stow
+^atuin/\.atuin/(data|logs)(/|$)

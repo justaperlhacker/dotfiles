@@ -5,7 +5,7 @@ local cpp_exts = { cpp = true, cc = true, cxx = true, ["c++"] = true }
 local zig_exts = { zig = true }
 local raku_exts = { raku = true, rakumod = true, rakutest = true, p6 = true, pm6 = true }
 
-local term ---@type snacks.win?
+local term
 
 local function notify(msg, level)
   vim.notify(msg, level or vim.log.levels.WARN)
@@ -87,7 +87,7 @@ local function run(cmd)
     end
     term = nil
   end
-  term = Snacks.terminal.open(cmd, {
+  term = require("snacks").terminal.open(cmd, {
     count = 1,
     auto_close = false,
     win = { position = "bottom" },

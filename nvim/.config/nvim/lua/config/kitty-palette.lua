@@ -135,7 +135,7 @@ function M.kraihnight(background)
   end
 
   local bg, fg = p.background, p.foreground
-  local dark = luminance(bg) < 0.5
+  --local dark = luminance(bg) < 0.5
 
   local ansi = {}
   for i = 0, 15 do

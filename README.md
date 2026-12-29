@@ -66,6 +66,7 @@ stow -D bash          # remove symlinks
 | `nvim`            | `.config/nvim/` (incl. Bython `.by` filetype/syntax and LSP proxy config) |
 | `perl`            | `.perltidyrc`                                             |
 | `plasma`          | `.local/bin/plasma-toggle-tmux`, `.local/bin/niri-kitty-dropdown-autostart`, `.local/bin/opencode-service-tray-autostart`, `.local/share/kwin/scripts/`, `.local/share/applications/tmux-scratchpad.desktop`, `.config/systemd/user/{plasma-toggle-tmux@,niri-kitty-dropdown-toggle}.service`, `.config/autostart/{niri-kitty-dropdown,opencode-service-tray}.desktop` |
+| `prelude`         | `.config/prelude-emacs/personal/` (Prelude clone itself stays untracked at `~/.config/prelude-emacs`) |
 | `redshift`        | `.config/redshift/`                                       |
 | `scripts`         | `.local/bin/` (incl. `xdg-terminal-exec`, `oc-picker`, `tmux-copy`, `opencode-service-tray`) |
 | `ssh`             | `.config/systemd/user/ssh-agent.service`, `.local/bin/ssh-agent-keys` |

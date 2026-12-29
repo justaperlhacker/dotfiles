@@ -132,6 +132,8 @@ alias doomemacs="emacs --init-dir=\"$HOME/.config/doom-emacs\" --name=\"doom-ema
 alias de='doomemacs'
 alias spacemacs="emacs --init-dir=\"$HOME/.config/spacemacs\" --name=\"spacemacs\""
 alias gnuemacs="emacs --init-dir=\"$HOME/.config/gnuemacs\" --name="gnuemacs""
+alias preludeemacs="emacs --init-dir=\"$HOME/.config/prelude-emacs\" --name=\"prelude-emacs\""
+alias pe='preludeemacs'
 
 # Emacs profile switcher with persistent state
 EMACS_STATE_FILE="${HOME}/.config/bash/.emacs-state"
@@ -162,7 +164,7 @@ else
 fi
 
 emacs_select() {
-  items=("default" "doom-emacs" "spacemacs" "gnuemacs")
+  items=("default" "doom-emacs" "spacemacs" "gnuemacs" "prelude-emacs")
   profile=$(printf "%s\n" "${items[@]}" | fzf --prompt=" Emacs Profile  " --height=~50% --layout=reverse --border --exit-0)
   if [[ -z $profile ]]; then
     echo "Nothing selected"

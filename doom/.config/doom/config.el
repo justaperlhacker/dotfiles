@@ -200,6 +200,34 @@
 (setq which-key-idle-delay 0.3
       which-key-idle-secondary-delay 0.05)
 
+;; ==================== RAKU ====================
+;; raku-navigator over Eglot (raku-mode comes from the :lang raku module).
+(defun my-raku-path ()
+  "Return the Raku executable, falling back to the active rakubrew toolchain."
+  (or (executable-find "raku")
+      (let ((current (expand-file-name "~/.rakubrew/CURRENT")))
+        (when (file-readable-p current)
+          (let ((bin (expand-file-name
+                      (format "~/.rakubrew/versions/%s/install/bin/raku"
+                              (string-trim
+                               (with-temp-buffer
+                                 (insert-file-contents current)
+                                 (buffer-string)))))))
+            (and (file-executable-p bin) bin))))))
+
+(after! eglot
+  (set-eglot-client! 'raku-mode '("raku-navigator" "--stdio")))
+
+(defun my-raku-setup ()
+  "Set up a Raku buffer with raku-navigator and Eglot."
+  (let ((raku (my-raku-path)))
+    (when raku
+      (setq-local eglot-workspace-configuration
+                  `(:raku (:rakuPath ,raku)))))
+  (lsp!))
+
+(add-hook 'raku-mode-local-vars-hook #'my-raku-setup 'append)
+
 ;; ==================== PERL ====================
 ;; perllsp over Eglot (cargo install perllsp; binary at ~/.cargo/bin/perllsp).
 ;; lang/perl no longer exists in Doom 2.2.4, so this is wired up by hand.

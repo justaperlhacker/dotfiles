@@ -75,6 +75,37 @@
   (doom-modeline-icon t)
   (doom-modeline-buffer-file-name-style 'truncate-upto-project))
 
+;;; Markdown: tree-sitter mode with rendered-style display
+
+(use-package markdown-mode
+  :ensure t
+  :defer t)
+
+;; Emacs 31 ships markdown-ts-mode without an autoload, so load it explicitly.
+(require 'markdown-ts-mode)
+(require 'markdown-ts-mode-x)
+
+;; Emacs 31's markdown-ts-mode gives rendered bullets, checkboxes, rules,
+;; aligned tables, native code-block fontification and optional markup hiding.
+(add-to-list 'auto-mode-alist '("\\.m\\(?:d\\|arkdown\\)\\'" . markdown-ts-mode))
+(add-to-list 'auto-mode-alist '("/README\\(?:\\.md\\)?\\'" . markdown-ts-mode))
+
+(with-eval-after-load 'markdown-ts-mode
+  (setq-default markdown-ts-hide-markup t
+                markdown-ts-inline-images t
+                markdown-ts-fontify-code-blocks-natively t)
+  ;; Make heading levels visually distinct (GUI scales; TUI uses bold/color).
+  (dolist (spec '((markdown-ts-heading-1 . 1.5)
+                  (markdown-ts-heading-2 . 1.35)
+                  (markdown-ts-heading-3 . 1.25)
+                  (markdown-ts-heading-4 . 1.15)
+                  (markdown-ts-heading-5 . 1.08)
+                  (markdown-ts-heading-6 . 1.0)))
+    (set-face-attribute (car spec) nil :height (cdr spec) :weight 'bold)))
+
+;; `M-x markdown-ts-convert' exports via pandoc and opens the result in eww.
+(setq markdown-ts-default-converter '(html . pandoc))
+
 ;;; File mode associations from the Doom config
 
 (add-to-list 'auto-mode-alist '("\\.config/bash/" . sh-mode))

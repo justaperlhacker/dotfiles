@@ -1,0 +1,23 @@
+#!/usr/bin/env perl
+use v5.36;
+use FindBin qw($Bin);
+use lib "$Bin";
+use SwayConnect qw(i3_connect find_focused find_parent_of);
+
+my $sway = i3_connect();
+$sway->connect->recv or die "Failed to connect to sway";
+my $tree = $sway->get_tree->recv;
+
+my $focused = find_focused($tree);
+exit 0 unless $focused;
+
+my $parent = find_parent_of( $tree, $focused->{id} );
+exit 0 unless $parent;
+
+my $layout = $parent->{layout} // '';
+
+if ( $layout eq 'splith' || $layout eq 'splitv' ) {
+    my $new = $layout eq 'splith' ? 'vertical' : 'horizontal';
+    $sway->command('split toggle')->recv;
+    system( 'notify-send', '-t', '2000', 'Split Orientation', "$new" );
+}

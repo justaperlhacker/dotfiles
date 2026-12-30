@@ -7,9 +7,11 @@ dispatches to the per-terminal helpers kept in the dotfiles:
     terminator -> terminator-theme-name    (Terminator's active profile)
     kitty      -> kitty-theme-name         (kitty's auto/session palette)
     konsole    -> konsole-theme-name       (Konsole's active colour scheme)
+    vscode     -> VS Code's active colour theme (state.vscdb, settings fallback)
 
-Other well-known terminals are reported by name; anything unrecognised prints
-"Unknown".
+VS Code's integrated terminal is hosted by Code/Electron process names such as
+`code`; those are normalised to "vscode".  Other well-known terminals are
+reported by name; anything unrecognised prints "Unknown".
 
 Inside tmux it follows the terminal attached to the tmux client rather than
 the environment the tmux server inherited - otherwise a server started in
@@ -19,16 +21,25 @@ This runs from fastfetch, so every external call is bounded and any failure
 degrades to a single printable line.
 """
 
+import json
 import os
 import shutil
+import sqlite3
 import subprocess
 import sys
+from urllib.parse import quote
 
 # Process/argv basenames we can recognise while walking the parent chain.
 KNOWN = {
     "terminator", "kitty", "ghostty", "wezterm-gui", "wezterm", "foot",
     "footclient", "alacritty", "konsole", "gnome-terminal-server", "tilix",
     "xfce4-terminal", "xterm", "urxvt", "st", "qterminal", "yakuake",
+    "vscode",
+}
+
+# Electron/Code process names that mean VS Code's integrated terminal.
+VSCODE_PROCESSES = {
+    "code", "code-insiders", "code-oss", "codium", "vscodium", "cursor",
 }
 
 # Terminals with a dotfiles helper that knows their theme.
@@ -84,6 +95,10 @@ def parent_pid(pid):
     return 0
 
 
+def normalize_terminal(candidate):
+    return "vscode" if candidate in VSCODE_PROCESSES else candidate
+
+
 def terminal_of(pid):
     """Walk up the process tree and name the first known terminal we find."""
     seen = set()
@@ -93,6 +108,7 @@ def terminal_of(pid):
         seen.add(pid)
         comm, argv = proc_info(pid)
         for candidate in [comm] + [os.path.basename(arg) for arg in argv]:
+            candidate = normalize_terminal(candidate)
             if candidate in KNOWN:
                 return candidate
         pid = parent_pid(pid)
@@ -127,7 +143,9 @@ def terminal_from_env(env):
         return "alacritty"
     if env.get("GHOSTTY_RESOURCES_DIR"):
         return "ghostty"
-    program = env.get("TERM_PROGRAM", "").lower()
+    program = normalize_terminal(env.get("TERM_PROGRAM", "").lower())
+    if program in ("vscode", "visual studio code") or env.get("VSCODE_INJECTION"):
+        return "vscode"
     if program in KNOWN and program != "tmux":
         return program
     if "kitty" in env.get("TERM", ""):
@@ -145,6 +163,220 @@ def detect_terminal():
     if found:
         return found
     return terminal_from_env(os.environ)
+
+
+def config_home():
+    return os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+
+
+def read_text(path):
+    if not path:
+        return ""
+    try:
+        with open(path, encoding="utf-8", errors="replace") as handle:
+            return handle.read()
+    except OSError:
+        return ""
+
+
+def strip_jsonc(text):
+    """Remove // and /* */ comments plus trailing commas, keeping strings intact."""
+    out = []
+    i = 0
+    n = len(text)
+    in_string = False
+    escape = False
+    while i < n:
+        ch = text[i]
+        if in_string:
+            out.append(ch)
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+        elif ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+        elif ch == "/" and i + 1 < n and text[i + 1] == "/":
+            i += 2
+            while i < n and text[i] not in "\r\n":
+                i += 1
+        elif ch == "/" and i + 1 < n and text[i + 1] == "*":
+            i += 2
+            while i + 1 < n and not (text[i] == "*" and text[i + 1] == "/"):
+                i += 1
+            i = min(n, i + 2)
+        else:
+            out.append(ch)
+            i += 1
+
+    text = "".join(out)
+    out = []
+    i = 0
+    n = len(text)
+    in_string = False
+    escape = False
+    while i < n:
+        ch = text[i]
+        if in_string:
+            out.append(ch)
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+        elif ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+        elif ch == ",":
+            j = i + 1
+            while j < n and text[j] in " \t\r\n":
+                j += 1
+            if j < n and text[j] in "}]":
+                i += 1
+                continue
+            out.append(ch)
+            i += 1
+        else:
+            out.append(ch)
+            i += 1
+    return "".join(out)
+
+
+def parse_jsonc(path):
+    text = read_text(path)
+    if not text:
+        return {}
+    try:
+        data = json.loads(strip_jsonc(text.lstrip("\ufeff")))
+    except (TypeError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def scheme_is_dark():
+    try:
+        out = subprocess.run(
+            [
+                "gdbus", "call", "--session",
+                "--dest", "org.freedesktop.portal.Desktop",
+                "--object-path", "/org/freedesktop/portal/desktop",
+                "--method", "org.freedesktop.portal.Settings.Read",
+                "org.freedesktop.appearance", "color-scheme",
+            ],
+            capture_output=True, text=True, timeout=2,
+        ).stdout
+        if "uint32 1" in out:
+            return True
+        if "uint32 2" in out:
+            return False
+    except Exception:
+        pass
+    try:
+        out = subprocess.run(
+            ["gsettings", "get", "org.gnome.desktop.interface", "color-scheme"],
+            capture_output=True, text=True, timeout=2,
+        ).stdout.strip().strip("'\"").lower()
+        if out == "prefer-light":
+            return False
+        if out == "prefer-dark":
+            return True
+    except Exception:
+        pass
+    return True
+
+
+def vscode_user_data_dir():
+    """Find VS Code's user data directory from the parent process arguments."""
+    override = os.environ.get("VSCODE_USER_DATA_DIR", "").strip()
+    if override:
+        path = os.path.expanduser(override)
+        if os.path.basename(path.rstrip(os.sep)) == "User":
+            path = os.path.dirname(path.rstrip(os.sep))
+        if os.path.isdir(path):
+            return path
+
+    pid = os.getppid()
+    seen = set()
+    for _ in range(64):
+        if pid <= 1 or pid in seen:
+            break
+        seen.add(pid)
+        _, argv = proc_info(pid)
+        for index, arg in enumerate(argv):
+            if arg.startswith("--user-data-dir="):
+                path = os.path.expanduser(arg.split("=", 1)[1])
+                if path and os.path.isdir(path):
+                    return path
+            elif arg == "--user-data-dir" and index + 1 < len(argv):
+                path = os.path.expanduser(argv[index + 1])
+                if path and os.path.isdir(path):
+                    return path
+        pid = parent_pid(pid)
+
+    base = config_home()
+    for name in ("Code", "Code - Insiders", "Code - OSS", "VSCodium", "Cursor"):
+        candidate = os.path.join(base, name)
+        if os.path.isdir(candidate):
+            return candidate
+    return None
+
+
+def vscode_state_theme(base):
+    """Read the live active theme label from VS Code's global state database."""
+    if not base:
+        return ""
+    path = os.path.join(base, "User", "globalStorage", "state.vscdb")
+    if not os.path.isfile(path):
+        return ""
+    try:
+        connection = sqlite3.connect(
+            "file:%s?mode=ro" % quote(os.path.abspath(path)),
+            uri=True, timeout=0.5,
+        )
+        try:
+            row = connection.execute(
+                "SELECT value FROM ItemTable WHERE key = 'colorThemeData'"
+            ).fetchone()
+        finally:
+            connection.close()
+        if not row or not row[0]:
+            return ""
+        data = json.loads(row[0])
+    except Exception:
+        return ""
+    if isinstance(data, dict):
+        for key in ("label", "settingsId", "id"):
+            value = data.get(key)
+            if isinstance(value, str) and value.strip():
+                return value.strip()
+    return ""
+
+
+def vscode_settings_theme(base):
+    if not base:
+        return ""
+    settings = parse_jsonc(os.path.join(base, "User", "settings.json"))
+    value = ""
+    if settings.get("window.autoDetectColorScheme"):
+        key = ("workbench.preferredDarkColorTheme" if scheme_is_dark()
+               else "workbench.preferredLightColorTheme")
+        value = settings.get(key)
+    if not isinstance(value, str) or not value.strip():
+        value = settings.get("workbench.colorTheme")
+    return value.strip() if isinstance(value, str) else ""
+
+
+def vscode_theme():
+    base = vscode_user_data_dir()
+    return vscode_state_theme(base) or vscode_settings_theme(base)
 
 
 def run_helper(name):
@@ -173,7 +405,9 @@ def main():
 
     name = ""
     try:
-        if term in HELPERS:
+        if term == "vscode":
+            name = vscode_theme()
+        elif term in HELPERS:
             name = run_helper(HELPERS[term])
         elif term:
             name = DISPLAY.get(term, "")

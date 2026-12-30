@@ -1,0 +1,88 @@
+#!/bin/sh
+# Set wallpaper on Sway with swaybg.
+#
+# Preferred: one wallpaper per monitor and per light/dark mode. The shared
+# wallpapers and per-host images live in the i3 package:
+#   ~/.config/i3/wallpapers/<hostname>/<dark|light>/{portrait,landscape}.jpg
+#
+# Portrait/landscape is chosen per output from its logical rect, so monitors
+# get their own crop (no spanning / distortion). Falls back to a single image
+# filling every output.
+#
+# The mode is the first argument (sway-theme-sync passes it when switching),
+# or the last applied mode from ~/.local/state/sway-theme-sync/mode.
+
+STATE="${XDG_CACHE_HOME:-$HOME/.cache}/wallpaper"
+MODE_STATE="${XDG_STATE_HOME:-$HOME/.local/state}/sway-theme-sync/mode"
+HOST="$(hostname)"
+WALL_DIR="${SWAY_WALL_DIR:-$HOME/.config/i3/wallpapers}"
+MON_DIR="$WALL_DIR/$HOST"
+
+MODE="${1:-}"
+case "$MODE" in
+    dark|light) ;;
+    *) MODE=$(cat "$MODE_STATE" 2>/dev/null) ;;
+esac
+case "$MODE" in
+    dark|light) ;;
+    *) MODE=dark ;;
+esac
+
+MODE_DIR="$MON_DIR/$MODE"
+case "$MODE" in
+    light) MODE_WALLPAPER="$WALL_DIR/mountain-lake.jpg" ;;
+    *)     MODE_WALLPAPER="$WALL_DIR/26342.jpg" ;;
+esac
+
+command -v swaybg >/dev/null 2>&1 || exit 0
+
+# Build per-output swaybg arguments.
+set --
+if [ -f "$MODE_DIR/portrait.jpg" ] && [ -f "$MODE_DIR/landscape.jpg" ] \
+   && command -v swaymsg >/dev/null 2>&1; then
+    OUTPUTS=$(swaymsg -t get_outputs -r 2>/dev/null | jq -r '
+      .[] | select(.active)
+      | "\(.name) \(.rect.width // .current_mode.width) \(.rect.height // .current_mode.height)"' 2>/dev/null)
+    if [ -n "$OUTPUTS" ]; then
+        while read -r name w h; do
+            [ -n "$name" ] || continue
+            if [ "$w" -lt "$h" ]; then
+                file="$MODE_DIR/portrait.jpg"
+            else
+                file="$MODE_DIR/landscape.jpg"
+            fi
+            set -- "$@" -o "$name" -i "$file" -m fill
+        done <<EOF
+$OUTPUTS
+EOF
+    fi
+fi
+
+if [ "$#" -ge 4 ]; then
+    pkill -x swaybg 2>/dev/null
+    sleep 0.1
+    swaybg "$@" >/dev/null 2>&1 &
+    exit 0
+fi
+
+# Possible wallpaper locations in order of preference
+CANDIDATES=""
+[ -s "$STATE" ] && CANDIDATES="$CANDIDATES $(cat "$STATE")"
+[ -f "$MODE_WALLPAPER" ] && CANDIDATES="$CANDIDATES $MODE_WALLPAPER"
+[ -f "$WALL_DIR/wallpaper-$HOST.jpg" ] && CANDIDATES="$CANDIDATES $WALL_DIR/wallpaper-$HOST.jpg"
+[ -f "$WALL_DIR/wallpaper.jpg" ] && CANDIDATES="$CANDIDATES $WALL_DIR/wallpaper.jpg"
+[ -f "$HOME/Pictures/Wallpapers/26342.jpg" ] && CANDIDATES="$CANDIDATES $HOME/Pictures/Wallpapers/26342.jpg"
+[ -f "/usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg" ] && CANDIDATES="$CANDIDATES /usr/share/wallpapers/cachyos-wallpapers/CachyOS_Moon.jpg"
+[ -f "/usr/share/endeavouros/backgrounds/endeavouros-wallpaper.png" ] && CANDIDATES="$CANDIDATES /usr/share/endeavouros/backgrounds/endeavouros-wallpaper.png"
+
+WALLPAPER=""
+for w in $CANDIDATES; do
+    [ -f "$w" ] && WALLPAPER="$w" && break
+done
+
+[ -z "$WALLPAPER" ] && exit 0
+
+pkill -x swaybg 2>/dev/null
+sleep 0.1
+swaybg -i "$WALLPAPER" -m fill >/dev/null 2>&1 &
+exit 0

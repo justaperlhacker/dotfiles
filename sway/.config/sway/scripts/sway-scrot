@@ -1,0 +1,163 @@
+#!/usr/bin/env bash
+# sway-scrot — screenshot helper for Sway using grim / slurp / swaymsg / wl-copy.
+#
+# Usage:
+#   sway-scrot [-d|-m|-w|-s|-o] [--clipboard|-c] [--copy|-C] [--delay N]
+#
+# Targets:
+#   -d, --desk, --desktop     all outputs (entire desktop)
+#   -m, --monitor             focused monitor
+#   -o, --choose-monitor      pick a monitor with slurp
+#   -w, --window              focused window
+#   -s, --select              select a region
+#
+# Action:
+#   default                   save PNG to shot_dir from sway-scrot.conf
+#   -c, --clipboard           copy to clipboard only (no file)
+#   -C, --copy                save to file and copy to clipboard
+#
+# Legacy i3-scrot style aliases -dc/-mc/-wc/-sc copy to clipboard only.
+#
+# Configuration: ~/.config/sway/scripts/sway-scrot.conf
+#   shot_dir=$HOME/Pictures/Screenshots
+
+set -uo pipefail
+
+_conf="${XDG_CONFIG_HOME:-$HOME/.config}/sway/scripts/sway-scrot.conf"
+SHOT_DIR="$HOME/Pictures/Screenshots"
+# shellcheck disable=SC1090
+[ -r "$_conf" ] && . "$_conf"
+# Accept the old i3-scrot.conf key name too.
+SHOT_DIR="${shot_dir:-$SHOT_DIR}"
+SHOT_DIR="${SHOT_DIR/#\~/$HOME}"
+# Allow an environment override (useful for tests / one-off directories).
+[ -n "${SWAY_SCROT_DIR:-}" ] && SHOT_DIR="$SWAY_SCROT_DIR"
+
+MODE=""
+ACTION="save"
+DELAY=0
+
+usage() {
+    sed -n '2,20p' "$0" | sed 's/^# \{0,1\}//'
+}
+
+fail() {
+    command -v notify-send >/dev/null 2>&1 && notify-send -t 3000 "Screenshot failed" "$*"
+    echo "sway-scrot: $*" >&2
+    exit 1
+}
+
+parse_legacy() {
+    case "$1" in
+        -dc|--desk-to-clipboard)       MODE=desk;    ACTION=clipboard ;;
+        -mc|--monitor-to-clipboard)    MODE=monitor; ACTION=clipboard ;;
+        -wc|--window-to-clipboard)     MODE=window;  ACTION=clipboard ;;
+        -sc|--select-to-clipboard)     MODE=select;  ACTION=clipboard ;;
+        -d|--desk|--desktop|--screen)  MODE=desk ;;
+        -m|--monitor)                  MODE=monitor ;;
+        -o|--choose-monitor|--output)  MODE=choose-monitor ;;
+        -w|--window|--active)          MODE=window ;;
+        -s|--select|--area)            MODE=select ;;
+        -h|--help)                     usage; exit 0 ;;
+        *) return 1 ;;
+    esac
+}
+
+while [ "$#" -gt 0 ]; do
+    case "$1" in
+        -c|--clipboard|--clipboard-only)
+            ACTION=clipboard
+            ;;
+        -C|--copy|--both)
+            ACTION=save-copy
+            ;;
+        -t|--delay)
+            [ "$#" -ge 2 ] || fail "--delay requires a number of seconds"
+            DELAY="$2"
+            shift
+            ;;
+        --delay=*)
+            DELAY="${1#*=}"
+            ;;
+        *)
+            if ! parse_legacy "$1"; then
+                fail "unknown option: $1 (use --help)"
+            fi
+            ;;
+    esac
+    shift
+done
+
+MODE="${MODE:-desk}"
+case "$DELAY" in
+    ''|*[!0-9]*) fail "invalid delay: $DELAY" ;;
+esac
+[ "$DELAY" -gt 0 ] && sleep "$DELAY"
+
+have() { command -v "$1" >/dev/null 2>&1; }
+have grim  || fail "grim is not installed"
+have swaymsg || fail "swaymsg is not installed"
+
+# Build a grim geometry/output selection.
+GRIM_ARGS=()
+case "$MODE" in
+    desk)
+        # grim with no selection captures all outputs combined.
+        ;;
+    monitor)
+        out=$(swaymsg -t get_outputs -r | jq -r '.[] | select(.focused) | .name' | head -n1)
+        [ -n "$out" ] || fail "could not determine focused monitor"
+        GRIM_ARGS=(-o "$out")
+        ;;
+    choose-monitor)
+        have slurp || fail "slurp is not installed"
+        have jq    || fail "jq is not installed"
+        out=$(slurp -o -f '%o' 2>/dev/null) || exit 0
+        [ -n "$out" ] || exit 0
+        GRIM_ARGS=(-o "$out")
+        ;;
+    window)
+        geom=$(swaymsg -t get_tree | jq -r '
+            recurse(.nodes[]?, .floating_nodes[]?)
+            | select(.focused == true and .rect != null)
+            | .rect | "\(.x),\(.y) \(.width)x\(.height)"' | head -n1)
+        [ -n "$geom" ] || fail "could not determine focused window geometry"
+        GRIM_ARGS=(-g "$geom")
+        ;;
+    select)
+        have slurp || fail "slurp is not installed"
+        geom=$(slurp -d 2>/dev/null) || exit 0
+        [ -n "$geom" ] || exit 0
+        GRIM_ARGS=(-g "$geom")
+        ;;
+    *)
+        fail "unknown mode: $MODE"
+        ;;
+esac
+
+case "$ACTION" in
+    clipboard)
+        tmp=$(mktemp "${TMPDIR:-/tmp}/sway-scrot.XXXXXX.png") || fail "mktemp failed"
+        trap 'rm -f "$tmp"' EXIT
+        grim "${GRIM_ARGS[@]}" "$tmp" || fail "grim failed"
+        wl-copy --type image/png < "$tmp" || fail "wl-copy failed"
+        notify-send -t 3000 "Screenshot copied to clipboard"
+        ;;
+    save|save-copy)
+        mkdir -p "$SHOT_DIR" || fail "cannot create $SHOT_DIR"
+        file="$SHOT_DIR/Screenshot-$(date '+%Y-%m-%d-%H-%M-%S').png"
+        n=1
+        while [ -e "$file" ]; do
+            file="$SHOT_DIR/Screenshot-$(date '+%Y-%m-%d-%H-%M-%S')-$n.png"
+            n=$((n + 1))
+        done
+        grim "${GRIM_ARGS[@]}" "$file" || fail "grim failed"
+        if [ "$ACTION" = "save-copy" ]; then
+            wl-copy --type image/png < "$file" || fail "wl-copy failed"
+            notify-send -t 3000 "screenshot has been saved in $SHOT_DIR and copied to clipboard" "$(basename "$file")"
+        else
+            notify-send -t 3000 "screenshot has been saved in $SHOT_DIR" "$(basename "$file")"
+        fi
+        printf '%s\n' "$file"
+        ;;
+esac

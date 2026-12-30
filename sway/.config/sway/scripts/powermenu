@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+
+# powermenu - a very simple rofi powermenu for Sway
+
+ROFI_THEME="${HOME}/.config/sway/rofi/powermenu.rasi"
+LOCK_SCRIPT="${HOME}/.config/sway/scripts/lock.sh"
+
+cancel="  Cancel"
+lock="  Lock"
+logout="  Logout"
+reboot="  Reboot"
+shutdown="  Shutdown"
+suspend="  Suspend"
+hibernate="  Hibernate"
+
+options="$cancel\n$lock\n$logout\n$reboot\n$shutdown\n$suspend\n$hibernate"
+
+chosen="$(echo -e "$options" | ~/.config/sway/scripts/rofi -dmenu -i -p "Power Menu" \
+    -theme "$ROFI_THEME")"
+
+case "$chosen" in
+    "$lock")
+        "$LOCK_SCRIPT"
+        ;;
+    "$cancel"|"")
+        exit 0
+        ;;
+    "$logout")
+        swaymsg exit
+        ;;
+    "$reboot")
+        systemctl reboot
+        ;;
+    "$shutdown")
+        systemctl poweroff
+        ;;
+    "$suspend")
+        systemctl suspend
+        ;;
+    "$hibernate")
+        systemctl hibernate
+        ;;
+esac

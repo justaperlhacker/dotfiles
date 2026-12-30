@@ -1,0 +1,99 @@
+Sway Keybindings
+===============
+
+$mod = Super/Windows key
+
+HELP
+  $mod+Shift+?          keybinding helper (rofi)
+
+TERMINAL & APPS
+  $mod+Return           terminal (kitty)
+  $mod+Shift+Return     terminal (konsole)
+  Ctrl+$alt+t           terminal (kitty, alt)
+  $mod+space            application launcher (rofi)
+  $mod+d                application launcher (rofi drun)
+  $mod+c                clipboard history (cliphist + rofi)
+  $mod+Tab              window switcher (rofi)
+  Ctrl+space            run prompt (rofi)
+  $alt+space            application launcher (rofi)
+  $mod+F1               dolphin (file manager)
+  $mod+Shift+F1         dolphin as root (pkexec)
+  $mod+F2               brave
+  $mod+Shift+F2         brave (incognito)
+  $mod+F3               Gmail
+  $mod+F9               toggle opencode (tmux session)
+  $mod+Shift+F9         toggle pi (tmux session)
+  $mod+F10              toggle kilo (tmux session)
+  $mod+F11              monitor (tmux session)
+  $mod+F12              toggle kitty dropdown (scratchpad)
+  $mod+grave            toggle work (tmux session)
+
+WINDOW MANAGEMENT
+  $mod+h/j/k/l          focus left/down/up/right (within monitor)
+  $mod+arrowkeys        focus left/down/up/right (within monitor)
+  $mod+Ctrl+h/j/k/l     focus left/down/up/right (other monitor)
+  $mod+Ctrl+arrowkeys   focus left/down/up/right (other monitor)
+  $mod+Shift+h/j/k/l    move window left/down/up/right
+  $mod+Shift+arrowkeys  move window left/down/up/right
+  $mod+Ctrl+Shift+h/j/k/l move window to other monitor
+  $mod+Ctrl+Shift+arrowkeys move window to other monitor
+  $mod+q                kill focused window (graceful close)
+  $mod+f                fullscreen toggle
+  $mod+Shift+f          global fullscreen toggle
+  $mod+t                floating toggle (tiling ↔ floating)
+  $mod+bar              split horizontal
+  $mod+underscore       split vertical
+  $mod+s                toggle split orientation (splith|splitv)
+  $mod+Shift+s          sticky toggle
+  $mod+x                layout toggle (splith/tabbed)
+  $mod+Shift+x          toggle layout on all workspaces (tabbed/splith)
+  $mod+r                enter resize mode
+  $mod+BackSpace        show scratchpad
+  $mod+Shift+BackSpace  move to scratchpad
+  $mod+a                parent/child focus toggle
+
+SYSTEM
+  $mod+0                system menu (lock/exit/suspend/reboot/shutdown)
+  $mod+9                lock screen (swaylock)
+  $mod+Shift+p          power profiles menu
+  $mod+Shift+c          reload sway config
+  $mod+Shift+r          restart sway
+
+WORKSPACES (per-monitor, niri-style via sway-multimonitor)
+  Each monitor has its own 1-8 workspace set, prefixed with a letter:
+  primary = A, then B, C, ... (A:1-A:8, B:1-B:8, C:1-C:8). The letter identifies
+  the monitor; the number matches the key.
+  $mod+1-8              switch to workspace N on focused monitor
+  $mod+Shift+1-8        move focused window to workspace N and switch
+  $mod+Ctrl+Shift+1-8   move focused window to same number on next monitor
+  $mod+Page_Down         next workspace on focused monitor
+  $mod+Page_Up           previous workspace on focused monitor
+  $mod+Shift+Page_Down   move window to next workspace and switch
+  $mod+Shift+Page_Up     move window to previous workspace and switch
+  $mod+Shift+b          move focused window to next monitor (same number)
+
+APPEARANCE
+  $mod+y                border cycle (normal → pixel → toggle)
+  $mod+Shift+g          adjust gaps
+  $mod+Shift+w          rofi wallpaper picker (dark/light)
+
+MULTIMEDIA
+  XF86AudioRaiseVolume  volume up (+5%)
+  XF86AudioLowerVolume  volume down (-5%)
+  XF86AudioMute         mute toggle
+  XF86AudioMicMute      mic mute toggle
+  XF86AudioPrev         previous track
+  XF86AudioPlay         play/pause
+  XF86AudioNext         next track
+  $mod+Ctrl+m           audio mixer (pavucontrol)
+  $mod+p                cycle audio output (speakers/headset)
+
+BRIGHTNESS
+  XF86MonBrightnessUp   brightness up
+  XF86MonBrightnessDown brightness down
+
+SCREENSHOTS
+  Print                 full desktop screenshot (all outputs)
+  $mod+Print            focused window screenshot
+  $mod+Shift+Print      selection screenshot
+  (saved under ~/Pictures/Screenshots; see scripts/sway-scrot --help)

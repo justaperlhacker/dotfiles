@@ -363,6 +363,11 @@ window-rule {
     match app-id=r#"^discord$"#
     open-maximized true
 }
+// Grayjay — open maximized.
+window-rule {
+    match app-id=r#"^com\.futo\.grayjay\.desktop$"#
+    open-maximized true
+}
 window-rule {
     // Whatsie is a Qt app; accept every app-id variant it has used.
     match app-id=r#"(?i)whatsie"#

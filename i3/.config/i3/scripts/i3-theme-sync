@@ -54,8 +54,8 @@ sub load_theme_config {
         $config{ uc $key } = $value;
     }
 
-    $DARK_THEME  = $ENV{I3_DARK_THEME}  // $config{DARK}  // 'github-dark';
-    $LIGHT_THEME = $ENV{I3_LIGHT_THEME} // $config{LIGHT} // 'github-light';
+    $DARK_THEME  = $ENV{I3_DARK_THEME}  // $config{DARK}  // 'gruvbox';
+    $LIGHT_THEME = $ENV{I3_LIGHT_THEME} // $config{LIGHT} // 'gruvbox-light';
     return $changed;
 }
 
@@ -403,7 +403,7 @@ sub kitty_theme_name {
 sub set_terminal_theme {
     my ($theme) = @_;
 
-    my $kitty_source = "$HOME/.config/kitty/$theme.conf";
+    my $kitty_source = "$I3_DIR/themes/$theme/kitty.conf";
     make_path($KITTY_SESSION_DIR);
     if ( -r $kitty_source ) {
         my $name = kitty_theme_name( $kitty_source, $theme );
@@ -454,10 +454,10 @@ sub set_terminal_theme {
         logmsg("missing kitty palette $kitty_source");
     }
 
-    my $ghostty_theme = "$HOME/.config/ghostty/themes/$theme";
+    my $ghostty_theme = "$I3_DIR/themes/$theme/ghostty.conf";
     if ( -f $ghostty_theme ) {
         if ( open my $fh, '>', $GHOSTTY_SESSION ) {
-            print $fh "theme = $theme\n";
+            print $fh "theme = $ghostty_theme\n";
             close $fh;
         }
         else {

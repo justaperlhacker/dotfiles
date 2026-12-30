@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# sway-window-switch - window switcher for sway (rofi dmenu)
+
+windows=$(swaymsg -t get_tree | jq -r '
+  ..
+  | select(.type? == "con" and .window? and .name? and .name != "__i3_scratch")
+  | "\(.id)  \(.name)"
+')
+
+selected=$(echo "$windows" | ~/.config/sway/scripts/rofi -dmenu -i -l 20 -p "Window:") || exit 1
+[ -z "$selected" ] && exit 0
+con_id=$(echo "$selected" | awk '{print $1}')
+swaymsg "[con_id=\"$con_id\"] focus"

@@ -1,0 +1,19 @@
+#!/usr/bin/env perl
+use v5.36;
+use FindBin qw($Bin);
+use lib "$Bin";
+use SwayConnect qw(i3_connect find_focused);
+
+my $sway = i3_connect();
+$sway->connect->recv or die "Failed to connect to sway";
+my $tree = $sway->get_tree->recv;
+
+my $focused = find_focused($tree);
+exit 0 unless $focused;
+
+if ( ( $focused->{nodes} // [] )->@* ) {
+    $sway->command('focus child')->recv;
+}
+else {
+    $sway->command('focus parent')->recv;
+}

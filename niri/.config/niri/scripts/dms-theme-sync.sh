@@ -355,6 +355,11 @@ ensure_heroic_theme() {
     heroic_checked=1
 }
 
+# Poll DMS's light/dark mode and the generated theme files.  Mode changes are
+# infrequent (schedule/wallpaper/manual), so a long interval is plenty and
+# avoids spawning dms/gsettings/sha256sum several times a second.
+poll_interval=${DMS_THEME_SYNC_INTERVAL:-10}
+
 while :; do
     mode=$(dms ipc call theme getMode 2>/dev/null) || mode=
 
@@ -382,5 +387,5 @@ while :; do
     reload_ghostty
     ensure_terminal_session
 
-    sleep 2
+    sleep "$poll_interval"
 done

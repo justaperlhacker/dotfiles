@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/johnm/.config/dms/themes/catppuccin/theme.json",
+  "customThemeFile": "/home/johnm/.config/dms/themes/oxeo/theme.json",
   "registryThemeVariants": {
     "rosePine": "rosePine",
     "catppuccin": {
@@ -61,7 +61,9 @@
         "flavor": "cyberdream-light",
         "accent": "green"
       }
-    }
+    },
+    "oxocarbon": "blue",
+    "peaceAndQuiet": "mint"
   },
   "matugenScheme": "scheme-tonal-spot",
   "showWeekNumber": true,

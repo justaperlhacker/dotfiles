@@ -1,0 +1,222 @@
+#!/bin/sh
+# Sway session autostart.
+#
+# Ordering-sensitive startup: session environment, PAM/KWallet unlock, portal,
+# monitor layout, generated theme files, Waybar/mako/tray applets, polkit,
+# idle/lock, XEmbed->SNI tray bridge and the host-specific fragment.
+#
+# Safe to re-run: already-running processes are skipped. Startup log:
+# ~/.local/state/sway/autostart.log
+
+self=$0
+[ -L "$self" ] && self=$(readlink -f "$self")
+
+uid=$(id -u)
+runtime=${XDG_RUNTIME_DIR:-/tmp}
+logdir=${XDG_STATE_HOME:-$HOME/.local/state}/sway
+logfile=$logdir/autostart.log
+mkdir -p "$logdir" 2>/dev/null
+
+log() {
+    _log_line="$(date '+%F %T') ${0##*/}: $*"
+    printf '%s\n' "$_log_line" >&2
+    printf '%s\n' "$_log_line" >> "$logfile" 2>/dev/null
+}
+have()       { command -v "$1" >/dev/null 2>&1; }
+is_running() { pgrep -u "$uid" -x "$1" >/dev/null 2>&1; }
+is_pending() { pgrep -u "$uid" -f "$1" >/dev/null 2>&1; }
+
+# Start CMD in the background with the lock fd closed.
+start_bg() { "$@" 9>&- >/dev/null 2>&1 & }
+
+start_once() {
+    _start_name=$1
+    shift
+    if is_running "$_start_name"; then
+        log "$_start_name already running; skipping"
+        return 0
+    fi
+    start_bg "$@"
+}
+
+wait_for_bus() {
+    _wait_name=$1
+    _wait_tries=${2:-50}
+    _wait_interval=${3:-0.2}
+    _wait_i=0
+
+    if ! have busctl; then
+        log "busctl not found; cannot wait for $_wait_name"
+        return 1
+    fi
+
+    while [ "$_wait_i" -lt "$_wait_tries" ]; do
+        if busctl --user --no-pager status "$_wait_name" >/dev/null 2>&1; then
+            return 0
+        fi
+        _wait_i=$((_wait_i + 1))
+        sleep "$_wait_interval"
+    done
+    log "timed out waiting for bus name $_wait_name"
+    return 1
+}
+
+# --- one instance at a time ------------------------------------------------
+if have flock; then
+    exec 9>"$runtime/sway-autostart.$uid.lock"
+    flock -n 9 || {
+        log "another instance is running; exiting"
+        exit 0
+    }
+fi
+
+log "starting"
+
+# Sway shows a "Proprietary GPU drivers are not supported" swaynag whenever
+# the proprietary nvidia module is loaded, even on this hybrid machine where
+# the displays are driven by amdgpu (the RTX 3060 is CUDA-only). Dismiss the
+# warning bar; rendering is on the AMD GPU.
+pkill -x swaynag 2>/dev/null || true
+
+# --- session environment ---------------------------------------------------
+if have dbus-update-activation-environment; then
+    dbus-update-activation-environment --systemd --all ||
+        log "dbus-update-activation-environment failed"
+fi
+
+# --- KWallet: unlock via the password stashed by SDDM's pam_kwallet5.so ----
+pam_socket=${PAM_KWALLET5_LOGIN:-}
+if [ -n "$pam_socket" ] && [ -S "$pam_socket" ] &&
+    [ -x /usr/lib/pam_kwallet_init ]; then
+    if /usr/lib/pam_kwallet_init; then
+        log "handed session environment to PAM ksecretd"
+    else
+        log "pam_kwallet_init failed"
+    fi
+else
+    log "PAM_KWALLET5_LOGIN socket unavailable; skipping wallet unlock"
+fi
+
+if wait_for_bus org.freedesktop.impl.portal.desktop.kwallet 25; then
+    if have busctl; then
+        busctl --user --no-pager call org.kde.kwalletd6 \
+            /modules/kwalletd6 org.kde.KWallet isOpen s kdewallet \
+            >/dev/null 2>&1 || true
+    fi
+else
+    log "PAM ksecretd did not claim the wallet bus name"
+fi
+
+# --- XDG Desktop Portal ----------------------------------------------------
+if have systemctl; then
+    systemctl --user start xdg-desktop-portal.service >/dev/null 2>&1 ||
+        log "could not start xdg-desktop-portal.service; relying on D-Bus activation"
+fi
+
+# --- monitor layout + wallpaper -------------------------------------------
+if [ -x "$HOME/.config/sway/monitors/select-monitor.sh" ]; then
+    "$HOME/.config/sway/monitors/select-monitor.sh" ||
+        log "select-monitor.sh failed"
+fi
+
+# --- generate theme files before waybar/mako start -------------------------
+if [ -x "$HOME/.config/sway/scripts/sway-theme-apply" ]; then
+    "$HOME/.config/sway/scripts/sway-theme-apply" ||
+        log "sway-theme-apply failed"
+fi
+
+# --- desktop stack ---------------------------------------------------------
+start_once waybar waybar -c "$HOME/.config/sway/waybar/config" -s "$HOME/.config/sway/waybar/style.css"
+start_once mako mako -c "$HOME/.config/sway/mako/config"
+start_once swayosd-server swayosd-server
+start_once gammastep gammastep -c "$HOME/.config/gammastep/config.ini"
+
+# Kitty dropdown tray indicator (SNI, hosted by Waybar's tray).
+if [ -x "$HOME/.config/sway/scripts/sway-kitty-dropdown-tray" ] &&
+    ! is_pending "sway-kitty-dropdown-tray"; then
+    start_bg "$HOME/.config/sway/scripts/exec-after-sni" \
+        "$HOME/.config/sway/scripts/sway-kitty-dropdown-tray"
+fi
+
+start_once nm-applet nm-applet --indicator
+start_once blueman-applet blueman-applet
+
+if ! is_pending "/usr/lib/polkit-kde-authentication-agent-1"; then
+    start_bg /usr/lib/polkit-kde-authentication-agent-1
+fi
+
+if have udiskie; then
+    start_bg udiskie -a -n -t
+fi
+
+if have cachy-update; then
+    start_bg env TERMINAL=kitty cachy-update --tray
+fi
+
+# Clipboard history (cliphist) for the $mod+c rofi picker.
+if have cliphist && have wl-paste && ! is_pending "wl-paste.*cliphist store"; then
+    start_bg wl-paste --type text --watch cliphist store
+    start_bg wl-paste --type image --watch cliphist store
+fi
+
+if [ -x "$HOME/.local/bin/onedrivegui-launch" ]; then
+    start_bg "$HOME/.local/bin/onedrivegui-launch"
+fi
+
+# Idle, lock and DPMS (replaces xss-lock/xautolock/xset on X11)
+LOCK="$HOME/.config/sway/scripts/lock.sh"
+start_once swayidle swayidle -w \
+    timeout 480 "$LOCK" \
+    timeout 600 'swaymsg "output * power off"' \
+    resume 'swaymsg "output * power on"' \
+    before-sleep "$LOCK"
+
+# Theme/light-dark sync daemon (locks itself; applies current mode then polls)
+if ! is_pending "sway-theme-sync"; then
+    start_bg "$HOME/.config/sway/scripts/sway-theme-sync"
+fi
+
+# Per-monitor workspace daemon ($mod+1..8, $mod+Shift+1..8,
+# $mod+Ctrl+Shift+1..8, $mod+Shift+b via Sway binding events). The daemon
+# holds its own flock in XDG_RUNTIME_DIR, so a second launch exits silently
+# and we can start it unconditionally (no pgrep race with stale processes).
+if [ -x "$HOME/.config/sway/scripts/sway-multimonitor.pl" ]; then
+    ( "$HOME/.config/sway/scripts/sway-multimonitor.pl" \
+        >> "$logdir/multimonitor.log" 2>&1 9>&- & )
+    log "started sway-multimonitor.pl"
+fi
+
+# --- KDE services shared with niri ----------------------------------------
+if have kdeconnectd && ! is_running kdeconnectd; then
+    if have systemctl &&
+        systemctl --user start app-org.kde.kdeconnect.daemon@autostart.service \
+            >/dev/null 2>&1; then
+        log "started KDE Connect via XDG autostart unit"
+    else
+        log "starting kdeconnectd directly"
+        start_bg kdeconnectd
+    fi
+fi
+
+# XEmbed -> SNI tray bridge for legacy X11 tray icons (Wine etc.).
+if have xembedsniproxy && ! is_running xembedsniproxy; then
+    i=0
+    while [ "$i" -lt 25 ] && ! xset q >/dev/null 2>&1; do
+        i=$((i + 1))
+        sleep 0.2
+    done
+    if xset q >/dev/null 2>&1; then
+        start_bg xembedsniproxy
+        log "started xembedsniproxy"
+    else
+        log "Xwayland unavailable; skipped xembedsniproxy"
+    fi
+fi
+
+# --- host-specific autostart ----------------------------------------------
+if [ -x "$HOME/.config/sway/scripts/autostart-host.sh" ]; then
+    "$HOME/.config/sway/scripts/autostart-host.sh" ||
+        log "autostart-host.sh failed"
+fi
+
+log "startup complete"

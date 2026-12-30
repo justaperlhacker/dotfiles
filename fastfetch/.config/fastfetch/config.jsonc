@@ -24,7 +24,7 @@
     // (it looks for ~/.local/share/konsole/<profile> but Konsole writes
     // <profile>.profile) and it stops at tmux instead of following the tmux
     // client's terminal.  The helper does both and also reads kitty,
-    // terminator, ghostty, foot and wezterm configs.
+    // terminator, ghostty, foot, wezterm and VS Code User settings.
     {
       "type": "command",
       "key": "Terminal Font",
@@ -32,9 +32,10 @@
     },
     // Terminal-aware theme name: Terminator reports its active profile,
     // kitty reports its auto/session palette, Konsole reports its profile's
-    // colour scheme.  Under tmux it follows the terminal attached to the tmux
-    // client, so a tmux server started in one terminal does not claim its
-    // theme in panes attached from another.
+    // colour scheme, VS Code reports its active colour theme.  Under tmux it
+    // follows the terminal attached to the tmux client, so a tmux server
+    // started in one terminal does not claim its theme in panes attached from
+    // another.
     // Fall back to a literal so a missing helper can never break fastfetch.
     {
       "type": "command",

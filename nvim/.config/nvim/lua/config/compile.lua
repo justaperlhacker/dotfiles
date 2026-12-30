@@ -1,8 +1,12 @@
 local M = {}
 
+local swift = require("config.swift")
+
 local c_exts = { c = true }
 local cpp_exts = { cpp = true, cc = true, cxx = true, ["c++"] = true }
 local zig_exts = { zig = true }
+local c3_exts = { c3 = true }
+local swift_exts = { swift = true }
 local raku_exts = { raku = true, rakumod = true, rakutest = true, p6 = true, pm6 = true }
 
 local term
@@ -56,6 +60,10 @@ local function lang()
     return "cpp"
   elseif zig_exts[ext] then
     return "zig"
+  elseif c3_exts[ext] then
+    return "c3"
+  elseif swift_exts[ext] then
+    return "swift"
   end
   return nil
 end
@@ -63,14 +71,31 @@ end
 local function root()
   return vim.fs.root(0, {
     "Makefile.PL",
+    "Build.PL",
+    "cpanfile",
+    "dist.ini",
     "Makefile",
     "CMakeLists.txt",
     "meson.build",
     "build.zig",
     "build.sh",
+    "Package.swift",
+    "project.json",
     "META6.json",
     ".git",
   }) or vim.fn.getcwd()
+end
+
+local function c3_project()
+  return vim.fn.filereadable(root() .. "/project.json") == 1
+end
+
+local function perl_project(r)
+  r = r or root()
+  return vim.fn.filereadable(r .. "/Makefile.PL") == 1
+    or vim.fn.filereadable(r .. "/Build.PL") == 1
+    or vim.fn.filereadable(r .. "/cpanfile") == 1
+    or vim.fn.filereadable(r .. "/dist.ini") == 1
 end
 
 local function in_dir(dir, cmd)
@@ -163,16 +188,96 @@ local function zig_cmd(with_debug)
   return ("zig build-exe -fno-emit-bin %s"):format(src), out
 end
 
+local function c3_cmd(with_debug)
+  local opt = with_debug and "-O0" or "-O2"
+  if c3_project() then
+    return in_dir(root(), ("c3c %s build"):format(opt))
+  end
+  local src = vim.fn.shellescape(file())
+  local out = vim.fn.fnamemodify(file(), ":r") .. (with_debug and "_debug" or "")
+  return ("c3c %s compile %s -o %s"):format(opt, src, vim.fn.shellescape(out))
+end
+
+-- Swift: single-file builds mirror the C/Zig convention (binary next to the
+-- source, `_debug` suffix for <leader>cd). The Swift DAP config launches the
+-- `_debug` binary, so keep that suffix in sync with plugins/dap.lua.
+local function swift_cmd(with_debug)
+  local src = vim.fn.shellescape(file())
+  local out = vim.fn.fnamemodify(file(), ":r") .. (with_debug and "_debug" or "")
+  local flags = with_debug and "-g -Onone" or "-O"
+  return ("%s %s -o %s %s"):format(
+    vim.fn.shellescape(swift.tool("swiftc")),
+    flags,
+    vim.fn.shellescape(out),
+    src
+  ), out
+end
+
 local function perl_cmd(check)
-  local flags = "-Ilib"
   local r = root()
+  local flags = "-Ilib"
   if vim.fn.isdirectory(r .. "/t/lib") == 1 then
     flags = flags .. " -It/lib"
+  end
+  if vim.fn.isdirectory(r .. "/local/lib/perl5") == 1 then
+    flags = flags .. " -Ilocal/lib/perl5"
   end
   if check then
     flags = "-c " .. flags
   end
   return ("perl %s %s"):format(flags, vim.fn.shellescape(file()))
+end
+
+local function perl_prove_opts(r, verbose)
+  local opts = verbose and "-lv" or "-l"
+  if vim.fn.isdirectory(r .. "/t/lib") == 1 then
+    opts = opts .. " -It/lib"
+  end
+  if vim.fn.isdirectory(r .. "/local/lib/perl5") == 1 then
+    opts = opts .. " -Ilocal/lib/perl5"
+  end
+  return opts
+end
+
+local function perl_tool(name)
+  if vim.fn.executable(name) == 1 then
+    return name
+  end
+  local home = vim.env.HOME or vim.fn.expand("~")
+  local perl_bin = vim.fn.fnamemodify(vim.fn.exepath("perl"), ":h")
+  local candidates = { name }
+  if name == "cpanm" then
+    candidates[#candidates + 1] = "cpanm_"
+  end
+  for _, candidate in ipairs(candidates) do
+    for _, dir in ipairs({ home .. "/perl5/perlbrew/bin", perl_bin }) do
+      local path = dir .. "/" .. candidate
+      if vim.fn.executable(path) == 1 then
+        return vim.fn.shellescape(path)
+      end
+    end
+  end
+  return nil
+end
+
+local function perl_build_cmd(r)
+  if vim.fn.filereadable(r .. "/dist.ini") == 1 then
+    local dzil = perl_tool("dzil")
+    if dzil then
+      return dzil .. " build"
+    end
+  end
+  if vim.fn.filereadable(r .. "/cpanfile") == 1 then
+    local cpanm = perl_tool("cpanm")
+    if cpanm then
+      return cpanm .. " --installdeps ."
+    end
+    local carton = perl_tool("carton")
+    if carton then
+      return carton .. " install"
+    end
+  end
+  return nil
 end
 
 -- rakubrew in MODE=env only exports its bin dirs in interactive shells, so
@@ -244,7 +349,7 @@ end
 local function compile()
   local l = lang()
   if l == "perl" then
-    run(perl_cmd(true))
+    run(in_dir(root(), perl_cmd(true)))
   elseif l == "raku" then
     local cmd = raku_cmd(true)
     if cmd then
@@ -254,6 +359,10 @@ local function compile()
     end
   elseif l == "zig" then
     run((zig_cmd(false)))
+  elseif l == "c3" then
+    run(c3_cmd(false))
+  elseif l == "swift" then
+    run((swift_cmd(false)))
   elseif l then
     run((cc_cmd(false)))
   else
@@ -264,9 +373,13 @@ end
 local function compile_debug()
   local l = lang()
   if l == "perl" or l == "raku" then
-    notify("Debug builds are only available for C/C++ and Zig")
+    notify("Debug builds are only available for C/C++, Zig, C3 and Swift")
   elseif l == "zig" then
     run((zig_cmd(true)))
+  elseif l == "c3" then
+    run(c3_cmd(true))
+  elseif l == "swift" then
+    run((swift_cmd(true)))
   elseif l then
     run((cc_cmd(true)))
   else
@@ -277,10 +390,11 @@ end
 local function run_current()
   local l = lang()
   if l == "perl" then
+    local r = root()
     if vim.fn.fnamemodify(file(), ":e") == "t" then
-      run(in_dir(root(), "prove -lv " .. vim.fn.shellescape(file())))
+      run(in_dir(r, "prove " .. perl_prove_opts(r, true) .. " " .. vim.fn.shellescape(file())))
     else
-      run(perl_cmd())
+      run(in_dir(r, perl_cmd()))
     end
   elseif l == "raku" then
     local cmd = raku_cmd(false)
@@ -291,6 +405,15 @@ local function run_current()
     end
   elseif l == "zig" then
     run("zig run " .. vim.fn.shellescape(file()))
+  elseif l == "c3" then
+    if c3_project() then
+      run(in_dir(root(), "c3c run"))
+    else
+      run("c3c -O2 compile-run " .. vim.fn.shellescape(file()))
+    end
+  elseif l == "swift" then
+    local cmd, out = swift_cmd(false)
+    run(cmd .. " && " .. vim.fn.shellescape(out))
   elseif l then
     local cmd, out = cc_cmd(false)
     run(cmd .. " && " .. vim.fn.shellescape(out))
@@ -304,16 +427,28 @@ local function build()
   local cmd
   if vim.fn.filereadable(r .. "/Makefile.PL") == 1 then
     cmd = "perl Makefile.PL && make"
+  elseif vim.fn.filereadable(r .. "/Build.PL") == 1 then
+    cmd = "perl Build.PL && ./Build"
   elseif vim.fn.filereadable(r .. "/build.sh") == 1 then
     cmd = "./build.sh"
   elseif vim.fn.filereadable(r .. "/build.zig") == 1 then
     cmd = "zig build"
+  elseif vim.fn.filereadable(r .. "/Package.swift") == 1 then
+    cmd = vim.fn.shellescape(swift.tool("swift")) .. " build"
+  elseif vim.fn.filereadable(r .. "/project.json") == 1 then
+    cmd = "c3c build"
   elseif vim.fn.filereadable(r .. "/Makefile") == 1 then
     cmd = "make"
   elseif vim.fn.filereadable(r .. "/CMakeLists.txt") == 1 then
     cmd = "cmake -S . -B build && cmake --build build"
   elseif vim.fn.filereadable(r .. "/meson.build") == 1 then
     cmd = "meson setup build && meson compile -C build"
+  elseif vim.fn.filereadable(r .. "/dist.ini") == 1 or vim.fn.filereadable(r .. "/cpanfile") == 1 then
+    cmd = perl_build_cmd(r)
+    if not cmd then
+      notify("Perl build tool not found: install Dist::Zilla, cpanminus or Carton")
+      return
+    end
   elseif vim.fn.filereadable(r .. "/META6.json") == 1 then
     local zef = zef_bin()
     if not zef then
@@ -338,6 +473,22 @@ local function test()
   end
   if l == "zig" then
     run("zig test " .. vim.fn.shellescape(file()))
+    return
+  end
+  if vim.fn.filereadable(r .. "/Package.swift") == 1 then
+    run(in_dir(r, vim.fn.shellescape(swift.tool("swift")) .. " test"))
+    return
+  end
+  if l == "swift" then
+    notify("No Swift package found (missing Package.swift)")
+    return
+  end
+  if l == "c3" or vim.fn.filereadable(r .. "/project.json") == 1 then
+    if c3_project() then
+      run(in_dir(r, "c3c test"))
+    else
+      run("c3c compile-test " .. vim.fn.shellescape(file()))
+    end
     return
   end
   if l == "raku" or vim.fn.filereadable(r .. "/META6.json") == 1 then
@@ -366,13 +517,20 @@ local function test()
     end
     return
   end
-  if l == "perl" or vim.fn.filereadable(r .. "/Makefile.PL") == 1 then
-    if file() and vim.fn.fnamemodify(file(), ":e") == "t" then
-      run(in_dir(r, "prove -lv " .. vim.fn.shellescape(file())))
+  if l == "perl" or perl_project(r) then
+    local ext = file() and vim.fn.fnamemodify(file(), ":e"):lower()
+    local dzil
+    if vim.fn.filereadable(r .. "/dist.ini") == 1 then
+      dzil = perl_tool("dzil")
+    end
+    if ext == "t" then
+      run(in_dir(r, "prove " .. perl_prove_opts(r, true) .. " " .. vim.fn.shellescape(file())))
+    elseif dzil then
+      run(in_dir(r, dzil .. " test"))
     elseif vim.fn.isdirectory(r .. "/t") == 1 then
-      run(in_dir(r, "prove -l t"))
+      run(in_dir(r, "prove " .. perl_prove_opts(r, false) .. " t"))
     else
-      run(in_dir(r, "prove -l"))
+      run(in_dir(r, "prove " .. perl_prove_opts(r, false)))
     end
     return
   end

@@ -92,6 +92,9 @@ fi
 # source rakubrew
 [[ -f "$HOME/.rakubrew/bin/rakubrew" ]] && eval "$($HOME/.rakubrew/bin/rakubrew init Bash)"
 
+# source swiftly (Swift toolchain manager)
+[[ -f "$HOME/.local/share/swiftly/env.sh" ]] && source "$HOME/.local/share/swiftly/env.sh"
+
 # add rakupp
 [[ -f "$HOME/.local/rakupp/bin/rakupp" ]] && export PATH="$HOME/.local/rakupp/bin:$PATH"
 

@@ -184,6 +184,18 @@ vim.lsp.config("perllsp", {
 })
 vim.lsp.enable("perllsp")
 
+-- Swift language server from the active Swiftly toolchain (sourcekit-lsp).
+-- Restricted to Swift: its lspconfig default also claims C/C++/ObjC, which
+-- should stay on their own tooling.
+vim.lsp.config("sourcekit", {
+  on_attach = on_attach,
+  capabilities = capabilities,
+  cmd = { require("config.swift").tool("sourcekit-lsp") },
+  filetypes = { "swift" },
+  root_markers = { "Package.swift", "compile_commands.json", ".git" },
+})
+vim.lsp.enable("sourcekit")
+
 -- Bython (.by files): the LSP proxy for brace-syntax filetype bython. Only
 -- enabled when the proxy script exists so dotfiles users without the project
 -- still get normal Python/Lua/etc support.

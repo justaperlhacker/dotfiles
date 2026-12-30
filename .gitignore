@@ -105,3 +105,10 @@ api_key.*
 # Atuin runtime state (history DB, encryption key, logs) — never commit
 atuin/.atuin/data/
 atuin/.atuin/logs/
+
+# Sway package: generated runtime files (shared themes/active lives under i3)
+/sway/.config/sway/waybar/theme.css
+/sway/.config/sway/rofi/theme-active.rasi
+/sway/.config/sway/mako/config
+/sway/.config/sway/swaylock/config
+/sway/.config/sway/.layout-state

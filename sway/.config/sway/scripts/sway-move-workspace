@@ -1,0 +1,27 @@
+#!/usr/bin/env perl
+use v5.36;
+use warnings;
+use FindBin qw($Bin);
+use lib "$Bin";
+use SwayConnect qw(i3_connect);
+
+my $direction = $ARGV[0] // 'next';
+die "Usage: $0 [next|prev]\n" unless $direction eq 'next' || $direction eq 'prev';
+
+my $sway = i3_connect();
+$sway->connect->recv or die "Failed to connect to sway";
+
+my $workspaces = $sway->get_workspaces->recv;
+my ($focused) = grep { $_->{focused} } @$workspaces;
+exit unless $focused;
+
+my $name = $focused->{name};
+my ( $prefix, $num ) = $name =~ /^(.+):(\d+)$/;
+exit unless defined $prefix && defined $num;
+
+my $next_num = $direction eq 'next' ? $num + 1 : $num - 1;
+$next_num = 1 if $next_num > 8;
+$next_num = 8 if $next_num < 1;
+
+my $target = "$prefix:$next_num";
+$sway->command("move container to workspace $target; workspace $target")->recv;

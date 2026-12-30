@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""StatusNotifierItem tray indicator for sway-kitty-dropdown."""
+
+from __future__ import annotations
+
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from PyQt6.QtCore import QTimer, Qt
+from PyQt6.QtGui import QAction, QColor, QFont, QIcon, QPainter, QPixmap
+from PyQt6.QtWidgets import QApplication, QMenu, QSystemTrayIcon
+
+SCRIPT = Path.home() / ".config/sway/scripts/sway-kitty-dropdown"
+STATE_DIR = Path(os.environ.get("XDG_STATE_HOME", str(Path.home() / ".local/state"))) / "sway"
+LOG_FILE = STATE_DIR / "kitty-dropdown-tray.log"
+
+
+def log(message: str) -> None:
+    try:
+        STATE_DIR.mkdir(parents=True, exist_ok=True)
+        with LOG_FILE.open("a", encoding="utf-8") as fh:
+            fh.write(f"{time.strftime('%Y-%m-%d %H:%M:%S')} {message}\n")
+    except OSError:
+        pass
+
+
+def current_state() -> str:
+    """Return visible / hidden / stopped from the Sway tree."""
+    try:
+        out = subprocess.run(
+            ["swaymsg", "-t", "get_tree"],
+            capture_output=True, text=True, timeout=2, check=False,
+        )
+        if out.returncode != 0:
+            return "stopped"
+        tree = json.loads(out.stdout)
+
+        def walk(node):
+            app_id = node.get("app_id") or ""
+            name = node.get("name") or ""
+            if app_id == "kitty-dropdown" or name == "kitty-dropdown":
+                return "visible" if node.get("visible") else "hidden"
+            for key in ("nodes", "floating_nodes"):
+                for child in node.get(key, []) or []:
+                    found = walk(child)
+                    if found:
+                        return found
+            return None
+
+        return walk(tree) or "stopped"
+    except Exception as exc:  # pragma: no cover - best effort
+        log(f"state check failed: {exc}")
+        return "stopped"
+
+
+def make_icon(state: str) -> QIcon:
+    pixmap = QPixmap(64, 64)
+    pixmap.fill(Qt.GlobalColor.transparent)
+    painter = QPainter(pixmap)
+    painter.setRenderHint(QPainter.RenderHint.Antialiasing, True)
+    painter.setPen(Qt.PenStyle.NoPen)
+    painter.setBrush(QColor("#1f2430"))
+    painter.drawRoundedRect(2, 2, 60, 60, 14, 14)
+    painter.setPen(QColor("#f3f4f6"))
+    font = QFont("monospace")
+    font.setPixelSize(28)
+    font.setBold(True)
+    painter.setFont(font)
+    painter.drawText(pixmap.rect(), Qt.AlignmentFlag.AlignCenter, ">_")
+    dot_color = {
+        "visible": "#22c55e",
+        "hidden": "#94a3b8",
+        "stopped": "#f59e0b",
+    }.get(state, "#f59e0b")
+    painter.setPen(QColor("#1f2430"))
+    painter.setBrush(QColor(dot_color))
+    painter.drawEllipse(43, 43, 17, 17)
+    painter.end()
+    return QIcon(pixmap)
+
+
+def main() -> int:
+    app = QApplication([sys.argv[0]])
+    app.setApplicationName("sway-kitty-dropdown-tray")
+    app.setQuitOnLastWindowClosed(False)
+
+    icons = {s: make_icon(s) for s in ("visible", "hidden", "stopped")}
+    tray = QSystemTrayIcon(icons["stopped"])
+    tray.setToolTip("Kitty dropdown: starting")
+
+    menu = QMenu()
+    toggle_action = QAction("Toggle dropdown", menu)
+    quit_action = QAction("Quit tray", menu)
+    menu.addAction(toggle_action)
+    menu.addSeparator()
+    menu.addAction(quit_action)
+    tray.setContextMenu(menu)
+
+    state_holder = {"state": None}
+    host_ready = QSystemTrayIcon.isSystemTrayAvailable()
+
+    def toggle() -> None:
+        try:
+            subprocess.Popen([str(SCRIPT), "--toggle"],
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        except OSError as exc:
+            log(f"toggle failed: {exc}")
+
+    def refresh() -> None:
+        nonlocal host_ready
+        state = current_state()
+        if state != state_holder["state"]:
+            state_holder["state"] = state
+            tray.setIcon(icons[state])
+            tray.setToolTip(f"Kitty dropdown: {state}")
+        now_ready = QSystemTrayIcon.isSystemTrayAvailable()
+        if now_ready and not host_ready:
+            # Avoid hide()/show(): on Qt 6 Wayland that can tear down the SNI
+            # item and exit the tray process. Calling show() again is enough
+            # for Qt to register once the StatusNotifierWatcher is up.
+            tray.show()
+            log("tray host available; registered")
+        host_ready = now_ready
+
+    def on_quit() -> None:
+        tray.hide()
+        app.quit()
+
+    def on_activated(reason: QSystemTrayIcon.ActivationReason) -> None:
+        if reason in (
+            QSystemTrayIcon.ActivationReason.Trigger,
+            QSystemTrayIcon.ActivationReason.MiddleClick,
+        ):
+            toggle()
+            QTimer.singleShot(250, refresh)
+
+    toggle_action.triggered.connect(lambda: (toggle(), QTimer.singleShot(250, refresh)))
+    quit_action.triggered.connect(on_quit)
+    tray.activated.connect(on_activated)
+
+    # Wait briefly for Waybar's StatusNotifierWatcher host before the first
+    # show(); at login the tray module can still be initialising.
+    deadline = time.monotonic() + 10.0
+    while time.monotonic() < deadline:
+        if QSystemTrayIcon.isSystemTrayAvailable():
+            break
+        app.processEvents()
+        time.sleep(0.1)
+
+    tray.show()
+    refresh()
+    log("tray service ready")
+
+    timer = QTimer(app)
+    timer.setInterval(1000)
+    timer.timeout.connect(refresh)
+    timer.start()
+
+    return app.exec()
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

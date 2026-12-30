@@ -65,6 +65,28 @@ return {
           execArgs = { "-Ilib", "-It/lib" },
         },
       }
+
+      ------------------------------------------------------------------
+      -- Swift Debugging via the active Swiftly toolchain's lldb-dap
+      -- Only Swift files use this adapter; other languages keep their own.
+      -- Build with <leader>cd first: it produces <file>_debug, the binary
+      -- launched below.
+      ------------------------------------------------------------------
+      dap.adapters.swift = {
+        type = "executable",
+        command = require("config.swift").tool("lldb-dap"),
+        args = {},
+      }
+      dap.configurations.swift = {
+        {
+          type = "swift",
+          name = "Debug current file (debug build)",
+          request = "launch",
+          program = "${fileDirname}/${fileBasenameNoExtension}_debug",
+          cwd = "${workspaceFolder}",
+          stopOnEntry = false,
+        },
+      }
     end,
   },
   {

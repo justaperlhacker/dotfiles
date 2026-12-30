@@ -2,9 +2,35 @@
 # Wait for the shell/bar tray host, then start the newest OneDriveGUI
 # AppImage. Version lookup lives here so desktop entries and i3 autostart do
 # not need editing when the AppImage is upgraded.
+#
+# The AppImage bundles libexpat 1.8.7 in its library path, which shadows the
+# host libexpat 2.11. Host libfontconfig (used by the bundled PySide6) needs
+# XML_GetCurrentLineNumber64 from the newer libexpat, so the AppImage aborts
+# with "undefined symbol: XML_GetCurrentLineNumber64". Run an extracted copy
+# with the bundled libexpat removed; cache it until the AppImage changes.
 appimage=$(ls -1 "$HOME"/.local/bin/OneDriveGUI-*.AppImage 2>/dev/null | sort -V | tail -n 1)
 if [ -z "$appimage" ]; then
     echo "onedrivegui-launch: no OneDriveGUI AppImage found in ~/.local/bin" >&2
     exit 1
 fi
-exec "$HOME/.config/niri/scripts/exec-after-sni" "$appimage"
+
+real_appimage=$(readlink -f "$appimage" 2>/dev/null || printf '%s' "$appimage")
+key=$(printf '%s:%s' "$real_appimage" "$(stat -c '%Y:%s' "$real_appimage" 2>/dev/null)")
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/onedrivegui-appimage"
+appdir="$cache/squashfs-root"
+keyfile="$cache/appimage.key"
+
+if [ ! -x "$appdir/AppRun" ] || [ "$(cat "$keyfile" 2>/dev/null)" != "$key" ]; then
+    rm -rf "$cache"
+    mkdir -p "$cache" || exit 1
+    ( cd "$cache" && "$appimage" --appimage-extract >/dev/null 2>&1 ) || {
+        echo "onedrivegui-launch: failed to extract $appimage" >&2
+        exit 1
+    }
+    # Drop the old bundled libexpat so the host libexpat is used.
+    rm -f "$appdir/lib/x86_64-linux-gnu/libexpat.so.1" \
+          "$appdir/lib/x86_64-linux-gnu/libexpat.so.1.8.7"
+    printf '%s\n' "$key" > "$keyfile"
+fi
+
+exec "$HOME/.config/niri/scripts/exec-after-sni" "$appdir/AppRun" "$@"

@@ -11,6 +11,17 @@
 [[ -d "$XDG_STATE_HOME/bash" ]] || mkdir -p "$XDG_STATE_HOME/bash"
 # mkdir -p "${XDG_STATE_HOME:-$HOME/.local/state}/bash"
 
+# Sway session: Qt/KDE platform theme so Qt apps (pavucontrol-qt, Dolphin,
+# etc.) find the icon theme and Breeze styling. Matches i3/.xprofile and the
+# Hyprland environment config. DESKTOP_SESSION is set by SDDM before sway
+# starts, so the variables are inherited by sway and every app it launches.
+if [ "${DESKTOP_SESSION:-}" = "sway" ]; then
+    export QT_QPA_PLATFORMTHEME=kde
+    export QT_STYLE_OVERRIDE=Breeze
+    export KDE_SESSION_VERSION=6
+    export KDE_FULL_SESSION=true
+fi
+
 # load bashrc
 [[ -f "$HOME/.config/bash/bashrc" ]] && source "$HOME/.config/bash/bashrc"
 

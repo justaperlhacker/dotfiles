@@ -19,6 +19,7 @@ terminal-theme-name:
     ghostty           -> font-family / font-size
     foot              -> foot.ini font=
     wezterm           -> wezterm.lua config.font / config.font_size
+    vscode            -> User/settings.json terminal.integrated font family/size
 
 Everything is best effort: external calls are bounded, missing or unparsable
 configs degrade to "Unknown", and nothing is allowed to hang or raise.
@@ -26,6 +27,7 @@ configs degrade to "Unknown", and nothing is allowed to hang or raise.
 
 import configparser
 import glob
+import json
 import os
 import re
 import shlex
@@ -38,6 +40,12 @@ KNOWN = {
     "terminator", "kitty", "ghostty", "wezterm-gui", "wezterm", "foot",
     "footclient", "alacritty", "konsole", "gnome-terminal-server", "tilix",
     "xfce4-terminal", "xterm", "urxvt", "st", "qterminal", "yakuake",
+    "vscode",
+}
+
+# Electron/Code process names that mean VS Code's integrated terminal.
+VSCODE_PROCESSES = {
+    "code", "code-insiders", "code-oss", "codium", "vscodium", "cursor",
 }
 
 
@@ -67,6 +75,10 @@ def parent_pid(pid):
     return 0
 
 
+def normalize_terminal(candidate):
+    return "vscode" if candidate in VSCODE_PROCESSES else candidate
+
+
 def terminal_of(pid):
     """Walk up the process tree and name the first known terminal we find."""
     seen = set()
@@ -76,6 +88,7 @@ def terminal_of(pid):
         seen.add(pid)
         comm, argv = proc_info(pid)
         for candidate in [comm] + [os.path.basename(arg) for arg in argv]:
+            candidate = normalize_terminal(candidate)
             if candidate in KNOWN:
                 return candidate
         pid = parent_pid(pid)
@@ -110,7 +123,9 @@ def terminal_from_env(env):
         return "alacritty"
     if env.get("GHOSTTY_RESOURCES_DIR"):
         return "ghostty"
-    program = env.get("TERM_PROGRAM", "").lower()
+    program = normalize_terminal(env.get("TERM_PROGRAM", "").lower())
+    if program in ("vscode", "visual studio code") or env.get("VSCODE_INJECTION"):
+        return "vscode"
     if program in KNOWN and program != "tmux":
         return program
     if "kitty" in env.get("TERM", ""):
@@ -236,6 +251,142 @@ def parse_pango_font(value):
     if match:
         return match.group(1), match.group(2)
     return value, ""
+
+
+# ---------------------------------------------------------------- VS Code
+
+def strip_jsonc(text):
+    """Remove // and /* */ comments plus trailing commas, keeping strings intact."""
+    out = []
+    i = 0
+    n = len(text)
+    in_string = False
+    escape = False
+    while i < n:
+        ch = text[i]
+        if in_string:
+            out.append(ch)
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+        elif ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+        elif ch == "/" and i + 1 < n and text[i + 1] == "/":
+            i += 2
+            while i < n and text[i] not in "\r\n":
+                i += 1
+        elif ch == "/" and i + 1 < n and text[i + 1] == "*":
+            i += 2
+            while i + 1 < n and not (text[i] == "*" and text[i + 1] == "/"):
+                i += 1
+            i = min(n, i + 2)
+        else:
+            out.append(ch)
+            i += 1
+
+    text = "".join(out)
+    out = []
+    i = 0
+    n = len(text)
+    in_string = False
+    escape = False
+    while i < n:
+        ch = text[i]
+        if in_string:
+            out.append(ch)
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+        elif ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+        elif ch == ",":
+            j = i + 1
+            while j < n and text[j] in " \t\r\n":
+                j += 1
+            if j < n and text[j] in "}]":
+                i += 1
+                continue
+            out.append(ch)
+            i += 1
+        else:
+            out.append(ch)
+            i += 1
+    return "".join(out)
+
+
+def parse_jsonc(path):
+    text = read_text(path)
+    if not text:
+        return {}
+    try:
+        data = json.loads(strip_jsonc(text.lstrip("\ufeff")))
+    except (TypeError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def vscode_user_data_dir():
+    """Find VS Code's user data directory from the parent process arguments."""
+    override = os.environ.get("VSCODE_USER_DATA_DIR", "").strip()
+    if override:
+        path = os.path.expanduser(override)
+        if os.path.basename(path.rstrip(os.sep)) == "User":
+            path = os.path.dirname(path.rstrip(os.sep))
+        if os.path.isdir(path):
+            return path
+
+    pid = os.getppid()
+    seen = set()
+    for _ in range(64):
+        if pid <= 1 or pid in seen:
+            break
+        seen.add(pid)
+        _, argv = proc_info(pid)
+        for index, arg in enumerate(argv):
+            if arg.startswith("--user-data-dir="):
+                path = os.path.expanduser(arg.split("=", 1)[1])
+                if path and os.path.isdir(path):
+                    return path
+            elif arg == "--user-data-dir" and index + 1 < len(argv):
+                path = os.path.expanduser(argv[index + 1])
+                if path and os.path.isdir(path):
+                    return path
+        pid = parent_pid(pid)
+
+    base = config_home()
+    for name in ("Code", "Code - Insiders", "Code - OSS", "VSCodium", "Cursor"):
+        candidate = os.path.join(base, name)
+        if os.path.isdir(candidate):
+            return candidate
+    return None
+
+
+def vscode_font():
+    base = vscode_user_data_dir()
+    if not base:
+        return "", ""
+    settings = parse_jsonc(os.path.join(base, "User", "settings.json"))
+    family = settings.get("terminal.integrated.fontFamily")
+    if not isinstance(family, str) or not family.strip():
+        family = settings.get("editor.fontFamily")
+    if not isinstance(family, str) or not family.strip():
+        family = "monospace"
+    size = settings.get("terminal.integrated.fontSize", 14)
+    if isinstance(size, bool) or not isinstance(size, (int, float)):
+        size = 14
+    return family.strip(), str(size)
 
 
 # ---------------------------------------------------------------- Konsole
@@ -536,6 +687,7 @@ READERS = {
     "footclient": lambda term: foot_font(),
     "wezterm": lambda term: wezterm_font(),
     "wezterm-gui": lambda term: wezterm_font(),
+    "vscode": lambda term: vscode_font(),
 }
 
 

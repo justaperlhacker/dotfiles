@@ -29,8 +29,8 @@ session.
 The automatic theme pair is configured in `theme-sync.conf`:
 
 ```ini
-DARK=github-dark
-LIGHT=github-light
+DARK=gruvbox
+LIGHT=gruvbox-light
 ```
 
 Wallpapers follow the same mode. `scripts/fehbg <dark|light>` selects the
@@ -51,9 +51,9 @@ while the session is active, the current mode is re-applied with the new theme
 within 60 seconds. To apply immediately, run `i3-theme-sync --mode dark` or
 `i3-theme-sync --mode light`.
 
-GTK and KDE/Qt do not have GitHub-specific themes installed, so the sync uses
-Breeze Dark/Light for applications. The i3, i3bar, rofi, dunst and terminal
-palettes use the GitHub themes.
+The i3 themes do not ship GTK or KDE/Qt palettes, so the sync uses Breeze
+Dark/Light for applications. The i3, i3bar, rofi, dunst and terminal palettes
+come from the selected theme (`gruvbox` / `gruvbox-light` by default).
 
 Useful commands:
 
@@ -61,7 +61,7 @@ Useful commands:
 i3-theme-sync --get-mode            # current dark/light decision
 i3-theme-sync --mode dark           # force the configured dark theme
 i3-theme-sync --mode light          # force the configured light theme
-i3-theme-sync --theme github-dark   # apply one theme manually
+i3-theme-sync --theme gruvbox      # apply one theme manually
 i3-theme-sync --once                # apply the current mode and exit
 ```
 
@@ -97,11 +97,13 @@ Each theme has:
 - `themes/<name>/rofi.rasi`
 - `themes/<name>/dunst.conf`
 - `themes/<name>/mode` — `dark` or `light` (used by the picker for GTK/KDE)
+- `themes/<name>/kitty.conf` — kitty palette (optional)
+- `themes/<name>/ghostty.conf` — Ghostty palette (optional)
 
-Matching terminal palettes are installed at:
-
-- `~/.config/kitty/github-{dark,light}.conf`
-- `~/.config/ghostty/themes/github-{dark,light}`
+`i3-theme-sync` writes the active terminal palettes into the shared session
+overrides (`~/.config/kitty/theme-session.d/active.conf` and
+`~/.config/ghostty/theme-session.conf`) from the active theme's
+`kitty.conf` and `ghostty.conf`.
 
 ## Adding a theme
 
@@ -109,8 +111,8 @@ Matching terminal palettes are installed at:
    `$i3bar_*` variables (see an existing theme for the full list).
 2. Optionally add `rofi.rasi`, `dunst.conf`, and a `mode` file containing
    `dark` or `light`.
-3. Optionally add a kitty palette at `~/.config/kitty/<name>.conf` and a
-   Ghostty theme at `~/.config/ghostty/themes/<name>`.
+3. Optionally add a kitty palette at `themes/<name>/kitty.conf` and a
+   Ghostty theme at `themes/<name>/ghostty.conf`.
 4. Apply it with `switch-theme <name>` or `i3-theme-picker`.
 5. To use it in automatic mode, set it as `DARK` or `LIGHT` in
    `theme-sync.conf`.

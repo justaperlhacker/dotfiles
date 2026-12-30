@@ -1,0 +1,86 @@
+# Chawan (cha) configuration
+# See `man 5 cha-config` for the full list of options.
+
+[start]
+# Page opened by `cha -V` with no URL arguments.
+visual-home = "about:chawan"
+
+[buffer]
+# Inline images; display.image-mode auto-detects Kitty/Sixel support.
+images = true
+
+# Render site CSS. Disable per-site with `styling = false`.
+styling = true
+
+# JavaScript is opt-in per-site for security/performance; see [[siteconf]].
+scripting = false
+
+# Cookies are off by default; enable per-site. "save" persists them to
+# $CHA_DATA_DIR/cookies.txt (default: ~/.local/share/chawan/cookies.txt).
+cookie = false
+
+# Don't leak Referer headers unless a site needs them.
+referer-from = false
+
+# Browsing history is stored in $CHA_DATA_DIR/history.uri.
+history = true
+
+[display]
+color-mode = "auto"   # auto | monochrome | ansi | eight-bit | true-color
+image-mode = "auto"   # auto | none | sixel | kitty
+set-title = true
+minimum-contrast = 100
+
+[input]
+use-mouse = "auto"
+
+[network]
+# URLs typed without a scheme get https:// prepended.
+prepend-scheme = "https://"
+max-redirect = 10
+
+[external]
+# Pre-fill the download prompt with ~/Downloads instead of /tmp.
+download-dir = "~/Downloads/"
+ask-download-dir = true
+show-download-panel = true
+
+# Keep runtime-generated mailcap/browsecap out of the dotfiles repo.
+auto-mailcap = "$CHA_DATA_DIR/mailcap"
+auto-browsecap = "$CHA_DATA_DIR/browsecap"
+
+# Extra omnibar search shortcuts. Built-ins include:
+#   ddg:  DuckDuckGo Lite     br:  Brave Search
+#   wk:   Wikipedia           wd:  Wiktionary
+#   ms:   Marginalia
+[[omnirule]]
+match = '^gh:'
+substitute-url = '(x) => "https://github.com/search?q=" + encodeURIComponent(x.substring(x.indexOf(":") + 1))'
+
+[[omnirule]]
+match = '^arch:'
+substitute-url = '(x) => "https://archlinux.org/packages/?q=" + encodeURIComponent(x.substring(x.indexOf(":") + 1))'
+
+# Per-site overrides. Uncomment and adapt as needed.
+
+# Enable JavaScript on a site that needs it.
+# [siteconf.js-example]
+# host = 'example\.com'
+# scripting = true
+
+# Enable cookies (persisted) and Referer for a login site.
+# [siteconf.login-example]
+# host = 'example\.org'
+# cookie = "save"
+# referer-from = true
+
+# Share cookies across subdomains.
+# [siteconf.shared-example]
+# host = '(.*\.)?example\.com'
+# cookie = true
+# share-cookie-jar = 'example.com'
+
+# Rewrite URLs before loading (e.g. text-only mirrors).
+# [siteconf.npr]
+# host = '(www\.)?npr\.org'
+# rewrite-url = 'x => { x.host = "text.npr.org"; return x; }'

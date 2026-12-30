@@ -1,0 +1,10 @@
+#!/bin/sh
+# Rofi HiDPI wrapper (same per-host DPI rule as i3).
+#
+# Rofi on Wayland still honors an explicit -dpi; only the blackslate 2k laptop
+# gets 192, every other host uses the default 96.
+if [ "$(hostname)" = "blackslate" ]; then
+    exec /usr/bin/rofi -dpi 192 "$@"
+else
+    exec /usr/bin/rofi "$@"
+fi

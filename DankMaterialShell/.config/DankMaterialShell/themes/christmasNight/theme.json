@@ -1,0 +1,131 @@
+{
+  "id": "christmasNight",
+  "name": "Christmas Night",
+  "version": "1.0.0",
+  "author": "Lambru99",
+  "description": "Holly red, pine green and warm gold on a snowy winter night",
+  "dark": {
+    "primary": "#e96b72",
+    "primaryText": "#2a0709",
+    "primaryContainer": "#7d1f27",
+    "secondary": "#e9c46a",
+    "surface": "#14231c",
+    "surfaceText": "#f2ede1",
+    "surfaceVariant": "#21362b",
+    "surfaceVariantText": "#c8d4c6",
+    "surfaceTint": "#e96b72",
+    "background": "#0d1813",
+    "backgroundText": "#f2ede1",
+    "outline": "#74907d",
+    "surfaceContainer": "#192b22",
+    "surfaceContainerHigh": "#22392d",
+    "surfaceContainerHighest": "#2b4638",
+    "error": "#ff8a80",
+    "warning": "#f2b84b",
+    "info": "#9fd3e8"
+  },
+  "light": {
+    "primary": "#a81d29",
+    "primaryText": "#ffffff",
+    "primaryContainer": "#f7d4d4",
+    "secondary": "#7d5e0e",
+    "surface": "#f6f1e6",
+    "surfaceText": "#1b2a21",
+    "surfaceVariant": "#e5dfd0",
+    "surfaceVariantText": "#3b4a3f",
+    "surfaceTint": "#a81d29",
+    "background": "#fbf8f1",
+    "backgroundText": "#1b2a21",
+    "outline": "#6f7d72",
+    "surfaceContainer": "#efe9dc",
+    "surfaceContainerHigh": "#e8e1d1",
+    "surfaceContainerHighest": "#e0d8c6",
+    "error": "#ba1a1a",
+    "warning": "#8f5300",
+    "info": "#1d6a86"
+  },
+  "wcag": {
+    "level": "AA",
+    "dark": {
+      "level": "AA",
+      "minRatio": 4.83,
+      "worstPair": [
+        "primary",
+        "surfaceContainer"
+      ],
+      "body": {
+        "level": "AAA",
+        "minRatio": 8.09,
+        "worstPair": [
+          "surfaceVariantText",
+          "surfaceContainerHigh"
+        ]
+      },
+      "accent": {
+        "level": "AA",
+        "minRatio": 4.83,
+        "worstPair": [
+          "primary",
+          "surfaceContainer"
+        ]
+      },
+      "nonText": {
+        "level": "AA",
+        "minRatio": 6.52,
+        "worstPair": [
+          "error",
+          "surfaceContainer"
+        ]
+      },
+      "breakdown": [
+        {
+          "name": "Dark",
+          "mode": "dark",
+          "level": "AA",
+          "bodyLevel": "AAA"
+        }
+      ]
+    },
+    "light": {
+      "level": "AA",
+      "minRatio": 6.04,
+      "worstPair": [
+        "primary",
+        "surfaceContainer"
+      ],
+      "body": {
+        "level": "AAA",
+        "minRatio": 7.21,
+        "worstPair": [
+          "surfaceVariantText",
+          "surfaceContainerHigh"
+        ]
+      },
+      "accent": {
+        "level": "AA",
+        "minRatio": 6.04,
+        "worstPair": [
+          "primary",
+          "surfaceContainer"
+        ]
+      },
+      "nonText": {
+        "level": "AA",
+        "minRatio": 5.02,
+        "worstPair": [
+          "info",
+          "surfaceContainer"
+        ]
+      },
+      "breakdown": [
+        {
+          "name": "Light",
+          "mode": "light",
+          "level": "AA",
+          "bodyLevel": "AAA"
+        }
+      ]
+    }
+  },
+  "sourceDir": "christmas-night"
+}

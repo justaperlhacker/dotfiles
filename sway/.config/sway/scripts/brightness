@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# brightness control for Sway using brightnessctl
+
+STEP=${2:-5}
+# For this machine's laptop/backing-light devices, brightnessctl's default
+# device selection is usually correct.  Allow overriding with BRIGHTNESS_DEVICE.
+DEVICE=${BRIGHTNESS_DEVICE:-}
+DEV=()
+[ -n "$DEVICE" ] && DEV=(-d "$DEVICE")
+
+pct() {
+    brightnessctl "${DEV[@]}" -m 2>/dev/null | awk -F, '{gsub(/%/,"",$4); print $4}'
+}
+
+notify_pct() {
+    p=$(pct)
+    [ -n "$p" ] && notify-send -t 1200 -h string:x-dunst-stack-tag:brightness "Brightness" "${p}%" 2>/dev/null
+}
+
+case "${1:-}" in
+    up)
+        brightnessctl "${DEV[@]}" set "+${STEP}%" >/dev/null 2>&1
+        notify_pct
+        ;;
+    down)
+        brightnessctl "${DEV[@]}" set "${STEP}%-" >/dev/null 2>&1
+        notify_pct
+        ;;
+    show)
+        echo "󰃟 $(pct)%"
+        ;;
+    *)
+        echo "Usage: $0 {up|down|show} [step]" >&2
+        exit 2
+        ;;
+esac

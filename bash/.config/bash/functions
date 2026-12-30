@@ -193,3 +193,41 @@ copy() {
         command cp -- "$@"
     fi
 }
+
+# ----------------------------
+# Swiftly on Arch/CachyOS
+# ----------------------------
+
+# Official Ubuntu 26.04 Swift toolchains expect libedit.so.2 and the narrow
+# ncurses 6 libs (libncurses.so.6, libform.so.6, libpanel.so.6) that Arch does
+# not ship. The Ubuntu copies live in ~/.local/share/swift-compat/lib. Copy
+# them into every installed Swiftly toolchain so new updates keep working
+# without any manual steps.
+_swiftly_compat_fix() {
+    local compat="$HOME/.local/share/swift-compat/lib"
+    local toolchains="$HOME/.local/share/swiftly/toolchains"
+    [[ -d "$compat" && -d "$toolchains" ]] || return 0
+
+    local tc libdir
+    for tc in "$toolchains"/*; do
+        [[ -d "$tc/usr/lib" ]] || continue
+        for libdir in "$tc/usr/lib" "$tc/usr/lib/swift/linux"; do
+            [[ -d "$libdir" ]] || continue
+            if [[ ! -e "$libdir/libedit.so.2" || ! -e "$libdir/libncurses.so.6" ]]; then
+                cp -a "$compat"/. "$libdir"/
+            fi
+        done
+    done
+}
+
+# Self-heal on every new shell in case a toolchain was added outside this wrapper.
+_swiftly_compat_fix
+
+swiftly() {
+    command swiftly "$@"
+    local rc=$?
+    if [[ $rc -eq 0 ]]; then
+        _swiftly_compat_fix
+    fi
+    return $rc
+}

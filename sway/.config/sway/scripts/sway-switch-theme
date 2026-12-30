@@ -1,0 +1,82 @@
+#!/usr/bin/env perl
+# Switch the shared theme and update all Sway-side theme areas:
+# Sway borders, Waybar, rofi, mako, swaylock and the terminal palettes are
+# handled by sway-theme-sync / sway-theme-apply.
+#
+# Themes live in the shared i3 package directory ~/.config/i3/themes so both
+# i3 and Sway sessions use the same palette library.
+use v5.36;
+use Path::Tiny;
+
+my $HOME       = path( $ENV{HOME} );
+my $SWAY_DIR   = $HOME->child('.config/sway');
+my $THEMES_DIR = $HOME->child('.config/i3/themes');
+my $SYMLINK    = $THEMES_DIR->child('active');
+my $APPLY      = $SWAY_DIR->child('scripts/sway-theme-apply');
+
+sub list_themes () {
+    say "Available themes:";
+    for my $d ( sort grep { -d && $_->basename ne 'active' && -e $_->child('i3.conf') } $THEMES_DIR->children ) {
+        my $name     = $d->basename;
+        my $has_rofi = -e $d->child('rofi.rasi') ? ' rofi' : '';
+        my $active   = ( -l $SYMLINK && readlink($SYMLINK) eq $name ) ? ' ◀' : '';
+        printf "  %-20s [%s]%s\n", $name, $has_rofi, $active;
+    }
+}
+
+sub signal_running_ui () {
+    system( 'pkill', '-USR2', '-x', 'waybar' ) if `pidof waybar 2>/dev/null` =~ /\S/;
+    system( 'makoctl', 'reload' ) if `pidof mako 2>/dev/null` =~ /\S/;
+}
+
+sub apply_theme ($theme_name) {
+    my $theme_dir = $THEMES_DIR->child($theme_name);
+    unless ( -d $theme_dir && -e $theme_dir->child('i3.conf') ) {
+        say STDERR "Error: theme '$theme_name' not found";
+        list_themes();
+        exit 1;
+    }
+
+    say "Switching theme to: $theme_name";
+
+    # Update shared symlink (used by Sway border include and reviewable by i3).
+    if ( -l $SYMLINK ) {
+        unlink $SYMLINK;
+    }
+    symlink( $theme_name, $SYMLINK ) or die "symlink: $!";
+    say "  ✓ symlink: active -> $theme_name";
+
+    # Generate Waybar CSS, rofi import, mako config, swaylock config.
+    system( $APPLY, '--theme', $theme_name ) == 0
+        or die "sway-theme-apply failed\n";
+
+    # Reload Sway config (picks up the included theme colours).
+    system( 'swaymsg', 'reload' );
+    say "  ✓ sway: reloaded";
+
+    signal_running_ui();
+    say "  ✓ waybar/mako: reloaded";
+}
+
+sub pick_from_rofi () {
+    my @names = map { $_->basename }
+        sort grep { -d && $_->basename ne 'active' && -e $_->child('i3.conf') } $THEMES_DIR->children;
+    return unless @names;
+
+    my $choice = `printf '%s\\n' @names | ~/.config/sway/scripts/rofi -dmenu -p Theme -config ~/.config/sway/rofi/rofidmenu.rasi`;
+    chomp $choice;
+    if ( $choice && grep { $_ eq $choice } @names ) {
+        apply_theme($choice);
+    }
+}
+
+my $arg = $ARGV[0] // '';
+if ( $arg eq '--list' || $arg eq '-l' || $arg eq '' ) {
+    list_themes();
+    if ( $arg eq '' ) {
+        pick_from_rofi();
+    }
+}
+else {
+    apply_theme($arg);
+}

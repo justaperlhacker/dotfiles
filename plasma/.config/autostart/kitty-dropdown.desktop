@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
-Name=Niri Kitty Dropdown Tray
+Name=Kitty Dropdown Tray
 Comment=Tray icon service for the kitty dropdown terminal (SUPER+F12)
-Exec=/usr/bin/env niri-kitty-dropdown-autostart
+Exec=/usr/bin/env kitty-dropdown-autostart
 Icon=kitty
 Terminal=false
 StartupNotify=false

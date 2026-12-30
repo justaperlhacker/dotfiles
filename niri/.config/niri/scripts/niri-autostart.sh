@@ -160,8 +160,8 @@ fi
 # (and only retries unreliably), which made the icon miss the first login.
 # The app's tray lock makes this idempotent, and the hotkey starts the tray on
 # demand too.
-if [ -x "$HOME/.local/bin/niri-kitty-dropdown" ]; then
-    start_bg "$script_dir/exec-after-sni" "$HOME/.local/bin/niri-kitty-dropdown"
+if [ -x "$HOME/.local/bin/kitty-dropdown" ]; then
+    start_bg "$script_dir/exec-after-sni" "$HOME/.local/bin/kitty-dropdown"
 fi
 
 # --- host-specific extras --------------------------------------------------

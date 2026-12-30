@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "KWin/Script",
     "KPlugin": {
-        "Id": "niri-kitty-dropdown",
-        "Name": "Niri Kitty Dropdown",
-        "Description": "Toggle the kitty dropdown terminal (SUPER+F12) like niri",
+        "Id": "kitty-dropdown",
+        "Name": "Kitty Dropdown",
+        "Description": "Toggle the kitty dropdown terminal (SUPER+F12)",
         "Version": "1.0",
         "License": "MIT",
         "EnabledByDefault": true,

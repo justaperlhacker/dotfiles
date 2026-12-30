@@ -10,7 +10,7 @@ elif have discord; then
     discord --start-minimized >/dev/null 2>&1 &
 fi
 
-# Drop-down terminal is now i3-kitty-dropdown, started on demand by the
+# Drop-down terminal is now kitty-dropdown, started on demand by the
 # $mod+F12 binding in menu.conf; its tray service lives in autostart.conf.
 # Yakuake disabled:
 # if is_running yakuake; then

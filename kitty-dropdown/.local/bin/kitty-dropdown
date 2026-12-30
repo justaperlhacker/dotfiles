@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Launcher for kitty-dropdown: prefer the copy installed under
+# ~/.local/lib, fall back to a source checkout for development.
+# Override with KITTY_DROPDOWN_LIB or KITTY_DROPDOWN_SRC.
+set -euo pipefail
+
+lib=${KITTY_DROPDOWN_LIB:-$HOME/.local/lib/kitty-dropdown}
+if [[ -n ${KITTY_DROPDOWN_SRC:-} ]]; then
+    lib=$KITTY_DROPDOWN_SRC/src
+fi
+if [[ ! -d $lib/kitty_dropdown ]]; then
+    echo "kitty-dropdown: package not installed in $lib" >&2
+    echo "run install.sh from a checkout, or set KITTY_DROPDOWN_SRC" >&2
+    exit 1
+fi
+export PYTHONPATH="$lib${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m kitty_dropdown "$@"

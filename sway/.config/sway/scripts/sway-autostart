@@ -132,10 +132,10 @@ start_once swayosd-server swayosd-server
 start_once gammastep gammastep -c "$HOME/.config/gammastep/config.ini"
 
 # Kitty dropdown tray indicator (SNI, hosted by Waybar's tray).
-if [ -x "$HOME/.config/sway/scripts/sway-kitty-dropdown-tray" ] &&
-    ! is_pending "sway-kitty-dropdown-tray"; then
+if [ -x "$HOME/.local/bin/kitty-dropdown" ] &&
+    ! is_pending "kitty_dropdown --tray"; then
     start_bg "$HOME/.config/sway/scripts/exec-after-sni" \
-        "$HOME/.config/sway/scripts/sway-kitty-dropdown-tray"
+        "$HOME/.local/bin/kitty-dropdown" --tray
 fi
 
 start_once nm-applet nm-applet --indicator

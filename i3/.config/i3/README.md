@@ -130,28 +130,30 @@ turns the X bell off. It runs from `autostart.conf` with `exec_always`, so
 
 ## Dropdown terminal
 
-`$mod+F12` runs `~/.local/bin/i3-kitty-dropdown --toggle`, a tray-aware kitty
-dropdown adapted from `niri-kitty-dropdown`. The kitty process stays hidden
-between toggles, so the shell survives, and i3 places the floating window on
-the focused workspace using the workspace rect (which excludes i3bar).
+`$mod+F12` runs `~/.local/bin/kitty-dropdown --toggle`, the unified
+kitty-dropdown project (niri, Plasma, i3 and Sway). The kitty process stays
+hidden between toggles, so the shell survives, and i3 places the floating
+window on the focused workspace using the workspace rect (which excludes
+i3bar).
 
-The tray service is started from `autostart.conf`. It is a small native X11
-XEmbed helper built by the project's `install.sh`, so i3bar hosts it directly
-without Qt, D-Bus or `snixembed`. Yakuake is disabled in `menu.conf` and
+The tray service is started from `autostart.conf`. On i3 it is a small native
+X11 XEmbed helper built by the project's `install.sh` and hosted directly by
+i3bar without Qt, D-Bus or `snixembed`. Yakuake is disabled in `menu.conf` and
 `scripts/autostart/destro.sh`; its window rules remain for anyone who launches
 it manually.
 
 The tray helper is a few megabytes of RSS. On a machine where even that is
-unwanted, set `I3_KITTY_DROPDOWN_NO_TRAY=1` for the tray command (or omit the
+unwanted, set `KITTY_DROPDOWN_NO_TRAY=1` for the tray command (or omit the
 autostart line); `$mod+F12` still works.
 
 The application's source lives outside this repository at
-`~/shared/dev/i3-kitty-dropdown` (on the shared NFS mount), but it is not
-needed at runtime: its `install.sh` copies the Python package to
-`~/.local/lib/i3-kitty-dropdown`, writes the `~/.local/bin/i3-kitty-dropdown`
-launcher, and builds the tray helper into `~/.local/bin`. Re-run `install.sh`
-there to update the installed copy. Logs are under
-`~/.local/state/i3-kitty-dropdown/`.
+`~/shared/dev/kitty-dropdown` (on the shared NFS mount). The dotfiles
+`kitty-dropdown` package supplies the `~/.local/bin/kitty-dropdown` wrapper;
+the project's `install.sh` copies the Python package to
+`~/.local/lib/kitty-dropdown` and builds the native tray helper into
+`~/.local/bin/kitty-dropdown-tray`. Re-run `install.sh` there to update the
+installed package and helper. Logs are under
+`~/.local/state/kitty-dropdown/`.
 
 ## Host-specific autostart
 
@@ -162,10 +164,10 @@ Fragments are sourced, and long-lived programs must be backgrounded:
 ```sh
 # scripts/autostart/destro.sh
 discord --start-minimized >/dev/null 2>&1 &
-# yakuake >/dev/null 2>&1 &   # disabled; $mod+F12 uses i3-kitty-dropdown
+# yakuake >/dev/null 2>&1 &   # disabled; $mod+F12 uses kitty-dropdown
 ```
 
 `destro.sh` starts Discord; its old Yakuake startup is commented out because
-`$mod+F12` now uses i3-kitty-dropdown. `blackslate.sh` is deliberately empty
+`$mod+F12` now uses kitty-dropdown. `blackslate.sh` is deliberately empty
 to keep the memory-constrained host minimal. Put anything only one machine
 needs in its fragment instead of the shared `autostart.conf`.

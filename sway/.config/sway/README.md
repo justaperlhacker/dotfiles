@@ -157,15 +157,15 @@ Adapted from the Hyprland standalone startup script:
   `swayidle` (lock at 480 s, DPMS off at 600 s, lock before sleep),
   `swayosd-server` (volume/brightness OSD), `gammastep` (Wayland night-light:
   6500K day / 3500K night, Montreal coordinates from
-  `~/.config/gammastep/config.ini`), `sway-kitty-dropdown-tray` (SNI tray icon
+  `~/.config/gammastep/config.ini`), `kitty-dropdown --tray` (SNI tray icon
   for the dropdown), `sway-theme-sync`, `sway-multimonitor.pl` (per-monitor
   workspace daemon), KDE Connect, and the host-specific fragment
   (`scripts/autostart/<hostname>.sh`).
 
 `xss-lock`, `xautolock`, `xset`, `picom`, `dunst`, `snixembed` and
-`i3-kitty-dropdown --tray` are X11-only and are not started; their roles are
-handled by `swayidle`, `swaylock`, `swaybg`, `mako`, Waybar's tray and the
-scratchpad dropdown.
+are X11-only and are not started; their roles are handled by `swayidle`,
+`swaylock`, `swaybg`, `mako`, Waybar's tray and the unified `kitty-dropdown`
+project (which runs natively on Sway).
 
 ## Screenshots (`scripts/sway-scrot`)
 
@@ -187,14 +187,15 @@ announced with `notify-send`.
 
 ## Dropdown terminal
 
-`$mod+F12` runs `scripts/sway-kitty-dropdown --toggle`: a kitty window with
-app_id/class `kitty-dropdown` kept on the Sway scratchpad between toggles, so
-the shell session persists. `windowrules.conf` floats it; the script sizes it
-to 100% of the focused monitor width × 85% of its height and anchors it at the
+`$mod+F12` runs `~/.local/bin/kitty-dropdown --toggle`, the unified
+kitty-dropdown project (also used on niri, Plasma and i3). It keeps the kitty
+process as a hidden single-instance server between toggles, so the shell
+session persists. `windowrules.conf` floats it; the backend positions it at
+100% of the focused monitor width × 85% of its height anchored at the
 monitor's top-left, matching the niri/i3 dropdown geometry.
-`scripts/sway-kitty-dropdown-tray` is a PyQt6
-StatusNotifierItem tray indicator (started with `exec-after-sni`): left-click
-toggles the dropdown and the icon dot reflects visible/hidden/stopped state.
+`kitty-dropdown --tray` is a Qt StatusNotifierItem tray indicator (started
+with `exec-after-sni`): left-click toggles the dropdown and the icon dot
+reflects visible/hidden/stopped state.
 The `toggle-tmux` script (`$mod+F9/F10/F11`, `$mod+grave`) was ported to
 `SwayConnect` and matches both `app_id` and XWayland `class`.
 
@@ -221,7 +222,8 @@ The `toggle-tmux` script (`$mod+F9/F10/F11`, `$mod+grave`) was ported to
   `$mod+space` / `$mod+d` rofi drun.
 - `redshift-gtk`: X11 RandR; skipped on Sway (gammastep is the Wayland
   equivalent if wanted later).
-- `trayxeyes` and the kitty-dropdown XEmbed tray icon: not started; Waybar's
-  tray handles SNI, and `xembedsniproxy` bridges legacy XEmbed icons.
+- `trayxeyes` and the i3-native kitty-dropdown XEmbed tray: not started;
+  Waybar's tray handles SNI, and `xembedsniproxy` bridges legacy XEmbed
+  icons.
 - i3's `i3exit.sh switch_user` and `dunst`/`i3bar` are replaced as described
   above.

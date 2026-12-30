@@ -58,7 +58,7 @@
             "exec": "~/.config/sway/scripts/waybar-weather"
         },
         "clock#date": {
-            "format": "\udb82\udd54 {:%H:%M:%S \udb80\udced %m-%d-%Y}",
+            "format": "\udb80\udced {:%m-%d-%Y \udb82\udd54 %H:%M:%S}",
             "interval": 1,
             "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
             "today-format": "<b>{}</b>"
@@ -237,7 +237,7 @@
             "exec": "~/.config/sway/scripts/waybar-weather"
         },
         "clock#date": {
-            "format": "\udb82\udd54 {:%H:%M:%S \udb80\udced %m-%d-%Y}",
+            "format": "\udb80\udced {:%m-%d-%Y \udb82\udd54 %H:%M:%S}",
             "interval": 1,
             "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
             "today-format": "<b>{}</b>"

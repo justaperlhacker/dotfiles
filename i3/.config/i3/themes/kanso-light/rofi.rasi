@@ -1,0 +1,34 @@
+/*******************************************************
+ * ROFI Kanso Pearl colors
+ * bg=#f2f1ef, fg=#22262d, blue=#4d699b, red=#c84053
+ *******************************************************/
+* {
+    selected-normal-foreground:  rgba ( 242, 241, 239, 100 % );
+    foreground:                  rgba ( 34, 38, 45, 100 % );
+    normal-foreground:           @foreground;
+    alternate-normal-background: rgba ( 226, 225, 223, 100 % );
+    red:                         rgba ( 200, 64, 83, 100 % );
+    selected-urgent-foreground:  rgba ( 242, 241, 239, 100 % );
+    blue:                        rgba ( 77, 105, 155, 100 % );
+    urgent-foreground:           rgba ( 200, 64, 83, 100 % );
+    alternate-urgent-background: rgba ( 226, 225, 223, 90 % );
+    active-foreground:           rgba ( 111, 137, 78, 100 % );
+    lightbg:                     rgba ( 221, 221, 219, 100 % );
+    selected-active-foreground:  rgba ( 242, 241, 239, 100 % );
+    alternate-active-background: rgba ( 226, 225, 223, 88 % );
+    background:                  rgba ( 242, 241, 239, 100 % );
+    alternate-normal-foreground: @foreground;
+    normal-background:           rgba ( 242, 241, 239, 100 % );
+    lightfg:                     rgba ( 109, 109, 105, 100 % );
+    selected-normal-background:  rgba ( 77, 105, 155, 100 % );
+    border-color:                rgba ( 202, 202, 199, 100 % );
+    spacing:                     2;
+    separatorcolor:              rgba ( 202, 202, 199, 100 % );
+    urgent-background:           rgba ( 200, 64, 83, 15 % );
+    selected-urgent-background:  rgba ( 200, 64, 83, 100 % );
+    alternate-urgent-foreground: @urgent-foreground;
+    background-color:            rgba ( 0, 0, 0, 0 % );
+    alternate-active-foreground: @active-foreground;
+    active-background:           rgba ( 111, 137, 78, 17 % );
+    selected-active-background:  rgba ( 111, 137, 78, 100 % );
+}

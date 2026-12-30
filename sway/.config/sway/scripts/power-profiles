@@ -12,7 +12,7 @@ if ! command -v notify-send >/dev/null 2>&1; then
 fi
 
 current_profile="$(powerprofilesctl get 2>/dev/null)"
-ROFI_ARGS=(-dmenu -i -theme "$ROFI_THEME" -p "Change Profile" -mesg "<b>Current used:</b> $current_profile" -markup-rows)
+ROFI_ARGS=(-dmenu -i -config "$ROFI_THEME" -p "Change Profile" -mesg "<b>Current used:</b> $current_profile" -markup-rows)
 
 # Menu entries
 cancel="  Cancel"

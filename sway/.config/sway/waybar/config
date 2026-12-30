@@ -202,12 +202,10 @@
         ],
         "modules-center": [],
         "modules-right": [
-            "custom/weather",
             "custom/layout",
             "backlight",
             "wireplumber",
             "power-profiles-daemon",
-            "network",
             "bluetooth",
             "tray",
             "custom/keybindings",
@@ -237,7 +235,7 @@
             "exec": "~/.config/sway/scripts/waybar-weather"
         },
         "clock#date": {
-            "format": "\udb80\udced {:%m-%d-%Y \udb82\udd54 %H:%M:%S}",
+            "format": "{:%H:%M}",
             "interval": 1,
             "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
             "today-format": "<b>{}</b>"
@@ -249,14 +247,14 @@
             "exec": "~/.config/sway/scripts/waybar-layout"
         },
         "backlight": {
-            "format": "\udb80\udcdf {percent}%",
+            "format": "\udb80\udcdf",
             "interval": 2,
             "on-scroll-up": "swayosd-client --brightness raise",
             "on-scroll-down": "swayosd-client --brightness lower"
         },
         "wireplumber": {
-            "format": "{icon} {volume}%",
-            "format-muted": "\udb81\udf5f muted",
+            "format": "{icon}",
+            "format-muted": "\udb81\udf5f",
             "format-icons": {
                 "default": [
                     "\udb81\udd7f",
@@ -294,11 +292,11 @@
             "on-click": "nm-connection-editor"
         },
         "bluetooth": {
-            "format": "\udb80\udcaf {status}",
-            "format-disabled": "\udb80\udcb2 off",
+            "format": "\udb80\udcaf",
+            "format-disabled": "\udb80\udcb2",
             "format-off": "",
-            "format-connected": "\udb80\udcb1 {device_alias}",
-            "format-connected-battery": "\udb80\udcb1 {device_alias} {device_battery_percentage}%",
+            "format-connected": "\udb80\udcb1",
+            "format-connected-battery": "\udb80\udcb1",
             "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
             "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
             "on-click": "blueman-manager"

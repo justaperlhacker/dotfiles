@@ -120,6 +120,7 @@ if [ "$USE_ROFI" -eq 1 ] && [ -z "$MODE_ARG" ] && [ -z "$SRC_FILE" ]; then
     choice=$(printf 'dark\nlight\n' | "$ROFI" -dmenu -i \
         -p 'Wallpaper mode' \
         -mesg "Current mode: $CURRENT" \
+        -config ~/.config/sway/rofi/config.rasi \
         -no-custom) || exit 0
     [ -n "$choice" ] || exit 0
     MODE=$choice

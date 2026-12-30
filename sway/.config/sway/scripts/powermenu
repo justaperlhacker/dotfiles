@@ -16,7 +16,7 @@ hibernate="  Hibernate"
 options="$cancel\n$lock\n$logout\n$reboot\n$shutdown\n$suspend\n$hibernate"
 
 chosen="$(echo -e "$options" | ~/.config/sway/scripts/rofi -dmenu -i -p "Power Menu" \
-    -theme "$ROFI_THEME")"
+    -config "$ROFI_THEME")"
 
 case "$chosen" in
     "$lock")

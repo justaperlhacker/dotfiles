@@ -1,0 +1,34 @@
+/*******************************************************
+ * ROFI Rustic Leather Light colors
+ * bg=#f6f0e1, fg=#362f28, tan=#9e5220, red=#a63232
+ *******************************************************/
+* {
+    selected-normal-foreground:  rgba ( 246, 240, 225, 100 % );
+    foreground:                  rgba ( 54, 47, 40, 100 % );
+    normal-foreground:           @foreground;
+    alternate-normal-background: rgba ( 237, 228, 206, 100 % );
+    red:                         rgba ( 166, 50, 50, 100 % );
+    selected-urgent-foreground:  rgba ( 246, 240, 225, 100 % );
+    blue:                        rgba ( 63, 116, 111, 100 % );
+    urgent-foreground:           rgba ( 166, 50, 50, 100 % );
+    alternate-urgent-background: rgba ( 237, 228, 206, 90 % );
+    active-foreground:           rgba ( 95, 107, 44, 100 % );
+    lightbg:                     rgba ( 228, 216, 189, 100 % );
+    selected-active-foreground:  rgba ( 246, 240, 225, 100 % );
+    alternate-active-background: rgba ( 237, 228, 206, 88 % );
+    background:                  rgba ( 246, 240, 225, 100 % );
+    alternate-normal-foreground: @foreground;
+    normal-background:           rgba ( 246, 240, 225, 100 % );
+    lightfg:                     rgba ( 110, 100, 86, 100 % );
+    selected-normal-background:  rgba ( 158, 82, 32, 100 % );
+    border-color:                rgba ( 208, 193, 162, 100 % );
+    spacing:                     2;
+    separatorcolor:              rgba ( 208, 193, 162, 100 % );
+    urgent-background:           rgba ( 166, 50, 50, 15 % );
+    selected-urgent-background:  rgba ( 166, 50, 50, 100 % );
+    alternate-urgent-foreground: @urgent-foreground;
+    background-color:            rgba ( 0, 0, 0, 0 % );
+    alternate-active-foreground: @active-foreground;
+    active-background:           rgba ( 95, 107, 44, 17 % );
+    selected-active-background:  rgba ( 95, 107, 44, 100 % );
+}

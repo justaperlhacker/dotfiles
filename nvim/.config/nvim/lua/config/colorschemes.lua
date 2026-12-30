@@ -156,8 +156,8 @@ colorscheme.override = "dark"
 --colorscheme.dark = "dms"
 --colorscheme.light = "dms"
 
-colorscheme.light = "nord"
---colorscheme.dark = "nord"
+-- Kanso follows 'background': Ink on dark, Pearl on light.
+colorscheme.light = "kanso"
 colorscheme.dark = "kanso"
 
 --colorscheme.dark = "base46-ayu_dark"

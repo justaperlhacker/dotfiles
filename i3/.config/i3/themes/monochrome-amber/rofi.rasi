@@ -1,0 +1,34 @@
+/*******************************************************
+ * ROFI Monochrome Amber colors
+ * bg=#1c1100, fg=#fff1dd, accent=#ffc977, urgent=#ffdda9
+ *******************************************************/
+* {
+    selected-normal-foreground:  rgba ( 28, 17, 0, 100 % );
+    foreground:                  rgba ( 255, 241, 221, 100 % );
+    normal-foreground:           @foreground;
+    alternate-normal-background: rgba ( 44, 33, 15, 100 % );
+    red:                         rgba ( 255, 221, 169, 100 % );
+    selected-urgent-foreground:  rgba ( 28, 17, 0, 100 % );
+    blue:                        rgba ( 255, 201, 119, 100 % );
+    urgent-foreground:           rgba ( 255, 221, 169, 100 % );
+    alternate-urgent-background: rgba ( 44, 33, 15, 90 % );
+    active-foreground:           rgba ( 255, 181, 71, 100 % );
+    lightbg:                     rgba ( 44, 33, 15, 100 % );
+    selected-active-foreground:  rgba ( 28, 17, 0, 100 % );
+    alternate-active-background: rgba ( 44, 33, 15, 88 % );
+    background:                  rgba ( 28, 17, 0, 100 % );
+    alternate-normal-foreground: @foreground;
+    normal-background:           rgba ( 28, 17, 0, 100 % );
+    lightfg:                     rgba ( 198, 185, 166, 100 % );
+    selected-normal-background:  rgba ( 255, 201, 119, 100 % );
+    border-color:                rgba ( 64, 53, 35, 100 % );
+    spacing:                     2;
+    separatorcolor:              rgba ( 64, 53, 35, 100 % );
+    urgent-background:           rgba ( 255, 221, 169, 15 % );
+    selected-urgent-background:  rgba ( 255, 221, 169, 100 % );
+    alternate-urgent-foreground: @urgent-foreground;
+    background-color:            rgba ( 0, 0, 0, 0 % );
+    alternate-active-foreground: @active-foreground;
+    active-background:           rgba ( 255, 181, 71, 17 % );
+    selected-active-background:  rgba ( 255, 181, 71, 100 % );
+}

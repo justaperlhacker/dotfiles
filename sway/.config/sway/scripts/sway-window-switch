@@ -7,7 +7,8 @@ windows=$(swaymsg -t get_tree | jq -r '
   | "\(.id)  \(.name)"
 ')
 
-selected=$(echo "$windows" | ~/.config/sway/scripts/rofi -dmenu -i -l 20 -p "Window:") || exit 1
+selected=$(echo "$windows" | ~/.config/sway/scripts/rofi -dmenu -i -l 20 -p "Window:" \
+    -config ~/.config/sway/rofi/config.rasi) || exit 1
 [ -z "$selected" ] && exit 0
 con_id=$(echo "$selected" | awk '{print $1}')
 swaymsg "[con_id=\"$con_id\"] focus"

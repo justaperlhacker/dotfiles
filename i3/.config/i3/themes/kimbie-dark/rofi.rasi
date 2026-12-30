@@ -1,0 +1,34 @@
+/*******************************************************
+ * ROFI Kimbie Dark colors
+ * bg=#221a0f, fg=#d3af86, orange=#f79a32, red=#dc3958
+ *******************************************************/
+* {
+    selected-normal-foreground:  rgba ( 34, 26, 15, 100 % );
+    foreground:                  rgba ( 211, 175, 134, 100 % );
+    normal-foreground:           @foreground;
+    alternate-normal-background: rgba ( 54, 39, 18, 100 % );
+    red:                         rgba ( 220, 57, 88, 100 % );
+    selected-urgent-foreground:  rgba ( 34, 26, 15, 100 % );
+    blue:                        rgba ( 138, 177, 176, 100 % );
+    urgent-foreground:           rgba ( 220, 57, 88, 100 % );
+    alternate-urgent-background: rgba ( 54, 39, 18, 90 % );
+    active-foreground:           rgba ( 136, 155, 74, 100 % );
+    lightbg:                     rgba ( 66, 53, 35, 100 % );
+    selected-active-foreground:  rgba ( 34, 26, 15, 100 % );
+    alternate-active-background: rgba ( 54, 39, 18, 88 % );
+    background:                  rgba ( 34, 26, 15, 100 % );
+    alternate-normal-foreground: @foreground;
+    normal-background:           rgba ( 34, 26, 15, 100 % );
+    lightfg:                     rgba ( 165, 122, 76, 100 % );
+    selected-normal-background:  rgba ( 247, 154, 50, 100 % );
+    border-color:                rgba ( 94, 69, 43, 100 % );
+    spacing:                     2;
+    separatorcolor:              rgba ( 94, 69, 43, 100 % );
+    urgent-background:           rgba ( 220, 57, 88, 15 % );
+    selected-urgent-background:  rgba ( 220, 57, 88, 100 % );
+    alternate-urgent-foreground: @urgent-foreground;
+    background-color:            rgba ( 0, 0, 0, 0 % );
+    alternate-active-foreground: @active-foreground;
+    active-background:           rgba ( 136, 155, 74, 17 % );
+    selected-active-background:  rgba ( 136, 155, 74, 100 % );
+}

@@ -116,6 +116,7 @@ if [ "$USE_ROFI" -eq 1 ] && [ -z "$MODE_ARG" ] && [ -z "$SRC_FILE" ]; then
     choice=$(printf 'dark\nlight\n' | rofi -dmenu -i \
         -p 'Wallpaper mode' \
         -mesg "Current mode: $CURRENT" \
+        -config ~/.config/i3/themes/active/rofi.rasi \
         -no-custom) || exit 0
     [ -n "$choice" ] || exit 0
     MODE=$choice
@@ -158,6 +159,7 @@ else
                     printf '%s\0icon\037%s\n' "${path##*/}" "$path"
                 done |
                 rofi -dmenu -i -p "Wallpaper ($MODE)" -show-icons -no-custom \
+                    -config ~/.config/i3/themes/active/rofi.rasi \
                     -mesg "Source: $SRC_DIR"
         ) || exit 0
 

@@ -43,8 +43,10 @@ which belongs to the `hypr` package) and is launched with
   and the automatic light/dark schedule.
 - `config` is a two-entry array: landscape (`DP-4`, `DP-6`) keeps the full
   module set; the portrait bar (`HDMI-A-2`) omits the system-monitoring modules
-  (CPU, memory, temperature, battery). The app-shortcut launcher group was
-  removed from all bars.
+  (CPU, memory, temperature, battery), the network module and weather. On the
+  portrait bar, backlight, volume, Bluetooth and power profile are icon-only and
+  the clock shows `HH:MM`. The app-shortcut launcher group was removed from all
+  bars.
 
 ## Themes (shared with i3)
 

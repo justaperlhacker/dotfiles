@@ -54,7 +54,7 @@ else
 fi
 
 chosen="$(echo -e "$options" | ~/.config/i3/scripts/rofi -dmenu -i -p "Power Menu" \
-    -theme $ROFI_THEME)"
+    -config $ROFI_THEME)"
 
 case $chosen in
     "$lock")

@@ -352,6 +352,7 @@
     // day/night switch through the XDG desktop portal, so this tracks it.
     "window.autoDetectColorScheme": true,
     "workbench.preferredDarkColorTheme": "Kanso",
+    "workbench.preferredLightColorTheme": "Kanso Light",
     "pendant.subagents.delegation": "automatic",
     "pendant.sessionRailPosition": "right",
     "llama-vscode.tool_run_terminal_command_enabled": true,

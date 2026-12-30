@@ -14,6 +14,8 @@ TERMINAL & APPS
   $mod+d                dmenu desktop launcher
   $mod+tab              window switcher (rofi)
   $alt+space            application launcher (rofi)
+  $alt+F2               run prompt (rofi)
+  $mod+Shift+D          run prompt (rofi)
   $mod+z                categorized menu (morc_menu)
   $mod+F1               dolphin (file manager)
   $mod+Shift+F1         dolphin as root (pkexec)

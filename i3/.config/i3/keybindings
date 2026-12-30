@@ -68,8 +68,8 @@ WORKSPACES (per-monitor, niri-style via i3-multimonitor)
   $mod+1-8              switch to workspace N on focused monitor
   $mod+Shift+1-8        move focused window to workspace N and switch
   $mod+Ctrl+Shift+1-8   move focused window to same number on next monitor
-  $mod+Page_Down         next workspace on focused monitor
-  $mod+Page_Up           previous workspace on focused monitor
+  $mod+Page_Up           next workspace on focused monitor
+  $mod+Page_Down         previous workspace on focused monitor
   $mod+Shift+Page_Down   move window to next workspace and switch
   $mod+Shift+Page_Up     move window to previous workspace and switch
   $mod+Shift+b          move focused window to next monitor (same number)

@@ -4,6 +4,7 @@ use FindBin qw($Bin);
 use lib "$Bin";
 use SwayConnect qw(i3_connect get_leaves find_by_id focused_workspace);
 use Getopt::Long;
+use File::Path qw(make_path);
 use Time::HiRes qw(sleep time);
 
 my $sway = i3_connect();
@@ -53,6 +54,39 @@ sub spawn_app( $terminal, $session, $cmd ) {
 
 sub detach_tmux($session) {
     system( "tmux", "detach-client", "-s", $session );
+}
+
+# Remember whether the window was tiled or floating when it was hidden, so
+# the next toggle restores that state instead of always floating it again.
+sub state_dir() {
+    my $base = $ENV{XDG_STATE_HOME} // "$ENV{HOME}/.local/state";
+    return "$base/sway/toggle-tmux";
+}
+
+sub state_file($session) {
+    ( my $safe = $session ) =~ s/[^A-Za-z0-9_.-]/_/g;
+    return state_dir() . "/$safe.state";
+}
+
+sub read_window_state($session) {
+    my $file = state_file($session);
+    open my $fh, '<', $file or return undef;
+    my $state = <$fh>;
+    close $fh;
+    return undef unless defined $state;
+    chomp $state;
+    return $state;
+}
+
+sub save_window_state( $session, $state ) {
+    my $dir = state_dir();
+    make_path($dir);
+    my $file = state_file($session);
+    my $tmp  = "$file.tmp.$$";
+    open my $fh, '>', $tmp or return;
+    print {$fh} "$state\n";
+    close $fh;
+    rename $tmp, $file or unlink $tmp;
 }
 
 sub ensure_floating($win_id) {
@@ -129,6 +163,9 @@ my $target_win = find_target_window( $tree, $wclass, $title );
 
 if ($target_win) {
     my $win_id = $target_win->{id};
+    # Sway reports floating state as "user_on"/"auto_on" vs "*_off".
+    my $floating = ( ( $target_win->{floating} // '' ) =~ /_on$/ ) ? 1 : 0;
+    save_window_state( $session, $floating ? 'floating' : 'tiled' );
     detach_tmux($session);
     $sway->command(qq'[con_id="$win_id"] kill')->recv;
 }
@@ -138,8 +175,12 @@ else {
     if ($target_win) {
         my $win_id = $target_win->{id};
         $sway->command(qq'[con_id="$win_id"] focus')->recv;
-        my $ratio = $opts{maximized} ? 1.0 : 0.75;
-        float_and_center( $win_id, $ratio, $ratio );
+        my $saved = read_window_state($session);
+        # Default (no saved state) keeps the original i3 behavior: floating.
+        if ( !defined $saved || $saved ne 'tiled' ) {
+            my $ratio = $opts{maximized} ? 1.0 : 0.75;
+            float_and_center( $win_id, $ratio, $ratio );
+        }
     }
     else {
         print STDERR "Failed to find window for " . ( $cmd // $session ) . "\n";
